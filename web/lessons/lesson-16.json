@@ -1,0 +1,359 @@
+{
+  "id": "lesson-16",
+  "number": 16,
+  "title": "What time?",
+  "vi": "Mấy giờ?",
+  "theme": "time (hôm nay, ngày mai, giờ) and the phone (điện thoại); a phone call from Bà; Tết and the lunar calendar",
+  "intro": "Four words for making plans (today, tomorrow, o'clock, phone) and one question that settles them: Mấy giờ? What time? Then Bà calls, with no pictures to help.",
+  "cover": {
+    "picture": {
+      "kind": "scene",
+      "name": "tet"
+    }
+  },
+  "feature": {
+    "kicker": "Hà Nội's calendar",
+    "title": "A cat, a buffalo and a peach branch",
+    "dek": "Tết follows the moon, the Vietnamese zodiac has a cat where China has a rabbit, and in Hà Nội the new year arrives with peach blossom and square cakes boiled through the night.",
+    "intro": "Tết, the Lunar New Year, is the most important celebration in Vietnam. It starts on the first day of the first lunar month, so it moves around the Western calendar, usually falling between late January and 20 February.",
+    "beats": [
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "clock"
+        },
+        "text": "Vietnam and China usually celebrate on the same day, but there is an hour's time difference between them, so the new moon can fall on different days. In 1985 Vietnam celebrated the new year a month before China."
+      },
+      {
+        "picture": {
+          "kind": "scene",
+          "name": "tet"
+        },
+        "text": "The Vietnamese zodiac has twelve animals like the Chinese one, with three differences: a buffalo instead of the ox, a goat instead of the sheep, and a cat, mèo, instead of the rabbit, perhaps because the Chinese name for that year, Mão, sounds like mèo."
+      },
+      {
+        "picture": {
+          "kind": "scene",
+          "name": "tet"
+        },
+        "text": "In the North, homes are decorated with peach blossom, hoa đào; the Centre and South use yellow hoa mai. Children receive money in red envelopes, traditionally called mừng tuổi in the North and lì xì in the South. And the North's Tết cake is the square bánh chưng, sticky rice in dong leaves, boiled for hours, often through the night."
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "clock"
+        },
+        "text": "The first visitor of the year is thought to set a family's luck, so people avoid visiting on the first morning unless invited. To be safe, the head of the family may slip out a few minutes before midnight and come back in just as the clock strikes twelve: mười hai giờ đêm, midnight."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Tết",
+        "url": "https://en.wikipedia.org/wiki/T%E1%BA%BFt"
+      },
+      {
+        "title": "Vietnamese zodiac",
+        "url": "https://en.wikipedia.org/wiki/Vietnamese_zodiac"
+      },
+      {
+        "title": "Tết Nguyên Đán",
+        "url": "https://vi.wikipedia.org/wiki/T%E1%BA%BFt_Nguy%C3%AAn_%C4%90%C3%A1n"
+      }
+    ]
+  },
+  "words": [
+    {
+      "vi": "hôm nay",
+      "en": "today",
+      "picture": {
+        "kind": "icon",
+        "name": "today"
+      },
+      "hook": "You circle today on the calendar and say \"home-nigh\": home, now: hôm nay, today.",
+      "tip": "hôm: a tight o, lips closed on m; nay rhymes with \"nigh\". Both level.",
+      "note": "hôm nay: the ringed date. Hôm nay đi chợ, going to the market today."
+    },
+    {
+      "vi": "điện thoại",
+      "en": "phone",
+      "picture": {
+        "kind": "icon",
+        "name": "phone"
+      },
+      "hook": "Your phone buzzes on the table: \"dyen-twhy!\", two low, clipped beats: điện thoại, phone.",
+      "tip": "điện: đi gliding to ê, then n; thoại: th is a t with a puff of air, oai like \"why\". Both nặng: low and cut short.",
+      "note": "điện thoại: the ringing phone. gọi điện thoại: to make a call."
+    },
+    {
+      "vi": "ngày mai",
+      "en": "tomorrow",
+      "picture": {
+        "kind": "icon",
+        "name": "tomorrow"
+      },
+      "hook": "Tomorrow's page lifts on the calendar: \"ngai-my\", the first beat sinking, the second level: ngày mai.",
+      "tip": "ng as at the end of \"sing\", then ay like \"eye\", sinking (huyền); mai like \"my\", level.",
+      "note": "ngày mai: the page turning to the next day. In quick speech just Mai: Mai nhé! Tomorrow, then!"
+    },
+    {
+      "vi": "giờ",
+      "en": "o'clock; hour",
+      "picture": {
+        "kind": "icon",
+        "name": "clock"
+      },
+      "hook": "You glance at the clock and sigh \"zuh...\", sinking low: giờ, o'clock.",
+      "tip": "In Hà Nội gi sounds like z; ơ is the \"uh\" of \"her\", without the r; huyền: low and falling gently.",
+      "note": "giờ: the clock at seven. Mấy giờ? What time? Bảy giờ, seven o'clock."
+    }
+  ],
+  "review": [
+    "lạnh",
+    "đẹp",
+    "biết",
+    "bớt"
+  ],
+  "grammar": {
+    "title": "Mấy giờ? What time?",
+    "text": "Ask Mấy giờ? and answer with the number and giờ: Bảy giờ. Seven o'clock. Mấy giờ rồi? asks what time it is now.",
+    "examples": [
+      {
+        "vi": "Mấy giờ?",
+        "en": "What time?"
+      },
+      {
+        "vi": "Bảy giờ.",
+        "en": "Seven o'clock."
+      }
+    ]
+  },
+  "combos": [
+    {
+      "vi": "Mấy giờ rồi?",
+      "en": "What time is it?",
+      "note": "rồi: already, so 'what time is it now?'"
+    },
+    {
+      "vi": "Bảy giờ.",
+      "en": "Seven o'clock."
+    },
+    {
+      "vi": "Mai nhé!",
+      "en": "Tomorrow, then!",
+      "note": "Mai here is ngày mai, tomorrow. nhé: OK? (a friendly ending)."
+    },
+    {
+      "vi": "Chúc mừng năm mới!",
+      "en": "Happy New Year!",
+      "note": "The Tết greeting."
+    },
+    {
+      "vi": "Bia lạnh không?",
+      "en": "Cold beer?",
+      "note": "lạnh: cold (issue 15)."
+    },
+    {
+      "vi": "Không biết.",
+      "en": "I don't know.",
+      "note": "For Mấy giờ rồi? when your phone is flat."
+    },
+    {
+      "vi": "Bớt đi!",
+      "en": "Take some off!",
+      "note": "For the bánh chưng seller at a market stall."
+    },
+    {
+      "vi": "Đẹp quá!",
+      "en": "How beautiful!",
+      "note": "For the peach blossom at Tết (đẹp, issue 11)."
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "Phở after work",
+      "setting": "street",
+      "picture": {
+        "kind": "icon",
+        "name": "bowl"
+      },
+      "lines": [
+        {
+          "who": "Friend",
+          "vi": "Đi ăn phở không?",
+          "en": "Go for phở?"
+        },
+        {
+          "who": "You",
+          "vi": "Đi! Mấy giờ?",
+          "en": "Yes! What time?",
+          "you": true
+        },
+        {
+          "who": "Friend",
+          "vi": "Bảy giờ. Hôm nay hay ngày mai?",
+          "en": "Seven. Today or tomorrow?"
+        }
+      ],
+      "check": {
+        "ask": "You are busy today but free tomorrow. Say your answer aloud first, then pick it.",
+        "options": [
+          "Ngày mai.",
+          "Hôm nay.",
+          "Điện thoại."
+        ],
+        "answer": "Ngày mai.",
+        "note": "Ngày mai: tomorrow. Hôm nay: today; điện thoại: phone. hay: or (issue 14). Mai. alone works too."
+      }
+    }
+  ],
+  "situations": [
+    {
+      "chain": "call",
+      "who": "Bà, on the phone",
+      "picture": {
+        "kind": "icon",
+        "name": "phone"
+      },
+      "vi": "Ngày mai về ăn cơm nhé.",
+      "en": "Come home for dinner tomorrow, OK?",
+      "ask": "The call, turn 1 of 4. Your phone rings: it is Bà. What does she want?",
+      "options": [
+        "Dinner with her tomorrow",
+        "A call today",
+        "Oranges from the market"
+      ],
+      "answer": "Dinner with her tomorrow",
+      "note": "ngày mai: tomorrow; về: come home; ăn cơm: to eat a meal."
+    },
+    {
+      "chain": "call",
+      "who": "Bà, on the phone",
+      "picture": {
+        "kind": "icon",
+        "name": "phone"
+      },
+      "vi": "Ngày mai trời lạnh.",
+      "en": "It will be cold tomorrow.",
+      "ask": "Turn 2 of 4. What does Bà say about tomorrow?",
+      "options": [
+        "It will be cold",
+        "It will be hot",
+        "It is far"
+      ],
+      "answer": "It will be cold",
+      "note": "trời: the weather (issue 11); lạnh: cold (issue 15)."
+    },
+    {
+      "chain": "call",
+      "who": "You, on the phone",
+      "picture": {
+        "kind": "icon",
+        "name": "phone"
+      },
+      "say": "What time? (to Bà)",
+      "vi": "Mấy giờ?",
+      "accept": [
+        "Mấy giờ?",
+        "Mấy giờ ạ?",
+        "Mấy giờ bà?"
+      ],
+      "en": "What time?",
+      "ask": "Turn 3 of 4. You can come. Ask her what time."
+    },
+    {
+      "chain": "call",
+      "who": "Bà, on the phone",
+      "picture": {
+        "kind": "icon",
+        "name": "phone"
+      },
+      "vi": "Bảy giờ.",
+      "en": "Seven o'clock.",
+      "ask": "Turn 4 of 4. When should you arrive?",
+      "options": [
+        "Tomorrow at 7",
+        "Today at 7",
+        "Tomorrow at 9"
+      ],
+      "answer": "Tomorrow at 7",
+      "note": "Bảy giờ: seven o'clock, and the day was ngày mai, from turn 1."
+    },
+    {
+      "who": "You, in the street",
+      "picture": {
+        "kind": "icon",
+        "name": "clock"
+      },
+      "say": "What time is it? (to a passer-by)",
+      "vi": "Mấy giờ rồi?",
+      "accept": [
+        "Mấy giờ rồi?",
+        "Mấy giờ rồi ạ?",
+        "Mấy giờ?",
+        "Xin lỗi, mấy giờ rồi?"
+      ],
+      "en": "What time is it?",
+      "ask": "Your phone is flat. Ask someone the time."
+    },
+    {
+      "who": "Friend",
+      "picture": {
+        "kind": "icon",
+        "name": "evening"
+      },
+      "vi": "Chín giờ.",
+      "en": "Nine o'clock.",
+      "ask": "You ask your friend when the phở stall closes. When?",
+      "options": [
+        "9 o'clock",
+        "7 o'clock",
+        "2 o'clock"
+      ],
+      "answer": "9 o'clock"
+    },
+    {
+      "who": "Seller",
+      "picture": {
+        "kind": "scene",
+        "name": "tet"
+      },
+      "vi": "Bánh chưng năm mươi nghìn.",
+      "en": "Bánh chưng, 50,000.",
+      "ask": "Before Tết you buy a square bánh chưng. What does it cost?",
+      "options": [
+        "50.000₫",
+        "5.000₫",
+        "15.000₫"
+      ],
+      "answer": "50.000₫"
+    },
+    {
+      "who": "Tea seller",
+      "picture": {
+        "kind": "icon",
+        "name": "tea"
+      },
+      "vi": "Trà đá bốn nghìn.",
+      "en": "Iced tea, 4,000.",
+      "ask": "How much is the iced tea?",
+      "options": [
+        "4.000₫",
+        "40.000₫",
+        "14.000₫"
+      ],
+      "answer": "4.000₫",
+      "note": "One number before nghìn: bốn nghìn, 4.000."
+    }
+  ],
+  "challenge": {
+    "title": "Street challenge",
+    "text": "Ask someone the time today: Mấy giờ rồi? Listen for the number before giờ. Make one plan with a friend in Vietnamese: Ngày mai? Mấy giờ? Bảy giờ."
+  },
+  "stamp": {
+    "label": "Tết",
+    "picture": {
+      "kind": "scene",
+      "name": "tet"
+    }
+  }
+}

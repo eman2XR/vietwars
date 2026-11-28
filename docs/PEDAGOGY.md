@@ -77,7 +77,7 @@ Fun was "Good" in issues 3 to 5, 9 (the haggle) and 11 (... quá! reactions), an
 | Reactions | says short exclamations in scenes (So hot! How beautiful!) | 11, 12 |
 | Ask the way | asks, hears the answer, then picks the way | 13 |
 | Order chain | orders in three turns at one stall or café (order, answer a question, pay the total); situations share `"chain"` and play in order | 14 |
-| Phone call | hears a call from Bà or a friend with no picture cues, answers two questions about it | |
+| Phone call | hears a call from Bà (a chain, a phone picture only) and carries what she said through the call | 16 |
 | Read the board | reads a chalked price board (`board` on a situation) and works something out (what costs too much, read a price aloud) | 15 |
 | Overheard | hears two locals talk (a short exchange between others) and answers who, what or how much | |
 | Map walk | follows spoken directions on a small drawn map and taps where they end up | |

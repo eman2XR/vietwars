@@ -1,0 +1,782 @@
+{
+ "schema": 3,
+ "resultId": "c1a1152f-cc33-4a29-a4ec-bf8c893cb20d",
+ "kind": "lesson",
+ "lessonId": "lesson-15",
+ "lessonTitle": "Mix-up clinic",
+ "appVersion": "5",
+ "style": "paper",
+ "device": "iPhone",
+ "startedAt": "2026-11-28T19:56:11.298Z",
+ "finishedAt": "2026-11-28T20:06:08.563Z",
+ "durationSec": 597,
+ "summary": {
+  "firstTryAccuracy": 0.78,
+  "exercises": 23,
+  "bestStreak": 18,
+  "grade": "merit",
+  "speedScore": 0,
+  "speedAnswered": 0,
+  "speedCorrect": 0,
+  "bestCombo": 0
+ },
+ "article": {
+  "readSec": 9,
+  "factsShown": 0
+ },
+ "quiz": null,
+ "situations": {
+  "correct": 8,
+  "total": 8
+ },
+ "dialogues": {
+  "correct": 1,
+  "total": 1
+ },
+ "timing": {
+  "words": 16,
+  "drills": 147,
+  "conversation": 20,
+  "reallife": 98,
+  "rush": 36,
+  "article": 9,
+  "pauses": 0,
+  "longestPauseSec": 40
+ },
+ "toneMarks": "relaxed",
+ "words": [
+  {
+   "vi": "bia",
+   "en": "beer",
+   "failures": 1,
+   "timeSec": 11,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 2,
+   "share": 0.75,
+   "meaning": 1,
+   "form": 0.5,
+   "stars": 2,
+   "firstTry": {
+    "listen": true,
+    "spell": false,
+    "type": "perfect"
+   },
+   "attempts": 5,
+   "msMedian": 2033,
+   "known": false
+  },
+  {
+   "vi": "lạnh",
+   "en": "cold (of drinks and food; also of the weather)",
+   "failures": 1,
+   "timeSec": 18,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 14,
+   "share": 0.75,
+   "meaning": 1,
+   "form": 0.5,
+   "stars": 2,
+   "firstTry": {
+    "listen": true,
+    "spell": false,
+    "type": "tone"
+   },
+   "attempts": 5,
+   "msMedian": 2703,
+   "known": false
+  },
+  {
+   "vi": "đói",
+   "en": "hungry",
+   "failures": 0,
+   "timeSec": 6,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 2,
+   "msMedian": 3602,
+   "known": false
+  },
+  {
+   "vi": "đẹp",
+   "en": "beautiful, pretty; good-looking",
+   "failures": 2,
+   "timeSec": 13,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "listen": false
+   },
+   "attempts": 3,
+   "msMedian": 2576,
+   "known": false
+  },
+  {
+   "vi": "biết",
+   "en": "to know (a fact, or how to do something)",
+   "failures": 2,
+   "timeSec": 16,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "listen": false
+   },
+   "attempts": 3,
+   "msMedian": 4890,
+   "known": false
+  },
+  {
+   "vi": "chào",
+   "en": "hello; goodbye",
+   "failures": 0,
+   "timeSec": 5,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 2,
+   "msMedian": 3250,
+   "known": false
+  },
+  {
+   "vi": "gặp",
+   "en": "to meet (someone)",
+   "failures": 0,
+   "timeSec": 15,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 2,
+   "msMedian": 11184,
+   "known": false
+  },
+  {
+   "vi": "khỏe",
+   "en": "well, healthy; strong",
+   "failures": 0,
+   "timeSec": 5,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 2,
+   "msMedian": 3034,
+   "known": false
+  },
+  {
+   "vi": "bớt",
+   "en": "to take some off (a price); to reduce",
+   "failures": 0,
+   "timeSec": 14,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 2,
+   "msMedian": 11351,
+   "known": false
+  },
+  {
+   "vi": "đắt",
+   "en": "expensive",
+   "failures": 0,
+   "timeSec": 4,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 2,
+   "msMedian": 2200,
+   "known": false
+  }
+ ],
+ "warmup": [],
+ "toneConfusions": [
+  {
+   "target": "bia",
+   "chose": "bìa"
+  },
+  {
+   "target": "lạnh",
+   "chose": "lành"
+  }
+ ],
+ "meaningConfusions": [
+  {
+   "target": "đẹp",
+   "chose": "to meet (someone)",
+   "t": "listen"
+  },
+  {
+   "target": "biết",
+   "chose": "beer",
+   "t": "listen"
+  },
+  {
+   "target": "đẹp",
+   "chose": "to take some off (a price); to reduce",
+   "t": "listen"
+  },
+  {
+   "target": "biết",
+   "chose": "to take some off (a price); to reduce",
+   "t": "listen"
+  },
+  {
+   "target": "Bớt đi!",
+   "chose": "Too expensive!",
+   "t": "listen"
+  },
+  {
+   "target": "đẹp",
+   "chose": "to meet a friend",
+   "t": "speed"
+  }
+ ],
+ "typed": [
+  {
+   "target": "bia",
+   "answer": "bia",
+   "grade": "perfect",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1580
+  },
+  {
+   "target": "lạnh",
+   "answer": "lanh",
+   "grade": "tone",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1854
+  }
+ ],
+ "feedback": {
+  "difficulty": "Just right",
+  "fun": "Fun",
+  "article": "Interesting",
+  "hardest": [
+   "lạnh",
+   "đẹp",
+   "biết",
+   "gặp",
+   "bớt"
+  ],
+  "wantNext": null,
+  "note": "I like the variety of tests and real life scenarios"
+ },
+ "events": [
+  {
+   "t": "meet",
+   "w": "bia",
+   "ms": 1968
+  },
+  {
+   "t": "meet",
+   "w": "lạnh",
+   "ms": 13864
+  },
+  {
+   "t": "listen",
+   "w": "lạnh",
+   "ok": true,
+   "a": "cold (of drinks and food; also of the weather)",
+   "ms": 2703
+  },
+  {
+   "t": "listen",
+   "w": "bia",
+   "ok": true,
+   "a": "beer",
+   "ms": 2033
+  },
+  {
+   "t": "listen",
+   "w": "khỏe",
+   "ok": true,
+   "a": "well, healthy; strong",
+   "ms": 3034
+  },
+  {
+   "t": "listen",
+   "w": "bia",
+   "ok": true,
+   "a": "beer",
+   "ms": 1593
+  },
+  {
+   "t": "listen",
+   "w": "chào",
+   "ok": true,
+   "a": "hello; goodbye",
+   "ms": 3250
+  },
+  {
+   "t": "listen",
+   "w": "bớt",
+   "ok": true,
+   "a": "to take some off (a price); to reduce",
+   "ms": 11351,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "đắt",
+   "ok": true,
+   "a": "expensive",
+   "ms": 2200
+  },
+  {
+   "t": "listen",
+   "w": "đói",
+   "ok": true,
+   "a": "hungry",
+   "ms": 2534
+  },
+  {
+   "t": "listen",
+   "w": "lạnh",
+   "ok": true,
+   "a": "cold (of drinks and food; also of the weather)",
+   "ms": 2608
+  },
+  {
+   "t": "listen",
+   "w": "đẹp",
+   "ok": false,
+   "a": "to meet (someone)",
+   "ms": 2221
+  },
+  {
+   "t": "listen",
+   "w": "gặp",
+   "ok": true,
+   "a": "to meet (someone)",
+   "ms": 11184,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "biết",
+   "ok": false,
+   "a": "beer",
+   "ms": 1384
+  },
+  {
+   "t": "spell",
+   "w": "bia",
+   "ok": false,
+   "a": "bìa",
+   "ms": 2008
+  },
+  {
+   "t": "listen",
+   "w": "đẹp",
+   "ok": false,
+   "a": "to take some off (a price); to reduce",
+   "ms": 8421,
+   "retry": true
+  },
+  {
+   "t": "spell",
+   "w": "lạnh",
+   "ok": false,
+   "a": "lành",
+   "ms": 2501
+  },
+  {
+   "t": "listen",
+   "w": "biết",
+   "ok": false,
+   "a": "to take some off (a price); to reduce",
+   "ms": 10201,
+   "retry": true,
+   "plays": 1
+  },
+  {
+   "t": "spell",
+   "w": "bia",
+   "ok": true,
+   "a": "bia",
+   "ms": 2608,
+   "retry": true
+  },
+  {
+   "t": "type",
+   "w": "bia",
+   "ok": true,
+   "g": "perfect",
+   "a": "bia",
+   "ms": 2968,
+   "hints": 0,
+   "firstKeyMs": 1580
+  },
+  {
+   "t": "spell",
+   "w": "lạnh",
+   "ok": true,
+   "a": "lạnh",
+   "ms": 7012,
+   "retry": true
+  },
+  {
+   "t": "type",
+   "w": "lạnh",
+   "ok": true,
+   "g": "tone",
+   "a": "lanh",
+   "ms": 3563,
+   "hints": 0,
+   "firstKeyMs": 1854
+  },
+  {
+   "t": "listen",
+   "w": "đẹp",
+   "ok": true,
+   "a": "beautiful, pretty; good-looking",
+   "ms": 2576,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "đói",
+   "ok": true,
+   "a": "hungry",
+   "ms": 3602,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "chào",
+   "ok": true,
+   "a": "hello; goodbye",
+   "ms": 1306,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "biết",
+   "ok": true,
+   "a": "to know (a fact, or how to do something)",
+   "ms": 4890,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "khỏe",
+   "ok": true,
+   "a": "well, healthy; strong",
+   "ms": 2449,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "gặp",
+   "ok": true,
+   "a": "to meet (someone)",
+   "ms": 3534,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "bớt",
+   "ok": true,
+   "a": "to take some off (a price); to reduce",
+   "ms": 2593,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "đắt",
+   "ok": true,
+   "a": "expensive",
+   "ms": 1633,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "Khỏe không?",
+   "ok": true,
+   "a": "Are you well?",
+   "ms": 3051
+  },
+  {
+   "t": "listen",
+   "w": "bia lạnh",
+   "ok": true,
+   "a": "cold beer",
+   "ms": 3951,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "gặp bạn",
+   "ok": true,
+   "a": "to meet a friend",
+   "ms": 14626,
+   "plays": 2
+  },
+  {
+   "t": "listen",
+   "w": "Đắt quá!",
+   "ok": true,
+   "a": "Too expensive!",
+   "ms": 1515
+  },
+  {
+   "t": "listen",
+   "w": "bia hơi",
+   "ok": true,
+   "a": "fresh draught beer",
+   "ms": 4425
+  },
+  {
+   "t": "listen",
+   "w": "Không biết.",
+   "ok": true,
+   "a": "I don't know.",
+   "ms": 4259
+  },
+  {
+   "t": "listen",
+   "w": "Bớt đi!",
+   "ok": false,
+   "a": "Too expensive!",
+   "ms": 4580,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "Bớt đi!",
+   "ok": true,
+   "a": "Take some off!",
+   "ms": 2549,
+   "retry": true
+  },
+  {
+   "t": "dialogue",
+   "w": "Home for dinner",
+   "ok": true,
+   "a": "Đói quá!",
+   "ms": 20204
+  },
+  {
+   "t": "situation",
+   "w": "Khỏe không?",
+   "ok": true,
+   "a": "Khỏe!",
+   "ms": 9286
+  },
+  {
+   "t": "situation",
+   "w": "Trà đá ba nghìn.",
+   "ok": true,
+   "a": "3.000₫",
+   "ms": 6501,
+   "plays": 1
+  },
+  {
+   "t": "say",
+   "w": "Too expensive! (the seller wants 60.000₫ for a hat)",
+   "ok": true,
+   "g": "tone",
+   "a": "đẳt quá",
+   "ms": 8202,
+   "tiles": true
+  },
+  {
+   "t": "say",
+   "w": "Take some off! (ask for a lower price)",
+   "ok": true,
+   "g": "tone",
+   "a": "bỡt đi",
+   "ms": 4053,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Bốn mươi nghìn.",
+   "ok": true,
+   "a": "40.000₫",
+   "ms": 14725,
+   "plays": 2
+  },
+  {
+   "t": "situation",
+   "w": "Bia lạnh không?",
+   "ok": true,
+   "a": "Lạnh!",
+   "ms": 8068
+  },
+  {
+   "t": "say",
+   "w": "Your friend asks how much the beer is. Read the price of bia hơi off the board.",
+   "ok": true,
+   "g": "tone",
+   "a": "mưởi lăm",
+   "ms": 35594,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Bạn uống gì?",
+   "ok": true,
+   "a": "Bia hơi",
+   "ms": 11775
+  },
+  {
+   "t": "speed",
+   "w": "Không biết.",
+   "ok": true,
+   "a": "I don't know.",
+   "ms": 3635
+  },
+  {
+   "t": "speed",
+   "w": "bia",
+   "ok": true,
+   "a": "beer",
+   "ms": 2889
+  },
+  {
+   "t": "speed",
+   "w": "đẹp",
+   "ok": false,
+   "a": "to meet a friend",
+   "ms": 2518
+  },
+  {
+   "t": "speed",
+   "w": "lạnh",
+   "ok": true,
+   "a": "cold (of drinks and food; also of the weather)",
+   "ms": 2946
+  },
+  {
+   "t": "speed",
+   "w": "Không biết.",
+   "ok": true,
+   "a": "I don't know.",
+   "ms": 2516
+  },
+  {
+   "t": "speed",
+   "w": "bia lạnh",
+   "ok": true,
+   "a": "cold beer",
+   "ms": 3406
+  },
+  {
+   "t": "speed",
+   "w": "đẹp",
+   "ok": true,
+   "a": "beautiful, pretty; good-looking",
+   "ms": 3207
+  },
+  {
+   "t": "speed",
+   "w": "đắt",
+   "ok": true,
+   "a": "expensive",
+   "ms": 1743
+  },
+  {
+   "t": "speed",
+   "w": "bia lạnh",
+   "ok": true,
+   "a": "cold beer",
+   "ms": 3932
+  },
+  {
+   "t": "speed",
+   "w": "khỏe",
+   "ok": true,
+   "a": "well, healthy; strong",
+   "ms": 1924
+  },
+  {
+   "t": "speed",
+   "w": "đắt",
+   "ok": true,
+   "a": "expensive",
+   "ms": 1998
+  },
+  {
+   "t": "speed",
+   "w": "chào",
+   "ok": true,
+   "a": "hello; goodbye",
+   "ms": 2088
+  },
+  {
+   "t": "speed",
+   "w": "đắt",
+   "ok": true,
+   "a": "expensive",
+   "ms": 3340
+  }
+ ],
+ "issue": 58
+}

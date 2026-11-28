@@ -283,7 +283,7 @@
     {
       "id": "time",
       "title": "Time and days",
-      "status": "planned",
+      "status": "active",
       "candidates": [
         "hôm nay",
         "ngày mai",
@@ -301,8 +301,9 @@
         "sớm",
         "muộn"
       ],
-      "notes": "muộn is Northern for late (the South says trễ). năm (year) was a warm-up gloss in lesson 2.",
-      "storyIdea": "The lunar calendar and Tết, the twelve zodiac animals (a cat instead of the rabbit), and Quang Trung's surprise Tết victory at Đống Đa in 1789."
+      "notes": "muộn is Northern for late (the South says trễ). năm (year) was a warm-up gloss in lesson 2. Issue 16 (2026-11-28): hôm nay, ngày mai, giờ, điện thoại; tối moved to the next time issue, paired with sáng (the design review: three abstract time words were over the ladder).",
+      "storyIdea": "The lunar calendar and Tết, the twelve zodiac animals (a cat instead of the rabbit), and Quang Trung's surprise Tết victory at Đống Đa in 1789.",
+      "lesson": "lesson-16"
     },
     {
       "id": "city",

@@ -2,6 +2,19 @@
 
 Why each lesson was planned the way it was, newest first. Written by the `/next-lesson` skill.
 
+## 2026-11-28: Issue 16, What time? ("A cat, a buffalo and a peach branch")
+
+- Data: issue 15 (the first clinic), 78% first try, "Just right", fun "Fun", story "Interesting", 5.4 active minutes; say 3/3 with the new word tiles, real life 5/5, dialogue 1/1; misses: đẹp taken for gặp, biết for bia, bia spelled bìa, lạnh spelled lành, Bớt đi taken for Too expensive. The learner wrote: "I like the variety of tests and real life scenarios."
+- What changes and why:
+  - Load ladder: issues 14 (91%) and 15 (78%) were both 75% or more, so +1 to five words was allowed. The design review counted the abstract time words at one and a half (hôm nay, ngày mai, tối), 6.5 against 5, so tối moved to the next time issue with sáng. Four words: hôm nay, điện thoại, ngày mai, giờ.
+  - Headline format (new): a phone call, four turns with `"chain": "call"`: Bà asks you home for dinner tomorrow, says it will be cold (lạnh, a review word), you ask Mấy giờ?, and you carry the day through to the answer (tomorrow at seven, against today at seven).
+  - Functional first: the learner's lines are Mấy giờ?, Mấy giờ rồi?, Ngày mai., Đi!; sellers say Bánh chưng năm mươi nghìn., Trà đá bốn nghìn.
+- Review (4): lạnh (the call), đẹp, biết, bớt (combos).
+- Extras: mấy (from issue 9), bánh chưng, Chúc mừng năm mới; hoa đào was cut.
+- Story (sources: en Tết, en Vietnamese zodiac, vi Tết Nguyên Đán, the culture-magazine brief ruled out the 1789 Đống Đa battle): Tết's date and the 1985 split with China; the buffalo, goat and cat (perhaps from Mão and mèo); peach blossom, mừng tuổi and lì xì, bánh chưng; the first visitor and the head of the family slipping out before midnight. Four untied beats.
+- Pictures: new cover and stamp `tet`; icons today, tomorrow, evening (kept for the tối issue), clock, phone.
+- Reviews: the Vietnamese reviewer made Bà's line an invitation (về ăn cơm), fixed the điện thoại hook to two beats, and hedged the zodiac and first-visitor beats. The fact-check confirmed every claim and asked for mười hai giờ đêm and the head of the family. The design review cut tối and hoa đào, added the cold line to the call and made the last turn carry the day.
+
 ## 2026-11-28: Issue 15, Mix-up clinic ("Fresh beer, every day")
 
 - Data: issue 14, 91% first try (61%, 73%, 81%, 91% over four issues), 6.3 active minutes; misses: đường taken for đá, nâu spelled nấu, the dialogue check, sáu nghìn heard as 60.000₫, "nóng hay đá?" answered Nóng quá!, the egg-coffee price typed 41. Mix-ups from all answers: đói/đẹp 4, biết/chào 3, gặp/khỏe 2, bớt/đắt 2, tên/tôi 2, hai/năm 2, triệu/nghìn 2. The learner asked for the shortest functional sentences (theirs and the sellers'), which became the Functional first rule.

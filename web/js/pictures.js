@@ -1256,6 +1256,57 @@ const ICONS = {
       <path stroke-width="1.5" d="M80 40 l8 -4 M82 52 h10 M80 64 l8 4 M40 40 l-8 -4 M38 52 h-10 M40 64 l-8 4"/>
       <path d="M24 84 H96"/>`,
   },
+  // hôm nay: today: a calendar page with today's date ringed and the sun beside it.
+  today: {
+    tone: 'warm',
+    seed: 291,
+    ink: `<path class="k-paper" stroke-width="2" d="M26 26 H82 V84 H26 Z"/>
+      <path class="k-tint" stroke-width="2" d="M26 26 H82 V40 H26 Z M38 20 V32 M70 20 V32"/>
+      <circle class="k-paper" stroke-width="2" cx="54" cy="62" r="12"/>
+      <circle class="k-tint" stroke-width="1.8" cx="98" cy="34" r="8"/>
+      <path stroke-width="1.4" d="M98 20 v-4 M110 34 h4 M88 24 l-3 -3 M108 24 l3 -3 M108 44 l3 3"/>
+      <path d="M16 88 H104"/>`,
+    crisp: '<text class="k-text" x="54" y="67" font-size="14" text-anchor="middle">12</text>',
+  },
+  // ngày mai: tomorrow: a calendar page lifting to show the next day underneath, with an arrow onward.
+  tomorrow: {
+    tone: 'leaf',
+    seed: 293,
+    ink: `<path class="k-paper" stroke-width="2" d="M30 30 H86 V86 H30 Z"/>
+      <path class="k-tint" stroke-width="2" d="M30 30 H86 V42 H30 Z"/>
+      <path class="k-pale" stroke-width="2" d="M24 24 H80 V48 C70 58 54 62 40 80 H24 Z"/>
+      <path stroke-width="2" d="M92 60 H110 M104 54 L110 60 L104 66"/>`,
+    crisp: '<text class="k-text" x="62" y="72" font-size="14" text-anchor="middle">13</text>',
+  },
+  // tối: evening: a crescent moon over a rooftop with one lit window.
+  evening: {
+    tone: 'cool',
+    seed: 295,
+    ink: `<path class="k-pale" stroke-width="2" d="M84 18 C70 18 64 34 72 44 C78 52 92 52 98 44 C88 48 78 40 80 30 C80 24 82 20 84 18 Z"/>
+      <path class="k-shade" stroke-width="2" d="M24 84 V50 L46 34 L68 50 V84 Z"/>
+      <path class="k-tint" stroke-width="1.8" d="M38 56 H54 V70 H38 Z"/>
+      <path stroke-width="1.3" d="M100 66 l2 2 M18 30 l2 2 M60 18 l2 2"/>
+      <path d="M12 84 H108"/>`,
+  },
+  // giờ: o'clock: a round clock at seven.
+  clock: {
+    tone: 'earth',
+    seed: 297,
+    ink: `<circle class="k-paper" stroke-width="2.2" cx="60" cy="52" r="30"/>
+      ${[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map((h) => { const a = (h * Math.PI) / 6; return `<path stroke-width="1.4" d="M${n1(60 + 25 * Math.sin(a))} ${n1(52 - 25 * Math.cos(a))} L${n1(60 + 28 * Math.sin(a))} ${n1(52 - 28 * Math.cos(a))}"/>`; }).join('')}
+      <path stroke-width="2.4" d="M60 52 L${n1(60 + 14 * Math.sin((7 * Math.PI) / 6))} ${n1(52 - 14 * Math.cos((7 * Math.PI) / 6))} M60 52 V30"/>
+      <circle class="k-dot" cx="60" cy="52" r="2"/>
+      <path d="M40 84 L46 78 M80 84 L74 78"/>`,
+  },
+  // điện thoại: a phone ringing, sound waves on either side.
+  phone: {
+    tone: 'warm',
+    seed: 299,
+    ink: `<path class="k-paper" stroke-width="2.2" d="M46 18 H74 C78 18 80 20 80 24 V80 C80 84 78 86 74 86 H46 C42 86 40 84 40 80 V24 C40 20 42 18 46 18 Z"/>
+      <path class="k-pale" stroke-width="1.6" d="M44 28 H76 V72 H44 Z"/>
+      <circle class="k-paper" stroke-width="1.6" cx="60" cy="79" r="3"/>
+      <path stroke-width="1.8" d="M88 40 q6 12 0 24 M96 34 q10 18 0 36 M32 40 q-6 12 0 24 M24 34 q-10 18 0 36"/>`,
+  },
 };
 
 function icon(name) {
@@ -1982,7 +2033,24 @@ function biaHoiScene() {
   };
 }
 
-const SCENES = { phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene };
+// Cover for issue 16: Tết in the North: a branch of peach blossom in a vase, a square bánh chưng tied with bamboo
+// strips, and red envelopes for mừng tuổi.
+function tetScene() {
+  const blooms = [[150, 70], [176, 56], [206, 66], [236, 52], [262, 72], [190, 92], [226, 90], [252, 100], [160, 100], [286, 58]];
+  return {
+    tone: 'warm',
+    paper: blob(200, 126, 172, 102, 101, 11, 0.06),
+    under: '<ellipse class="k-mid" cx="200" cy="214" rx="158" ry="7"/>',
+    ink: `<path class="k-shade" stroke-width="2.2" d="M200 160 C196 130 180 110 160 96 M200 150 C210 120 232 96 262 80 M196 130 C210 110 214 84 236 60 M184 112 C176 90 170 76 150 68"/>
+      ${blooms.map(([x, y]) => `<circle class="k-tint" stroke-width="1.6" cx="${x}" cy="${y}" r="7"/><circle class="k-paper" stroke-width="1.2" cx="${x}" cy="${y}" r="2.4"/>`).join('')}
+      <path class="k-paper" stroke-width="2.2" d="M180 210 C170 190 174 168 186 160 H214 C226 168 230 190 220 210 Z"/>
+      <path class="k-pale" stroke-width="2.2" d="M70 150 H132 V206 H70 Z"/>
+      <path stroke-width="2" d="M88 150 V206 M114 150 V206 M70 168 H132 M70 188 H132"/>
+      ${[[282, 170, -8], [306, 176, 6]].map(([x, y, r]) => `<g transform="rotate(${r} ${x} ${y})"><path class="k-tint" stroke-width="2" d="M${x - 14} ${y - 20} H${x + 14} V${y + 20} H${x - 14} Z"/><circle class="k-paper" stroke-width="1.6" cx="${x}" cy="${y - 4}" r="5"/></g>`).join('')}`,
+  };
+}
+
+const SCENES = { phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene };
 
 function scene(name) {
   const make = SCENES[name];
