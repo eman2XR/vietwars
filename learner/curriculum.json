@@ -136,34 +136,6 @@
       "lesson": "lesson-06"
     },
     {
-      "id": "transport",
-      "title": "Getting around",
-      "status": "done",
-      "candidates": [
-        "xe máy",
-        "ô tô",
-        "xe buýt",
-        "tắc xi",
-        "xe đạp",
-        "đường",
-        "ngã tư",
-        "rẽ trái",
-        "rẽ phải",
-        "đi thẳng",
-        "gần",
-        "xa",
-        "dừng lại",
-        "tắc đường"
-      ],
-      "notes": "rẽ was a contrast word in lesson 2 (rẻ against rẽ). Issue 7 (2026-11-23), made easier after issue 6 was rated Too hard: six words (xe ôm, đâu, trái, gần, rẽ, phải), warm-up đi, ăn, uống, review bớt, mời, đắt, 42 answers. Frame Đi ... bao nhiêu? with a xe ôm dialogue (agree the fare, bargain, left or right). The two persistent price traps are taught once in combos (trăm ba against ba trăm; bốn mươi, một quả as 40.000₫ each) and kept out of real life, whose six prices use forms the learner got right before (ba mươi, hai trăm rưỡi, hai lăm, ba lăm, trăm rưỡi, mười nghìn in full). Story: \"The bridge that keeps left\" (Long Biên: the 1899 – 1902 Daydé & Pillé plate, not Eiffel, the 1953 decree to keep left, the war, today). Left for later: xa (in a note), đây, thẳng (đi thẳng), dừng, xuống (Cho anh xuống đây), tắc đường, xe máy, ô tô, xe buýt, đường, ngã tư. Played on 2026-11-24 (iPhone): 72% first try, merit, 20.9 minutes, Too hard, fun Boring, story OK; hardest gần, phải, bớt, đắt (the short new words confused with each other by meaning); Cà phê trứng ba lăm heard as 25.000₫. Asked for a clear rule for lăm, rưỡi and năm, and an article tied to the lesson, so issue 8 is a numbers clinic; xa, thẳng, dừng and the rest wait for a later street issue.",
-      "storyIdea": "Millions of motorbikes, the Long Biên bridge, and how to cross a Hà Nội street.",
-      "lesson": "lesson-07",
-      "frames": [
-        "Đi ... bao nhiêu? (how much to ...?, agreeing a fare with a xe ôm or taxi): taught in issue 7; brought back in issue 8 (Đi Hồ Tây bao nhiêu em?, in a real-life prompt, answered hai nhăm); bring back about issue 10 and about issue 14",
-        "Rẽ trái / rẽ phải (steering a driver): chunks in issue 7"
-      ]
-    },
-    {
       "id": "numbers-clinic",
       "title": "A numbers clinic: the forms in spoken prices",
       "status": "done",
@@ -263,52 +235,6 @@
       "lesson": "lesson-11"
     },
     {
-      "id": "this-that",
-      "title": "This one, that one: cái, này, đó, gì, có",
-      "status": "planned",
-      "candidates": [
-        "cái",
-        "này",
-        "đó",
-        "gì",
-        "có",
-        "là"
-      ],
-      "notes": "From the frequency list (2026-11-29): these are among the 30 most frequent syllables and make functional market and table phrases: Cái này bao nhiêu? Cái gì? Có không?"
-    },
-    {
-      "id": "people-talk",
-      "title": "People and talking: người, nói, làm, với",
-      "status": "planned",
-      "candidates": [
-        "người",
-        "nói",
-        "làm",
-        "với",
-        "ai",
-        "nghe"
-      ],
-      "notes": "Frequency list top 100. Người Việt, nói tiếng Việt, làm gì?"
-    },
-    {
-      "id": "questions",
-      "title": "Question words",
-      "status": "planned",
-      "candidates": [
-        "gì",
-        "ai",
-        "đâu",
-        "nào",
-        "bao giờ",
-        "tại sao",
-        "thế nào",
-        "mấy giờ",
-        "có không"
-      ],
-      "notes": "thế nào is Northern (the South prefers sao or như thế nào). Bridges into the patterns phase.",
-      "storyIdea": "Water puppetry, múa rối nước, and its narrator Chú Tễu."
-    },
-    {
       "id": "time",
       "title": "Time and days",
       "status": "active",
@@ -372,6 +298,103 @@
         "thêm"
       ],
       "notes": "Added 2026-11-27 for the order-chain format; Hà Nội says nâu for milk coffee."
+    },
+    {
+      "id": "this-that",
+      "title": "This one, that one",
+      "status": "planned",
+      "candidates": [
+        "cái",
+        "này",
+        "đó",
+        "gì",
+        "có"
+      ],
+      "notes": "Order set 2026-11-29 from the learner's core 100 list (data/core_100.json) and the frequency list. Cái này bao nhiêu? Cái gì? Có không? (frequency top 30; gì and có from the core 100)."
+    },
+    {
+      "id": "core-verbs",
+      "title": "Everyday verbs, part 2",
+      "status": "planned",
+      "candidates": [
+        "là",
+        "nói",
+        "nghe",
+        "hiểu",
+        "cần",
+        "thích",
+        "làm"
+      ],
+      "notes": "Order set 2026-11-29 from the learner's core 100 list (data/core_100.json) and the frequency list. From the learner's core 100: Tôi không hiểu. Nói chậm thôi. Tôi thích phở. Cần không?"
+    },
+    {
+      "id": "questions",
+      "title": "Question words",
+      "status": "planned",
+      "candidates": [
+        "ai",
+        "bao giờ",
+        "khi nào",
+        "tại sao",
+        "thế nào"
+      ],
+      "notes": "Order set 2026-11-29 from the learner's core 100 list (data/core_100.json) and the frequency list. Core 100 lists khi nào; teach Hà Nội's bao giờ as the main form and accept khi nào."
+    },
+    {
+      "id": "describing-2",
+      "title": "Good, bad, big, small",
+      "status": "planned",
+      "candidates": [
+        "tốt",
+        "xấu",
+        "to",
+        "nhỏ",
+        "mới",
+        "cũ",
+        "dễ",
+        "khó"
+      ],
+      "notes": "Order set 2026-11-29 from the learner's core 100 list (data/core_100.json) and the frequency list. Core 100 describing words; never teach a pair of opposites in the same group of two."
+    },
+    {
+      "id": "places-2",
+      "title": "Places around town",
+      "status": "planned",
+      "candidates": [
+        "cửa hàng",
+        "nhà hàng",
+        "khách sạn",
+        "bệnh viện",
+        "trường"
+      ],
+      "notes": "Order set 2026-11-29 from the learner's core 100 list (data/core_100.json) and the frequency list. Core 100 nouns; with ... ở đâu? from issue 13."
+    },
+    {
+      "id": "transport",
+      "title": "Getting around town",
+      "status": "planned",
+      "candidates": [
+        "xe máy",
+        "ô tô",
+        "đến",
+        "bán"
+      ],
+      "notes": "Order set 2026-11-29 from the learner's core 100 list (data/core_100.json) and the frequency list. Core 100."
+    },
+    {
+      "id": "time-2",
+      "title": "Morning, evening and now",
+      "status": "planned",
+      "candidates": [
+        "sáng",
+        "tối",
+        "bây giờ",
+        "hôm qua",
+        "tháng",
+        "trước",
+        "sau"
+      ],
+      "notes": "Order set 2026-11-29 from the learner's core 100 list (data/core_100.json) and the frequency list. tối was moved here from issue 16; core 100 time words."
     },
     {
       "id": "weather",
@@ -441,5 +464,6 @@
   "notes": "",
   "clinics": "Every fifth issue is a clinic built from leeches and mix-ups (docs/PEDAGOGY.md, Variety): issue 15 was the first; issue 20 is next.",
   "functionalFirst": "2026-11-28: the learner asked for the shortest functional sentences for now (Một cà phê sữa đá, not Cho anh một ...). Polite frames (cho + pronoun, cháu ... ạ) become their own unit in phase 2.",
-  "frequency": "2026-11-29: python3 scripts/frequency.py: 47 of the top 300 spoken syllables taught or known (26% of their uses). Next units favour the top of the list."
+  "frequency": "2026-11-29: python3 scripts/frequency.py: 47 of the top 300 spoken syllables taught or known (26% of their uses). Next units favour the top of the list.",
+  "core100": "2026-11-29: the learner shared a list of 100 core words (data/core_100.json); 49 learned. The next units come from it, in this order."
 }

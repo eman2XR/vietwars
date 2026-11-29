@@ -62,6 +62,14 @@ def main():
     rest = [(i + 1, w) for i, (w, _) in enumerate(freq) if w not in taught]
     print("  " + ", ".join(f"{i} {w}{'*' if w in seen else ''}" for i, w in rest[: args.show]))
     print("\n* met in a combo or phrase but never taught as a word.")
+    core = json.loads((ROOT / "data" / "core_100.json").read_text(encoding="utf-8"))
+    words = [w for g in core["groups"] for w in g["words"]]
+    done = [w for w in words if all(s in taught for s in nfc(w["vi"]).split())]
+    print(f"\nCore 100 (the learner's list, data/core_100.json): {len(done)} of {len(words)} learned.")
+    for g in core["groups"]:
+        todo = [w["vi"] for w in g["words"] if not all(s in taught for s in nfc(w["vi"]).split())]
+        if todo:
+            print(f"  {g['name']}: {', '.join(todo)}")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,435 @@
+{
+ "note": "A list of 100 core words the learner found and shared on 2026-11-29, grouped as they gave it. Used with the frequency list to choose new words (scripts/frequency.py). Glosses are the learner's, with Northern notes.",
+ "groups": [
+  {
+   "name": "pronouns",
+   "words": [
+    {
+     "vi": "tôi",
+     "en": "I, me"
+    },
+    {
+     "vi": "bạn",
+     "en": "you (same age); friend"
+    },
+    {
+     "vi": "anh",
+     "en": "you (slightly older man); older brother"
+    },
+    {
+     "vi": "chị",
+     "en": "you (slightly older woman); older sister"
+    },
+    {
+     "vi": "em",
+     "en": "you (younger person); younger sibling"
+    },
+    {
+     "vi": "chúng tôi",
+     "en": "we (not including the listener)"
+    },
+    {
+     "vi": "cô",
+     "en": "you (an auntie); aunt"
+    },
+    {
+     "vi": "chú",
+     "en": "you (an uncle); uncle"
+    },
+    {
+     "vi": "ông",
+     "en": "Mr.; grandpa"
+    },
+    {
+     "vi": "bà",
+     "en": "Mrs.; grandma"
+    }
+   ]
+  },
+  {
+   "name": "verbs",
+   "words": [
+    {
+     "vi": "là",
+     "en": "to be"
+    },
+    {
+     "vi": "có",
+     "en": "to have"
+    },
+    {
+     "vi": "đi",
+     "en": "to go"
+    },
+    {
+     "vi": "đến",
+     "en": "to come"
+    },
+    {
+     "vi": "nói",
+     "en": "to speak"
+    },
+    {
+     "vi": "nghe",
+     "en": "to listen"
+    },
+    {
+     "vi": "hiểu",
+     "en": "to understand"
+    },
+    {
+     "vi": "biết",
+     "en": "to know"
+    },
+    {
+     "vi": "muốn",
+     "en": "to want"
+    },
+    {
+     "vi": "cần",
+     "en": "to need"
+    },
+    {
+     "vi": "thích",
+     "en": "to like"
+    },
+    {
+     "vi": "yêu",
+     "en": "to love"
+    },
+    {
+     "vi": "ăn",
+     "en": "to eat"
+    },
+    {
+     "vi": "uống",
+     "en": "to drink"
+    },
+    {
+     "vi": "mua",
+     "en": "to buy"
+    },
+    {
+     "vi": "bán",
+     "en": "to sell"
+    },
+    {
+     "vi": "làm",
+     "en": "to do, to make"
+    },
+    {
+     "vi": "học",
+     "en": "to learn"
+    },
+    {
+     "vi": "dạy",
+     "en": "to teach"
+    }
+   ]
+  },
+  {
+   "name": "nouns",
+   "words": [
+    {
+     "vi": "nhà",
+     "en": "house, home"
+    },
+    {
+     "vi": "cửa hàng",
+     "en": "store, shop"
+    },
+    {
+     "vi": "nhà hàng",
+     "en": "restaurant"
+    },
+    {
+     "vi": "trường",
+     "en": "school"
+    },
+    {
+     "vi": "bệnh viện",
+     "en": "hospital"
+    },
+    {
+     "vi": "khách sạn",
+     "en": "hotel"
+    },
+    {
+     "vi": "đường",
+     "en": "road; sugar"
+    },
+    {
+     "vi": "xe máy",
+     "en": "scooter"
+    },
+    {
+     "vi": "ô tô",
+     "en": "car"
+    },
+    {
+     "vi": "tiền",
+     "en": "money"
+    },
+    {
+     "vi": "nước",
+     "en": "water"
+    },
+    {
+     "vi": "cơm",
+     "en": "cooked rice; a meal"
+    },
+    {
+     "vi": "phở",
+     "en": "phở"
+    },
+    {
+     "vi": "gà",
+     "en": "chicken"
+    },
+    {
+     "vi": "bò",
+     "en": "beef; cow"
+    },
+    {
+     "vi": "bánh mì",
+     "en": "bánh mì"
+    },
+    {
+     "vi": "cà phê",
+     "en": "coffee"
+    },
+    {
+     "vi": "trà",
+     "en": "tea"
+    },
+    {
+     "vi": "điện thoại",
+     "en": "phone"
+    },
+    {
+     "vi": "internet",
+     "en": "the Internet"
+    }
+   ]
+  },
+  {
+   "name": "numbers and time",
+   "words": [
+    {
+     "vi": "một",
+     "en": "one"
+    },
+    {
+     "vi": "hai",
+     "en": "two"
+    },
+    {
+     "vi": "ba",
+     "en": "three"
+    },
+    {
+     "vi": "bốn",
+     "en": "four"
+    },
+    {
+     "vi": "năm",
+     "en": "five; year"
+    },
+    {
+     "vi": "sáu",
+     "en": "six"
+    },
+    {
+     "vi": "bảy",
+     "en": "seven"
+    },
+    {
+     "vi": "tám",
+     "en": "eight"
+    },
+    {
+     "vi": "chín",
+     "en": "nine"
+    },
+    {
+     "vi": "mười",
+     "en": "ten"
+    },
+    {
+     "vi": "ngày",
+     "en": "day"
+    },
+    {
+     "vi": "tháng",
+     "en": "month"
+    },
+    {
+     "vi": "hôm nay",
+     "en": "today"
+    },
+    {
+     "vi": "ngày mai",
+     "en": "tomorrow"
+    },
+    {
+     "vi": "hôm qua",
+     "en": "yesterday"
+    },
+    {
+     "vi": "bây giờ",
+     "en": "now"
+    },
+    {
+     "vi": "trước",
+     "en": "before"
+    },
+    {
+     "vi": "sau",
+     "en": "after"
+    }
+   ]
+  },
+  {
+   "name": "describing",
+   "words": [
+    {
+     "vi": "tốt",
+     "en": "good"
+    },
+    {
+     "vi": "xấu",
+     "en": "bad; ugly"
+    },
+    {
+     "vi": "đẹp",
+     "en": "beautiful"
+    },
+    {
+     "vi": "dễ",
+     "en": "easy"
+    },
+    {
+     "vi": "khó",
+     "en": "difficult"
+    },
+    {
+     "vi": "to",
+     "en": "big (lớn also)"
+    },
+    {
+     "vi": "nhỏ",
+     "en": "small"
+    },
+    {
+     "vi": "nóng",
+     "en": "hot"
+    },
+    {
+     "vi": "lạnh",
+     "en": "cold"
+    },
+    {
+     "vi": "ngon",
+     "en": "tasty"
+    },
+    {
+     "vi": "vui",
+     "en": "happy; fun"
+    },
+    {
+     "vi": "buồn",
+     "en": "sad"
+    },
+    {
+     "vi": "mới",
+     "en": "new"
+    },
+    {
+     "vi": "cũ",
+     "en": "old (things)"
+    },
+    {
+     "vi": "trẻ",
+     "en": "young"
+    },
+    {
+     "vi": "già",
+     "en": "old (people)"
+    },
+    {
+     "vi": "nhanh",
+     "en": "fast"
+    },
+    {
+     "vi": "chậm",
+     "en": "slow"
+    },
+    {
+     "vi": "đúng",
+     "en": "correct"
+    },
+    {
+     "vi": "sai",
+     "en": "wrong"
+    }
+   ]
+  },
+  {
+   "name": "questions and phrases",
+   "words": [
+    {
+     "vi": "gì",
+     "en": "what"
+    },
+    {
+     "vi": "ai",
+     "en": "who"
+    },
+    {
+     "vi": "ở đâu",
+     "en": "where"
+    },
+    {
+     "vi": "khi nào",
+     "en": "when (the North also says bao giờ)"
+    },
+    {
+     "vi": "tại sao",
+     "en": "why"
+    },
+    {
+     "vi": "thế nào",
+     "en": "how (the list has như thế nào; Hà Nội says thế nào)"
+    },
+    {
+     "vi": "bao nhiêu",
+     "en": "how much, how many"
+    },
+    {
+     "vi": "xin chào",
+     "en": "hello"
+    },
+    {
+     "vi": "tạm biệt",
+     "en": "goodbye"
+    },
+    {
+     "vi": "cảm ơn",
+     "en": "thank you"
+    },
+    {
+     "vi": "xin lỗi",
+     "en": "sorry, excuse me"
+    },
+    {
+     "vi": "không sao",
+     "en": "no problem"
+    },
+    {
+     "vi": "ăn chay",
+     "en": "to eat vegetarian"
+    }
+   ]
+  }
+ ]
+}
