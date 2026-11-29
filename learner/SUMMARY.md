@@ -248,6 +248,7 @@ What they wanted to know or say. Teach these in coming issues where they fit.
 
 What the learner said to the editors out loud. Treat requests and complaints as feedback; full transcripts are in `learner/talks/`.
 
+- 2026-11-29T00:21 (On the Ask page, where the learner can also send written feedback to the editors.): Hello. / What does Hawk will mean? / So learn Vietnamese. / Can you think of a better name?
 - 2026-11-28T20:04 (In issue 15, "Mix-up clinic" (a clinic: the words most often taken for each other (đói and đẹp, biết and chào, gặp and k): Help me pronounce / called in Vietnam. / lang / लाइन
 - 2026-11-28T19:07 (In a spaced review, on a type screen.): page doesn't say anything.
 - 2026-11-28T19:06 (In a spaced review, on a type screen.): also means dog right.
@@ -257,11 +258,12 @@ What the learner said to the editors out loud. Treat requests and complaints as 
 - 2026-11-28T18:35 (In issue 14, "One brown, please" (ordering at a Hà Nội café (đá, nâu, đường, ít); an order in three turns; Hà Nội's coff): So I've ordered coffee in Vietnam before. / And I've usually said coffee / not what this screen is telling me.
 - 2026-11-28T18:34 (In issue 14, "One brown, please" (ordering at a Hà Nội café (đá, nâu, đường, ít); an order in three turns; Hà Nội's coff): (only the editor spoke)
 - 2026-11-27T23:53 (On the Ask page, where the learner can also send written feedback to the editors.): What does mean? / use it in a sentence. / But mean on the sentence? / And if you are someone older I'd say and if you're someone younger I'd say M. / What about an auntie. / .
-- 2026-11-27T23:48 (In issue 13, "Where is the market?" (places in the city (quán, chợ, hồ, nhà); asking the way with ... ở đâu?; water pupp): Can you read this out loud to me?
 
 ## Notes from the learner outside the app
 
 Things the learner said in conversation, newest first. Add to this file whenever the learner gives feedback outside the app.
+
+- 2026-11-28 (issue 15 note): "I like the variety of tests and real life scenarios." Rated fun "Fun". In Ask a question asked how to pronounce lạnh; the editor compared final nh to the ny of canyon, which is misleading for Hà Nội -anh (it sounds like ai plus ng).
 
 - 2026-11-28 (Ask a question, issue 14, voice working again): on "Trà đá ba nghìn một cốc anh ạ" and "Hết đá rồi anh ạ": "Is it necessary that I learn this now? ... simplify things here as well ... they should just say [it] without the anh ạ." Sellers' lines are now short too (Trà đá ba nghìn. Hết đá rồi.), in issue 14 and as a rule. In a review, a Type what you hear screen for chục seemed silent ("page doesn't say anything"); it now says to listen and tap the speaker. Issue 14: 91% first try.
 

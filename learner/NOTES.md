@@ -1,5 +1,7 @@
 Things the learner said in conversation, newest first. Add to this file whenever the learner gives feedback outside the app.
 
+- 2026-11-29 (Ask a question, Ask page): asked what Học tiếng Việt means, then "Can you think of a better name?" for the site. Suggest a few names (short, Hà Nội, magazine-like) next time the owner is in a conversation.
+
 - 2026-11-28 (issue 15 note): "I like the variety of tests and real life scenarios." Rated fun "Fun". In Ask a question asked how to pronounce lạnh; the editor compared final nh to the ny of canyon, which is misleading for Hà Nội -anh (it sounds like ai plus ng).
 
 - 2026-11-28 (Ask a question, issue 14, voice working again): on "Trà đá ba nghìn một cốc anh ạ" and "Hết đá rồi anh ạ": "Is it necessary that I learn this now? ... simplify things here as well ... they should just say [it] without the anh ạ." Sellers' lines are now short too (Trà đá ba nghìn. Hết đá rồi.), in issue 14 and as a rule. In a review, a Type what you hear screen for chục seemed silent ("page doesn't say anything"); it now says to listen and tap the speaker. Issue 14: 91% first try.
