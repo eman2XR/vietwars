@@ -212,6 +212,10 @@ async function connect(key, instruction, on) {
   const ctx = new (window.AudioContext || window.webkitAudioContext)();
   ctx.resume();
   let playAt = 0;
+  // The editor's voice is turned down to sit level with the word clips (the learner found it louder, 2026-11-29).
+  const out = ctx.createGain();
+  out.gain.value = 0.55;
+  out.connect(ctx.destination);
   const playing = new Set();
   let mic = null;
   const ws = new WebSocket(`${SOCKET}?key=${encodeURIComponent(key)}`);
@@ -239,7 +243,7 @@ async function connect(key, instruction, on) {
     for (let i = 0; i < pcm.length; i++) ch[i] = pcm[i] / 0x8000;
     const src = ctx.createBufferSource();
     src.buffer = buf;
-    src.connect(ctx.destination);
+    src.connect(out);
     playAt = Math.max(playAt, ctx.currentTime + 0.05);
     src.start(playAt);
     playAt += buf.duration;

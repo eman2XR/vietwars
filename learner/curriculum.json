@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "reviewedAt": "2026-11-27",
   "goal": "Basic conversation at a dinner table (a meal with a Hà Nội family or friends) and understanding basic street talk (sellers, waiters, drivers, neighbours) in Northern Vietnamese. Vocabulary keeps growing, and from issue 6 every issue also teaches one sentence frame and one short dialogue built from known words, alternating between the table and the street (the learner set this goal on 2026-11-22; see docs/PEDAGOGY.md, Conversation).",
   "phases": [
@@ -263,6 +263,34 @@
       "lesson": "lesson-11"
     },
     {
+      "id": "this-that",
+      "title": "This one, that one: cái, này, đó, gì, có",
+      "status": "planned",
+      "candidates": [
+        "cái",
+        "này",
+        "đó",
+        "gì",
+        "có",
+        "là"
+      ],
+      "notes": "From the frequency list (2026-11-29): these are among the 30 most frequent syllables and make functional market and table phrases: Cái này bao nhiêu? Cái gì? Có không?"
+    },
+    {
+      "id": "people-talk",
+      "title": "People and talking: người, nói, làm, với",
+      "status": "planned",
+      "candidates": [
+        "người",
+        "nói",
+        "làm",
+        "với",
+        "ai",
+        "nghe"
+      ],
+      "notes": "Frequency list top 100. Người Việt, nói tiếng Việt, làm gì?"
+    },
+    {
       "id": "questions",
       "title": "Question words",
       "status": "planned",
@@ -412,5 +440,6 @@
   ],
   "notes": "",
   "clinics": "Every fifth issue is a clinic built from leeches and mix-ups (docs/PEDAGOGY.md, Variety): issue 15 was the first; issue 20 is next.",
-  "functionalFirst": "2026-11-28: the learner asked for the shortest functional sentences for now (Một cà phê sữa đá, not Cho anh một ...). Polite frames (cho + pronoun, cháu ... ạ) become their own unit in phase 2."
+  "functionalFirst": "2026-11-28: the learner asked for the shortest functional sentences for now (Một cà phê sữa đá, not Cho anh một ...). Polite frames (cho + pronoun, cháu ... ạ) become their own unit in phase 2.",
+  "frequency": "2026-11-29: python3 scripts/frequency.py: 47 of the top 300 spoken syllables taught or known (26% of their uses). Next units favour the top of the list."
 }

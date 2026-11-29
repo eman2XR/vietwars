@@ -26,7 +26,10 @@ The learner asked for this on 2026-11-24: before every new issue, look at the da
 
 ```sh
 python3 scripts/outcomes.py
+python3 scripts/frequency.py
 ```
+
+`frequency.py` lists the most frequent words of spoken Vietnamese still to teach; at least two of the issue's new words come from its top 300 (docs/PEDAGOGY.md, Choosing words).
 
 It shows the last five issues side by side: first-try accuracy, the difficulty, fun and story ratings, reading time, active minutes per phase, accuracy per exercise type, every miss and what the learner wrote. Read it with the summary's struggle table and the review results since the last issue, and write down:
 

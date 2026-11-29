@@ -1,5 +1,7 @@
 Things the learner said in conversation, newest first. Add to this file whenever the learner gives feedback outside the app.
 
+- 2026-11-29 (feedback note): "The voice from Ask a question is louder than the sound for the words being read aloud. Sometimes the English words are read aloud with the Vietnamese voice." Talk output is now at 55% gain; English real-life answers are no longer given a Vietnamese clip or a Hear it button. Also asked: "is there a way for you to check most common used Vietnamese words and start me with those?" Added scripts/frequency.py with a 2,000-syllable spoken frequency list (OpenSubtitles 2018): 47 of the top 300 taught; next units are This one, that one (cái, này, đó, gì, có) and People and talking. In Ask a question asked whether điện thoại is really what people say (it is).
+
 - 2026-11-29 (Ask a question, Ask page): asked what Học tiếng Việt means, then "Can you think of a better name?" for the site. Suggest a few names (short, Hà Nội, magazine-like) next time the owner is in a conversation.
 
 - 2026-11-28 (issue 15 note): "I like the variety of tests and real life scenarios." Rated fun "Fun". In Ask a question asked how to pronounce lạnh; the editor compared final nh to the ny of canyon, which is misleading for Hà Nội -anh (it sounds like ai plus ng).

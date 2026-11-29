@@ -275,6 +275,9 @@ export function reviewSteps(words, pool, { mixups = [], realLife = [] } = {}) {
   return steps;
 }
 
+// A Vietnamese line: it has a letter only Vietnamese uses (đ, ơ, ư, ă, â, ê, ô or a tone mark).
+const VIET = /[đĐăâêôơưĂÂÊÔƠƯàáạảãầấậẩẫằắặẳẵèéẹẻẽềếệểễìíịỉĩòóọỏõồốộổỗờớợởỡùúụủũừứựửữỳýỵỷỹ]/;
+
 const SAY_ORDER = ['perfect', 'tone', 'marks', 'sound', 'wrong'];
 
 // Words of address and politeness that may close a spoken line (em, anh, chị, ạ, nhé); they are optional when grading.
@@ -1007,7 +1010,8 @@ export function runSession(root, session, onDone, onQuit) {
         }`;
       play(sit.vi);
       const price = sit.answer || `${String(sit.digits).replace(/[^0-9]/g, '').replace(/\B(?=(\d{3})+(?!\d))/g, '.')}₫`;
-      const spoken = /\p{L}/u.test(price);
+      // Only a Vietnamese answer is played aloud: English answers ("They have run out of ice") are not read in the Vietnamese voice.
+      const spoken = VIET.test(price);
       let hints = 0;
       const reveal = (ok, chosen) => {
         S.situations.total += 1;

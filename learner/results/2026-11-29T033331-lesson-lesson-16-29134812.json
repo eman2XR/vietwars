@@ -1,0 +1,773 @@
+{
+ "schema": 3,
+ "resultId": "29134812-a1ec-4f4e-b434-d79b303b948d",
+ "kind": "lesson",
+ "lessonId": "lesson-16",
+ "lessonTitle": "What time?",
+ "appVersion": "5",
+ "style": "paper",
+ "device": "iPhone",
+ "startedAt": "2026-11-29T03:23:40.475Z",
+ "finishedAt": "2026-11-29T03:33:31.735Z",
+ "durationSec": 591,
+ "summary": {
+  "firstTryAccuracy": 0.71,
+  "exercises": 28,
+  "bestStreak": 16,
+  "grade": "merit",
+  "speedScore": 450,
+  "speedAnswered": 11,
+  "speedCorrect": 11,
+  "bestCombo": 11
+ },
+ "article": {
+  "readSec": 17,
+  "factsShown": 0
+ },
+ "quiz": null,
+ "situations": {
+  "correct": 7,
+  "total": 8
+ },
+ "dialogues": {
+  "correct": 1,
+  "total": 1
+ },
+ "timing": {
+  "words": 30,
+  "drills": 181,
+  "conversation": 28,
+  "reallife": 74,
+  "rush": 37,
+  "article": 17,
+  "pauses": 0,
+  "longestPauseSec": 51
+ },
+ "toneMarks": "relaxed",
+ "words": [
+  {
+   "vi": "hôm nay",
+   "en": "today",
+   "failures": 2,
+   "timeSec": 17,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 5,
+   "share": 0.75,
+   "meaning": 1,
+   "form": 0,
+   "stars": 2,
+   "firstTry": {
+    "listen": true,
+    "reverse": true,
+    "type": "wrong"
+   },
+   "attempts": 5,
+   "msMedian": 2867,
+   "known": false
+  },
+  {
+   "vi": "điện thoại",
+   "en": "phone",
+   "failures": 3,
+   "timeSec": 33,
+   "replays": 2,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 10,
+   "share": 0.5,
+   "meaning": 0.67,
+   "form": 0,
+   "stars": 1,
+   "firstTry": {
+    "listen": false,
+    "reverse": true,
+    "type": "wrong"
+   },
+   "attempts": 6,
+   "msMedian": 3814,
+   "known": false
+  },
+  {
+   "vi": "ngày mai",
+   "en": "tomorrow",
+   "failures": 3,
+   "timeSec": 51,
+   "replays": 1,
+   "hints": 1,
+   "revealed": false,
+   "studySec": 8,
+   "share": 0.5,
+   "meaning": 0.67,
+   "form": 0,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "reverse": true,
+    "type": "wrong"
+   },
+   "attempts": 6,
+   "msMedian": 12022,
+   "known": false
+  },
+  {
+   "vi": "giờ",
+   "en": "o'clock; hour",
+   "failures": 2,
+   "timeSec": 24,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 8,
+   "share": 0.5,
+   "meaning": 0.33,
+   "form": 1,
+   "stars": 1,
+   "firstTry": {
+    "listen": false,
+    "reverse": true,
+    "type": "marks"
+   },
+   "attempts": 6,
+   "msMedian": 2658,
+   "known": false
+  },
+  {
+   "vi": "lạnh",
+   "en": "cold (of drinks and food; also of the weather)",
+   "failures": 1,
+   "timeSec": 5,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "listen": false
+   },
+   "attempts": 2,
+   "msMedian": 3270,
+   "known": false
+  },
+  {
+   "vi": "đẹp",
+   "en": "beautiful, pretty; good-looking",
+   "failures": 0,
+   "timeSec": 2,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 2286,
+   "known": false
+  },
+  {
+   "vi": "biết",
+   "en": "to know (a fact, or how to do something)",
+   "failures": 0,
+   "timeSec": 5,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 5480,
+   "known": false
+  },
+  {
+   "vi": "bớt",
+   "en": "to take some off (a price); to reduce",
+   "failures": 0,
+   "timeSec": 3,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 2729,
+   "known": false
+  }
+ ],
+ "warmup": [],
+ "toneConfusions": [],
+ "meaningConfusions": [
+  {
+   "target": "ngày mai",
+   "chose": "o'clock; hour",
+   "t": "listen"
+  },
+  {
+   "target": "giờ",
+   "chose": "to take some off (a price); to reduce",
+   "t": "listen"
+  },
+  {
+   "target": "lạnh",
+   "chose": "to take some off (a price); to reduce",
+   "t": "listen"
+  },
+  {
+   "target": "giờ",
+   "chose": "cold (of drinks and food; also of the weather)",
+   "t": "listen"
+  },
+  {
+   "target": "điện thoại",
+   "chose": "to know (a fact, or how to do something)",
+   "t": "listen"
+  }
+ ],
+ "typed": [
+  {
+   "target": "ngày mai",
+   "answer": "nai mai",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 1,
+   "keys": 0,
+   "firstKeyMs": 9306
+  },
+  {
+   "target": "hôm nay",
+   "answer": "hom ngay",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 2007
+  },
+  {
+   "target": "điện thoại",
+   "answer": "bien thoi",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 2006
+  },
+  {
+   "target": "giờ",
+   "answer": "gio",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1847
+  },
+  {
+   "target": "ngày mai",
+   "answer": "ngày mải",
+   "grade": "tone",
+   "tiles": true,
+   "retry": true
+  },
+  {
+   "target": "hôm nay",
+   "answer": "hỗm nay",
+   "grade": "tone",
+   "tiles": true,
+   "retry": true
+  },
+  {
+   "target": "điện thoại",
+   "answer": "điện thoãi",
+   "grade": "tone",
+   "tiles": true,
+   "retry": true
+  }
+ ],
+ "feedback": {
+  "difficulty": "Just right",
+  "fun": "OK",
+  "article": "Interesting",
+  "hardest": [
+   "điện thoại",
+   "ngày mai",
+   "giờ",
+   "lạnh",
+   "biết",
+   "bớt"
+  ],
+  "wantNext": null,
+  "note": null
+ },
+ "events": [
+  {
+   "t": "meet",
+   "w": "hôm nay",
+   "ms": 4971
+  },
+  {
+   "t": "meet",
+   "w": "điện thoại",
+   "ms": 9567
+  },
+  {
+   "t": "listen",
+   "w": "hôm nay",
+   "ok": true,
+   "a": "today",
+   "ms": 2818
+  },
+  {
+   "t": "listen",
+   "w": "điện thoại",
+   "ok": true,
+   "a": "phone",
+   "ms": 3184
+  },
+  {
+   "t": "meet",
+   "w": "ngày mai",
+   "ms": 7734,
+   "plays": 1
+  },
+  {
+   "t": "meet",
+   "w": "giờ",
+   "ms": 7751
+  },
+  {
+   "t": "listen",
+   "w": "ngày mai",
+   "ok": false,
+   "a": "o'clock; hour",
+   "ms": 1916
+  },
+  {
+   "t": "listen",
+   "w": "giờ",
+   "ok": false,
+   "a": "to take some off (a price); to reduce",
+   "ms": 8650
+  },
+  {
+   "t": "listen",
+   "w": "ngày mai",
+   "ok": true,
+   "a": "tomorrow",
+   "ms": 2717,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "giờ",
+   "ok": true,
+   "a": "o'clock; hour",
+   "ms": 2551,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "lạnh",
+   "ok": false,
+   "a": "to take some off (a price); to reduce",
+   "ms": 3270,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "biết",
+   "ok": true,
+   "a": "to know (a fact, or how to do something)",
+   "ms": 5480,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "đẹp",
+   "ok": true,
+   "a": "beautiful, pretty; good-looking",
+   "ms": 2286,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "giờ",
+   "ok": false,
+   "a": "cold (of drinks and food; also of the weather)",
+   "ms": 5133
+  },
+  {
+   "t": "listen",
+   "w": "lạnh",
+   "ok": true,
+   "a": "cold (of drinks and food; also of the weather)",
+   "ms": 1567,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "điện thoại",
+   "ok": false,
+   "a": "to know (a fact, or how to do something)",
+   "ms": 8503,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "hôm nay",
+   "ok": true,
+   "a": "today",
+   "ms": 2034
+  },
+  {
+   "t": "listen",
+   "w": "giờ",
+   "ok": true,
+   "a": "o'clock; hour",
+   "ms": 2500,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "ngày mai",
+   "ok": true,
+   "a": "tomorrow",
+   "ms": 6220,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "điện thoại",
+   "ok": true,
+   "a": "phone",
+   "ms": 13005,
+   "retry": true,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "bớt",
+   "ok": true,
+   "a": "to take some off (a price); to reduce",
+   "ms": 2729
+  },
+  {
+   "t": "reverse",
+   "w": "giờ",
+   "ok": true,
+   "a": "giờ",
+   "ms": 2049
+  },
+  {
+   "t": "reverse",
+   "w": "điện thoại",
+   "ok": true,
+   "a": "điện thoại",
+   "ms": 1416
+  },
+  {
+   "t": "reverse",
+   "w": "ngày mai",
+   "ok": true,
+   "a": "ngày mai",
+   "ms": 13233
+  },
+  {
+   "t": "reverse",
+   "w": "hôm nay",
+   "ok": true,
+   "a": "hôm nay",
+   "ms": 2867
+  },
+  {
+   "t": "type",
+   "w": "ngày mai",
+   "ok": false,
+   "g": "wrong",
+   "a": "nai mai",
+   "ms": 12022,
+   "hints": 1,
+   "firstKeyMs": 9306
+  },
+  {
+   "t": "type",
+   "w": "hôm nay",
+   "ok": false,
+   "g": "wrong",
+   "a": "hom ngay",
+   "ms": 4648,
+   "hints": 0,
+   "firstKeyMs": 2007
+  },
+  {
+   "t": "type",
+   "w": "điện thoại",
+   "ok": false,
+   "g": "wrong",
+   "a": "bien thoi",
+   "ms": 3814,
+   "hints": 0,
+   "firstKeyMs": 2006
+  },
+  {
+   "t": "type",
+   "w": "giờ",
+   "ok": true,
+   "g": "marks",
+   "a": "gio",
+   "ms": 2658,
+   "hints": 0,
+   "firstKeyMs": 1847
+  },
+  {
+   "t": "type",
+   "w": "ngày mai",
+   "g": "tone",
+   "a": "ngày mải",
+   "ms": 14496,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "type",
+   "w": "hôm nay",
+   "g": "tone",
+   "a": "hỗm nay",
+   "ms": 5008,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "type",
+   "w": "điện thoại",
+   "g": "tone",
+   "a": "điện thoãi",
+   "ms": 3159,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "listen",
+   "w": "Bớt đi!",
+   "ok": true,
+   "a": "Take some off!",
+   "ms": 14335,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "Không biết.",
+   "ok": true,
+   "a": "I don't know.",
+   "ms": 3933
+  },
+  {
+   "t": "listen",
+   "w": "Mấy giờ rồi?",
+   "ok": true,
+   "a": "What time is it?",
+   "ms": 4517
+  },
+  {
+   "t": "listen",
+   "w": "Mai nhé!",
+   "ok": true,
+   "a": "Tomorrow, then!",
+   "ms": 3927
+  },
+  {
+   "t": "listen",
+   "w": "Chúc mừng năm mới!",
+   "ok": true,
+   "a": "Happy New Year!",
+   "ms": 2639
+  },
+  {
+   "t": "listen",
+   "w": "Đẹp quá!",
+   "ok": true,
+   "a": "How beautiful!",
+   "ms": 3217
+  },
+  {
+   "t": "listen",
+   "w": "Bảy giờ.",
+   "ok": true,
+   "a": "Seven o'clock.",
+   "ms": 4518
+  },
+  {
+   "t": "listen",
+   "w": "Bia lạnh không?",
+   "ok": true,
+   "a": "Cold beer?",
+   "ms": 3811
+  },
+  {
+   "t": "dialogue",
+   "w": "Phở after work",
+   "ok": true,
+   "a": "Ngày mai.",
+   "ms": 27659
+  },
+  {
+   "t": "situation",
+   "w": "Chín giờ.",
+   "ok": true,
+   "a": "9 o'clock",
+   "ms": 7700,
+   "plays": 1
+  },
+  {
+   "t": "situation",
+   "w": "Trà đá bốn nghìn.",
+   "ok": true,
+   "a": "4.000₫",
+   "ms": 5837
+  },
+  {
+   "t": "situation",
+   "w": "Bánh chưng năm mươi nghìn.",
+   "ok": true,
+   "a": "50.000₫",
+   "ms": 10681,
+   "plays": 1
+  },
+  {
+   "t": "say",
+   "w": "What time is it? (to a passer-by)",
+   "ok": true,
+   "g": "tone",
+   "a": "mấy giờ rôi",
+   "ms": 9936,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Ngày mai về ăn cơm nhé.",
+   "ok": true,
+   "a": "Dinner with her tomorrow",
+   "ms": 18301,
+   "plays": 1
+  },
+  {
+   "t": "situation",
+   "w": "Ngày mai trời lạnh.",
+   "ok": true,
+   "a": "It will be cold",
+   "ms": 6161
+  },
+  {
+   "t": "say",
+   "w": "What time? (to Bà)",
+   "ok": true,
+   "g": "tone",
+   "a": "mậy giờ",
+   "ms": 8409,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Bảy giờ.",
+   "ok": false,
+   "a": "Today at 7",
+   "ms": 6695
+  },
+  {
+   "t": "speed",
+   "w": "điện thoại",
+   "ok": true,
+   "a": "phone",
+   "ms": 7401
+  },
+  {
+   "t": "speed",
+   "w": "lạnh",
+   "ok": true,
+   "a": "cold (of drinks and food; also of the weather)",
+   "ms": 2515
+  },
+  {
+   "t": "speed",
+   "w": "giờ",
+   "ok": true,
+   "a": "o'clock; hour",
+   "ms": 6031
+  },
+  {
+   "t": "speed",
+   "w": "Chúc mừng năm mới!",
+   "ok": true,
+   "a": "Happy New Year!",
+   "ms": 1863
+  },
+  {
+   "t": "speed",
+   "w": "Chúc mừng năm mới!",
+   "ok": true,
+   "a": "Happy New Year!",
+   "ms": 1808
+  },
+  {
+   "t": "speed",
+   "w": "Mai nhé!",
+   "ok": true,
+   "a": "Tomorrow, then!",
+   "ms": 4708
+  },
+  {
+   "t": "speed",
+   "w": "Không biết.",
+   "ok": true,
+   "a": "I don't know.",
+   "ms": 3173
+  },
+  {
+   "t": "speed",
+   "w": "Đẹp quá!",
+   "ok": true,
+   "a": "How beautiful!",
+   "ms": 1982
+  },
+  {
+   "t": "speed",
+   "w": "hôm nay",
+   "ok": true,
+   "a": "today",
+   "ms": 1924
+  },
+  {
+   "t": "speed",
+   "w": "Đẹp quá!",
+   "ok": true,
+   "a": "How beautiful!",
+   "ms": 1974
+  },
+  {
+   "t": "speed",
+   "w": "Bớt đi!",
+   "ok": true,
+   "a": "Take some off!",
+   "ms": 3201
+  }
+ ],
+ "issue": 61
+}

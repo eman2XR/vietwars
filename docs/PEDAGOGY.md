@@ -128,6 +128,7 @@ Fun was "Good" in issues 3 to 5, 9 (the haggle) and 11 (... quá! reactions), an
 - If the learner is likely to know a basic set already, make it a `warmup` instead of new words.
 
 **Choosing words**
+- **Frequency first** (learner, 2026-11-29: "is there a way for you to check most common used Vietnamese words and start me with those?"). Run `python3 scripts/frequency.py` before planning: it compares the taught and known words with the 2,000 most frequent syllables of spoken Vietnamese (film and TV subtitles, `data/vi_frequency_2000.txt`). Every issue teaches at least two words from the top 300 not yet taught, in a functional phrase (Cái này bao nhiêu?), and prefers them over rarer theme words. The list counts syllables and is not Northern-specific, so judge each word for Hà Nội usage and skip slurs and rude forms (mày, hắn).
 - Follow the learner's `wantNext` when it is reasonable; otherwise take the next planned unit in `learner/curriculum.json`.
 - Prefer high-frequency, concrete words that combine with what is already known. Every new word should be usable in at least one combo.
 - **Never teach together as new**: pairs that differ by one mark (nữa and nửa), near-synonyms (mươi and chục) or two words with the same gloss. Teach one; use the other as its contrast.

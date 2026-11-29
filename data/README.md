@@ -1,0 +1,1 @@
+Frequency data: vi_frequency_2000.txt is the top 2,000 lines of content/2018/vi/vi_50k.txt from https://github.com/hermitdave/FrequencyWords (Hermit Dave), built from OpenSubtitles 2018 (http://opus.nlpl.eu/OpenSubtitles2018.php). Content licence: CC BY-SA 4.0. Each line: syllable, count.
