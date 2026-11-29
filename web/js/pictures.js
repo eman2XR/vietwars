@@ -1307,6 +1307,45 @@ const ICONS = {
       <circle class="k-paper" stroke-width="1.6" cx="60" cy="79" r="3"/>
       <path stroke-width="1.8" d="M88 40 q6 12 0 24 M96 34 q10 18 0 36 M32 40 q-6 12 0 24 M24 34 q-10 18 0 36"/>`,
   },
+  // cái: a thing, any thing: a small parcel with a tag, the everyday object word.
+  thing: {
+    tone: 'earth',
+    seed: 301,
+    ink: `<path class="k-tint" stroke-width="2" d="M30 46 L60 34 L90 46 V78 L60 90 L30 78 Z"/>
+      <path stroke-width="1.8" d="M30 46 L60 58 L90 46 M60 58 V90"/>
+      <path class="k-paper" stroke-width="1.6" d="M74 30 h16 v10 h-16 Z M74 35 l-6 4"/>
+      <path d="M14 92 H106"/>`,
+  },
+  // này: this one, right here: a finger pointing down at the bowl in front of you.
+  thisOne: {
+    tone: 'warm',
+    seed: 303,
+    ink: `${bowlOfRice(60, 66, 0.8, { cls: 'k-tint', empty: false })}
+      <path class="k-paper" stroke-width="2" d="M52 8 C52 4 58 4 58 8 V30 L66 28 C70 28 72 31 70 35 L64 46 H50 L44 36 C42 32 46 29 50 32 Z"/>
+      <path stroke-width="1.5" d="M48 50 l-4 4 M60 50 v5 M70 50 l4 4"/>`,
+  },
+  // gì: what?: a question mark rising over an unknown dish.
+  what: {
+    tone: 'cool',
+    seed: 305,
+    ink: `<path class="k-paper" stroke-width="2" d="M28 66 C28 84 92 84 92 66 Z"/>
+      <path class="k-tint" stroke-width="1.6" d="M36 66 C40 60 80 60 84 66 Z"/>
+      <path stroke-width="3" d="M50 30 C50 18 70 16 70 28 C70 36 60 36 60 46"/>
+      <circle class="k-dot" cx="60" cy="54" r="2.6"/>
+      <path d="M14 84 H106"/>`,
+  },
+  // mình: I, me: someone pointing at their own chest.
+  me2: (() => {
+    const p = person(60, 84, 64, { fill: 'k-tint' });
+    return {
+      tone: 'leaf',
+      seed: 307,
+      ink: `${p.ink}
+        <path d="M${n1(60 + p.ws)} ${n1(p.sy + 3)} L${n1(60 + p.ws + 8)} ${n1(p.sy + 16)} L${n1(60 + 4)} ${n1(p.sy + 10)} M${n1(60 - p.ws)} ${n1(p.sy + 3)} L${n1(60 - p.ws - 3)} ${n1(p.hip + 2)}"/>
+        <circle class="k-dot" cx="${n1(60 + 4)}" cy="${n1(p.sy + 10)}" r="1.8"/>
+        <path d="M14 84 H106"/>`,
+    };
+  })(),
 };
 
 function icon(name) {
@@ -2050,7 +2089,29 @@ function tetScene() {
   };
 }
 
-const SCENES = { phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene };
+// Cover for issue 17: a bún chả lunch: patties grilling over charcoal, a bowl of dipping sauce with pork and papaya, a
+// plate of white noodles and a pile of herbs, on a low table.
+function bunChaScene() {
+  return {
+    tone: 'warm',
+    paper: blob(200, 126, 172, 102, 103, 11, 0.06),
+    under: '<ellipse class="k-mid" cx="200" cy="214" rx="158" ry="7"/>',
+    ink: `<path class="k-shade" stroke-width="2.2" d="M60 150 H160 L152 196 H68 Z"/>
+      <path class="k-tint" stroke-width="1.6" d="M66 160 H154"/>
+      <path stroke-width="1.6" d="M70 140 H150 M70 140 V150 M150 140 V150 M86 140 V150 M102 140 V150 M118 140 V150 M134 140 V150"/>
+      ${[[84, 132], [108, 130], [132, 133]].map(([x, y]) => `<ellipse class="k-tint" stroke-width="1.8" cx="${x}" cy="${y}" rx="11" ry="6"/>`).join('')}
+      <path stroke-width="1.5" d="M90 118 c-4 -6 4 -9 0 -15 M114 116 c-4 -6 4 -9 0 -15 M136 118 c-4 -6 4 -9 0 -15"/>
+      <path class="k-paper" stroke-width="2.2" d="M190 170 C190 196 254 196 254 170 Z"/>
+      <path class="k-pale" stroke-width="1.8" d="M194 170 C200 162 244 162 250 170 Z"/>
+      ${[[208, 166], [226, 164], [240, 167]].map(([x, y]) => `<circle class="k-tint" stroke-width="1.6" cx="${x}" cy="${y}" r="5"/>`).join('')}
+      <path class="k-paper" stroke-width="2.2" d="M270 178 C270 192 344 192 344 178 Z"/>
+      <path stroke-width="1.4" d="M282 176 q10 -8 20 0 t20 0 M286 170 q10 -8 20 0 t20 0"/>
+      <path class="k-tint" stroke-width="1.8" d="M300 150 C290 136 300 126 310 132 C316 120 332 124 330 138 C342 140 340 156 326 156 H306 C298 156 296 152 300 150 Z"/>
+      <path stroke-width="1.8" d="M50 206 H350"/>`,
+  };
+}
+
+const SCENES = { phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene };
 
 function scene(name) {
   const make = SCENES[name];

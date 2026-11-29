@@ -2,6 +2,20 @@
 
 Why each lesson was planned the way it was, newest first. Written by the `/next-lesson` skill.
 
+## 2026-11-29: Issue 17, This one! ("The president's bún chả")
+
+- Data: issue 16, 71% first try, 6.1 active minutes; meaning confusions between new and review words (ngày mai taken for giờ, giờ for bớt, lạnh for bớt, điện thoại for biết); typing nai mai, hom ngay, bien thoi; the call's last turn picked Today at 7. The learner shared word lists (data/core_300.json as the main one, data/top_300.json, data/core_100.json) and 300 Northern sentences (data/sentences_300.json), and asked again for the shortest functional lines.
+- What changes and why:
+  - Frequency and the learner's lists (new rules): cái, gì, này, mình are all in the top 30 of spoken frequency; mình completes 7 of the 300 sentences. Ready sentences (scripts/sentences.py) go from 16 to 31. To beat: 31 ready after this issue, and more after each.
+  - Load ladder: keep four (issue 16 was 71%).
+  - Pairs regrouped by the design review: cái + gì (Cái gì?), này + mình, so the two "eye" words and the two huyền ee/ing words are not met together.
+  - Headline format (new): Point and ask, a four-turn chain at a bún chả shop (Cái gì? / Chả. / Cái này. / Năm mươi nghìn.).
+  - Review words in real context (issue 16's confusions): Ngày mai, mười hai giờ. and Điện thoại này ba triệu.
+  - Functional first: every learner line short (Cái gì?, Cái này., Gì?, Bún chả!).
+- Story (sources: en and vi Bún chả): Vũ Bằng 1959, the pork two ways and the dipping sauce, Gia Ngư, lunch, not bún thịt nướng, Obama and Bourdain at Hương Liên in May 2016 and the combo Obama.
+- Pictures: new cover and stamp `bunCha`; icons thing, thisOne, what, me2.
+- Reviews: the fact-check found nothing wrong and dropped an unsourced plastic stool; the Vietnamese reviewer found nothing to fix (clearer này tip, Hả? and more accepted forms); the design review made turn 1 Cái gì?, moved the review words into real life, regrouped the pairs and replaced the gì hook.
+
 ## 2026-11-28: Issue 16, What time? ("A cat, a buffalo and a peach branch")
 
 - Data: issue 15 (the first clinic), 78% first try, "Just right", fun "Fun", story "Interesting", 5.4 active minutes; say 3/3 with the new word tiles, real life 5/5, dialogue 1/1; misses: đẹp taken for gặp, biết for bia, bia spelled bìa, lạnh spelled lành, Bớt đi taken for Too expensive. The learner wrote: "I like the variety of tests and real life scenarios."

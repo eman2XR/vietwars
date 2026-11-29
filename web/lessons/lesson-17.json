@@ -1,0 +1,369 @@
+{
+  "id": "lesson-17",
+  "number": 17,
+  "title": "This one!",
+  "vi": "Cái này.",
+  "theme": "pointing and asking (cái, này, gì, mình); at a bún chả shop; the bún chả Obama ate",
+  "intro": "Four of the most used words in Vietnamese: cái (a thing), này (this), gì (what) and mình (I, with friends). With them you can point at anything and ask, or just say: this one!",
+  "cover": {
+    "picture": {
+      "kind": "scene",
+      "name": "bunCha"
+    }
+  },
+  "feature": {
+    "kicker": "Hà Nội's lunch",
+    "title": "The president's bún chả",
+    "dek": "Grilled pork, white noodles and a bowl of sweet-sour dipping sauce: Hà Nội's lunch, which a US president once came to eat.",
+    "intro": "Bún chả is grilled pork with rice noodles, herbs and a bowl of dipping sauce, and it is thought to come from Hà Nội. In 1959 the food writer Vũ Bằng described Hà Nội as a town \"transfixed by bún chả\".",
+    "beats": [
+      {
+        "picture": {
+          "kind": "scene",
+          "name": "bunCha"
+        },
+        "text": "The pork comes two ways, minced into patties and in slices of belly, grilled over charcoal. It sits in a bowl of diluted fish sauce with sugar, lime, garlic and chilli, often with pickled green papaya, and you dip white noodles and herbs into it. Hà Nội's first bún chả shop is said to have been on Gia Ngư, in the Old Quarter."
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "clock"
+        },
+        "text": "It is traditionally a lunch dish, eaten at noon, though many shops now sell it all day. And it is not the South's bún thịt nướng, noodles with grilled skewered pork: the two dishes have different histories."
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "beer"
+        },
+        "text": "In May 2016 President Barack Obama ate bún chả with the chef Anthony Bourdain at Bún Chả Hương Liên. The shop is now nicknamed Bún Chả Obama, has photos of the visit on its walls, and offers a combo Obama: the bún chả, a fried seafood roll and the bottle of Hà Nội beer he ordered."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Bún chả",
+        "url": "https://en.wikipedia.org/wiki/B%C3%BAn_ch%E1%BA%A3"
+      },
+      {
+        "title": "Bún chả (Vietnamese)",
+        "url": "https://vi.wikipedia.org/wiki/B%C3%BAn_ch%E1%BA%A3"
+      }
+    ]
+  },
+  "words": [
+    {
+      "vi": "cái",
+      "en": "thing; the word before an object",
+      "picture": {
+        "kind": "icon",
+        "name": "thing"
+      },
+      "hook": "You grab some object off the table and say \"kai!\", short and rising: cái, a thing.",
+      "tip": "c is a k without a puff of air; ai like \"eye\"; sắc: rise.",
+      "note": "cái: the parcel with a tag. cái này, this one; cái gì, what thing?",
+      "contrast": [
+        {
+          "vi": "cài",
+          "en": "to fasten, to pin"
+        }
+      ]
+    },
+    {
+      "vi": "gì",
+      "en": "what",
+      "picture": {
+        "kind": "icon",
+        "name": "what"
+      },
+      "hook": "A motorbike roars past as your friend speaks; you lean in: \"zee?\", your voice sinking: gì, what?",
+      "tip": "In Hà Nội gi sounds like z; i as in \"see\"; huyền: low and falling.",
+      "note": "gì: the question mark over the dish. Cái gì? What (thing)? Ăn gì? Eat what? Gì? What? (when you did not catch it)."
+    },
+    {
+      "vi": "này",
+      "en": "this (right here)",
+      "picture": {
+        "kind": "icon",
+        "name": "thisOne"
+      },
+      "hook": "Tap the bowl in front of you: \"nigh...\", your voice sinking: này, this one, right here.",
+      "tip": "n; ay is a short, clipped \"eye\" (shorter than the ai in cái); huyền: start a little low and sink.",
+      "note": "này: the finger on the bowl. cái này, this one; bát này, this bowl (the word after the thing).",
+      "remember": "này sinks: this, right here. nay stays level: now, as in hôm nay (issue 16).",
+      "contrast": [
+        {
+          "vi": "nay",
+          "en": "now (as in hôm nay, today)"
+        }
+      ]
+    },
+    {
+      "vi": "mình",
+      "en": "I, me (with friends); oneself",
+      "picture": {
+        "kind": "icon",
+        "name": "me2"
+      },
+      "hook": "Point at your chest and say \"ming...\", sinking: mình, me.",
+      "tip": "m; in Hà Nội inh sounds like \"ing\"; huyền: low and falling gently.",
+      "note": "mình: the person pointing at themselves. Mình đói quá. I'm so hungry. Use it with friends and people your age.",
+      "contrast": [
+        {
+          "vi": "minh",
+          "en": "bright, clever (as in Hồ Chí Minh)"
+        }
+      ]
+    }
+  ],
+  "review": [
+    "ngày mai",
+    "giờ",
+    "điện thoại",
+    "biết"
+  ],
+  "grammar": {
+    "title": "Cái này. Cái gì? This one. What?",
+    "text": "Point and say Cái này: this one. Put này after a thing for this ...: bát này, this bowl. Ask Cái gì? for what? Mình is I with friends: Mình đói. I'm hungry.",
+    "examples": [
+      {
+        "vi": "Cái này bao nhiêu?",
+        "en": "How much is this one?"
+      },
+      {
+        "vi": "Cái gì?",
+        "en": "What?"
+      }
+    ]
+  },
+  "combos": [
+    {
+      "vi": "Cái này bao nhiêu?",
+      "en": "How much is this one?"
+    },
+    {
+      "vi": "Cái này ngon quá!",
+      "en": "This is so good!",
+      "note": "quá: so (issue 11)."
+    },
+    {
+      "vi": "Mình đói quá.",
+      "en": "I'm so hungry. (with friends)",
+      "note": "quá: so (issue 11)."
+    },
+    {
+      "vi": "Mình không biết.",
+      "en": "I don't know. (with friends)"
+    },
+    {
+      "vi": "Điện thoại này bao nhiêu?",
+      "en": "How much is this phone?",
+      "note": "The thing, then này."
+    },
+    {
+      "vi": "Mấy giờ rồi?",
+      "en": "What time is it?",
+      "note": "mấy: how many; rồi: already, so 'what time is it now?' (issue 16)."
+    },
+    {
+      "vi": "Ngày mai ăn bún chả nhé!",
+      "en": "Bún chả tomorrow, OK?",
+      "note": "bún chả: grilled pork with noodles."
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "Lunch with Bà",
+      "setting": "table",
+      "picture": {
+        "kind": "scene",
+        "name": "bunCha"
+      },
+      "lines": [
+        {
+          "who": "Bà",
+          "vi": "Ăn gì?",
+          "en": "What shall we eat?"
+        },
+        {
+          "who": "You",
+          "vi": "Bún chả!",
+          "en": "Bún chả!",
+          "you": true
+        },
+        {
+          "who": "Bà",
+          "vi": "Ngon không?",
+          "en": "Is it good?"
+        }
+      ],
+      "check": {
+        "ask": "You taste the bún chả. Say your answer aloud first, then pick it.",
+        "options": [
+          "Ngon quá!",
+          "Cái gì?",
+          "Mình không biết."
+        ],
+        "answer": "Ngon quá!",
+        "note": "Ngon quá: so good. Cái gì: what?; Mình không biết: I don't know."
+      }
+    }
+  ],
+  "situations": [
+    {
+      "chain": "point",
+      "who": "You, at a bún chả shop",
+      "picture": {
+        "kind": "scene",
+        "name": "bunCha"
+      },
+      "say": "What's this? (pointing at the grilled meat)",
+      "vi": "Cái gì?",
+      "accept": [
+        "Cái gì?",
+        "Cái này là gì?",
+        "Cái này gì?",
+        "Đây là gì?",
+        "Gì đây?",
+        "Cái gì đây?",
+        "Cái này là cái gì?"
+      ],
+      "en": "What's this?",
+      "ask": "Point and ask, turn 1 of 4. Something is grilling on the charcoal. Ask what it is.",
+      "note": "Cái gì? while pointing is enough. Cái này là gì? (là: is) works too."
+    },
+    {
+      "chain": "point",
+      "who": "Seller",
+      "picture": {
+        "kind": "scene",
+        "name": "bunCha"
+      },
+      "vi": "Chả.",
+      "en": "Grilled pork.",
+      "ask": "Turn 2 of 4. What is it?",
+      "options": [
+        "Grilled pork",
+        "Noodles",
+        "Fish sauce"
+      ],
+      "answer": "Grilled pork",
+      "note": "chả: grilled pork; bún chả is it with noodles."
+    },
+    {
+      "chain": "point",
+      "who": "You",
+      "picture": {
+        "kind": "icon",
+        "name": "thisOne"
+      },
+      "say": "This one! (pointing)",
+      "vi": "Cái này.",
+      "accept": [
+        "Cái này.",
+        "Cái này nhé.",
+        "Mình muốn cái này.",
+        "Cho anh cái này.",
+        "Một cái này.",
+        "Cho em cái này.",
+        "Cho tôi cái này."
+      ],
+      "en": "This one.",
+      "ask": "Turn 3 of 4. You want it. Point and say so."
+    },
+    {
+      "chain": "point",
+      "who": "Seller",
+      "picture": {
+        "kind": "icon",
+        "name": "bill"
+      },
+      "vi": "Năm mươi nghìn.",
+      "en": "50,000.",
+      "ask": "Turn 4 of 4. What does it cost?",
+      "options": [
+        "50.000₫",
+        "5.000₫",
+        "15.000₫"
+      ],
+      "answer": "50.000₫"
+    },
+    {
+      "who": "You, in a noisy street",
+      "picture": {
+        "kind": "icon",
+        "name": "what"
+      },
+      "say": "What? (you didn't catch it)",
+      "vi": "Gì?",
+      "accept": [
+        "Gì?",
+        "Cái gì?",
+        "Gì ạ?",
+        "Gì cơ?",
+        "Hả?"
+      ],
+      "en": "What?",
+      "ask": "A seller says something and the traffic drowns it out. Ask her to say it again, in one word."
+    },
+    {
+      "who": "Friend",
+      "picture": {
+        "kind": "icon",
+        "name": "clock"
+      },
+      "vi": "Ngày mai, mười hai giờ.",
+      "en": "Tomorrow, 12 o'clock.",
+      "ask": "Your friend sets a time for bún chả. When?",
+      "options": [
+        "Tomorrow at 12",
+        "Today at 12",
+        "Tomorrow at 2"
+      ],
+      "answer": "Tomorrow at 12"
+    },
+    {
+      "who": "Seller",
+      "picture": {
+        "kind": "icon",
+        "name": "phone"
+      },
+      "vi": "Điện thoại này ba triệu.",
+      "en": "This phone is 3,000,000.",
+      "ask": "A phone at a market stall, and the price is too high. What do you say?",
+      "options": [
+        "Đắt quá!",
+        "Cái gì?",
+        "Mình đói."
+      ],
+      "answer": "Đắt quá!"
+    },
+    {
+      "who": "Tea seller",
+      "picture": {
+        "kind": "icon",
+        "name": "tea"
+      },
+      "vi": "Trà đá ba nghìn.",
+      "en": "Iced tea, 3,000.",
+      "ask": "How much is the iced tea?",
+      "options": [
+        "3.000₫",
+        "30.000₫",
+        "13.000₫"
+      ],
+      "answer": "3.000₫",
+      "note": "One number before nghìn: ba nghìn, 3.000."
+    }
+  ],
+  "challenge": {
+    "title": "Street challenge",
+    "text": "At a stall or shop today, point at something and ask Cái này bao nhiêu? If you don't catch the answer, just say Gì? And try bún chả for lunch."
+  },
+  "stamp": {
+    "label": "Bún chả",
+    "picture": {
+      "kind": "scene",
+      "name": "bunCha"
+    }
+  }
+}

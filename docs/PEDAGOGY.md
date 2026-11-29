@@ -84,6 +84,7 @@ Fun was "Good" in issues 3 to 5, 9 (the haggle) and 11 (... quá! reactions), an
 | Overheard | hears two locals talk (a short exchange between others) and answers who, what or how much | |
 | Map walk | follows spoken directions on a small drawn map and taps where they end up | |
 | Match rush | a rush-hour variant: match pictures to words heard, against the clock | |
+| Point and ask | points and asks Cái gì?, hears the answer, says Cái này., hears the price (a chain) | 17 |
 | Two endings | the dialogue branches on the learner's choice, each with its own reply | |
 
 **Rhythm.** Alternate table and street (Conversation, above). Vary the kind of story (history or legend, food, a place, language, people, a craft). And every fifth issue is a **clinic** (issue 8 was one, "Just right"): no new topic, its words are the learner's leeches and mix-ups (the review desk's confusions and the struggle table), taught with new hooks, `remember` cues and pictures, in a format that has not been used recently.

@@ -237,7 +237,7 @@
     {
       "id": "time",
       "title": "Time and days",
-      "status": "active",
+      "status": "done",
       "candidates": [
         "hôm nay",
         "ngày mai",
@@ -302,7 +302,7 @@
     {
       "id": "this-that",
       "title": "This one, that one",
-      "status": "planned",
+      "status": "active",
       "candidates": [
         "cái",
         "này",
@@ -310,7 +310,8 @@
         "gì",
         "có"
       ],
-      "notes": "Order set 2026-11-29 from the learner's core 100 list (data/core_100.json) and the frequency list. Cái này bao nhiêu? Cái gì? Có không? (frequency top 30; gì and có from the core 100)."
+      "notes": "Order set 2026-11-29 from the learner's core 100 list (data/core_100.json) and the frequency list. Cái này bao nhiêu? Cái gì? Có không? (frequency top 30; gì and có from the core 100). Issue 17 (2026-11-29): cái, gì, này, mình (đó and có move to the next issue).",
+      "lesson": "lesson-17"
     },
     {
       "id": "core-verbs",
