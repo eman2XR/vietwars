@@ -68,10 +68,15 @@ def main():
     got = [w for w in top if all(s in taught for s in nfc(w["vi"]).split())]
     print(f"\nTop 300 (the learner's list, data/top_300.json): {len(got)} of {len(top)} learned.")
     print("  First still to teach: " + ", ".join(f"{w['rank']} {w['vi']}" for w in top if w not in got)[: 900])
-    core = json.loads((ROOT / "data" / "core_100.json").read_text(encoding="utf-8"))
+    for name in ("core_300", "core_100"):
+        report_core(name, taught)
+
+
+def report_core(name, taught):
+    core = json.loads((ROOT / "data" / f"{name}.json").read_text(encoding="utf-8"))
     words = [w for g in core["groups"] for w in g["words"]]
     done = [w for w in words if all(s in taught for s in nfc(w["vi"]).split())]
-    print(f"\nCore 100 (the learner's list, data/core_100.json): {len(done)} of {len(words)} learned.")
+    print(f"\n{name} (the learner's list, data/{name}.json): {len(done)} of {len(words)} learned.")
     for g in core["groups"]:
         todo = [w["vi"] for w in g["words"] if not all(s in taught for s in nfc(w["vi"]).split())]
         if todo:

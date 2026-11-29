@@ -1,0 +1,1261 @@
+{
+ "note": "The learner's core 300 (vietnamese_core_300.csv, shared 2026-11-29), grouped by category. The main list for choosing new words: practical, no film violence, with the sentence-building words. Northern notes added where the list leans Southern (trái cây, khi nào, ba).",
+ "groups": [
+  {
+   "name": "People and pronouns",
+   "words": [
+    {
+     "vi": "tôi",
+     "en": "I; me (neutral or formal)"
+    },
+    {
+     "vi": "mình",
+     "en": "I; me; oneself (informal)"
+    },
+    {
+     "vi": "bạn",
+     "en": "you (peer); friend"
+    },
+    {
+     "vi": "anh",
+     "en": "older brother; male you or I (depending on relationship)"
+    },
+    {
+     "vi": "chị",
+     "en": "older sister; female you or I (depending on relationship)"
+    },
+    {
+     "vi": "em",
+     "en": "younger sibling; younger you or I"
+    },
+    {
+     "vi": "con",
+     "en": "child; I (to a parent); animal classifier"
+    },
+    {
+     "vi": "cháu",
+     "en": "grandchild; niece; nephew; younger I or you"
+    },
+    {
+     "vi": "cô",
+     "en": "aunt; female teacher; female form of address"
+    },
+    {
+     "vi": "chú",
+     "en": "uncle; male form of address"
+    },
+    {
+     "vi": "bác",
+     "en": "older aunt or uncle; older adult form of address"
+    },
+    {
+     "vi": "ông",
+     "en": "grandfather; older man; Mr."
+    },
+    {
+     "vi": "bà",
+     "en": "grandmother; older woman; Mrs."
+    },
+    {
+     "vi": "chúng ta",
+     "en": "we (including the listener)"
+    },
+    {
+     "vi": "chúng tôi",
+     "en": "we (excluding the listener)"
+    },
+    {
+     "vi": "họ",
+     "en": "they; them"
+    },
+    {
+     "vi": "người",
+     "en": "person; people"
+    },
+    {
+     "vi": "mẹ",
+     "en": "mother; mom"
+    },
+    {
+     "vi": "bố",
+     "en": "father; dad (ba is common in the South)"
+    },
+    {
+     "vi": "gia đình",
+     "en": "family"
+    }
+   ]
+  },
+  {
+   "name": "Sentence building",
+   "words": [
+    {
+     "vi": "không",
+     "en": "no; not; zero; yes/no question marker"
+    },
+    {
+     "vi": "đã",
+     "en": "past or completed action marker"
+    },
+    {
+     "vi": "đang",
+     "en": "currently; in the process of"
+    },
+    {
+     "vi": "sẽ",
+     "en": "will; future marker"
+    },
+    {
+     "vi": "vẫn",
+     "en": "still; nevertheless"
+    },
+    {
+     "vi": "cũng",
+     "en": "also; too"
+    },
+    {
+     "vi": "chỉ",
+     "en": "only; to point or show"
+    },
+    {
+     "vi": "lại",
+     "en": "again; back"
+    },
+    {
+     "vi": "rồi",
+     "en": "already; then; finished"
+    },
+    {
+     "vi": "chưa",
+     "en": "not yet; yet (in questions)"
+    },
+    {
+     "vi": "được",
+     "en": "can; be allowed; okay; receive"
+    },
+    {
+     "vi": "phải",
+     "en": "must; have to; correct"
+    },
+    {
+     "vi": "nên",
+     "en": "should; so"
+    },
+    {
+     "vi": "có thể",
+     "en": "can; may; be possible"
+    },
+    {
+     "vi": "rất",
+     "en": "very"
+    },
+    {
+     "vi": "quá",
+     "en": "too; extremely"
+    },
+    {
+     "vi": "hơn",
+     "en": "more; than"
+    },
+    {
+     "vi": "nhất",
+     "en": "most; superlative marker"
+    },
+    {
+     "vi": "và",
+     "en": "and"
+    },
+    {
+     "vi": "nhưng",
+     "en": "but"
+    },
+    {
+     "vi": "hay",
+     "en": "or; often; interesting"
+    },
+    {
+     "vi": "vì",
+     "en": "because"
+    },
+    {
+     "vi": "nếu",
+     "en": "if"
+    },
+    {
+     "vi": "thì",
+     "en": "then; topic or contrast marker"
+    },
+    {
+     "vi": "với",
+     "en": "with; to"
+    },
+    {
+     "vi": "của",
+     "en": "of; belonging to"
+    },
+    {
+     "vi": "ở",
+     "en": "at; in; to live or stay"
+    },
+    {
+     "vi": "từ",
+     "en": "from; since; word"
+    },
+    {
+     "vi": "cho",
+     "en": "to give; for; to; let"
+    },
+    {
+     "vi": "để",
+     "en": "in order to; to put or leave"
+    },
+    {
+     "vi": "này",
+     "en": "this (after a noun)"
+    },
+    {
+     "vi": "đó",
+     "en": "that; there"
+    },
+    {
+     "vi": "đây",
+     "en": "here; this"
+    },
+    {
+     "vi": "cái",
+     "en": "general classifier for objects; thing"
+    },
+    {
+     "vi": "những",
+     "en": "plural marker for nouns"
+    }
+   ]
+  },
+  {
+   "name": "Questions",
+   "words": [
+    {
+     "vi": "ai",
+     "en": "who"
+    },
+    {
+     "vi": "gì",
+     "en": "what"
+    },
+    {
+     "vi": "đâu",
+     "en": "where; anywhere (in certain constructions)"
+    },
+    {
+     "vi": "khi nào",
+     "en": "when (Hà Nội also says bao giờ)"
+    },
+    {
+     "vi": "tại sao",
+     "en": "why"
+    },
+    {
+     "vi": "sao",
+     "en": "why; how; star"
+    },
+    {
+     "vi": "thế nào",
+     "en": "how; what is it like"
+    },
+    {
+     "vi": "bao nhiêu",
+     "en": "how much; how many"
+    },
+    {
+     "vi": "nào",
+     "en": "which; what"
+    },
+    {
+     "vi": "mấy",
+     "en": "how many; which number; a few"
+    },
+    {
+     "vi": "bao lâu",
+     "en": "how long"
+    },
+    {
+     "vi": "làm sao",
+     "en": "how; how to"
+    }
+   ]
+  },
+  {
+   "name": "Time and frequency",
+   "words": [
+    {
+     "vi": "hôm nay",
+     "en": "today"
+    },
+    {
+     "vi": "hôm qua",
+     "en": "yesterday"
+    },
+    {
+     "vi": "ngày mai",
+     "en": "tomorrow"
+    },
+    {
+     "vi": "bây giờ",
+     "en": "now"
+    },
+    {
+     "vi": "ngày",
+     "en": "day; date"
+    },
+    {
+     "vi": "giờ",
+     "en": "hour; time"
+    },
+    {
+     "vi": "phút",
+     "en": "minute"
+    },
+    {
+     "vi": "tuần",
+     "en": "week"
+    },
+    {
+     "vi": "tháng",
+     "en": "month"
+    },
+    {
+     "vi": "sáng",
+     "en": "morning; bright"
+    },
+    {
+     "vi": "trưa",
+     "en": "noon"
+    },
+    {
+     "vi": "chiều",
+     "en": "afternoon; direction"
+    },
+    {
+     "vi": "tối",
+     "en": "evening; dark"
+    },
+    {
+     "vi": "đêm",
+     "en": "night"
+    },
+    {
+     "vi": "lúc",
+     "en": "time; moment; when"
+    },
+    {
+     "vi": "trước",
+     "en": "before; in front of"
+    },
+    {
+     "vi": "sau",
+     "en": "after; behind"
+    },
+    {
+     "vi": "sớm",
+     "en": "early"
+    },
+    {
+     "vi": "muộn",
+     "en": "late (trễ is common in the South)"
+    },
+    {
+     "vi": "thường",
+     "en": "usually; often"
+    }
+   ]
+  },
+  {
+   "name": "Numbers and quantities",
+   "words": [
+    {
+     "vi": "một",
+     "en": "one"
+    },
+    {
+     "vi": "hai",
+     "en": "two"
+    },
+    {
+     "vi": "ba",
+     "en": "three (in Hà Nội; father is bố)"
+    },
+    {
+     "vi": "bốn",
+     "en": "four"
+    },
+    {
+     "vi": "năm",
+     "en": "five; year"
+    },
+    {
+     "vi": "sáu",
+     "en": "six"
+    },
+    {
+     "vi": "bảy",
+     "en": "seven"
+    },
+    {
+     "vi": "tám",
+     "en": "eight"
+    },
+    {
+     "vi": "chín",
+     "en": "nine; ripe; cooked"
+    },
+    {
+     "vi": "mười",
+     "en": "ten"
+    },
+    {
+     "vi": "trăm",
+     "en": "hundred"
+    },
+    {
+     "vi": "nghìn",
+     "en": "thousand (ngàn is also common)"
+    },
+    {
+     "vi": "triệu",
+     "en": "million"
+    },
+    {
+     "vi": "nửa",
+     "en": "half"
+    },
+    {
+     "vi": "một chút",
+     "en": "a little; a bit"
+    },
+    {
+     "vi": "nhiều",
+     "en": "many; much; a lot"
+    },
+    {
+     "vi": "ít",
+     "en": "few; little"
+    },
+    {
+     "vi": "mỗi",
+     "en": "each; every"
+    },
+    {
+     "vi": "tất cả",
+     "en": "all; everything"
+    },
+    {
+     "vi": "vài",
+     "en": "a few; several"
+    }
+   ]
+  },
+  {
+   "name": "Essential verbs",
+   "words": [
+    {
+     "vi": "là",
+     "en": "to be (identify or classify)"
+    },
+    {
+     "vi": "có",
+     "en": "to have; there is or are"
+    },
+    {
+     "vi": "làm",
+     "en": "to do; make; work"
+    },
+    {
+     "vi": "đi",
+     "en": "to go; leave"
+    },
+    {
+     "vi": "đến",
+     "en": "to come; arrive; reach"
+    },
+    {
+     "vi": "về",
+     "en": "to return; go home; about"
+    },
+    {
+     "vi": "ăn",
+     "en": "to eat"
+    },
+    {
+     "vi": "uống",
+     "en": "to drink"
+    },
+    {
+     "vi": "ngủ",
+     "en": "to sleep"
+    },
+    {
+     "vi": "thức",
+     "en": "to be awake; stay up"
+    },
+    {
+     "vi": "nói",
+     "en": "to say; speak"
+    },
+    {
+     "vi": "nghe",
+     "en": "to hear; listen"
+    },
+    {
+     "vi": "nhìn",
+     "en": "to look at"
+    },
+    {
+     "vi": "thấy",
+     "en": "to see; notice; find (something to be)"
+    },
+    {
+     "vi": "xem",
+     "en": "to watch; look at; check"
+    },
+    {
+     "vi": "đọc",
+     "en": "to read"
+    },
+    {
+     "vi": "viết",
+     "en": "to write"
+    },
+    {
+     "vi": "hỏi",
+     "en": "to ask"
+    },
+    {
+     "vi": "trả lời",
+     "en": "to answer; reply"
+    },
+    {
+     "vi": "biết",
+     "en": "to know (a fact or how to)"
+    },
+    {
+     "vi": "hiểu",
+     "en": "to understand"
+    },
+    {
+     "vi": "nghĩ",
+     "en": "to think"
+    },
+    {
+     "vi": "nhớ",
+     "en": "to remember; miss someone"
+    },
+    {
+     "vi": "quên",
+     "en": "to forget"
+    },
+    {
+     "vi": "muốn",
+     "en": "to want"
+    },
+    {
+     "vi": "cần",
+     "en": "to need"
+    },
+    {
+     "vi": "thích",
+     "en": "to like"
+    },
+    {
+     "vi": "yêu",
+     "en": "to love"
+    },
+    {
+     "vi": "học",
+     "en": "to study; learn"
+    },
+    {
+     "vi": "dạy",
+     "en": "to teach"
+    },
+    {
+     "vi": "mua",
+     "en": "to buy"
+    },
+    {
+     "vi": "bán",
+     "en": "to sell"
+    },
+    {
+     "vi": "trả",
+     "en": "to pay; return something"
+    },
+    {
+     "vi": "lấy",
+     "en": "to take; get"
+    },
+    {
+     "vi": "đưa",
+     "en": "to hand; give; take someone somewhere"
+    },
+    {
+     "vi": "mang",
+     "en": "to carry; bring; wear (some items)"
+    },
+    {
+     "vi": "gửi",
+     "en": "to send; entrust"
+    },
+    {
+     "vi": "gặp",
+     "en": "to meet; encounter"
+    },
+    {
+     "vi": "gọi",
+     "en": "to call; order (food)"
+    },
+    {
+     "vi": "chờ",
+     "en": "to wait"
+    },
+    {
+     "vi": "đợi",
+     "en": "to wait"
+    },
+    {
+     "vi": "tìm",
+     "en": "to find; look for"
+    },
+    {
+     "vi": "giúp",
+     "en": "to help"
+    },
+    {
+     "vi": "mở",
+     "en": "to open; turn on"
+    },
+    {
+     "vi": "đóng",
+     "en": "to close; shut"
+    },
+    {
+     "vi": "bắt đầu",
+     "en": "to start; begin"
+    },
+    {
+     "vi": "xong",
+     "en": "to finish; be done"
+    },
+    {
+     "vi": "chơi",
+     "en": "to play; hang out"
+    },
+    {
+     "vi": "chạy",
+     "en": "to run"
+    },
+    {
+     "vi": "đứng",
+     "en": "to stand"
+    },
+    {
+     "vi": "ngồi",
+     "en": "to sit"
+    },
+    {
+     "vi": "sống",
+     "en": "to live"
+    },
+    {
+     "vi": "ở lại",
+     "en": "to stay; remain"
+    },
+    {
+     "vi": "nấu",
+     "en": "to cook"
+    },
+    {
+     "vi": "rửa",
+     "en": "to wash"
+    }
+   ]
+  },
+  {
+   "name": "Descriptions and feelings",
+   "words": [
+    {
+     "vi": "tốt",
+     "en": "good"
+    },
+    {
+     "vi": "xấu",
+     "en": "bad; ugly"
+    },
+    {
+     "vi": "đẹp",
+     "en": "beautiful; nice-looking"
+    },
+    {
+     "vi": "lớn",
+     "en": "big; grown; older"
+    },
+    {
+     "vi": "nhỏ",
+     "en": "small; young"
+    },
+    {
+     "vi": "cao",
+     "en": "tall; high"
+    },
+    {
+     "vi": "thấp",
+     "en": "low; short (height)"
+    },
+    {
+     "vi": "dài",
+     "en": "long"
+    },
+    {
+     "vi": "ngắn",
+     "en": "short (length)"
+    },
+    {
+     "vi": "mới",
+     "en": "new; just (recently)"
+    },
+    {
+     "vi": "cũ",
+     "en": "old; used"
+    },
+    {
+     "vi": "trẻ",
+     "en": "young"
+    },
+    {
+     "vi": "già",
+     "en": "old (age)"
+    },
+    {
+     "vi": "nhanh",
+     "en": "fast; quick"
+    },
+    {
+     "vi": "chậm",
+     "en": "slow"
+    },
+    {
+     "vi": "dễ",
+     "en": "easy"
+    },
+    {
+     "vi": "khó",
+     "en": "difficult"
+    },
+    {
+     "vi": "đúng",
+     "en": "correct; right"
+    },
+    {
+     "vi": "sai",
+     "en": "wrong"
+    },
+    {
+     "vi": "nóng",
+     "en": "hot"
+    },
+    {
+     "vi": "lạnh",
+     "en": "cold"
+    },
+    {
+     "vi": "ngon",
+     "en": "delicious"
+    },
+    {
+     "vi": "đói",
+     "en": "hungry"
+    },
+    {
+     "vi": "khát",
+     "en": "thirsty"
+    },
+    {
+     "vi": "no",
+     "en": "full (after eating)"
+    },
+    {
+     "vi": "vui",
+     "en": "happy; fun"
+    },
+    {
+     "vi": "buồn",
+     "en": "sad"
+    },
+    {
+     "vi": "mệt",
+     "en": "tired"
+    },
+    {
+     "vi": "khỏe",
+     "en": "healthy; well; strong"
+    },
+    {
+     "vi": "bận",
+     "en": "busy"
+    },
+    {
+     "vi": "rảnh",
+     "en": "free; available"
+    },
+    {
+     "vi": "đắt",
+     "en": "expensive (mắc is common in the South)"
+    },
+    {
+     "vi": "rẻ",
+     "en": "cheap; inexpensive"
+    },
+    {
+     "vi": "gần",
+     "en": "near; almost"
+    },
+    {
+     "vi": "xa",
+     "en": "far"
+    }
+   ]
+  },
+  {
+   "name": "Home and objects",
+   "words": [
+    {
+     "vi": "nhà",
+     "en": "house; home"
+    },
+    {
+     "vi": "phòng",
+     "en": "room"
+    },
+    {
+     "vi": "cửa",
+     "en": "door; opening"
+    },
+    {
+     "vi": "bàn",
+     "en": "table; desk"
+    },
+    {
+     "vi": "ghế",
+     "en": "chair; seat"
+    },
+    {
+     "vi": "giường",
+     "en": "bed"
+    },
+    {
+     "vi": "quần áo",
+     "en": "clothes"
+    },
+    {
+     "vi": "áo",
+     "en": "shirt; upper-body garment"
+    },
+    {
+     "vi": "quần",
+     "en": "pants; trousers"
+    },
+    {
+     "vi": "giày",
+     "en": "shoes"
+    },
+    {
+     "vi": "túi",
+     "en": "bag; pocket"
+    },
+    {
+     "vi": "chìa khóa",
+     "en": "key"
+    },
+    {
+     "vi": "điện thoại",
+     "en": "phone"
+    },
+    {
+     "vi": "máy tính",
+     "en": "computer; calculator"
+    },
+    {
+     "vi": "sách",
+     "en": "book"
+    },
+    {
+     "vi": "giấy",
+     "en": "paper"
+    },
+    {
+     "vi": "bút",
+     "en": "pen; writing instrument"
+    },
+    {
+     "vi": "đèn",
+     "en": "light; lamp"
+    },
+    {
+     "vi": "đồ",
+     "en": "stuff; things; belongings"
+    },
+    {
+     "vi": "nhà vệ sinh",
+     "en": "restroom; toilet"
+    }
+   ]
+  },
+  {
+   "name": "Food and drink",
+   "words": [
+    {
+     "vi": "nước",
+     "en": "water; country; liquid"
+    },
+    {
+     "vi": "cơm",
+     "en": "cooked rice; meal"
+    },
+    {
+     "vi": "đồ ăn",
+     "en": "food"
+    },
+    {
+     "vi": "bánh mì",
+     "en": "bread; Vietnamese sandwich"
+    },
+    {
+     "vi": "phở",
+     "en": "Vietnamese noodle soup"
+    },
+    {
+     "vi": "bún",
+     "en": "rice vermicelli"
+    },
+    {
+     "vi": "thịt",
+     "en": "meat"
+    },
+    {
+     "vi": "cá",
+     "en": "fish"
+    },
+    {
+     "vi": "gà",
+     "en": "chicken"
+    },
+    {
+     "vi": "trứng",
+     "en": "egg"
+    },
+    {
+     "vi": "rau",
+     "en": "vegetables"
+    },
+    {
+     "vi": "trái cây",
+     "en": "fruit (the South's word; Hà Nội says hoa quả)"
+    },
+    {
+     "vi": "sữa",
+     "en": "milk"
+    },
+    {
+     "vi": "cà phê",
+     "en": "coffee"
+    },
+    {
+     "vi": "trà",
+     "en": "tea"
+    },
+    {
+     "vi": "bia",
+     "en": "beer"
+    },
+    {
+     "vi": "đường",
+     "en": "sugar; road; way"
+    },
+    {
+     "vi": "muối",
+     "en": "salt"
+    },
+    {
+     "vi": "cay",
+     "en": "spicy"
+    },
+    {
+     "vi": "ngọt",
+     "en": "sweet"
+    }
+   ]
+  },
+  {
+   "name": "Places and transportation",
+   "words": [
+    {
+     "vi": "trường",
+     "en": "school"
+    },
+    {
+     "vi": "lớp",
+     "en": "class; classroom"
+    },
+    {
+     "vi": "chợ",
+     "en": "market"
+    },
+    {
+     "vi": "siêu thị",
+     "en": "supermarket"
+    },
+    {
+     "vi": "cửa hàng",
+     "en": "shop; store"
+    },
+    {
+     "vi": "nhà hàng",
+     "en": "restaurant"
+    },
+    {
+     "vi": "quán",
+     "en": "small eatery; café; shop"
+    },
+    {
+     "vi": "bệnh viện",
+     "en": "hospital"
+    },
+    {
+     "vi": "sân bay",
+     "en": "airport"
+    },
+    {
+     "vi": "khách sạn",
+     "en": "hotel"
+    },
+    {
+     "vi": "thành phố",
+     "en": "city"
+    },
+    {
+     "vi": "xe",
+     "en": "vehicle"
+    },
+    {
+     "vi": "xe máy",
+     "en": "motorbike"
+    },
+    {
+     "vi": "ô tô",
+     "en": "car (xe hơi is common in the South)"
+    },
+    {
+     "vi": "xe buýt",
+     "en": "bus"
+    },
+    {
+     "vi": "bên trái",
+     "en": "left side"
+    },
+    {
+     "vi": "bên phải",
+     "en": "right-hand side"
+    }
+   ]
+  },
+  {
+   "name": "Everyday nouns",
+   "words": [
+    {
+     "vi": "tiền",
+     "en": "money"
+    },
+    {
+     "vi": "việc",
+     "en": "work; task; matter"
+    },
+    {
+     "vi": "công việc",
+     "en": "job; work"
+    },
+    {
+     "vi": "công ty",
+     "en": "company"
+    },
+    {
+     "vi": "bạn bè",
+     "en": "friends"
+    },
+    {
+     "vi": "tên",
+     "en": "name"
+    },
+    {
+     "vi": "tuổi",
+     "en": "age"
+    },
+    {
+     "vi": "tiếng",
+     "en": "language; sound; hour"
+    },
+    {
+     "vi": "tiếng Việt",
+     "en": "Vietnamese language"
+    },
+    {
+     "vi": "câu",
+     "en": "sentence; question (classifier)"
+    },
+    {
+     "vi": "từ vựng",
+     "en": "vocabulary"
+    },
+    {
+     "vi": "chuyện",
+     "en": "story; matter; conversation"
+    },
+    {
+     "vi": "vấn đề",
+     "en": "problem; issue"
+    },
+    {
+     "vi": "cách",
+     "en": "way; method"
+    },
+    {
+     "vi": "thời gian",
+     "en": "time"
+    },
+    {
+     "vi": "giá",
+     "en": "price"
+    },
+    {
+     "vi": "số",
+     "en": "number"
+    },
+    {
+     "vi": "địa chỉ",
+     "en": "address"
+    },
+    {
+     "vi": "hình",
+     "en": "picture; shape"
+    },
+    {
+     "vi": "ảnh",
+     "en": "photo"
+    },
+    {
+     "vi": "đầu",
+     "en": "head; beginning"
+    },
+    {
+     "vi": "tay",
+     "en": "hand; arm"
+    },
+    {
+     "vi": "chân",
+     "en": "foot; leg"
+    },
+    {
+     "vi": "mắt",
+     "en": "eye"
+    },
+    {
+     "vi": "mưa",
+     "en": "rain; to rain"
+    }
+   ]
+  },
+  {
+   "name": "Conversation and politeness",
+   "words": [
+    {
+     "vi": "xin chào",
+     "en": "hello"
+    },
+    {
+     "vi": "chào",
+     "en": "hello; goodbye; to greet"
+    },
+    {
+     "vi": "cảm ơn",
+     "en": "thank you"
+    },
+    {
+     "vi": "xin lỗi",
+     "en": "sorry; excuse me"
+    },
+    {
+     "vi": "xin",
+     "en": "to request; please (in polite requests)"
+    },
+    {
+     "vi": "dạ",
+     "en": "polite acknowledgment; yes (especially common in the South)"
+    },
+    {
+     "vi": "vâng",
+     "en": "polite yes; okay"
+    },
+    {
+     "vi": "ạ",
+     "en": "polite sentence-ending particle"
+    },
+    {
+     "vi": "nhé",
+     "en": "soft request or suggestion particle (nha is common in the South)"
+    },
+    {
+     "vi": "ơi",
+     "en": "vocative particle used to call someone"
+    },
+    {
+     "vi": "ừ",
+     "en": "yeah; okay (informal)"
+    },
+    {
+     "vi": "à",
+     "en": "oh; informal question particle"
+    },
+    {
+     "vi": "đi thôi",
+     "en": "let’s go"
+    },
+    {
+     "vi": "không sao",
+     "en": "no problem; it's okay"
+    },
+    {
+     "vi": "đúng rồi",
+     "en": "that's right"
+    },
+    {
+     "vi": "được rồi",
+     "en": "okay; that's enough"
+    },
+    {
+     "vi": "hẹn gặp lại",
+     "en": "see you again"
+    },
+    {
+     "vi": "chúc",
+     "en": "to wish someone something"
+    },
+    {
+     "vi": "luôn",
+     "en": "always; immediately (depending on context)"
+    },
+    {
+     "vi": "thôi",
+     "en": "only; enough; stop; softening particle"
+    }
+   ]
+  }
+ ]
+}
