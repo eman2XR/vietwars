@@ -1,5 +1,7 @@
 Things the learner said in conversation, newest first. Add to this file whenever the learner gives feedback outside the app.
 
+- 2026-11-29: shared a list of the top 300 Vietnamese words (a CSV and pasted), saved as data/top_300.json (rank, word, meaning, part of speech, examples for the first 50). It follows the subtitle frequency list; 52 of 300 learned. Planning takes new words from it (docs/PEDAGOGY.md), skipping film violence and insults.
+
 - 2026-11-29: shared a list of 100 core words (pronouns, verbs, nouns, numbers and time, describing words, questions and phrases), saved as data/core_100.json. 49 learned; the curriculum now follows it: this one/that one, verbs 2 (là, nói, nghe, hiểu, cần, thích), question words, good/bad/big/small, places, transport, time 2.
 
 - 2026-11-29 (feedback note): "The voice from Ask a question is louder than the sound for the words being read aloud. Sometimes the English words are read aloud with the Vietnamese voice." Talk output is now at 55% gain; English real-life answers are no longer given a Vietnamese clip or a Hear it button. Also asked: "is there a way for you to check most common used Vietnamese words and start me with those?" Added scripts/frequency.py with a 2,000-syllable spoken frequency list (OpenSubtitles 2018): 47 of the top 300 taught; next units are This one, that one (cái, này, đó, gì, có) and People and talking. In Ask a question asked whether điện thoại is really what people say (it is).

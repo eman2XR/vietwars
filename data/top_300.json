@@ -1,0 +1,2255 @@
+{
+ "note": "The learner's list of the 300 most common Vietnamese words, shared 2026-11-29 (vietnamese-top-300-words.csv; source not stated). Examples are as given and may use Southern words (ly for cốc); use Northern forms in lessons.",
+ "words": [
+  {
+   "rank": 1,
+   "vi": "tôi",
+   "en": "I, me",
+   "pos": "pronoun",
+   "example": {
+    "vi": "Tôi là sinh viên.",
+    "en": "I am a student."
+   }
+  },
+  {
+   "rank": 2,
+   "vi": "không",
+   "en": "not, no; zero",
+   "pos": "adverb",
+   "example": {
+    "vi": "Tôi không biết.",
+    "en": "I don't know."
+   }
+  },
+  {
+   "rank": 3,
+   "vi": "là",
+   "en": "to be",
+   "pos": "verb",
+   "example": {
+    "vi": "Đây là nhà tôi.",
+    "en": "This is my house."
+   }
+  },
+  {
+   "rank": 4,
+   "vi": "anh",
+   "en": "you (to a young man); older brother; he",
+   "pos": "pronoun",
+   "example": {
+    "vi": "Anh khỏe không?",
+    "en": "How are you?"
+   }
+  },
+  {
+   "rank": 5,
+   "vi": "có",
+   "en": "to have; there is; yes",
+   "pos": "verb",
+   "example": {
+    "vi": "Tôi có hai con mèo.",
+    "en": "I have two cats."
+   }
+  },
+  {
+   "rank": 6,
+   "vi": "ta",
+   "en": "we, us; I (archaic)",
+   "pos": "pronoun",
+   "example": {
+    "vi": "Ta đi thôi.",
+    "en": "Let's go."
+   }
+  },
+  {
+   "rank": 7,
+   "vi": "của",
+   "en": "of, belonging to",
+   "pos": "preposition",
+   "example": {
+    "vi": "Đây là sách của tôi.",
+    "en": "This is my book."
+   }
+  },
+  {
+   "rank": 8,
+   "vi": "đi",
+   "en": "to go",
+   "pos": "verb",
+   "example": {
+    "vi": "Tôi đi làm bằng xe máy.",
+    "en": "I go to work by motorbike."
+   }
+  },
+  {
+   "rank": 9,
+   "vi": "đã",
+   "en": "(past marker) already",
+   "pos": "adverb",
+   "example": {
+    "vi": "Tôi đã ăn rồi.",
+    "en": "I've already eaten."
+   }
+  },
+  {
+   "rank": 10,
+   "vi": "đó",
+   "en": "that; there",
+   "pos": "pronoun",
+   "example": {
+    "vi": "Cái đó là gì?",
+    "en": "What's that?"
+   }
+  },
+  {
+   "rank": 11,
+   "vi": "sẽ",
+   "en": "will (future marker)",
+   "pos": "adverb",
+   "example": {
+    "vi": "Mai tôi sẽ gọi cho bạn.",
+    "en": "I'll call you tomorrow."
+   }
+  },
+  {
+   "rank": 12,
+   "vi": "chúng ta",
+   "en": "we, us (inclusive)",
+   "pos": "pronoun",
+   "example": {
+    "vi": "Chúng ta là bạn.",
+    "en": "We are friends."
+   }
+  },
+  {
+   "rank": 13,
+   "vi": "gì",
+   "en": "what",
+   "pos": "pronoun",
+   "example": {
+    "vi": "Bạn tên là gì?",
+    "en": "What's your name?"
+   }
+  },
+  {
+   "rank": 14,
+   "vi": "một",
+   "en": "one; a",
+   "pos": "number",
+   "example": {
+    "vi": "Cho tôi một ly cà phê.",
+    "en": "A coffee for me, please."
+   }
+  },
+  {
+   "rank": 15,
+   "vi": "được",
+   "en": "can; to be allowed; to receive; OK",
+   "pos": "verb",
+   "example": {
+    "vi": "Tôi vào được không?",
+    "en": "May I come in?"
+   }
+  },
+  {
+   "rank": 16,
+   "vi": "và",
+   "en": "and",
+   "pos": "conjunction",
+   "example": {
+    "vi": "Tôi và em tôi.",
+    "en": "My younger sibling and I."
+   }
+  },
+  {
+   "rank": 17,
+   "vi": "cô",
+   "en": "you (to a young woman); Miss; aunt; she",
+   "pos": "pronoun",
+   "example": {
+    "vi": "Cô ấy là giáo viên.",
+    "en": "She is a teacher."
+   }
+  },
+  {
+   "rank": 18,
+   "vi": "làm",
+   "en": "to do, to make; to work",
+   "pos": "verb",
+   "example": {
+    "vi": "Bạn đang làm gì?",
+    "en": "What are you doing?"
+   }
+  },
+  {
+   "rank": 19,
+   "vi": "phải",
+   "en": "must, have to; right, correct",
+   "pos": "verb",
+   "example": {
+    "vi": "Tôi phải đi bây giờ.",
+    "en": "I have to go now."
+   }
+  },
+  {
+   "rank": 20,
+   "vi": "rồi",
+   "en": "already; then",
+   "pos": "adverb",
+   "example": {
+    "vi": "Xong rồi.",
+    "en": "It's done."
+   }
+  },
+  {
+   "rank": 21,
+   "vi": "người",
+   "en": "person, people",
+   "pos": "noun",
+   "example": {
+    "vi": "Anh ấy là người tốt.",
+    "en": "He is a good person."
+   }
+  },
+  {
+   "rank": 22,
+   "vi": "này",
+   "en": "this",
+   "pos": "determiner",
+   "example": {
+    "vi": "Cái áo này đẹp quá.",
+    "en": "This shirt is really nice."
+   }
+  },
+  {
+   "rank": 23,
+   "vi": "cho",
+   "en": "to give; for; to let",
+   "pos": "verb",
+   "example": {
+    "vi": "Cho tôi xem.",
+    "en": "Let me see."
+   }
+  },
+  {
+   "rank": 24,
+   "vi": "em",
+   "en": "you (to someone younger); younger sibling; I",
+   "pos": "pronoun",
+   "example": {
+    "vi": "Em bao nhiêu tuổi?",
+    "en": "How old are you?"
+   }
+  },
+  {
+   "rank": 25,
+   "vi": "đây",
+   "en": "here; this",
+   "pos": "pronoun",
+   "example": {
+    "vi": "Lại đây!",
+    "en": "Come here!"
+   }
+  },
+  {
+   "rank": 26,
+   "vi": "con",
+   "en": "child; (classifier for animals); I (to parents)",
+   "pos": "noun",
+   "example": {
+    "vi": "Con đói rồi.",
+    "en": "I'm hungry. (child to parent)"
+   }
+  },
+  {
+   "rank": 27,
+   "vi": "sao",
+   "en": "why; how; star",
+   "pos": "adverb",
+   "example": {
+    "vi": "Sao bạn buồn?",
+    "en": "Why are you sad?"
+   }
+  },
+  {
+   "rank": 28,
+   "vi": "biết",
+   "en": "to know",
+   "pos": "verb",
+   "example": {
+    "vi": "Bạn biết anh ấy không?",
+    "en": "Do you know him?"
+   }
+  },
+  {
+   "rank": 29,
+   "vi": "ông",
+   "en": "you (to an older man); Mr.; grandfather; he",
+   "pos": "pronoun",
+   "example": {
+    "vi": "Ông ấy là bác sĩ.",
+    "en": "He is a doctor."
+   }
+  },
+  {
+   "rank": 30,
+   "vi": "nói",
+   "en": "to say, to speak",
+   "pos": "verb",
+   "example": {
+    "vi": "Bạn nói tiếng Anh không?",
+    "en": "Do you speak English?"
+   }
+  },
+  {
+   "rank": 31,
+   "vi": "nó",
+   "en": "it; he, she (casual)",
+   "pos": "pronoun",
+   "example": {
+    "vi": "Nó đang ngủ.",
+    "en": "He's sleeping."
+   }
+  },
+  {
+   "rank": 32,
+   "vi": "có thể",
+   "en": "can, may; possible",
+   "pos": "verb",
+   "example": {
+    "vi": "Tôi có thể giúp bạn.",
+    "en": "I can help you."
+   }
+  },
+  {
+   "rank": 33,
+   "vi": "với",
+   "en": "with; to",
+   "pos": "preposition",
+   "example": {
+    "vi": "Đi với tôi.",
+    "en": "Come with me."
+   }
+  },
+  {
+   "rank": 34,
+   "vi": "cậu",
+   "en": "you (between friends); uncle",
+   "pos": "pronoun",
+   "example": {
+    "vi": "Cậu đi đâu đấy?",
+    "en": "Where are you going?"
+   }
+  },
+  {
+   "rank": 35,
+   "vi": "thế",
+   "en": "so, like that",
+   "pos": "adverb",
+   "example": {
+    "vi": "Thế à?",
+    "en": "Is that so?"
+   }
+  },
+  {
+   "rank": 36,
+   "vi": "lại",
+   "en": "again; to come over",
+   "pos": "adverb",
+   "example": {
+    "vi": "Nói lại đi.",
+    "en": "Say it again."
+   }
+  },
+  {
+   "rank": 37,
+   "vi": "ra",
+   "en": "to go out, to exit",
+   "pos": "verb",
+   "example": {
+    "vi": "Anh ấy ra ngoài rồi.",
+    "en": "He went out."
+   }
+  },
+  {
+   "rank": 38,
+   "vi": "vậy",
+   "en": "so, like that",
+   "pos": "adverb",
+   "example": {
+    "vi": "Vậy thì đi thôi.",
+    "en": "Then let's go."
+   }
+  },
+  {
+   "rank": 39,
+   "vi": "để",
+   "en": "to, in order to; to let, to put",
+   "pos": "preposition",
+   "example": {
+    "vi": "Tôi học để đi du lịch.",
+    "en": "I study in order to travel."
+   }
+  },
+  {
+   "rank": 40,
+   "vi": "nào",
+   "en": "which; any",
+   "pos": "determiner",
+   "example": {
+    "vi": "Bạn thích cái nào?",
+    "en": "Which one do you like?"
+   }
+  },
+  {
+   "rank": 41,
+   "vi": "ấy",
+   "en": "that (person); he, she (with anh/cô)",
+   "pos": "determiner",
+   "example": {
+    "vi": "Cô ấy rất đẹp.",
+    "en": "She's very beautiful."
+   }
+  },
+  {
+   "rank": 42,
+   "vi": "cái",
+   "en": "(classifier for things); thing",
+   "pos": "noun",
+   "example": {
+    "vi": "Cái này bao nhiêu tiền?",
+    "en": "How much is this?"
+   }
+  },
+  {
+   "rank": 43,
+   "vi": "đang",
+   "en": "(progressive marker) -ing",
+   "pos": "adverb",
+   "example": {
+    "vi": "Tôi đang ăn.",
+    "en": "I'm eating."
+   }
+  },
+  {
+   "rank": 44,
+   "vi": "muốn",
+   "en": "to want",
+   "pos": "verb",
+   "example": {
+    "vi": "Tôi muốn về nhà.",
+    "en": "I want to go home."
+   }
+  },
+  {
+   "rank": 45,
+   "vi": "trong",
+   "en": "in, inside",
+   "pos": "preposition",
+   "example": {
+    "vi": "Nó ở trong phòng.",
+    "en": "It's in the room."
+   }
+  },
+  {
+   "rank": 46,
+   "vi": "mà",
+   "en": "but; that, which",
+   "pos": "conjunction",
+   "example": {
+    "vi": "Đắt mà không ngon.",
+    "en": "It's expensive but not tasty."
+   }
+  },
+  {
+   "rank": 47,
+   "vi": "như",
+   "en": "like, as",
+   "pos": "preposition",
+   "example": {
+    "vi": "Nó giống như mẹ.",
+    "en": "She looks like her mother."
+   }
+  },
+  {
+   "rank": 48,
+   "vi": "nhưng",
+   "en": "but",
+   "pos": "conjunction",
+   "example": {
+    "vi": "Tôi mệt nhưng vui.",
+    "en": "I'm tired but happy."
+   }
+  },
+  {
+   "rank": 49,
+   "vi": "khi",
+   "en": "when",
+   "pos": "conjunction",
+   "example": {
+    "vi": "Khi còn nhỏ, tôi sống ở Huế.",
+    "en": "When I was little, I lived in Hue."
+   }
+  },
+  {
+   "rank": 50,
+   "vi": "những",
+   "en": "(plural marker)",
+   "pos": "determiner",
+   "example": {
+    "vi": "Những người này là ai?",
+    "en": "Who are these people?"
+   }
+  },
+  {
+   "rank": 51,
+   "vi": "đến",
+   "en": "to arrive, to come; to",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 52,
+   "vi": "đâu",
+   "en": "where; not at all",
+   "pos": "pronoun",
+   "example": null
+  },
+  {
+   "rank": 53,
+   "vi": "chuyện",
+   "en": "story, matter, affair",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 54,
+   "vi": "chỉ",
+   "en": "only; to point",
+   "pos": "adverb",
+   "example": null
+  },
+  {
+   "rank": 55,
+   "vi": "cả",
+   "en": "all, whole; even",
+   "pos": "determiner",
+   "example": null
+  },
+  {
+   "rank": 56,
+   "vi": "về",
+   "en": "about; to return",
+   "pos": "preposition",
+   "example": null
+  },
+  {
+   "rank": 57,
+   "vi": "thì",
+   "en": "then; as for",
+   "pos": "conjunction",
+   "example": null
+  },
+  {
+   "rank": 58,
+   "vi": "họ",
+   "en": "they; family name",
+   "pos": "pronoun",
+   "example": null
+  },
+  {
+   "rank": 59,
+   "vi": "giờ",
+   "en": "hour; time; now",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 60,
+   "vi": "thôi",
+   "en": "that's enough; just; let's",
+   "pos": "particle",
+   "example": null
+  },
+  {
+   "rank": 61,
+   "vi": "thấy",
+   "en": "to see; to feel",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 62,
+   "vi": "còn",
+   "en": "still; and (what about)",
+   "pos": "adverb",
+   "example": null
+  },
+  {
+   "rank": 63,
+   "vi": "cũng",
+   "en": "also, too",
+   "pos": "adverb",
+   "example": null
+  },
+  {
+   "rank": 64,
+   "vi": "vào",
+   "en": "to enter; into; at (time)",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 65,
+   "vi": "các",
+   "en": "(plural marker) the",
+   "pos": "determiner",
+   "example": null
+  },
+  {
+   "rank": 66,
+   "vi": "bị",
+   "en": "(adverse passive marker); to suffer",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 67,
+   "vi": "nghĩ",
+   "en": "to think",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 68,
+   "vi": "đấy",
+   "en": "there; (emphatic particle)",
+   "pos": "particle",
+   "example": null
+  },
+  {
+   "rank": 69,
+   "vi": "ai",
+   "en": "who; anyone",
+   "pos": "pronoun",
+   "example": null
+  },
+  {
+   "rank": 70,
+   "vi": "thật",
+   "en": "real, true; really",
+   "pos": "adjective",
+   "example": null
+  },
+  {
+   "rank": 71,
+   "vi": "hắn",
+   "en": "he (pejorative)",
+   "pos": "pronoun",
+   "example": null
+  },
+  {
+   "rank": 72,
+   "vi": "nếu",
+   "en": "if",
+   "pos": "conjunction",
+   "example": null
+  },
+  {
+   "rank": 73,
+   "vi": "mình",
+   "en": "oneself; I, we",
+   "pos": "pronoun",
+   "example": null
+  },
+  {
+   "rank": 74,
+   "vi": "việc",
+   "en": "work, job; matter",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 75,
+   "vi": "nữa",
+   "en": "more; again",
+   "pos": "adverb",
+   "example": null
+  },
+  {
+   "rank": 76,
+   "vi": "rất",
+   "en": "very",
+   "pos": "adverb",
+   "example": null
+  },
+  {
+   "rank": 77,
+   "vi": "vì",
+   "en": "because",
+   "pos": "conjunction",
+   "example": null
+  },
+  {
+   "rank": 78,
+   "vi": "cần",
+   "en": "to need",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 79,
+   "vi": "chứ",
+   "en": "of course; (emphatic particle)",
+   "pos": "particle",
+   "example": null
+  },
+  {
+   "rank": 80,
+   "vi": "à",
+   "en": "ah; (question particle)",
+   "pos": "particle",
+   "example": null
+  },
+  {
+   "rank": 81,
+   "vi": "điều",
+   "en": "thing, matter",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 82,
+   "vi": "xin",
+   "en": "to ask for, to beg; please",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 83,
+   "vi": "thứ",
+   "en": "thing; kind; (ordinal) -th",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 84,
+   "vi": "chưa",
+   "en": "not yet; yet?",
+   "pos": "adverb",
+   "example": null
+  },
+  {
+   "rank": 85,
+   "vi": "nhà",
+   "en": "house, home",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 86,
+   "vi": "lên",
+   "en": "to go up; up",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 87,
+   "vi": "đúng",
+   "en": "right, correct",
+   "pos": "adjective",
+   "example": null
+  },
+  {
+   "rank": 88,
+   "vi": "từ",
+   "en": "from; word",
+   "pos": "preposition",
+   "example": null
+  },
+  {
+   "rank": 89,
+   "vi": "mẹ",
+   "en": "mother",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 90,
+   "vi": "nghe",
+   "en": "to hear, to listen",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 91,
+   "vi": "hơn",
+   "en": "more, than",
+   "pos": "adverb",
+   "example": null
+  },
+  {
+   "rank": 92,
+   "vi": "mọi",
+   "en": "every, all",
+   "pos": "determiner",
+   "example": null
+  },
+  {
+   "rank": 93,
+   "vi": "bạn",
+   "en": "friend; you",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 94,
+   "vi": "tớ",
+   "en": "I (to friends)",
+   "pos": "pronoun",
+   "example": null
+  },
+  {
+   "rank": 95,
+   "vi": "nên",
+   "en": "should; so, therefore",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 96,
+   "vi": "chết",
+   "en": "to die; dead",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 97,
+   "vi": "cảm ơn",
+   "en": "thank you",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 98,
+   "vi": "đầu",
+   "en": "head; beginning",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 99,
+   "vi": "đừng",
+   "en": "don't",
+   "pos": "adverb",
+   "example": null
+  },
+  {
+   "rank": 100,
+   "vi": "tìm",
+   "en": "to look for, to find",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 101,
+   "vi": "tốt",
+   "en": "good",
+   "pos": "adjective",
+   "example": null
+  },
+  {
+   "rank": 102,
+   "vi": "tin",
+   "en": "to believe; news",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 103,
+   "vi": "hãy",
+   "en": "(imperative) let's, do",
+   "pos": "adverb",
+   "example": null
+  },
+  {
+   "rank": 104,
+   "vi": "quá",
+   "en": "too; very",
+   "pos": "adverb",
+   "example": null
+  },
+  {
+   "rank": 105,
+   "vi": "nhiều",
+   "en": "many, much, a lot",
+   "pos": "adjective",
+   "example": null
+  },
+  {
+   "rank": 106,
+   "vi": "trước",
+   "en": "before; in front",
+   "pos": "preposition",
+   "example": null
+  },
+  {
+   "rank": 107,
+   "vi": "cảm thấy",
+   "en": "to feel",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 108,
+   "vi": "bà",
+   "en": "grandmother; Mrs.; you (to an older woman)",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 109,
+   "vi": "ý",
+   "en": "idea, meaning",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 110,
+   "vi": "hay",
+   "en": "or; interesting, good; often",
+   "pos": "conjunction",
+   "example": null
+  },
+  {
+   "rank": 111,
+   "vi": "nhất",
+   "en": "most; first",
+   "pos": "adverb",
+   "example": null
+  },
+  {
+   "rank": 112,
+   "vi": "bố",
+   "en": "father, dad",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 113,
+   "vi": "tất cả",
+   "en": "all, everything",
+   "pos": "pronoun",
+   "example": null
+  },
+  {
+   "rank": 114,
+   "vi": "bao giờ",
+   "en": "when; ever",
+   "pos": "adverb",
+   "example": null
+  },
+  {
+   "rank": 115,
+   "vi": "trên",
+   "en": "on, above",
+   "pos": "preposition",
+   "example": null
+  },
+  {
+   "rank": 116,
+   "vi": "tên",
+   "en": "name",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 117,
+   "vi": "xin lỗi",
+   "en": "sorry, excuse me",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 118,
+   "vi": "tại",
+   "en": "at; because",
+   "pos": "preposition",
+   "example": null
+  },
+  {
+   "rank": 119,
+   "vi": "sau",
+   "en": "after, behind",
+   "pos": "preposition",
+   "example": null
+  },
+  {
+   "rank": 120,
+   "vi": "cháu",
+   "en": "grandchild; niece, nephew",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 121,
+   "vi": "ngày",
+   "en": "day",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 122,
+   "vi": "khác",
+   "en": "other, different",
+   "pos": "adjective",
+   "example": null
+  },
+  {
+   "rank": 123,
+   "vi": "xem",
+   "en": "to watch, to see",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 124,
+   "vi": "theo",
+   "en": "to follow; according to",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 125,
+   "vi": "chắc",
+   "en": "surely; probably",
+   "pos": "adverb",
+   "example": null
+  },
+  {
+   "rank": 126,
+   "vi": "gặp",
+   "en": "to meet",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 127,
+   "vi": "bắt",
+   "en": "to catch",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 128,
+   "vi": "yêu",
+   "en": "to love",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 129,
+   "vi": "cứ",
+   "en": "just, keep on",
+   "pos": "adverb",
+   "example": null
+  },
+  {
+   "rank": 130,
+   "vi": "qua",
+   "en": "to pass, to cross; past",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 131,
+   "vi": "vẫn",
+   "en": "still",
+   "pos": "adverb",
+   "example": null
+  },
+  {
+   "rank": 132,
+   "vi": "cùng",
+   "en": "together; same",
+   "pos": "adverb",
+   "example": null
+  },
+  {
+   "rank": 133,
+   "vi": "ngay",
+   "en": "right, immediately",
+   "pos": "adverb",
+   "example": null
+  },
+  {
+   "rank": 134,
+   "vi": "thích",
+   "en": "to like",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 135,
+   "vi": "cách",
+   "en": "way, method; distance from",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 136,
+   "vi": "nhìn",
+   "en": "to look at",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 137,
+   "vi": "sống",
+   "en": "to live; alive; raw",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 138,
+   "vi": "lúc",
+   "en": "moment, time; when",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 139,
+   "vi": "giết",
+   "en": "to kill",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 140,
+   "vi": "mới",
+   "en": "new; just; only then",
+   "pos": "adjective",
+   "example": null
+  },
+  {
+   "rank": 141,
+   "vi": "chào",
+   "en": "hello; to greet",
+   "pos": "interjection",
+   "example": null
+  },
+  {
+   "rank": 142,
+   "vi": "đưa",
+   "en": "to give, to hand; to take (someone)",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 143,
+   "vi": "lắm",
+   "en": "very, a lot",
+   "pos": "adverb",
+   "example": null
+  },
+  {
+   "rank": 144,
+   "vi": "gọi",
+   "en": "to call",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 145,
+   "vi": "hết",
+   "en": "finished, all gone; all",
+   "pos": "adjective",
+   "example": null
+  },
+  {
+   "rank": 146,
+   "vi": "bảo",
+   "en": "to tell, to say",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 147,
+   "vi": "hai",
+   "en": "two",
+   "pos": "number",
+   "example": null
+  },
+  {
+   "rank": 148,
+   "vi": "rằng",
+   "en": "that (+ clause)",
+   "pos": "conjunction",
+   "example": null
+  },
+  {
+   "rank": 149,
+   "vi": "ăn",
+   "en": "to eat",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 150,
+   "vi": "giúp",
+   "en": "to help",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 151,
+   "vi": "hiểu",
+   "en": "to understand",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 152,
+   "vi": "lấy",
+   "en": "to take, to get",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 153,
+   "vi": "ngài",
+   "en": "sir; you (very formal)",
+   "pos": "pronoun",
+   "example": null
+  },
+  {
+   "rank": 154,
+   "vi": "tự",
+   "en": "self, by oneself",
+   "pos": "adverb",
+   "example": null
+  },
+  {
+   "rank": 155,
+   "vi": "lần",
+   "en": "time (occurrence)",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 156,
+   "vi": "tay",
+   "en": "hand, arm",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 157,
+   "vi": "bỏ",
+   "en": "to leave, to abandon, to quit",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 158,
+   "vi": "năm",
+   "en": "year; five",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 159,
+   "vi": "mất",
+   "en": "to lose; to take (time)",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 160,
+   "vi": "xe",
+   "en": "vehicle, car, bike",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 161,
+   "vi": "nhận",
+   "en": "to receive",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 162,
+   "vi": "cha",
+   "en": "father",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 163,
+   "vi": "khỏi",
+   "en": "out of; to recover",
+   "pos": "preposition",
+   "example": null
+  },
+  {
+   "rank": 164,
+   "vi": "nay",
+   "en": "now; this (day, year)",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 165,
+   "vi": "tiền",
+   "en": "money",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 166,
+   "vi": "thời gian",
+   "en": "time",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 167,
+   "vi": "nhé",
+   "en": "okay? (friendly particle)",
+   "pos": "particle",
+   "example": null
+  },
+  {
+   "rank": 168,
+   "vi": "trở",
+   "en": "to return; to become (trở nên)",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 169,
+   "vi": "bé",
+   "en": "small; baby",
+   "pos": "adjective",
+   "example": null
+  },
+  {
+   "rank": 170,
+   "vi": "mặt",
+   "en": "face; side",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 171,
+   "vi": "đường",
+   "en": "road, street; sugar",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 172,
+   "vi": "vâng",
+   "en": "yes (polite)",
+   "pos": "interjection",
+   "example": null
+  },
+  {
+   "rank": 173,
+   "vi": "gái",
+   "en": "girl, female",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 174,
+   "vi": "luôn",
+   "en": "always; right away",
+   "pos": "adverb",
+   "example": null
+  },
+  {
+   "rank": 175,
+   "vi": "mấy",
+   "en": "how many; a few",
+   "pos": "determiner",
+   "example": null
+  },
+  {
+   "rank": 176,
+   "vi": "nhau",
+   "en": "each other",
+   "pos": "pronoun",
+   "example": null
+  },
+  {
+   "rank": 177,
+   "vi": "lời",
+   "en": "word, speech",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 178,
+   "vi": "nơi",
+   "en": "place",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 179,
+   "vi": "chị",
+   "en": "older sister; you (to a woman slightly older)",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 180,
+   "vi": "xuống",
+   "en": "to go down; down",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 181,
+   "vi": "bây giờ",
+   "en": "now",
+   "pos": "adverb",
+   "example": null
+  },
+  {
+   "rank": 182,
+   "vi": "số",
+   "en": "number",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 183,
+   "vi": "đồ",
+   "en": "thing, stuff",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 184,
+   "vi": "ngoài",
+   "en": "outside",
+   "pos": "preposition",
+   "example": null
+  },
+  {
+   "rank": 185,
+   "vi": "thực",
+   "en": "real, true",
+   "pos": "adjective",
+   "example": null
+  },
+  {
+   "rank": 186,
+   "vi": "từng",
+   "en": "ever; each",
+   "pos": "adverb",
+   "example": null
+  },
+  {
+   "rank": 187,
+   "vi": "phòng",
+   "en": "room",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 188,
+   "vi": "thằng",
+   "en": "guy, boy (casual, pejorative)",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 189,
+   "vi": "kẻ",
+   "en": "person (pejorative), guy",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 190,
+   "vi": "bằng",
+   "en": "by, with; equal",
+   "pos": "preposition",
+   "example": null
+  },
+  {
+   "rank": 191,
+   "vi": "chẳng",
+   "en": "not (at all)",
+   "pos": "adverb",
+   "example": null
+  },
+  {
+   "rank": 192,
+   "vi": "chút",
+   "en": "a little",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 193,
+   "vi": "nhớ",
+   "en": "to remember; to miss",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 194,
+   "vi": "chú",
+   "en": "uncle (father's younger brother); you (to a man)",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 195,
+   "vi": "chỗ",
+   "en": "place, spot",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 196,
+   "vi": "học",
+   "en": "to study, to learn",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 197,
+   "vi": "nhanh",
+   "en": "fast, quick",
+   "pos": "adjective",
+   "example": null
+  },
+  {
+   "rank": 198,
+   "vi": "quay",
+   "en": "to turn; to film",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 199,
+   "vi": "cố",
+   "en": "to try (hard)",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 200,
+   "vi": "tuyệt",
+   "en": "great, excellent",
+   "pos": "adjective",
+   "example": null
+  },
+  {
+   "rank": 201,
+   "vi": "hỏi",
+   "en": "to ask",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 202,
+   "vi": "tiếp",
+   "en": "to continue; next",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 203,
+   "vi": "tình",
+   "en": "love; feeling",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 204,
+   "vi": "ơi",
+   "en": "hey (calling someone)",
+   "pos": "interjection",
+   "example": null
+  },
+  {
+   "rank": 205,
+   "vi": "bên",
+   "en": "side",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 206,
+   "vi": "vui",
+   "en": "happy, fun",
+   "pos": "adjective",
+   "example": null
+  },
+  {
+   "rank": 207,
+   "vi": "ổn",
+   "en": "fine, okay",
+   "pos": "adjective",
+   "example": null
+  },
+  {
+   "rank": 208,
+   "vi": "tâm",
+   "en": "heart, mind",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 209,
+   "vi": "cứu",
+   "en": "to save, to rescue",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 210,
+   "vi": "trả",
+   "en": "to pay; to return",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 211,
+   "vi": "đều",
+   "en": "all, both; even",
+   "pos": "adverb",
+   "example": null
+  },
+  {
+   "rank": 212,
+   "vi": "máy",
+   "en": "machine",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 213,
+   "vi": "vài",
+   "en": "a few, several",
+   "pos": "determiner",
+   "example": null
+  },
+  {
+   "rank": 214,
+   "vi": "nước",
+   "en": "water; country",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 215,
+   "vi": "giống",
+   "en": "to resemble; similar",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 216,
+   "vi": "đánh",
+   "en": "to hit, to beat",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 217,
+   "vi": "xảy ra",
+   "en": "to happen",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 218,
+   "vi": "chơi",
+   "en": "to play",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 219,
+   "vi": "con trai",
+   "en": "boy, son",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 220,
+   "vi": "tối",
+   "en": "evening; dark",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 221,
+   "vi": "câu",
+   "en": "sentence; question",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 222,
+   "vi": "kia",
+   "en": "that (over there)",
+   "pos": "determiner",
+   "example": null
+  },
+  {
+   "rank": 223,
+   "vi": "giữ",
+   "en": "to keep, to hold",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 224,
+   "vi": "vừa",
+   "en": "just; fit; medium",
+   "pos": "adverb",
+   "example": null
+  },
+  {
+   "rank": 225,
+   "vi": "tiếng",
+   "en": "language; sound; hour",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 226,
+   "vi": "tưởng",
+   "en": "to think (mistakenly)",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 227,
+   "vi": "chờ",
+   "en": "to wait",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 228,
+   "vi": "lo",
+   "en": "to worry",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 229,
+   "vi": "đẹp",
+   "en": "beautiful",
+   "pos": "adjective",
+   "example": null
+  },
+  {
+   "rank": 230,
+   "vi": "hôm nay",
+   "en": "today",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 231,
+   "vi": "đáng",
+   "en": "worth, deserving",
+   "pos": "adjective",
+   "example": null
+  },
+  {
+   "rank": 232,
+   "vi": "vấn đề",
+   "en": "problem, issue",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 233,
+   "vi": "quan trọng",
+   "en": "important",
+   "pos": "adjective",
+   "example": null
+  },
+  {
+   "rank": 234,
+   "vi": "bình thường",
+   "en": "normal",
+   "pos": "adjective",
+   "example": null
+  },
+  {
+   "rank": 235,
+   "vi": "đủ",
+   "en": "enough",
+   "pos": "adjective",
+   "example": null
+  },
+  {
+   "rank": 236,
+   "vi": "lớn",
+   "en": "big; to grow up",
+   "pos": "adjective",
+   "example": null
+  },
+  {
+   "rank": 237,
+   "vi": "sáng",
+   "en": "morning; bright",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 238,
+   "vi": "bác",
+   "en": "uncle, aunt (older than parent)",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 239,
+   "vi": "lâu",
+   "en": "long (time)",
+   "pos": "adjective",
+   "example": null
+  },
+  {
+   "rank": 240,
+   "vi": "sợ",
+   "en": "to be afraid",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 241,
+   "vi": "thường",
+   "en": "usually; often",
+   "pos": "adverb",
+   "example": null
+  },
+  {
+   "rank": 242,
+   "vi": "rõ",
+   "en": "clear",
+   "pos": "adjective",
+   "example": null
+  },
+  {
+   "rank": 243,
+   "vi": "cửa",
+   "en": "door",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 244,
+   "vi": "dùng",
+   "en": "to use",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 245,
+   "vi": "ôi",
+   "en": "oh",
+   "pos": "interjection",
+   "example": null
+  },
+  {
+   "rank": 246,
+   "vi": "ba",
+   "en": "three; father (southern)",
+   "pos": "number",
+   "example": null
+  },
+  {
+   "rank": 247,
+   "vi": "thêm",
+   "en": "more, additional",
+   "pos": "adverb",
+   "example": null
+  },
+  {
+   "rank": 248,
+   "vi": "đứa",
+   "en": "(classifier for children)",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 249,
+   "vi": "thay",
+   "en": "to change, to replace",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 250,
+   "vi": "mang",
+   "en": "to carry, to bring",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 251,
+   "vi": "ngủ",
+   "en": "to sleep",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 252,
+   "vi": "trời",
+   "en": "sky; weather; God",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 253,
+   "vi": "đổi",
+   "en": "to change, to exchange",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 254,
+   "vi": "nhỏ",
+   "en": "small",
+   "pos": "adjective",
+   "example": null
+  },
+  {
+   "rank": 255,
+   "vi": "dù",
+   "en": "although; even if",
+   "pos": "conjunction",
+   "example": null
+  },
+  {
+   "rank": 256,
+   "vi": "bay",
+   "en": "to fly",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 257,
+   "vi": "đêm",
+   "en": "night",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 258,
+   "vi": "trẻ",
+   "en": "young",
+   "pos": "adjective",
+   "example": null
+  },
+  {
+   "rank": 259,
+   "vi": "gần",
+   "en": "near",
+   "pos": "adjective",
+   "example": null
+  },
+  {
+   "rank": 260,
+   "vi": "trường",
+   "en": "school",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 261,
+   "vi": "đợi",
+   "en": "to wait",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 262,
+   "vi": "nhỉ",
+   "en": "isn't it? (particle)",
+   "pos": "particle",
+   "example": null
+  },
+  {
+   "rank": 263,
+   "vi": "đất",
+   "en": "land, soil",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 264,
+   "vi": "đứng",
+   "en": "to stand",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 265,
+   "vi": "ngồi",
+   "en": "to sit",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 266,
+   "vi": "xa",
+   "en": "far",
+   "pos": "adjective",
+   "example": null
+  },
+  {
+   "rank": 267,
+   "vi": "kể",
+   "en": "to tell",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 268,
+   "vi": "khó",
+   "en": "difficult",
+   "pos": "adjective",
+   "example": null
+  },
+  {
+   "rank": 269,
+   "vi": "chịu",
+   "en": "to bear, to endure",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 270,
+   "vi": "sắp",
+   "en": "about to",
+   "pos": "adverb",
+   "example": null
+  },
+  {
+   "rank": 271,
+   "vi": "xong",
+   "en": "finished, done",
+   "pos": "adjective",
+   "example": null
+  },
+  {
+   "rank": 272,
+   "vi": "mở",
+   "en": "to open",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 273,
+   "vi": "cao",
+   "en": "tall, high",
+   "pos": "adjective",
+   "example": null
+  },
+  {
+   "rank": 274,
+   "vi": "uống",
+   "en": "to drink",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 275,
+   "vi": "dừng",
+   "en": "to stop",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 276,
+   "vi": "ít",
+   "en": "few, little",
+   "pos": "adjective",
+   "example": null
+  },
+  {
+   "rank": 277,
+   "vi": "dưới",
+   "en": "under, below",
+   "pos": "preposition",
+   "example": null
+  },
+  {
+   "rank": 278,
+   "vi": "chọn",
+   "en": "to choose",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 279,
+   "vi": "mắt",
+   "en": "eye",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 280,
+   "vi": "mạnh",
+   "en": "strong",
+   "pos": "adjective",
+   "example": null
+  },
+  {
+   "rank": 281,
+   "vi": "thuốc",
+   "en": "medicine; cigarette",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 282,
+   "vi": "dễ",
+   "en": "easy",
+   "pos": "adjective",
+   "example": null
+  },
+  {
+   "rank": 283,
+   "vi": "vợ",
+   "en": "wife",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 284,
+   "vi": "phía",
+   "en": "direction, side",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 285,
+   "vi": "đau",
+   "en": "to hurt; painful",
+   "pos": "adjective",
+   "example": null
+  },
+  {
+   "rank": 286,
+   "vi": "sai",
+   "en": "wrong",
+   "pos": "adjective",
+   "example": null
+  },
+  {
+   "rank": 287,
+   "vi": "quên",
+   "en": "to forget",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 288,
+   "vi": "phút",
+   "en": "minute",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 289,
+   "vi": "mừng",
+   "en": "glad, happy",
+   "pos": "adjective",
+   "example": null
+  },
+  {
+   "rank": 290,
+   "vi": "chân",
+   "en": "foot, leg",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 291,
+   "vi": "tuần",
+   "en": "week",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 292,
+   "vi": "mua",
+   "en": "to buy",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 293,
+   "vi": "tháng",
+   "en": "month",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 294,
+   "vi": "mai",
+   "en": "tomorrow",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 295,
+   "vi": "mặc",
+   "en": "to wear",
+   "pos": "verb",
+   "example": null
+  },
+  {
+   "rank": 296,
+   "vi": "máu",
+   "en": "blood",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 297,
+   "vi": "tuổi",
+   "en": "age, years old",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 298,
+   "vi": "sách",
+   "en": "book",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 299,
+   "vi": "chó",
+   "en": "dog",
+   "pos": "noun",
+   "example": null
+  },
+  {
+   "rank": 300,
+   "vi": "ngon",
+   "en": "delicious, tasty",
+   "pos": "adjective",
+   "example": null
+  }
+ ]
+}

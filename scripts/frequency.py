@@ -4,6 +4,8 @@ The frequency list is data/vi_frequency_2000.txt: the 2,000 most frequent syllab
 (OpenSubtitles 2018, from github.com/hermitdave/FrequencyWords, content CC BY-SA 4.0). Subtitles are close to everyday
 speech but not specifically Northern, and the list counts syllables, so điện thoại appears as điện and thoại.
 
+Also reports the learner's own lists: data/core_100.json (100 core words by kind) and data/top_300.json (300 most common words).
+
 Usage: python3 scripts/frequency.py [--top 300] [--show 60]
 """
 
@@ -62,6 +64,10 @@ def main():
     rest = [(i + 1, w) for i, (w, _) in enumerate(freq) if w not in taught]
     print("  " + ", ".join(f"{i} {w}{'*' if w in seen else ''}" for i, w in rest[: args.show]))
     print("\n* met in a combo or phrase but never taught as a word.")
+    top = json.loads((ROOT / "data" / "top_300.json").read_text(encoding="utf-8"))["words"]
+    got = [w for w in top if all(s in taught for s in nfc(w["vi"]).split())]
+    print(f"\nTop 300 (the learner's list, data/top_300.json): {len(got)} of {len(top)} learned.")
+    print("  First still to teach: " + ", ".join(f"{w['rank']} {w['vi']}" for w in top if w not in got)[: 900])
     core = json.loads((ROOT / "data" / "core_100.json").read_text(encoding="utf-8"))
     words = [w for g in core["groups"] for w in g["words"]]
     done = [w for w in words if all(s in taught for s in nfc(w["vi"]).split())]
