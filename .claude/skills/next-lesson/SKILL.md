@@ -78,7 +78,7 @@ Run three reviews as subagents in parallel. Give each the file path and the cont
 - **History and culture fact-check** (give it curl access to Wikipedia): every claim in the story intro and beats, the facts, the real-life lines (realistic prices and customs) and the challenge, against the sources and recent changes; tone and taste for a Vietnamese reader.
 - **Learning design** (give it `learner/SUMMARY.md`, `learner/NOTES.md` and the previous lesson too): does the lesson answer the data and what the learner said; is the load right; are hooks memorable and distinct; are there one-mark pairs, near-synonyms or clashing glosses taught together; is it fun and a little surprising; is the article interesting for an adult and the right length.
 
-Apply every must-fix and the suggestions you agree with. If the changes are large, send the changed parts back to the Vietnamese reviewer. Then rerun `make_audio.py` and `check_lessons.py`.
+Apply every must-fix and the suggestions you agree with, except any that make a learner line longer or politer: the learner's Functional first rule wins (keep the short form as the model, add the fuller one to `accept`). Tell the reviewers this rule in their prompts. If the changes are large, send the changed parts back to the Vietnamese reviewer. Then rerun `make_audio.py` and `check_lessons.py`.
 
 ## 6. Test
 

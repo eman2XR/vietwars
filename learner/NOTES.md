@@ -1,5 +1,7 @@
 Things the learner said in conversation, newest first. Add to this file whenever the learner gives feedback outside the app.
 
+- 2026-11-29: "keep my rule about keeping sentences short when possible for now. Even if not perfectly correct grammatically or doesn't show politeness, the key is to be able to get the message across for now, in the most basic way." docs/PEDAGOGY.md now says this beats every list and every reviewer's request for fuller forms; sentences from data/sentences_300.json are cut to their bare message before use.
+
 - 2026-11-29: shared 300 Northern beginner sentences by category, saved as data/sentences_300.json. scripts/sentences.py: 16 ready to say; mình would complete 7 more (taught only in combos so far), then có, trời, gì, cho.
 
 - 2026-11-29: shared a third list, a core 300 by category (vietnamese_core_300.csv), and asked if it is better. It is: practical, grouped, no film violence or insults, and includes the sentence-building words; 194 of its 300 are among the 300 most common spoken syllables, the rest are everyday objects, places and feelings. Saved as data/core_300.json and made the main list for choosing words; 83 of 299 learned.
