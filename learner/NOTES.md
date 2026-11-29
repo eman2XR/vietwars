@@ -1,5 +1,7 @@
 Things the learner said in conversation, newest first. Add to this file whenever the learner gives feedback outside the app.
 
+- 2026-11-29: shared a second core 100 list and asked which is better. The second matches spoken frequency better (82 of 100 in the top 300 spoken syllables, against 66) and has the connecting words (và, nhưng, vì, với, của, ở, rất, đã, sẽ, đang, rồi, chưa, được); it is now the main data/core_100.json, with the first list's places and transport kept as a last group.
+
 - 2026-11-29: shared a list of the top 300 Vietnamese words (a CSV and pasted), saved as data/top_300.json (rank, word, meaning, part of speech, examples for the first 50). It follows the subtitle frequency list; 52 of 300 learned. Planning takes new words from it (docs/PEDAGOGY.md), skipping film violence and insults.
 
 - 2026-11-29: shared a list of 100 core words (pronouns, verbs, nouns, numbers and time, describing words, questions and phrases), saved as data/core_100.json. 49 learned; the curriculum now follows it: this one/that one, verbs 2 (là, nói, nghe, hiểu, cần, thích), question words, good/bad/big/small, places, transport, time 2.
