@@ -27,6 +27,7 @@ The learner asked for this on 2026-11-24: before every new issue, look at the da
 ```sh
 python3 scripts/outcomes.py
 python3 scripts/frequency.py
+python3 scripts/sentences.py
 ```
 
 `frequency.py` lists the most frequent words of spoken Vietnamese still to teach; at least two of the issue's new words come from its top 300 (docs/PEDAGOGY.md, Choosing words).

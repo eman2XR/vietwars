@@ -1,0 +1,1505 @@
+{
+ "note": "300 beginner sentences in Northern Vietnamese, by category, shared by the learner on 2026-11-29 (northern_vietnamese_300_beginner_sentences.csv). Use them for combos, say lines, dialogues and real-life replies; scripts/sentences.py shows which the learner can already say and which words unlock the most.",
+ "sentences": [
+  {
+   "vi": "Chào bạn!",
+   "en": "Hello!",
+   "category": "Greetings and politeness"
+  },
+  {
+   "vi": "Chào anh ạ!",
+   "en": "Hello! (to an older male)",
+   "category": "Greetings and politeness"
+  },
+  {
+   "vi": "Chào chị ạ!",
+   "en": "Hello! (to an older female)",
+   "category": "Greetings and politeness"
+  },
+  {
+   "vi": "Cháu chào bác ạ!",
+   "en": "Hello! (to an older adult)",
+   "category": "Greetings and politeness"
+  },
+  {
+   "vi": "Bạn khỏe không?",
+   "en": "How are you?",
+   "category": "Greetings and politeness"
+  },
+  {
+   "vi": "Mình khỏe.",
+   "en": "I'm well.",
+   "category": "Greetings and politeness"
+  },
+  {
+   "vi": "Mình vẫn khỏe.",
+   "en": "I'm still doing well.",
+   "category": "Greetings and politeness"
+  },
+  {
+   "vi": "Cảm ơn bạn.",
+   "en": "Thank you.",
+   "category": "Greetings and politeness"
+  },
+  {
+   "vi": "Em cảm ơn anh ạ.",
+   "en": "Thank you. (to an older male)",
+   "category": "Greetings and politeness"
+  },
+  {
+   "vi": "Không có gì.",
+   "en": "You're welcome.",
+   "category": "Greetings and politeness"
+  },
+  {
+   "vi": "Xin lỗi bạn.",
+   "en": "I'm sorry.",
+   "category": "Greetings and politeness"
+  },
+  {
+   "vi": "Không sao đâu.",
+   "en": "It's okay.",
+   "category": "Greetings and politeness"
+  },
+  {
+   "vi": "Lâu rồi không gặp.",
+   "en": "Long time no see.",
+   "category": "Greetings and politeness"
+  },
+  {
+   "vi": "Rất vui được gặp bạn.",
+   "en": "Nice to meet you.",
+   "category": "Greetings and politeness"
+  },
+  {
+   "vi": "Mời bạn vào.",
+   "en": "Please come in.",
+   "category": "Greetings and politeness"
+  },
+  {
+   "vi": "Mời bạn ngồi.",
+   "en": "Please sit down.",
+   "category": "Greetings and politeness"
+  },
+  {
+   "vi": "Chúc bạn ngủ ngon.",
+   "en": "Sleep well.",
+   "category": "Greetings and politeness"
+  },
+  {
+   "vi": "Hẹn gặp lại bạn.",
+   "en": "See you again.",
+   "category": "Greetings and politeness"
+  },
+  {
+   "vi": "Mai gặp nhé!",
+   "en": "See you tomorrow!",
+   "category": "Greetings and politeness"
+  },
+  {
+   "vi": "Bạn về nhé!",
+   "en": "Take care on your way home!",
+   "category": "Greetings and politeness"
+  },
+  {
+   "vi": "Bạn tên là gì?",
+   "en": "What's your name?",
+   "category": "Introductions and personal information"
+  },
+  {
+   "vi": "Mình tên là Nam.",
+   "en": "My name is Nam.",
+   "category": "Introductions and personal information"
+  },
+  {
+   "vi": "Bạn là người nước nào?",
+   "en": "What country are you from?",
+   "category": "Introductions and personal information"
+  },
+  {
+   "vi": "Mình là người Mỹ.",
+   "en": "I'm American.",
+   "category": "Introductions and personal information"
+  },
+  {
+   "vi": "Bạn đến từ đâu?",
+   "en": "Where are you from?",
+   "category": "Introductions and personal information"
+  },
+  {
+   "vi": "Mình đến từ Mỹ.",
+   "en": "I'm from the US.",
+   "category": "Introductions and personal information"
+  },
+  {
+   "vi": "Bạn sống ở đâu?",
+   "en": "Where do you live?",
+   "category": "Introductions and personal information"
+  },
+  {
+   "vi": "Mình sống ở Mỹ.",
+   "en": "I live in the US.",
+   "category": "Introductions and personal information"
+  },
+  {
+   "vi": "Mình ở Hà Nội.",
+   "en": "I live in Hanoi.",
+   "category": "Introductions and personal information"
+  },
+  {
+   "vi": "Bạn bao nhiêu tuổi?",
+   "en": "How old are you?",
+   "category": "Introductions and personal information"
+  },
+  {
+   "vi": "Mình hai mươi tuổi.",
+   "en": "I'm twenty years old.",
+   "category": "Introductions and personal information"
+  },
+  {
+   "vi": "Bạn làm nghề gì?",
+   "en": "What do you do for work?",
+   "category": "Introductions and personal information"
+  },
+  {
+   "vi": "Mình là sinh viên.",
+   "en": "I'm a university student.",
+   "category": "Introductions and personal information"
+  },
+  {
+   "vi": "Mình là giáo viên.",
+   "en": "I'm a teacher.",
+   "category": "Introductions and personal information"
+  },
+  {
+   "vi": "Mình đi làm.",
+   "en": "I go to work.",
+   "category": "Introductions and personal information"
+  },
+  {
+   "vi": "Bạn có anh chị em không?",
+   "en": "Do you have any siblings?",
+   "category": "Introductions and personal information"
+  },
+  {
+   "vi": "Mình có một em gái.",
+   "en": "I have a younger sister.",
+   "category": "Introductions and personal information"
+  },
+  {
+   "vi": "Mình có một anh trai.",
+   "en": "I have an older brother.",
+   "category": "Introductions and personal information"
+  },
+  {
+   "vi": "Đây là bạn mình.",
+   "en": "This is my friend.",
+   "category": "Introductions and personal information"
+  },
+  {
+   "vi": "Mình chưa kết hôn.",
+   "en": "I'm not married yet.",
+   "category": "Introductions and personal information"
+  },
+  {
+   "vi": "Đây là nhà mình.",
+   "en": "This is my house.",
+   "category": "Basic statements and descriptions"
+  },
+  {
+   "vi": "Kia là trường học.",
+   "en": "That over there is a school.",
+   "category": "Basic statements and descriptions"
+  },
+  {
+   "vi": "Đấy là cái gì?",
+   "en": "What is that?",
+   "category": "Basic statements and descriptions"
+  },
+  {
+   "vi": "Đây là sách của mình.",
+   "en": "This is my book.",
+   "category": "Basic statements and descriptions"
+  },
+  {
+   "vi": "Cái này đẹp.",
+   "en": "This one is beautiful.",
+   "category": "Basic statements and descriptions"
+  },
+  {
+   "vi": "Cái kia to quá.",
+   "en": "That one is so big.",
+   "category": "Basic statements and descriptions"
+  },
+  {
+   "vi": "Nhà mình nhỏ.",
+   "en": "My house is small.",
+   "category": "Basic statements and descriptions"
+  },
+  {
+   "vi": "Cái áo này mới.",
+   "en": "This shirt is new.",
+   "category": "Basic statements and descriptions"
+  },
+  {
+   "vi": "Cái túi này cũ rồi.",
+   "en": "This bag is old now.",
+   "category": "Basic statements and descriptions"
+  },
+  {
+   "vi": "Cái bàn này nặng.",
+   "en": "This table is heavy.",
+   "category": "Basic statements and descriptions"
+  },
+  {
+   "vi": "Cái ghế kia nhẹ.",
+   "en": "That chair is light.",
+   "category": "Basic statements and descriptions"
+  },
+  {
+   "vi": "Ở đây rất yên tĩnh.",
+   "en": "It's very quiet here.",
+   "category": "Basic statements and descriptions"
+  },
+  {
+   "vi": "Ở đấy đông người.",
+   "en": "There are lots of people there.",
+   "category": "Basic statements and descriptions"
+  },
+  {
+   "vi": "Trời đẹp quá!",
+   "en": "The weather is lovely!",
+   "category": "Basic statements and descriptions"
+  },
+  {
+   "vi": "Hôm nay trời nóng.",
+   "en": "It's hot today.",
+   "category": "Basic statements and descriptions"
+  },
+  {
+   "vi": "Ngoài trời lạnh lắm.",
+   "en": "It's very cold outside.",
+   "category": "Basic statements and descriptions"
+  },
+  {
+   "vi": "Cái này dễ.",
+   "en": "This is easy.",
+   "category": "Basic statements and descriptions"
+  },
+  {
+   "vi": "Cái kia khó hơn.",
+   "en": "That one is harder.",
+   "category": "Basic statements and descriptions"
+  },
+  {
+   "vi": "Hai cái này giống nhau.",
+   "en": "These two things are alike.",
+   "category": "Basic statements and descriptions"
+  },
+  {
+   "vi": "Cái này khác cái kia.",
+   "en": "This one is different from that one.",
+   "category": "Basic statements and descriptions"
+  },
+  {
+   "vi": "Mình muốn ăn cơm.",
+   "en": "I want to eat a meal.",
+   "category": "Wants, needs and preferences"
+  },
+  {
+   "vi": "Mình muốn uống nước.",
+   "en": "I want to drink water.",
+   "category": "Wants, needs and preferences"
+  },
+  {
+   "vi": "Mình muốn đi ngủ.",
+   "en": "I want to go to sleep.",
+   "category": "Wants, needs and preferences"
+  },
+  {
+   "vi": "Mình muốn về nhà.",
+   "en": "I want to go home.",
+   "category": "Wants, needs and preferences"
+  },
+  {
+   "vi": "Mình muốn học tiếng Việt.",
+   "en": "I want to learn Vietnamese.",
+   "category": "Wants, needs and preferences"
+  },
+  {
+   "vi": "Bạn muốn ăn gì?",
+   "en": "What do you want to eat?",
+   "category": "Wants, needs and preferences"
+  },
+  {
+   "vi": "Bạn muốn đi đâu?",
+   "en": "Where do you want to go?",
+   "category": "Wants, needs and preferences"
+  },
+  {
+   "vi": "Mình cần nghỉ một lúc.",
+   "en": "I need to rest for a bit.",
+   "category": "Wants, needs and preferences"
+  },
+  {
+   "vi": "Mình cần mua đồ ăn.",
+   "en": "I need to buy food.",
+   "category": "Wants, needs and preferences"
+  },
+  {
+   "vi": "Bạn cần gì?",
+   "en": "What do you need?",
+   "category": "Wants, needs and preferences"
+  },
+  {
+   "vi": "Mình không cần đâu.",
+   "en": "I don't need it.",
+   "category": "Wants, needs and preferences"
+  },
+  {
+   "vi": "Mình thích cà phê.",
+   "en": "I like coffee.",
+   "category": "Wants, needs and preferences"
+  },
+  {
+   "vi": "Mình thích nghe nhạc.",
+   "en": "I like listening to music.",
+   "category": "Wants, needs and preferences"
+  },
+  {
+   "vi": "Mình thích đọc sách.",
+   "en": "I like reading books.",
+   "category": "Wants, needs and preferences"
+  },
+  {
+   "vi": "Bạn thích làm gì?",
+   "en": "What do you like doing?",
+   "category": "Wants, needs and preferences"
+  },
+  {
+   "vi": "Mình không thích món này.",
+   "en": "I don't like this dish.",
+   "category": "Wants, needs and preferences"
+  },
+  {
+   "vi": "Mình thích cái này hơn.",
+   "en": "I like this one better.",
+   "category": "Wants, needs and preferences"
+  },
+  {
+   "vi": "Mình thích cả hai.",
+   "en": "I like both.",
+   "category": "Wants, needs and preferences"
+  },
+  {
+   "vi": "Bạn chọn đi.",
+   "en": "Go ahead and choose.",
+   "category": "Wants, needs and preferences"
+  },
+  {
+   "vi": "Mình muốn thử cái này.",
+   "en": "I want to try this.",
+   "category": "Wants, needs and preferences"
+  },
+  {
+   "vi": "Bạn đang làm gì?",
+   "en": "What are you doing?",
+   "category": "Essential questions and answers"
+  },
+  {
+   "vi": "Bạn đang ở đâu?",
+   "en": "Where are you right now?",
+   "category": "Essential questions and answers"
+  },
+  {
+   "vi": "Ai đấy?",
+   "en": "Who is that?",
+   "category": "Essential questions and answers"
+  },
+  {
+   "vi": "Đây là ai?",
+   "en": "Who is this?",
+   "category": "Essential questions and answers"
+  },
+  {
+   "vi": "Bạn đi với ai?",
+   "en": "Who are you going with?",
+   "category": "Essential questions and answers"
+  },
+  {
+   "vi": "Bạn đi đâu đấy?",
+   "en": "Where are you going?",
+   "category": "Essential questions and answers"
+  },
+  {
+   "vi": "Bạn đi khi nào?",
+   "en": "When are you going?",
+   "category": "Essential questions and answers"
+  },
+  {
+   "vi": "Sao bạn lại cười?",
+   "en": "Why are you laughing?",
+   "category": "Essential questions and answers"
+  },
+  {
+   "vi": "Tại sao bạn không đi?",
+   "en": "Why aren't you going?",
+   "category": "Essential questions and answers"
+  },
+  {
+   "vi": "Bạn thấy thế nào?",
+   "en": "What do you think? / How do you feel?",
+   "category": "Essential questions and answers"
+  },
+  {
+   "vi": "Cái nào tốt hơn?",
+   "en": "Which one is better?",
+   "category": "Essential questions and answers"
+  },
+  {
+   "vi": "Có bao nhiêu người?",
+   "en": "How many people are there?",
+   "category": "Essential questions and answers"
+  },
+  {
+   "vi": "Bạn có biết không?",
+   "en": "Do you know?",
+   "category": "Essential questions and answers"
+  },
+  {
+   "vi": "Mình biết.",
+   "en": "I know.",
+   "category": "Essential questions and answers"
+  },
+  {
+   "vi": "Mình không biết.",
+   "en": "I don't know.",
+   "category": "Essential questions and answers"
+  },
+  {
+   "vi": "Có đúng không?",
+   "en": "Is that right?",
+   "category": "Essential questions and answers"
+  },
+  {
+   "vi": "Đúng rồi.",
+   "en": "That's right.",
+   "category": "Essential questions and answers"
+  },
+  {
+   "vi": "Không phải.",
+   "en": "That's not it.",
+   "category": "Essential questions and answers"
+  },
+  {
+   "vi": "Thật à?",
+   "en": "Really?",
+   "category": "Essential questions and answers"
+  },
+  {
+   "vi": "Chuyện gì thế?",
+   "en": "What's going on?",
+   "category": "Essential questions and answers"
+  },
+  {
+   "vi": "Mình dậy lúc sáu giờ.",
+   "en": "I get up at six o'clock.",
+   "category": "Daily activities and routines"
+  },
+  {
+   "vi": "Mình đang đánh răng.",
+   "en": "I'm brushing my teeth.",
+   "category": "Daily activities and routines"
+  },
+  {
+   "vi": "Mình đi rửa mặt.",
+   "en": "I'm going to wash my face.",
+   "category": "Daily activities and routines"
+  },
+  {
+   "vi": "Mình ăn sáng ở nhà.",
+   "en": "I eat breakfast at home.",
+   "category": "Daily activities and routines"
+  },
+  {
+   "vi": "Mình uống cà phê mỗi sáng.",
+   "en": "I drink coffee every morning.",
+   "category": "Daily activities and routines"
+  },
+  {
+   "vi": "Mình đi học bằng xe buýt.",
+   "en": "I go to school by bus.",
+   "category": "Daily activities and routines"
+  },
+  {
+   "vi": "Mình làm việc ở nhà.",
+   "en": "I work from home.",
+   "category": "Daily activities and routines"
+  },
+  {
+   "vi": "Mình đang học bài.",
+   "en": "I'm studying.",
+   "category": "Daily activities and routines"
+  },
+  {
+   "vi": "Mình đang đọc sách.",
+   "en": "I'm reading a book.",
+   "category": "Daily activities and routines"
+  },
+  {
+   "vi": "Mình đang xem ti vi.",
+   "en": "I'm watching TV.",
+   "category": "Daily activities and routines"
+  },
+  {
+   "vi": "Mình đang nghe nhạc.",
+   "en": "I'm listening to music.",
+   "category": "Daily activities and routines"
+  },
+  {
+   "vi": "Mình đang nấu cơm.",
+   "en": "I'm cooking a meal.",
+   "category": "Daily activities and routines"
+  },
+  {
+   "vi": "Mình đang rửa bát.",
+   "en": "I'm washing the dishes.",
+   "category": "Daily activities and routines"
+  },
+  {
+   "vi": "Mình đang giặt quần áo.",
+   "en": "I'm washing clothes.",
+   "category": "Daily activities and routines"
+  },
+  {
+   "vi": "Mình đang dọn nhà.",
+   "en": "I'm cleaning the house.",
+   "category": "Daily activities and routines"
+  },
+  {
+   "vi": "Mình đi tắm đây.",
+   "en": "I'm going to take a shower now.",
+   "category": "Daily activities and routines"
+  },
+  {
+   "vi": "Mình đi tập thể dục.",
+   "en": "I go to exercise.",
+   "category": "Daily activities and routines"
+  },
+  {
+   "vi": "Mình về nhà lúc năm giờ.",
+   "en": "I get home at five o'clock.",
+   "category": "Daily activities and routines"
+  },
+  {
+   "vi": "Mình ăn tối với gia đình.",
+   "en": "I eat dinner with my family.",
+   "category": "Daily activities and routines"
+  },
+  {
+   "vi": "Mình thường ngủ sớm.",
+   "en": "I usually go to bed early.",
+   "category": "Daily activities and routines"
+  },
+  {
+   "vi": "Bây giờ là mấy giờ?",
+   "en": "What time is it now?",
+   "category": "Time, plans and tense markers"
+  },
+  {
+   "vi": "Bây giờ là tám giờ.",
+   "en": "It's eight o'clock now.",
+   "category": "Time, plans and tense markers"
+  },
+  {
+   "vi": "Hôm nay là thứ mấy?",
+   "en": "What day is it today?",
+   "category": "Time, plans and tense markers"
+  },
+  {
+   "vi": "Hôm nay là thứ hai.",
+   "en": "Today is Monday.",
+   "category": "Time, plans and tense markers"
+  },
+  {
+   "vi": "Ngày mai là thứ ba.",
+   "en": "Tomorrow is Tuesday.",
+   "category": "Time, plans and tense markers"
+  },
+  {
+   "vi": "Hôm qua mình ở nhà.",
+   "en": "I was at home yesterday.",
+   "category": "Time, plans and tense markers"
+  },
+  {
+   "vi": "Hôm nay mình đi học.",
+   "en": "I'm going to school today.",
+   "category": "Time, plans and tense markers"
+  },
+  {
+   "vi": "Ngày mai mình đi làm.",
+   "en": "I'm going to work tomorrow.",
+   "category": "Time, plans and tense markers"
+  },
+  {
+   "vi": "Mình sẽ gọi cho bạn.",
+   "en": "I'll call you.",
+   "category": "Time, plans and tense markers"
+  },
+  {
+   "vi": "Mình sẽ đến sớm.",
+   "en": "I'll arrive early.",
+   "category": "Time, plans and tense markers"
+  },
+  {
+   "vi": "Mình đã ăn sáng rồi.",
+   "en": "I've already eaten breakfast.",
+   "category": "Time, plans and tense markers"
+  },
+  {
+   "vi": "Mình chưa ăn trưa.",
+   "en": "I haven't eaten lunch yet.",
+   "category": "Time, plans and tense markers"
+  },
+  {
+   "vi": "Bạn ăn cơm chưa?",
+   "en": "Have you eaten yet?",
+   "category": "Time, plans and tense markers"
+  },
+  {
+   "vi": "Mình ăn rồi.",
+   "en": "I've already eaten.",
+   "category": "Time, plans and tense markers"
+  },
+  {
+   "vi": "Bạn làm xong chưa?",
+   "en": "Have you finished yet?",
+   "category": "Time, plans and tense markers"
+  },
+  {
+   "vi": "Mình làm xong rồi.",
+   "en": "I've finished.",
+   "category": "Time, plans and tense markers"
+  },
+  {
+   "vi": "Mình sắp đi rồi.",
+   "en": "I'm about to leave.",
+   "category": "Time, plans and tense markers"
+  },
+  {
+   "vi": "Mình vừa về đến nhà.",
+   "en": "I just got home.",
+   "category": "Time, plans and tense markers"
+  },
+  {
+   "vi": "Mình đang đợi bạn.",
+   "en": "I'm waiting for you.",
+   "category": "Time, plans and tense markers"
+  },
+  {
+   "vi": "Cuối tuần mình rảnh.",
+   "en": "I'm free on the weekend.",
+   "category": "Time, plans and tense markers"
+  },
+  {
+   "vi": "Mình đói rồi.",
+   "en": "I'm hungry now.",
+   "category": "Food and drink"
+  },
+  {
+   "vi": "Mình khát nước.",
+   "en": "I'm thirsty.",
+   "category": "Food and drink"
+  },
+  {
+   "vi": "Bạn muốn uống gì?",
+   "en": "What would you like to drink?",
+   "category": "Food and drink"
+  },
+  {
+   "vi": "Mình uống trà nhé.",
+   "en": "I'll have tea.",
+   "category": "Food and drink"
+  },
+  {
+   "vi": "Cho em một cốc nước ạ.",
+   "en": "A glass of water, please.",
+   "category": "Food and drink"
+  },
+  {
+   "vi": "Cho em một bát phở ạ.",
+   "en": "A bowl of pho, please.",
+   "category": "Food and drink"
+  },
+  {
+   "vi": "Cho em một cốc cà phê ạ.",
+   "en": "A cup of coffee, please.",
+   "category": "Food and drink"
+  },
+  {
+   "vi": "Cho em xem thực đơn ạ.",
+   "en": "May I see the menu, please?",
+   "category": "Food and drink"
+  },
+  {
+   "vi": "Món này là món gì ạ?",
+   "en": "What dish is this?",
+   "category": "Food and drink"
+  },
+  {
+   "vi": "Món này ngon lắm.",
+   "en": "This dish is very delicious.",
+   "category": "Food and drink"
+  },
+  {
+   "vi": "Canh này hơi mặn.",
+   "en": "This soup is a bit salty.",
+   "category": "Food and drink"
+  },
+  {
+   "vi": "Món này cay quá.",
+   "en": "This dish is too spicy.",
+   "category": "Food and drink"
+  },
+  {
+   "vi": "Cà phê này đắng.",
+   "en": "This coffee is bitter.",
+   "category": "Food and drink"
+  },
+  {
+   "vi": "Cho em ít đường thôi ạ.",
+   "en": "Just a little sugar, please.",
+   "category": "Food and drink"
+  },
+  {
+   "vi": "Em không ăn được cay.",
+   "en": "I can't eat spicy food.",
+   "category": "Food and drink"
+  },
+  {
+   "vi": "Em không ăn thịt lợn.",
+   "en": "I don't eat pork.",
+   "category": "Food and drink"
+  },
+  {
+   "vi": "Em muốn ăn thêm.",
+   "en": "I'd like to eat some more.",
+   "category": "Food and drink"
+  },
+  {
+   "vi": "Bạn ăn đi.",
+   "en": "Go ahead and eat.",
+   "category": "Food and drink"
+  },
+  {
+   "vi": "Mình no rồi.",
+   "en": "I'm full.",
+   "category": "Food and drink"
+  },
+  {
+   "vi": "Cho em xin hóa đơn ạ.",
+   "en": "May I have the bill, please?",
+   "category": "Food and drink"
+  },
+  {
+   "vi": "Cái này bao nhiêu tiền ạ?",
+   "en": "How much does this cost?",
+   "category": "Shopping and money"
+  },
+  {
+   "vi": "Cái này đắt quá.",
+   "en": "This is too expensive.",
+   "category": "Shopping and money"
+  },
+  {
+   "vi": "Có cái nào rẻ hơn không ạ?",
+   "en": "Is there a cheaper one?",
+   "category": "Shopping and money"
+  },
+  {
+   "vi": "Em muốn mua cái này.",
+   "en": "I'd like to buy this.",
+   "category": "Shopping and money"
+  },
+  {
+   "vi": "Em chỉ xem thôi ạ.",
+   "en": "I'm just looking.",
+   "category": "Shopping and money"
+  },
+  {
+   "vi": "Cho em xem cái kia ạ.",
+   "en": "Please show me that one.",
+   "category": "Shopping and money"
+  },
+  {
+   "vi": "Em thử được không ạ?",
+   "en": "May I try it on?",
+   "category": "Shopping and money"
+  },
+  {
+   "vi": "Có màu khác không ạ?",
+   "en": "Is there another color?",
+   "category": "Shopping and money"
+  },
+  {
+   "vi": "Có cỡ to hơn không ạ?",
+   "en": "Is there a bigger size?",
+   "category": "Shopping and money"
+  },
+  {
+   "vi": "Có cỡ nhỏ hơn không ạ?",
+   "en": "Is there a smaller size?",
+   "category": "Shopping and money"
+  },
+  {
+   "vi": "Cái áo này vừa.",
+   "en": "This shirt fits.",
+   "category": "Shopping and money"
+  },
+  {
+   "vi": "Cái quần này rộng quá.",
+   "en": "These trousers are too loose.",
+   "category": "Shopping and money"
+  },
+  {
+   "vi": "Đôi giày này chật quá.",
+   "en": "These shoes are too tight.",
+   "category": "Shopping and money"
+  },
+  {
+   "vi": "Em lấy cái này ạ.",
+   "en": "I'll take this one.",
+   "category": "Shopping and money"
+  },
+  {
+   "vi": "Em mua hai cái ạ.",
+   "en": "I'll buy two.",
+   "category": "Shopping and money"
+  },
+  {
+   "vi": "Tổng cộng bao nhiêu tiền ạ?",
+   "en": "How much is it altogether?",
+   "category": "Shopping and money"
+  },
+  {
+   "vi": "Em trả bằng tiền mặt ạ.",
+   "en": "I'll pay in cash.",
+   "category": "Shopping and money"
+  },
+  {
+   "vi": "Em trả bằng thẻ được không ạ?",
+   "en": "Can I pay by card?",
+   "category": "Shopping and money"
+  },
+  {
+   "vi": "Em chuyển khoản được không ạ?",
+   "en": "Can I pay by bank transfer?",
+   "category": "Shopping and money"
+  },
+  {
+   "vi": "Em không có tiền lẻ.",
+   "en": "I don't have small change.",
+   "category": "Shopping and money"
+  },
+  {
+   "vi": "Nhà vệ sinh ở đâu ạ?",
+   "en": "Where is the restroom?",
+   "category": "Places, transport and directions"
+  },
+  {
+   "vi": "Chợ ở đâu ạ?",
+   "en": "Where is the market?",
+   "category": "Places, transport and directions"
+  },
+  {
+   "vi": "Bến xe buýt ở đâu ạ?",
+   "en": "Where is the bus stop?",
+   "category": "Places, transport and directions"
+  },
+  {
+   "vi": "Ở đây có quán ăn không ạ?",
+   "en": "Is there a restaurant around here?",
+   "category": "Places, transport and directions"
+  },
+  {
+   "vi": "Chỗ này ở đâu ạ?",
+   "en": "Where is this place?",
+   "category": "Places, transport and directions"
+  },
+  {
+   "vi": "Có xa không ạ?",
+   "en": "Is it far?",
+   "category": "Places, transport and directions"
+  },
+  {
+   "vi": "Gần đây thôi.",
+   "en": "It's just nearby.",
+   "category": "Places, transport and directions"
+  },
+  {
+   "vi": "Đi thẳng nhé.",
+   "en": "Go straight.",
+   "category": "Places, transport and directions"
+  },
+  {
+   "vi": "Rẽ trái nhé.",
+   "en": "Turn left.",
+   "category": "Places, transport and directions"
+  },
+  {
+   "vi": "Rẽ phải nhé.",
+   "en": "Turn right.",
+   "category": "Places, transport and directions"
+  },
+  {
+   "vi": "Nhà mình ở bên trái.",
+   "en": "My house is on the left.",
+   "category": "Places, transport and directions"
+  },
+  {
+   "vi": "Quán ăn ở bên phải.",
+   "en": "The restaurant is on the right.",
+   "category": "Places, transport and directions"
+  },
+  {
+   "vi": "Hiệu thuốc ở đối diện.",
+   "en": "The pharmacy is opposite.",
+   "category": "Places, transport and directions"
+  },
+  {
+   "vi": "Mình đang ở nhà ga.",
+   "en": "I'm at the train station.",
+   "category": "Places, transport and directions"
+  },
+  {
+   "vi": "Mình đi bộ.",
+   "en": "I'm walking.",
+   "category": "Places, transport and directions"
+  },
+  {
+   "vi": "Mình đi xe máy.",
+   "en": "I'm going by motorbike.",
+   "category": "Places, transport and directions"
+  },
+  {
+   "vi": "Mình đi bằng ô tô.",
+   "en": "I'm going by car.",
+   "category": "Places, transport and directions"
+  },
+  {
+   "vi": "Mình bị lạc rồi.",
+   "en": "I'm lost.",
+   "category": "Places, transport and directions"
+  },
+  {
+   "vi": "Cho em xuống đây ạ.",
+   "en": "Please let me off here.",
+   "category": "Places, transport and directions"
+  },
+  {
+   "vi": "Đến nơi rồi.",
+   "en": "We've arrived.",
+   "category": "Places, transport and directions"
+  },
+  {
+   "vi": "Đây là bố mình.",
+   "en": "This is my dad.",
+   "category": "Family, feelings and simple health expressions"
+  },
+  {
+   "vi": "Đây là mẹ mình.",
+   "en": "This is my mom.",
+   "category": "Family, feelings and simple health expressions"
+  },
+  {
+   "vi": "Bố mẹ mình ở nhà.",
+   "en": "My parents are at home.",
+   "category": "Family, feelings and simple health expressions"
+  },
+  {
+   "vi": "Em mình đang đi học.",
+   "en": "My younger sibling is at school.",
+   "category": "Family, feelings and simple health expressions"
+  },
+  {
+   "vi": "Mình sống với bố mẹ.",
+   "en": "I live with my parents.",
+   "category": "Family, feelings and simple health expressions"
+  },
+  {
+   "vi": "Mình nhớ nhà.",
+   "en": "I miss home.",
+   "category": "Family, feelings and simple health expressions"
+  },
+  {
+   "vi": "Mình rất vui.",
+   "en": "I'm very happy.",
+   "category": "Family, feelings and simple health expressions"
+  },
+  {
+   "vi": "Hôm nay mình hơi buồn.",
+   "en": "I'm a little sad today.",
+   "category": "Family, feelings and simple health expressions"
+  },
+  {
+   "vi": "Mình mệt quá.",
+   "en": "I'm so tired.",
+   "category": "Family, feelings and simple health expressions"
+  },
+  {
+   "vi": "Mình hơi lo.",
+   "en": "I'm a little worried.",
+   "category": "Family, feelings and simple health expressions"
+  },
+  {
+   "vi": "Mình sợ lắm.",
+   "en": "I'm very scared.",
+   "category": "Family, feelings and simple health expressions"
+  },
+  {
+   "vi": "Đừng lo nhé.",
+   "en": "Don't worry.",
+   "category": "Family, feelings and simple health expressions"
+  },
+  {
+   "vi": "Bạn có sao không?",
+   "en": "Are you okay?",
+   "category": "Family, feelings and simple health expressions"
+  },
+  {
+   "vi": "Mình không khỏe lắm.",
+   "en": "I'm not feeling very well.",
+   "category": "Family, feelings and simple health expressions"
+  },
+  {
+   "vi": "Mình bị đau đầu.",
+   "en": "I have a headache.",
+   "category": "Family, feelings and simple health expressions"
+  },
+  {
+   "vi": "Mình bị đau bụng.",
+   "en": "I have a stomachache.",
+   "category": "Family, feelings and simple health expressions"
+  },
+  {
+   "vi": "Mình bị ho.",
+   "en": "I have a cough.",
+   "category": "Family, feelings and simple health expressions"
+  },
+  {
+   "vi": "Mình cần nghỉ ngơi.",
+   "en": "I need to rest.",
+   "category": "Family, feelings and simple health expressions"
+  },
+  {
+   "vi": "Bạn nhớ giữ gìn sức khỏe nhé.",
+   "en": "Remember to take care of yourself.",
+   "category": "Family, feelings and simple health expressions"
+  },
+  {
+   "vi": "Mình đỡ rồi.",
+   "en": "I'm feeling better now.",
+   "category": "Family, feelings and simple health expressions"
+  },
+  {
+   "vi": "Mình nói được một ít tiếng Việt.",
+   "en": "I can speak a little Vietnamese.",
+   "category": "Learning Vietnamese and everyday requests"
+  },
+  {
+   "vi": "Mình mới học tiếng Việt.",
+   "en": "I've just started learning Vietnamese.",
+   "category": "Learning Vietnamese and everyday requests"
+  },
+  {
+   "vi": "Mình không hiểu.",
+   "en": "I don't understand.",
+   "category": "Learning Vietnamese and everyday requests"
+  },
+  {
+   "vi": "Mình hiểu rồi.",
+   "en": "I understand now.",
+   "category": "Learning Vietnamese and everyday requests"
+  },
+  {
+   "vi": "Mình nghe không rõ.",
+   "en": "I can't hear clearly.",
+   "category": "Learning Vietnamese and everyday requests"
+  },
+  {
+   "vi": "Bạn nói chậm hơn được không?",
+   "en": "Can you speak more slowly?",
+   "category": "Learning Vietnamese and everyday requests"
+  },
+  {
+   "vi": "Bạn nói lại được không?",
+   "en": "Can you say that again?",
+   "category": "Learning Vietnamese and everyday requests"
+  },
+  {
+   "vi": "Từ này nghĩa là gì?",
+   "en": "What does this word mean?",
+   "category": "Learning Vietnamese and everyday requests"
+  },
+  {
+   "vi": "Cái này gọi là gì?",
+   "en": "What is this called?",
+   "category": "Learning Vietnamese and everyday requests"
+  },
+  {
+   "vi": "Từ này đọc thế nào?",
+   "en": "How do you pronounce this word?",
+   "category": "Learning Vietnamese and everyday requests"
+  },
+  {
+   "vi": "Mình nói đúng không?",
+   "en": "Am I saying it correctly?",
+   "category": "Learning Vietnamese and everyday requests"
+  },
+  {
+   "vi": "Mình quên mất rồi.",
+   "en": "I've forgotten.",
+   "category": "Learning Vietnamese and everyday requests"
+  },
+  {
+   "vi": "Mình nhớ rồi.",
+   "en": "I remember now.",
+   "category": "Learning Vietnamese and everyday requests"
+  },
+  {
+   "vi": "Bạn viết ra giúp mình nhé.",
+   "en": "Please write it down for me.",
+   "category": "Learning Vietnamese and everyday requests"
+  },
+  {
+   "vi": "Bạn giúp mình được không?",
+   "en": "Can you help me?",
+   "category": "Learning Vietnamese and everyday requests"
+  },
+  {
+   "vi": "Đợi mình một chút nhé.",
+   "en": "Wait for me a moment, please.",
+   "category": "Learning Vietnamese and everyday requests"
+  },
+  {
+   "vi": "Mình hỏi bạn một câu nhé?",
+   "en": "Can I ask you a question?",
+   "category": "Learning Vietnamese and everyday requests"
+  },
+  {
+   "vi": "Mình vào được không?",
+   "en": "May I come in?",
+   "category": "Learning Vietnamese and everyday requests"
+  },
+  {
+   "vi": "Mình thử lại nhé.",
+   "en": "I'll try again.",
+   "category": "Learning Vietnamese and everyday requests"
+  },
+  {
+   "vi": "Mình đang cố gắng.",
+   "en": "I'm trying.",
+   "category": "Learning Vietnamese and everyday requests"
+  },
+  {
+   "vi": "Mình thích trà và cà phê.",
+   "en": "I like tea and coffee.",
+   "category": "Connecting ideas and making conversations"
+  },
+  {
+   "vi": "Mình muốn đi nhưng không có thời gian.",
+   "en": "I want to go, but I don't have time.",
+   "category": "Connecting ideas and making conversations"
+  },
+  {
+   "vi": "Mình ở nhà vì trời mưa.",
+   "en": "I'm staying home because it's raining.",
+   "category": "Connecting ideas and making conversations"
+  },
+  {
+   "vi": "Trời mưa nên mình không đi.",
+   "en": "It's raining, so I'm not going.",
+   "category": "Connecting ideas and making conversations"
+  },
+  {
+   "vi": "Bạn muốn trà hay cà phê?",
+   "en": "Do you want tea or coffee?",
+   "category": "Connecting ideas and making conversations"
+  },
+  {
+   "vi": "Mình cũng thích món này.",
+   "en": "I like this dish too.",
+   "category": "Connecting ideas and making conversations"
+  },
+  {
+   "vi": "Mình không thích cái nào cả.",
+   "en": "I don't like any of them.",
+   "category": "Connecting ideas and making conversations"
+  },
+  {
+   "vi": "Mình chỉ có một cái.",
+   "en": "I only have one.",
+   "category": "Connecting ideas and making conversations"
+  },
+  {
+   "vi": "Mình có nhiều sách lắm.",
+   "en": "I have a lot of books.",
+   "category": "Connecting ideas and making conversations"
+  },
+  {
+   "vi": "Mình không có nhiều tiền.",
+   "en": "I don't have much money.",
+   "category": "Connecting ideas and making conversations"
+  },
+  {
+   "vi": "Mình có thể đi bộ.",
+   "en": "I can walk.",
+   "category": "Connecting ideas and making conversations"
+  },
+  {
+   "vi": "Mình không thể đến hôm nay.",
+   "en": "I can't come today.",
+   "category": "Connecting ideas and making conversations"
+  },
+  {
+   "vi": "Mình phải đi làm.",
+   "en": "I have to go to work.",
+   "category": "Connecting ideas and making conversations"
+  },
+  {
+   "vi": "Bạn không cần đợi mình đâu.",
+   "en": "You don't need to wait for me.",
+   "category": "Connecting ideas and making conversations"
+  },
+  {
+   "vi": "Mình nghĩ là đúng.",
+   "en": "I think it's right.",
+   "category": "Connecting ideas and making conversations"
+  },
+  {
+   "vi": "Mình nghĩ là không.",
+   "en": "I don't think so.",
+   "category": "Connecting ideas and making conversations"
+  },
+  {
+   "vi": "Có lẽ mai mình đi.",
+   "en": "Maybe I'll go tomorrow.",
+   "category": "Connecting ideas and making conversations"
+  },
+  {
+   "vi": "Nếu trời mưa thì mình ở nhà.",
+   "en": "If it rains, I'll stay home.",
+   "category": "Connecting ideas and making conversations"
+  },
+  {
+   "vi": "Ăn xong mình đi nhé.",
+   "en": "Let's go after eating.",
+   "category": "Connecting ideas and making conversations"
+  },
+  {
+   "vi": "Mình đi cùng nhau nhé!",
+   "en": "Let's go together!",
+   "category": "Connecting ideas and making conversations"
+  },
+  {
+   "vi": "Bạn có rảnh không?",
+   "en": "Are you free?",
+   "category": "Social life and casual conversation"
+  },
+  {
+   "vi": "Hôm nay mình bận.",
+   "en": "I'm busy today.",
+   "category": "Social life and casual conversation"
+  },
+  {
+   "vi": "Tối nay bạn làm gì?",
+   "en": "What are you doing tonight?",
+   "category": "Social life and casual conversation"
+  },
+  {
+   "vi": "Mai bạn có đi không?",
+   "en": "Are you going tomorrow?",
+   "category": "Social life and casual conversation"
+  },
+  {
+   "vi": "Đi ăn không?",
+   "en": "Want to go eat?",
+   "category": "Social life and casual conversation"
+  },
+  {
+   "vi": "Đi uống cà phê nhé!",
+   "en": "Let's go for coffee!",
+   "category": "Social life and casual conversation"
+  },
+  {
+   "vi": "Mấy giờ mình gặp nhau?",
+   "en": "What time shall we meet?",
+   "category": "Social life and casual conversation"
+  },
+  {
+   "vi": "Mình gặp nhau ở đâu?",
+   "en": "Where shall we meet?",
+   "category": "Social life and casual conversation"
+  },
+  {
+   "vi": "Mình gặp nhau lúc bảy giờ nhé.",
+   "en": "Let's meet at seven.",
+   "category": "Social life and casual conversation"
+  },
+  {
+   "vi": "Mình đến ngay đây.",
+   "en": "I'm coming right now.",
+   "category": "Social life and casual conversation"
+  },
+  {
+   "vi": "Bạn đến chưa?",
+   "en": "Have you arrived yet?",
+   "category": "Social life and casual conversation"
+  },
+  {
+   "vi": "Mình đến rồi.",
+   "en": "I've arrived.",
+   "category": "Social life and casual conversation"
+  },
+  {
+   "vi": "Mình đến muộn một chút.",
+   "en": "I'll be a little late.",
+   "category": "Social life and casual conversation"
+  },
+  {
+   "vi": "Bạn đợi lâu chưa?",
+   "en": "Have you been waiting long?",
+   "category": "Social life and casual conversation"
+  },
+  {
+   "vi": "Hôm nay vui quá!",
+   "en": "Today was so much fun!",
+   "category": "Social life and casual conversation"
+  },
+  {
+   "vi": "Bạn đang nói chuyện với ai?",
+   "en": "Who are you talking to?",
+   "category": "Social life and casual conversation"
+  },
+  {
+   "vi": "Mình gọi lại sau nhé.",
+   "en": "I'll call back later.",
+   "category": "Social life and casual conversation"
+  },
+  {
+   "vi": "Bạn nhắn tin cho mình nhé.",
+   "en": "Send me a message, please.",
+   "category": "Social life and casual conversation"
+  },
+  {
+   "vi": "Ừ, được đấy.",
+   "en": "Yeah, that works.",
+   "category": "Social life and casual conversation"
+  },
+  {
+   "vi": "Thôi, mình về đây.",
+   "en": "Well, I'm heading home now.",
+   "category": "Social life and casual conversation"
+  },
+  {
+   "vi": "Điện thoại của mình đâu rồi?",
+   "en": "Where's my phone?",
+   "category": "Home, objects and useful instructions"
+  },
+  {
+   "vi": "Chìa khóa ở trên bàn.",
+   "en": "The keys are on the table.",
+   "category": "Home, objects and useful instructions"
+  },
+  {
+   "vi": "Con mèo ở dưới ghế.",
+   "en": "The cat is under the chair.",
+   "category": "Home, objects and useful instructions"
+  },
+  {
+   "vi": "Sách ở trong túi.",
+   "en": "The book is in the bag.",
+   "category": "Home, objects and useful instructions"
+  },
+  {
+   "vi": "Xe ở ngoài sân.",
+   "en": "The vehicle is out in the yard.",
+   "category": "Home, objects and useful instructions"
+  },
+  {
+   "vi": "Cái cốc ở cạnh cái bát.",
+   "en": "The cup is next to the bowl.",
+   "category": "Home, objects and useful instructions"
+  },
+  {
+   "vi": "Bạn mở cửa giúp mình nhé.",
+   "en": "Please open the door for me.",
+   "category": "Home, objects and useful instructions"
+  },
+  {
+   "vi": "Bạn đóng cửa lại nhé.",
+   "en": "Please close the door.",
+   "category": "Home, objects and useful instructions"
+  },
+  {
+   "vi": "Bạn bật đèn lên nhé.",
+   "en": "Please turn on the light.",
+   "category": "Home, objects and useful instructions"
+  },
+  {
+   "vi": "Bạn tắt đèn đi nhé.",
+   "en": "Please turn off the light.",
+   "category": "Home, objects and useful instructions"
+  },
+  {
+   "vi": "Để cái này ở đây nhé.",
+   "en": "Put this here, please.",
+   "category": "Home, objects and useful instructions"
+  },
+  {
+   "vi": "Đừng để ở đấy.",
+   "en": "Don't put it there.",
+   "category": "Home, objects and useful instructions"
+  },
+  {
+   "vi": "Cho mình mượn cái bút nhé.",
+   "en": "Let me borrow a pen, please.",
+   "category": "Home, objects and useful instructions"
+  },
+  {
+   "vi": "Mình tìm thấy rồi.",
+   "en": "I've found it.",
+   "category": "Home, objects and useful instructions"
+  },
+  {
+   "vi": "Mình làm mất chìa khóa rồi.",
+   "en": "I've lost my keys.",
+   "category": "Home, objects and useful instructions"
+  },
+  {
+   "vi": "Cẩn thận nhé!",
+   "en": "Be careful!",
+   "category": "Home, objects and useful instructions"
+  },
+  {
+   "vi": "Đừng chạy!",
+   "en": "Don't run!",
+   "category": "Home, objects and useful instructions"
+  },
+  {
+   "vi": "Bạn ngồi đây nhé.",
+   "en": "Please sit here.",
+   "category": "Home, objects and useful instructions"
+  },
+  {
+   "vi": "Bạn vào đây đi.",
+   "en": "Come in here.",
+   "category": "Home, objects and useful instructions"
+  },
+  {
+   "vi": "Xong rồi!",
+   "en": "It's done!",
+   "category": "Home, objects and useful instructions"
+  }
+ ]
+}

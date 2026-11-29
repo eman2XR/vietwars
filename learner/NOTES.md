@@ -1,5 +1,7 @@
 Things the learner said in conversation, newest first. Add to this file whenever the learner gives feedback outside the app.
 
+- 2026-11-29: shared 300 Northern beginner sentences by category, saved as data/sentences_300.json. scripts/sentences.py: 16 ready to say; mình would complete 7 more (taught only in combos so far), then có, trời, gì, cho.
+
 - 2026-11-29: shared a third list, a core 300 by category (vietnamese_core_300.csv), and asked if it is better. It is: practical, grouped, no film violence or insults, and includes the sentence-building words; 194 of its 300 are among the 300 most common spoken syllables, the rest are everyday objects, places and feelings. Saved as data/core_300.json and made the main list for choosing words; 83 of 299 learned.
 
 - 2026-11-29: shared a second core 100 list and asked which is better. The second matches spoken frequency better (82 of 100 in the top 300 spoken syllables, against 66) and has the connecting words (và, nhưng, vì, với, của, ở, rất, đã, sẽ, đang, rồi, chưa, được); it is now the main data/core_100.json, with the first list's places and transport kept as a last group.
