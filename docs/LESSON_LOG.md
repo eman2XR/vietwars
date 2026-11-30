@@ -2,6 +2,19 @@
 
 Why each lesson was planned the way it was, newest first. Written by the `/next-lesson` skill.
 
+## 2026-11-29: Issue 18, Eaten already? ("The street a train runs through")
+
+- Data: issue 17, 85% first try, "Just right", "Good", 5.5 active minutes; say 3/3, real life 5/5, dialogue 1/1; cái taken for mình, Cái này ngon quá! for How much is this one?, Mấy giờ rồi? for I'm so hungry; rush hour 9/12. The progress review of today found no rule to change.
+- What changes and why:
+  - Words from scripts/sentences.py and the frequency list: có, làm, rồi, là complete the most of the learner's 300 sentences (ready: 31 to 43) and are all in the top 20 of spoken Vietnamese. Load ladder: keep four (issue 16 71%, issue 17 85%).
+  - Headline format (new): Overheard, a three-turn chain of two neighbours on the train street (Ăn cơm chưa? / Ăn rồi. Đi làm. / Tàu đến rồi!).
+  - Functional first: Không có gì., Ăn rồi., Ăn phở., Nâu đá.; sellers Không có cái này., Bánh mì mười nghìn.
+  - Review in real context: nâu (the dialogue check, described not named), cái (Không có cái này.), mình and rét in combos.
+- Extras: chưa, tàu, đến (đấy cut).
+- Story (source: en Hanoi Train Street): the 1902 track, railway workers' housing from 1956, tea and board games on the track, closed to visitors October 2019, reopened early 2023, about seven trains from 7 am to 11 pm, chalked times and stools against the wall.
+- Pictures: new cover and stamp `trainStreet`; icons have, work, done, intro, train.
+- Reviews: the fact-check moved the 5.000₫ tea from a tourist café to a street stall, fixed the dek and "the train is here"; the Vietnamese reviewer found nothing wrong (word order Có cái này không?, more accepted no rồi forms, notes); the design review cut đấy, gave cái a real-life line, described the drink in the check and varied the price line.
+
 ## 2026-11-29: Progress review
 
 - See `learner/REVIEW.md`: Just right four issues running, fun Good or Fun three in five, say questions 8 of 8 with tiles; reviews now take only short real-life lines.

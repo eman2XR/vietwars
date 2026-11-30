@@ -1,0 +1,367 @@
+{
+  "id": "lesson-18",
+  "number": 18,
+  "title": "Eaten already?",
+  "vi": "Ăn rồi.",
+  "theme": "four of the commonest words (có, làm, rồi, là); overhearing neighbours; Hà Nội's train street",
+  "intro": "Four tiny words you will hear in almost every Vietnamese sentence: có (have, yes), làm (do, work), rồi (already) and là (is). Then you listen in on two neighbours, on a street a train runs through.",
+  "cover": {
+    "picture": {
+      "kind": "scene",
+      "name": "trainStreet"
+    }
+  },
+  "feature": {
+    "kicker": "Hà Nội's railway",
+    "title": "The street a train runs through",
+    "dek": "A street so narrow that a passing train nearly fills it, and the families who drink tea on the tracks between trains.",
+    "intro": "Phố Đường Tàu, Hà Nội's train street, is a narrow bypass where, several times a day, a train passes so close to the buildings that it fills almost the whole street.",
+    "beats": [
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "train"
+        },
+        "text": "The track was built by the French in 1902 and is still an active line: a single track running north out of Hà Nội's main station."
+      },
+      {
+        "picture": {
+          "kind": "scene",
+          "name": "trainStreet"
+        },
+        "text": "The houses were home to railway workers and their families from 1956, built as collective housing. Between trains, residents use the track for daily life, drinking tea and playing board games, and clear their things away when a train is due."
+      },
+      {
+        "picture": {
+          "kind": "scene",
+          "name": "trainStreet"
+        },
+        "text": "The street became a tourist attraction, so popular that in October 2019 the authorities closed it to visitors for safety. It reopened to tourists in early 2023."
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "clock"
+        },
+        "text": "Around seven trains pass between 7 am and 11 pm. The cafés chalk the train times on a board, and when a train is coming the owners move their stools back against the wall."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hanoi Train Street",
+        "url": "https://en.wikipedia.org/wiki/Hanoi_Train_Street"
+      }
+    ]
+  },
+  "words": [
+    {
+      "vi": "có",
+      "en": "to have; yes (I have, there is)",
+      "picture": {
+        "kind": "icon",
+        "name": "have"
+      },
+      "hook": "Someone asks if you have it and you hold it up with a crow's \"caw!\", rising: có, yes, I have.",
+      "tip": "c is a k without a puff of air; o is an open \"aw\"; sắc: rise.",
+      "note": "có: the hand holding it up. Có! Yes (I have). Không có. Don't have. Không có gì. You're welcome; it's nothing.",
+      "contrast": [
+        {
+          "vi": "cỏ",
+          "en": "grass"
+        }
+      ]
+    },
+    {
+      "vi": "làm",
+      "en": "to do; to work",
+      "picture": {
+        "kind": "icon",
+        "name": "work"
+      },
+      "hook": "Back at your desk, you sigh a long \"lahm...\", sinking: làm, to work.",
+      "tip": "a is long, as in \"father\"; close your lips on m; huyền: low and falling gently.",
+      "note": "làm: the person at the laptop. Làm gì? Doing what? Đi làm. Off to work.",
+      "contrast": [
+        {
+          "vi": "lắm",
+          "en": "very, a lot"
+        }
+      ]
+    },
+    {
+      "vi": "rồi",
+      "en": "already; done",
+      "picture": {
+        "kind": "icon",
+        "name": "done"
+      },
+      "hook": "The bowl is empty and you lay the chopsticks across it: \"zoy...\", sinking: rồi, done, already.",
+      "tip": "In Hà Nội r sounds like z; ôi like \"oy\", with a tight o; huyền: low and falling.",
+      "note": "rồi: the empty bowl. Ăn rồi. Already eaten. Xong rồi. Done. Hết rồi. All gone.",
+      "contrast": [
+        {
+          "vi": "rối",
+          "en": "tangled (as in múa rối, puppetry, issue 13)"
+        }
+      ]
+    },
+    {
+      "vi": "là",
+      "en": "to be (is, am, are, with a name or a thing)",
+      "picture": {
+        "kind": "icon",
+        "name": "intro"
+      },
+      "hook": "You introduce yourself: \"I... lah... Tom\", your voice sinking on the middle word: là, am.",
+      "tip": "l; a is long, as in \"father\"; huyền: low and falling.",
+      "note": "là: the person introducing themselves. Mình là Tom. I'm Tom. Tên là gì? What's the name?",
+      "remember": "là (sinking) links a person or thing to what it is: Mình là Tom. làm (with m) is to do: Làm gì?",
+      "contrast": [
+        {
+          "vi": "lá",
+          "en": "leaf"
+        }
+      ]
+    }
+  ],
+  "review": [
+    "nâu",
+    "rét",
+    "cái",
+    "mình"
+  ],
+  "grammar": {
+    "title": "Có. Không có. Rồi. Short answers",
+    "text": "Answer a có question yes with có, no with không có: Có bia không? Có! Không có. Put rồi after a verb for already: Ăn rồi. Xong rồi. Join a name to là: Mình là Tom.",
+    "examples": [
+      {
+        "vi": "Không có gì.",
+        "en": "You're welcome. (it's nothing)"
+      },
+      {
+        "vi": "Ăn rồi.",
+        "en": "Already eaten."
+      }
+    ]
+  },
+  "combos": [
+    {
+      "vi": "Không có gì.",
+      "en": "You're welcome; it's nothing."
+    },
+    {
+      "vi": "Làm gì?",
+      "en": "Doing what? What are you doing?"
+    },
+    {
+      "vi": "Đi làm.",
+      "en": "Off to work."
+    },
+    {
+      "vi": "Mình là Tom.",
+      "en": "I'm Tom. (with friends)",
+      "note": "Put your own name in."
+    },
+    {
+      "vi": "Có cái này không?",
+      "en": "Do you have this one?"
+    },
+    {
+      "vi": "Trời rét quá!",
+      "en": "It's so cold!",
+      "note": "trời: the weather; quá: so (issue 11)."
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "Coffee by the tracks",
+      "setting": "street",
+      "picture": {
+        "kind": "scene",
+        "name": "trainStreet"
+      },
+      "lines": [
+        {
+          "who": "Friend",
+          "vi": "Đói không?",
+          "en": "Hungry?"
+        },
+        {
+          "who": "You",
+          "vi": "Ăn rồi.",
+          "en": "Already eaten.",
+          "you": true
+        },
+        {
+          "who": "Friend",
+          "vi": "Uống gì?",
+          "en": "Drink what?"
+        }
+      ],
+      "check": {
+        "ask": "It's hot and you want coffee with milk, on ice. Say your answer aloud first, then pick it.",
+        "options": [
+          "Nâu đá.",
+          "Ăn rồi.",
+          "Không có gì."
+        ],
+        "answer": "Nâu đá.",
+        "note": "Nâu đá: iced milk coffee (issue 14). Ăn rồi: already eaten; Không có gì: you're welcome."
+      }
+    }
+  ],
+  "situations": [
+    {
+      "chain": "overheard",
+      "who": "A neighbour, to her friend",
+      "picture": {
+        "kind": "scene",
+        "name": "trainStreet"
+      },
+      "vi": "Ăn cơm chưa?",
+      "en": "Eaten yet?",
+      "ask": "Overheard, turn 1 of 3. Two neighbours on the train street. What does the first one ask?",
+      "options": [
+        "Have you eaten yet?",
+        "Where are you going?",
+        "What time is it?"
+      ],
+      "answer": "Have you eaten yet?",
+      "note": "chưa: yet? Ăn cơm chưa? is also a friendly hello, especially from older neighbours; answer Ăn rồi."
+    },
+    {
+      "chain": "overheard",
+      "who": "Her friend",
+      "picture": {
+        "kind": "icon",
+        "name": "work"
+      },
+      "vi": "Ăn rồi. Đi làm.",
+      "en": "Already eaten. Off to work.",
+      "ask": "Turn 2 of 3. What does her friend answer?",
+      "options": [
+        "She has eaten and is off to work",
+        "She is hungry",
+        "She is going home"
+      ],
+      "answer": "She has eaten and is off to work"
+    },
+    {
+      "chain": "overheard",
+      "who": "The first neighbour",
+      "picture": {
+        "kind": "icon",
+        "name": "train"
+      },
+      "vi": "Tàu đến rồi!",
+      "en": "The train's here!",
+      "ask": "Turn 3 of 3. Suddenly the first neighbour shouts. What is happening?",
+      "options": [
+        "The train is here",
+        "The tea is ready",
+        "It is raining"
+      ],
+      "answer": "The train is here",
+      "note": "tàu: train; đến: to come."
+    },
+    {
+      "who": "You",
+      "picture": {
+        "kind": "icon",
+        "name": "have"
+      },
+      "say": "You're welcome! (someone thanks you)",
+      "vi": "Không có gì.",
+      "accept": [
+        "Không có gì.",
+        "Không có gì đâu.",
+        "Không có gì ạ.",
+        "Có gì đâu."
+      ],
+      "en": "You're welcome.",
+      "ask": "You hold the door for an old man and he says Cảm ơn. Answer."
+    },
+    {
+      "who": "You, at Bà's table",
+      "picture": {
+        "kind": "icon",
+        "name": "done"
+      },
+      "say": "I've already eaten! (Bà offers more)",
+      "vi": "Ăn rồi.",
+      "accept": [
+        "Ăn rồi.",
+        "Cháu ăn rồi.",
+        "Cháu ăn rồi ạ.",
+        "Mình ăn rồi.",
+        "No rồi.",
+        "No rồi ạ.",
+        "Cháu no rồi.",
+        "Cháu no rồi ạ."
+      ],
+      "en": "Already eaten.",
+      "ask": "Bà holds out another bowl. You are full. Tell her."
+    },
+    {
+      "who": "Seller",
+      "picture": {
+        "kind": "icon",
+        "name": "coldDrink"
+      },
+      "vi": "Không có cái này.",
+      "en": "Don't have this one.",
+      "ask": "You point at a cold beer. What does the seller say?",
+      "options": [
+        "They don't have this one",
+        "It's 20,000",
+        "Here you are"
+      ],
+      "answer": "They don't have this one",
+      "note": "Hết rồi. also means sold out, none left."
+    },
+    {
+      "who": "Friend, on the phone",
+      "picture": {
+        "kind": "icon",
+        "name": "phone"
+      },
+      "vi": "Làm gì?",
+      "en": "Doing what?",
+      "ask": "You are halfway through a bowl of phở when your friend calls. What do you answer?",
+      "options": [
+        "Ăn phở.",
+        "Không có gì.",
+        "Ăn rồi."
+      ],
+      "answer": "Ăn phở."
+    },
+    {
+      "who": "Bánh mì seller",
+      "picture": {
+        "kind": "icon",
+        "name": "baguette"
+      },
+      "vi": "Bánh mì mười nghìn.",
+      "en": "Bánh mì, 10,000.",
+      "ask": "A plain bánh mì from a cart near the tracks. How much?",
+      "options": [
+        "10.000₫",
+        "100.000₫",
+        "1.000₫"
+      ],
+      "answer": "10.000₫",
+      "note": "mười nghìn: 10.000."
+    }
+  ],
+  "challenge": {
+    "title": "Street challenge",
+    "text": "When someone thanks you today, answer Không có gì. If someone offers you food and you have eaten, say Ăn rồi. Listen for Ăn cơm chưa? as a hello."
+  },
+  "stamp": {
+    "label": "Đường tàu",
+    "picture": {
+      "kind": "scene",
+      "name": "trainStreet"
+    }
+  }
+}

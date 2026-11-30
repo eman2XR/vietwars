@@ -302,7 +302,7 @@
     {
       "id": "this-that",
       "title": "This one, that one",
-      "status": "active",
+      "status": "done",
       "candidates": [
         "cái",
         "này",
@@ -316,7 +316,7 @@
     {
       "id": "core-verbs",
       "title": "Everyday verbs, part 2",
-      "status": "planned",
+      "status": "active",
       "candidates": [
         "là",
         "nói",
@@ -326,7 +326,8 @@
         "thích",
         "làm"
       ],
-      "notes": "Order set 2026-11-29 from the learner's core 100 list (data/core_100.json) and the frequency list. From the learner's core 100: Tôi không hiểu. Nói chậm thôi. Tôi thích phở. Cần không?"
+      "notes": "Order set 2026-11-29 from the learner's core 100 list (data/core_100.json) and the frequency list. From the learner's core 100: Tôi không hiểu. Nói chậm thôi. Tôi thích phở. Cần không? Issue 18 (2026-11-29): có, làm, rồi, là (the top of the frequency list); nói, nghe, hiểu, cần, thích next.",
+      "lesson": "lesson-18"
     },
     {
       "id": "questions",

@@ -1346,6 +1346,61 @@ const ICONS = {
         <path d="M14 84 H106"/>`,
     };
   })(),
+  // có: yes, I have: a hand holding up the thing asked for.
+  have: {
+    tone: 'leaf',
+    seed: 309,
+    ink: `<path class="k-tint" stroke-width="2" d="M44 22 H76 V48 H44 Z"/>
+      <path stroke-width="1.6" d="M44 30 H76"/>
+      <path class="k-paper" stroke-width="2" d="M40 52 C40 48 46 48 48 52 V60 L50 50 C51 46 57 46 57 51 V58 L59 50 C60 46 66 46 66 51 V60 L68 54 C69 50 75 51 74 56 L70 74 C68 82 62 86 54 86 C46 86 40 80 40 72 Z"/>
+      <path stroke-width="1.8" d="M84 34 l6 6 l12 -14"/>`,
+  },
+  // làm: to work: someone at a desk, sleeves rolled up, a laptop open.
+  work: (() => {
+    const p = person(48, 80, 56, { fill: 'k-tint' });
+    return {
+      tone: 'earth',
+      seed: 311,
+      ink: `${p.ink}
+        <path class="k-paper" stroke-width="2" d="M58 60 H100 V64 H58 Z M66 60 L70 40 H98 L94 60"/>
+        <path d="M${n1(48 + p.ws)} ${n1(p.sy + 4)} L64 60 M${n1(48 - p.ws)} ${n1(p.sy + 4)} L${n1(48 - p.ws - 2)} ${n1(p.hip)}"/>
+        <path stroke-width="2" d="M62 64 V84 M96 64 V84"/>
+        <path d="M14 84 H108"/>`,
+    };
+  })(),
+  // rồi: done already: an empty bowl with the chopsticks laid across it.
+  done: {
+    tone: 'warm',
+    seed: 313,
+    ink: `${bowlOfRice(60, 62, 1, { cls: 'k-tint', empty: true })}
+      <path stroke-width="2.4" d="M24 52 L100 40 M26 58 L102 48"/>
+      <path stroke-width="1.8" d="M86 24 l6 6 l12 -14"/>
+      <path d="M14 84 H106"/>`,
+  },
+  // là: is, am: someone introducing themselves, a speech bubble with a name.
+  intro: (() => {
+    const p = person(40, 84, 60, { fill: 'k-tint' });
+    return {
+      tone: 'cool',
+      seed: 315,
+      ink: `${p.ink}
+        <path d="M${n1(40 + p.ws)} ${n1(p.sy + 3)} L${n1(40 + 6)} ${n1(p.sy + 12)} M${n1(40 - p.ws)} ${n1(p.sy + 3)} L${n1(40 - p.ws - 3)} ${n1(p.hip + 2)}"/>
+        <path class="k-paper" d="M60 14 H108 C112 14 114 16 114 20 V40 C114 44 112 46 108 46 H74 L64 54 L66 46 H60 C56 46 54 44 54 40 V20 C54 16 56 14 60 14 Z"/>
+        <path stroke-width="1.6" d="M64 26 h40 M64 34 h28"/>
+        <path d="M10 84 H110"/>`,
+    };
+  })(),
+  // tàu: a train: an old diesel engine and a carriage on the rails.
+  train: {
+    tone: 'cool',
+    seed: 317,
+    ink: `<path class="k-tint" stroke-width="2" d="M14 34 H58 V72 H14 Z"/>
+      <path class="k-paper" stroke-width="1.6" d="M20 40 H34 V52 H20 Z M40 40 H52 V52 H40 Z"/>
+      <path class="k-shade" stroke-width="2" d="M62 30 H100 C106 30 108 36 108 42 V72 H62 Z"/>
+      <path class="k-paper" stroke-width="1.6" d="M88 38 H102 V52 H88 Z"/>
+      ${[26, 46, 74, 96].map((x) => `<circle class="k-paper" stroke-width="2" cx="${x}" cy="76" r="5"/>`).join('')}
+      <path d="M6 84 H114 M10 88 l4 -4 M30 88 l4 -4 M50 88 l4 -4 M70 88 l4 -4 M90 88 l4 -4"/>`,
+  },
 };
 
 function icon(name) {
@@ -2111,7 +2166,29 @@ function bunChaScene() {
   };
 }
 
-const SCENES = { phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene };
+// Cover for issue 18: Hà Nội's train street: narrow houses close on both sides, the train edging through, stools pulled
+// back against a café wall and a chalk board with the train times.
+function trainStreetScene() {
+  return {
+    tone: 'cool',
+    paper: blob(200, 126, 172, 102, 105, 11, 0.06),
+    under: '<ellipse class="k-mid" cx="200" cy="214" rx="158" ry="7"/>',
+    ink: `<path class="k-paper" stroke-width="2.2" d="M40 206 V70 H110 V206"/>
+      <path class="k-tint" stroke-width="2" d="M36 70 H114 L108 58 H42 Z"/>
+      <path stroke-width="1.6" d="M56 92 h40 v24 h-40 Z M76 92 v24 M56 140 h40 v24 h-40 Z"/>
+      <path class="k-paper" stroke-width="2.2" d="M290 206 V64 H362 V206"/>
+      <path class="k-tint" stroke-width="2" d="M286 64 H366 L360 52 H292 Z"/>
+      <path class="k-shade" stroke-width="1.8" d="M300 120 H346 V150 H300 Z"/>
+      <path stroke-width="1.3" d="M306 130 h20 M306 140 h28"/>
+      <path class="k-shade" stroke-width="2.4" d="M150 206 V110 C150 92 170 84 200 84 C230 84 250 92 250 110 V206"/>
+      <path class="k-paper" stroke-width="2" d="M166 112 H234 V140 H166 Z"/>
+      <circle class="k-tint" stroke-width="2" cx="176" cy="174" r="7"/><circle class="k-tint" stroke-width="2" cx="224" cy="174" r="7"/>
+      <path stroke-width="2" d="M120 206 L150 160 M280 206 L250 160 M128 196 H272"/>
+      ${[[268, 196], [278, 186]].map(([x, y]) => `<path class="k-tint" stroke-width="1.8" d="M${x - 8} ${y} H${x + 8} L${x + 6} ${y + 4} H${x - 6} Z"/>`).join('')}`,
+  };
+}
+
+const SCENES = { phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene };
 
 function scene(name) {
   const make = SCENES[name];
