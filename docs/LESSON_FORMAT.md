@@ -102,3 +102,5 @@ A list of `{ words, rank?, fact, saying, sources }`, rising by `words`. `rank` i
 A situation may carry `"chain": "name"`: situations with the same chain play one after another, in file order (an order in three turns: order, answer the waiter, pay). The rest are shuffled around them.
 
 A situation may carry `"board": { "title": "...", "items": [{ "vi": "Bia hơi", "price": "15.000₫" }] }`: a chalked price board shown instead of the picture, for questions the learner answers by reading it. A lesson may list `"mixups": [["đói", "đẹp"], ...]`: pairs of earlier words shown side by side and told apart by ear (practice), before the grammar note; a clinic uses them.
+
+A situation with options, and a dialogue's `check`, may carry `"replies": { "<option>": { "who": "...", "vi": "...", "en": "..." } }`: the reply to each option, shown and played after the learner picks it (the Two endings format).

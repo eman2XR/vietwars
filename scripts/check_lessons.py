@@ -342,6 +342,7 @@ def check_lesson(r, entry, lesson, earlier_words, audio, known_words, warmed=fro
         texts += [w["vi"] for w in lesson.get("warmup", [])]
         texts += [x["vi"] for x in lesson.get("situations", [])]
         texts += [r["vi"] for x in lesson.get("situations", []) for r in (x.get("reply"), x.get("replyMissed")) if r and r.get("vi")]
+        texts += [r["vi"] for x in lesson.get("situations", []) + [d.get("check", {}) for d in lesson.get("dialogues", [])] for r in (x.get("replies") or {}).values() if r.get("vi")]
         texts += [line["vi"] for d in lesson.get("dialogues", []) for line in d.get("lines", [])]
         texts += [d["check"]["answer"] for d in lesson.get("dialogues", []) if d.get("check", {}).get("answer")]
         texts += [x["answer"] for x in lesson.get("situations", []) if re.search(r"[đĐăâêôơưĂÂÊÔƠƯàáạảãầấậẩẫằắặẳẵèéẹẻẽềếệểễìíịỉĩòóọỏõồốộổỗờớợởỡùúụủũừứựửữỳýỵỷỹ]", x.get("answer", ""))]

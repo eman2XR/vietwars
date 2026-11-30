@@ -1,0 +1,711 @@
+{
+ "schema": 3,
+ "resultId": "1984972a-420f-4421-9fc4-712bb1119ea8",
+ "kind": "lesson",
+ "lessonId": "lesson-18",
+ "lessonTitle": "Eaten already?",
+ "appVersion": "5",
+ "style": "paper",
+ "device": "Mac",
+ "startedAt": "2026-11-30T03:20:04.869Z",
+ "finishedAt": "2026-11-30T03:29:19.055Z",
+ "durationSec": 554,
+ "summary": {
+  "firstTryAccuracy": 0.81,
+  "exercises": 26,
+  "bestStreak": 11,
+  "grade": "merit",
+  "speedScore": 120,
+  "speedAnswered": 9,
+  "speedCorrect": 7,
+  "bestCombo": 3
+ },
+ "article": {
+  "readSec": 8,
+  "factsShown": 0
+ },
+ "quiz": null,
+ "situations": {
+  "correct": 7,
+  "total": 8
+ },
+ "dialogues": {
+  "correct": 1,
+  "total": 1
+ },
+ "timing": {
+  "words": 38,
+  "drills": 157,
+  "conversation": 31,
+  "reallife": 75,
+  "rush": 37,
+  "article": 8,
+  "pauses": 0,
+  "longestPauseSec": 41
+ },
+ "toneMarks": "relaxed",
+ "words": [
+  {
+   "vi": "có",
+   "en": "to have; yes (I have, there is)",
+   "failures": 1,
+   "timeSec": 19,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 15,
+   "share": 0.75,
+   "meaning": 0.5,
+   "form": 1,
+   "stars": 2,
+   "firstTry": {
+    "listen": false,
+    "spell": true,
+    "type": "tone"
+   },
+   "attempts": 5,
+   "msMedian": 3510,
+   "known": false
+  },
+  {
+   "vi": "làm",
+   "en": "to do; to work",
+   "failures": 0,
+   "timeSec": 16,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 7,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "spell": true,
+    "type": "tone"
+   },
+   "attempts": 4,
+   "msMedian": 4398,
+   "known": false
+  },
+  {
+   "vi": "rồi",
+   "en": "already; done",
+   "failures": 2,
+   "timeSec": 36,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 5,
+   "share": 0.5,
+   "meaning": 0.5,
+   "form": 0.5,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "spell": false,
+    "type": "marks"
+   },
+   "attempts": 6,
+   "msMedian": 6592,
+   "known": false
+  },
+  {
+   "vi": "là",
+   "en": "to be (is, am, are, with a name or a thing)",
+   "failures": 1,
+   "timeSec": 19,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 11,
+   "share": 0.75,
+   "meaning": 1,
+   "form": 0,
+   "stars": 2,
+   "firstTry": {
+    "listen": true,
+    "reverse": true,
+    "type": "wrong"
+   },
+   "attempts": 5,
+   "msMedian": 3270,
+   "known": false
+  },
+  {
+   "vi": "nâu",
+   "en": "brown; in a Hà Nội café, coffee with milk",
+   "failures": 0,
+   "timeSec": 8,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 7562,
+   "known": false
+  },
+  {
+   "vi": "rét",
+   "en": "cold (of the weather, and how you feel in it)",
+   "failures": 0,
+   "timeSec": 5,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 5109,
+   "known": false
+  },
+  {
+   "vi": "cái",
+   "en": "thing; the word before an object",
+   "failures": 0,
+   "timeSec": 6,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 6331,
+   "known": false
+  },
+  {
+   "vi": "mình",
+   "en": "I, me (with friends); oneself",
+   "failures": 0,
+   "timeSec": 4,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 4343,
+   "known": false
+  }
+ ],
+ "warmup": [],
+ "toneConfusions": [
+  {
+   "target": "rồi",
+   "chose": "rối"
+  }
+ ],
+ "meaningConfusions": [
+  {
+   "target": "rồi",
+   "chose": "thing; the word before an object",
+   "t": "listen"
+  },
+  {
+   "target": "có",
+   "chose": "I, me (with friends); oneself",
+   "t": "listen"
+  },
+  {
+   "target": "Trời rét quá!",
+   "chose": "Do you have this one?",
+   "t": "listen"
+  },
+  {
+   "target": "Trời rét quá!",
+   "chose": "Do you have this one?",
+   "t": "listen"
+  },
+  {
+   "target": "Trời rét quá!",
+   "chose": "already; done",
+   "t": "speed"
+  },
+  {
+   "target": "rét",
+   "chose": "to be (is, am, are, with a name or a thing)",
+   "t": "speed"
+  }
+ ],
+ "typed": [
+  {
+   "target": "rồi",
+   "answer": "roi",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 6077
+  },
+  {
+   "target": "có",
+   "answer": "co",
+   "grade": "tone",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 3267
+  },
+  {
+   "target": "là",
+   "answer": "minh",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 2119
+  },
+  {
+   "target": "làm",
+   "answer": "lam",
+   "grade": "tone",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 2169
+  },
+  {
+   "target": "là",
+   "answer": "là",
+   "grade": "perfect",
+   "tiles": true,
+   "retry": true
+  }
+ ],
+ "feedback": {
+  "difficulty": null,
+  "fun": "OK",
+  "article": "OK",
+  "hardest": [
+   "làm",
+   "rồi",
+   "nâu"
+  ],
+  "wantNext": null,
+  "note": null
+ },
+ "events": [
+  {
+   "t": "meet",
+   "w": "có",
+   "ms": 15245,
+   "plays": 1
+  },
+  {
+   "t": "meet",
+   "w": "làm",
+   "ms": 7251
+  },
+  {
+   "t": "listen",
+   "w": "có",
+   "ok": true,
+   "a": "to have; yes (I have, there is)",
+   "ms": 5312
+  },
+  {
+   "t": "listen",
+   "w": "làm",
+   "ok": true,
+   "a": "to do; to work",
+   "ms": 6769
+  },
+  {
+   "t": "meet",
+   "w": "rồi",
+   "ms": 5287
+  },
+  {
+   "t": "meet",
+   "w": "là",
+   "ms": 10690
+  },
+  {
+   "t": "listen",
+   "w": "rồi",
+   "ok": false,
+   "a": "thing; the word before an object",
+   "ms": 10254
+  },
+  {
+   "t": "listen",
+   "w": "là",
+   "ok": true,
+   "a": "to be (is, am, are, with a name or a thing)",
+   "ms": 5175,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "rồi",
+   "ok": true,
+   "a": "already; done",
+   "ms": 4091,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "có",
+   "ok": false,
+   "a": "I, me (with friends); oneself",
+   "ms": 2391
+  },
+  {
+   "t": "listen",
+   "w": "làm",
+   "ok": true,
+   "a": "to do; to work",
+   "ms": 4398
+  },
+  {
+   "t": "listen",
+   "w": "là",
+   "ok": true,
+   "a": "to be (is, am, are, with a name or a thing)",
+   "ms": 4617
+  },
+  {
+   "t": "listen",
+   "w": "mình",
+   "ok": true,
+   "a": "I, me (with friends); oneself",
+   "ms": 4343,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "có",
+   "ok": true,
+   "a": "to have; yes (I have, there is)",
+   "ms": 6226,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "cái",
+   "ok": true,
+   "a": "thing; the word before an object",
+   "ms": 6331,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "rét",
+   "ok": true,
+   "a": "cold (of the weather, and how you feel in it)",
+   "ms": 5109,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "nâu",
+   "ok": true,
+   "a": "brown; in a Hà Nội café, coffee with milk",
+   "ms": 7562
+  },
+  {
+   "t": "listen",
+   "w": "rồi",
+   "ok": true,
+   "a": "already; done",
+   "ms": 9123
+  },
+  {
+   "t": "reverse",
+   "w": "là",
+   "ok": true,
+   "a": "là",
+   "ms": 2968
+  },
+  {
+   "t": "spell",
+   "w": "có",
+   "ok": true,
+   "a": "có",
+   "ms": 2038
+  },
+  {
+   "t": "spell",
+   "w": "làm",
+   "ok": true,
+   "a": "làm",
+   "ms": 1772
+  },
+  {
+   "t": "spell",
+   "w": "rồi",
+   "ok": false,
+   "a": "rối",
+   "ms": 3855,
+   "plays": 1
+  },
+  {
+   "t": "type",
+   "w": "rồi",
+   "ok": true,
+   "g": "marks",
+   "a": "roi",
+   "ms": 6592,
+   "hints": 0,
+   "firstKeyMs": 6077
+  },
+  {
+   "t": "type",
+   "w": "có",
+   "ok": true,
+   "g": "tone",
+   "a": "co",
+   "ms": 3510,
+   "hints": 0,
+   "firstKeyMs": 3267
+  },
+  {
+   "t": "type",
+   "w": "là",
+   "ok": false,
+   "g": "wrong",
+   "a": "minh",
+   "ms": 2852,
+   "hints": 0,
+   "firstKeyMs": 2119
+  },
+  {
+   "t": "spell",
+   "w": "rồi",
+   "ok": true,
+   "a": "rồi",
+   "ms": 1991,
+   "retry": true
+  },
+  {
+   "t": "type",
+   "w": "làm",
+   "ok": true,
+   "g": "tone",
+   "a": "lam",
+   "ms": 2606,
+   "hints": 0,
+   "firstKeyMs": 2169
+  },
+  {
+   "t": "type",
+   "w": "là",
+   "g": "perfect",
+   "a": "là",
+   "ms": 3270,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "listen",
+   "w": "Đi làm.",
+   "ok": true,
+   "a": "Off to work.",
+   "ms": 6755,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "Có cái này không?",
+   "ok": true,
+   "a": "Do you have this one?",
+   "ms": 12084,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "Không có gì.",
+   "ok": true,
+   "a": "You're welcome; it's nothing.",
+   "ms": 5400
+  },
+  {
+   "t": "listen",
+   "w": "Làm gì?",
+   "ok": true,
+   "a": "Doing what? What are you doing?",
+   "ms": 10362
+  },
+  {
+   "t": "listen",
+   "w": "Trời rét quá!",
+   "ok": false,
+   "a": "Do you have this one?",
+   "ms": 3366
+  },
+  {
+   "t": "listen",
+   "w": "Mình là Tom.",
+   "ok": true,
+   "a": "I'm Tom. (with friends)",
+   "ms": 2828
+  },
+  {
+   "t": "listen",
+   "w": "Trời rét quá!",
+   "ok": false,
+   "a": "Do you have this one?",
+   "ms": 2958,
+   "retry": true
+  },
+  {
+   "t": "dialogue",
+   "w": "Coffee by the tracks",
+   "ok": true,
+   "a": "Nâu đá.",
+   "ms": 31283
+  },
+  {
+   "t": "say",
+   "w": "You're welcome! (someone thanks you)",
+   "ok": true,
+   "g": "marks",
+   "a": "khong co gi",
+   "ms": 6056
+  },
+  {
+   "t": "say",
+   "w": "I've already eaten! (Bà offers more)",
+   "ok": true,
+   "g": "tone",
+   "a": "ăn rối",
+   "ms": 9129,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Bánh mì mười nghìn.",
+   "ok": true,
+   "a": "10.000₫",
+   "ms": 2683
+  },
+  {
+   "t": "situation",
+   "w": "Không có cái này.",
+   "ok": true,
+   "a": "They don't have this one",
+   "ms": 6617
+  },
+  {
+   "t": "situation",
+   "w": "Làm gì?",
+   "ok": true,
+   "a": "Ăn phở.",
+   "ms": 12988,
+   "plays": 1
+  },
+  {
+   "t": "situation",
+   "w": "Ăn cơm chưa?",
+   "ok": false,
+   "a": "Where are you going?",
+   "ms": 15831,
+   "plays": 2
+  },
+  {
+   "t": "situation",
+   "w": "Ăn rồi. Đi làm.",
+   "ok": true,
+   "a": "She has eaten and is off to work",
+   "ms": 10931
+  },
+  {
+   "t": "situation",
+   "w": "Tàu đến rồi!",
+   "ok": true,
+   "a": "The train is here",
+   "ms": 11057,
+   "plays": 1
+  },
+  {
+   "t": "speed",
+   "w": "rét",
+   "ok": true,
+   "a": "cold (of the weather, and how you feel in it)",
+   "ms": 2388
+  },
+  {
+   "t": "speed",
+   "w": "rồi",
+   "ok": true,
+   "a": "already; done",
+   "ms": 4351
+  },
+  {
+   "t": "speed",
+   "w": "Mình là Tom.",
+   "ok": true,
+   "a": "I'm Tom. (with friends)",
+   "ms": 1566
+  },
+  {
+   "t": "speed",
+   "w": "Trời rét quá!",
+   "ok": false,
+   "a": "already; done",
+   "ms": 7459
+  },
+  {
+   "t": "speed",
+   "w": "rồi",
+   "ok": true,
+   "a": "already; done",
+   "ms": 3602
+  },
+  {
+   "t": "speed",
+   "w": "Trời rét quá!",
+   "ok": true,
+   "a": "It's so cold!",
+   "ms": 4903
+  },
+  {
+   "t": "speed",
+   "w": "rét",
+   "ok": false,
+   "a": "to be (is, am, are, with a name or a thing)",
+   "ms": 5236
+  },
+  {
+   "t": "speed",
+   "w": "là",
+   "ok": true,
+   "a": "to be (is, am, are, with a name or a thing)",
+   "ms": 1931
+  },
+  {
+   "t": "speed",
+   "w": "rồi",
+   "ok": true,
+   "a": "already; done",
+   "ms": 6008
+  }
+ ],
+ "issue": 66
+}

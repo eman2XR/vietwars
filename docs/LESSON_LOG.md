@@ -2,6 +2,19 @@
 
 Why each lesson was planned the way it was, newest first. Written by the `/next-lesson` skill.
 
+## 2026-11-30: Issue 19, Like it? ("A rainbow in the snow")
+
+- Data: issue 18, 81% first try, fun "OK" and story "OK" (issue 17: Good, Interesting); misses: rồi taken for cái, có for mình, rồi spelled rối, là typed as minh; rush hour 7/9.
+- What changes and why:
+  - Fun (OK): headline format Two endings (new): every option in real life and the dialogue check has its own reply (`replies`, new in the engine), funny when wrong (Bà: Bia? Không có!). To beat: fun Good.
+  - Story (OK, 8 s read): a livelier subject, the 2018 snow final.
+  - Words from scripts/sentences.py: thích, đây, cần, đang (ready sentences 43 to 53). The ladder allowed five, but the candidates are all abstract (one and a half each), so four.
+  - Review in real context: có (Không có!), làm (Đang làm gì?), rồi (Ăn rồi. as a phone option); nâu in a combo.
+- Extras: bóng đá, à.
+- Story (sources: en 2018 AFC U-23 Championship final, en Vietnam national under-23 football team): bottom in 2016; Park Hang-seo; Australia, Iraq and Qatar on penalties; the first AFC final; snow below −2 °C in Changzhou; Quang Hải's Cầu vồng tuyết; the last-minute loss; Thường Châu tuyết trắng and the nationwide welcome.
+- Pictures: new cover and stamp `snowFinal`; icons like, need, here, now.
+- Reviews: the Vietnamese reviewer replaced Bà's non-sequitur reply (Ừ!) and added Đây này! and Thôi.; the fact-check softened "nobody expected anything"; the design review removed a reply that gave away the next answer, put rồi against đang in the phone question and tightened the check.
+
 ## 2026-11-29: Issue 18, Eaten already? ("The street a train runs through")
 
 - Data: issue 17, 85% first try, "Just right", "Good", 5.5 active minutes; say 3/3, real life 5/5, dialogue 1/1; cái taken for mình, Cái này ngon quá! for How much is this one?, Mấy giờ rồi? for I'm so hungry; rush hour 9/12. The progress review of today found no rule to change.

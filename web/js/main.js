@@ -319,6 +319,8 @@ function startSession(kind, lesson, opts = {}) {
   }
   preload([
     ...(lesson?.situations || []).flatMap((x) => [x.vi, x.reply?.vi, x.replyMissed?.vi].filter(Boolean)),
+    ...(lesson?.situations || []).flatMap((x) => Object.values(x.replies || {}).map((r) => r.vi)),
+    ...(lesson?.dialogues || []).flatMap((d) => Object.values(d.check?.replies || {}).map((r) => r.vi)),
     ...(lesson?.dialogues || []).flatMap((d) => [...d.lines.map((l) => l.vi), d.check.answer]),
     ...words.map((w) => w.vi),
     ...words.flatMap((w) => (w.contrast || []).map((c) => c.vi)),

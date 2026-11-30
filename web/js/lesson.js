@@ -650,6 +650,16 @@ export function runSession(root, session, onDone, onQuit) {
     return `${mixed}${cue ? `<div class="hook cue"><div class="label">${w.remember ? 'Another way to remember it' : 'Memory hook'}</div>${esc(cue)}</div>` : ''}`;
   }
 
+  // Two endings: an option can carry its own reply (`replies`, keyed by the option's text), shown and played after the
+  // learner picks it, right or wrong, so every choice gets an answer.
+  function replyTo(replies, chosen) {
+    const r = replies && replies[chosen];
+    if (!r) return false;
+    stage.querySelector('.feedback-slot').insertAdjacentHTML('afterbegin', `<div class="say-reply"><span class="who">${esc(r.who || '')}</span> <span class="vi">${colorize(r.vi)}</span> ${sayButton(r.vi, 'Play')}<span class="en">${esc(r.en || '')}</span></div>`);
+    play(r.vi);
+    return true;
+  }
+
   function answerBox(w, missed) {
     return `<div class="answer-box">
       ${pic(w, 'small')}
@@ -1023,6 +1033,7 @@ export function runSession(root, session, onDone, onQuit) {
         const shown = spoken ? `<span class="vi">${colorize(price)}</span> ${sayButton(price, 'Hear it')}` : `${esc(price)}.`;
         stage.querySelector('.feedback-slot').innerHTML = `<div class="verdict ${ok ? 'ok' : 'no'}">${ok ? `Right: ${shown}` : `${spoken ? 'Better' : 'It was'}: ${shown}`}</div>
           <div class="answer-box transcript"><div class="label">What was said</div><div class="vi transcript-vi">${colorize(sit.vi)}</div><div class="transcript-en">${esc(sit.en)}</div><div class="row">${sayButton(sit.vi, 'Hear it again')} ${sayButton(sit.vi, 'Slow', 'slow')}</div>${sit.note ? `<p class="note">${esc(sit.note)}</p>` : ''}</div>`;
+        replyTo(sit.replies, chosen);
       };
       if (digits) {
         const form = stage.querySelector('.digits-form');
@@ -1201,7 +1212,7 @@ export function runSession(root, session, onDone, onQuit) {
           else wrong();
           stage.querySelectorAll('.line-en').forEach((x) => (x.hidden = false));
           stage.querySelector('.feedback-slot').innerHTML = `<div class="verdict ${ok ? 'ok' : 'no'}">${ok ? 'Right: ' : 'Better: '}<span class="vi">${colorize(d.check.answer)}</span> ${sayButton(d.check.answer, 'Hear it')}</div>${d.check.note ? `<p class="note">${esc(d.check.note)}</p>` : ''}`;
-          play(d.check.answer);
+          if (!replyTo(d.check.replies, chosen)) play(d.check.answer);
           showNext();
         }),
       );

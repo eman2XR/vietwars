@@ -1401,6 +1401,47 @@ const ICONS = {
       ${[26, 46, 74, 96].map((x) => `<circle class="k-paper" stroke-width="2" cx="${x}" cy="76" r="5"/>`).join('')}
       <path d="M6 84 H114 M10 88 l4 -4 M30 88 l4 -4 M50 88 l4 -4 M70 88 l4 -4 M90 88 l4 -4"/>`,
   },
+  // thích: to like: a coffee with a heart rising from it.
+  like: {
+    tone: 'warm',
+    seed: 319,
+    ink: `<path class="k-paper" stroke-width="2" d="M36 50 H80 L76 84 H40 Z"/>
+      <path stroke-width="1.8" d="M80 58 c10 0 10 14 0 14"/>
+      <path class="k-tint" stroke-width="2" d="M58 40 C46 30 40 18 50 12 C55 9 58 13 58 16 C58 13 61 9 66 12 C76 18 70 30 58 40 Z"/>
+      <path d="M20 88 H100"/>`,
+  },
+  // cần: to need: a hand reaching for a bottle of water just out of reach.
+  need: {
+    tone: 'cool',
+    seed: 321,
+    ink: `<path class="k-pale" stroke-width="2" d="M78 84 V44 C78 38 82 36 82 30 V20 H90 V30 C90 36 94 38 94 44 V84 Z"/>
+      <path class="k-paper" stroke-width="2" d="M14 60 H44 C48 60 50 56 54 56 C58 56 62 58 62 62 C62 66 58 68 54 68 H44 L14 72 Z"/>
+      <path stroke-width="1.6" d="M66 52 l6 -4 M68 62 h8 M66 72 l6 4"/>
+      <path d="M10 88 H110"/>`,
+  },
+  // đây: here: a map pin stuck into the spot where you stand.
+  here: {
+    tone: 'leaf',
+    seed: 323,
+    ink: `<path class="k-pale" stroke-width="1.8" d="M14 70 C40 62 80 62 106 70 L100 86 H20 Z"/>
+      <path class="k-tint" stroke-width="2.2" d="M60 72 C50 56 42 46 42 36 C42 26 50 18 60 18 C70 18 78 26 78 36 C78 46 70 56 60 72 Z"/>
+      <circle class="k-paper" stroke-width="1.8" cx="60" cy="36" r="7"/>
+      <path stroke-width="1.4" d="M48 76 q12 6 24 0"/>`,
+  },
+  // đang: doing it right now: someone on a stool watching a match on a small screen, mid-cheer.
+  now: (() => {
+    const p = person(36, 84, 56, { fill: 'k-tint' });
+    return {
+      tone: 'earth',
+      seed: 325,
+      ink: `${p.ink}
+        <path d="M${n1(36 - p.ws)} ${n1(p.sy + 2)} L${n1(36 - p.ws - 6)} ${n1(p.sy - 14)} M${n1(36 + p.ws)} ${n1(p.sy + 2)} L${n1(36 + p.ws + 6)} ${n1(p.sy - 14)}"/>
+        <path class="k-shade" stroke-width="2" d="M66 36 H110 V68 H66 Z M84 68 L80 78 H96 L92 68"/>
+        <circle class="k-paper" stroke-width="1.6" cx="88" cy="52" r="5"/>
+        <path stroke-width="1.4" d="M74 46 l-4 -3 M104 46 l4 -3"/>
+        <path d="M10 84 H112"/>`,
+    };
+  })(),
 };
 
 function icon(name) {
@@ -2188,7 +2229,26 @@ function trainStreetScene() {
   };
 }
 
-const SCENES = { phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene };
+// Cover for issue 19: the White-snow Changzhou final: a snowy pitch, snow falling, and a free kick curling over the wall
+// into the goal, the rainbow in the snow.
+function snowFinalScene() {
+  const flakes = Array.from({ length: 22 }, (_, i) => [40 + ((i * 53) % 320), 30 + ((i * 37) % 150)]);
+  return {
+    tone: 'cool',
+    paper: blob(200, 126, 172, 102, 107, 11, 0.06),
+    under: '<ellipse class="k-mid" cx="200" cy="214" rx="158" ry="7"/>',
+    ink: `<path class="k-pale" stroke-width="1.8" d="M30 170 C120 160 280 160 370 170 V206 H30 Z"/>
+      <path class="k-paper" stroke-width="2.4" d="M270 100 H360 V170 H270 Z"/>
+      <path stroke-width="1" d="M270 114 H360 M270 128 H360 M270 142 H360 M270 156 H360 M288 100 V170 M306 100 V170 M324 100 V170 M342 100 V170"/>
+      ${[150, 166, 182].map((x) => person(x, 176, 44, { fill: 'k-shade' }).ink).join('')}
+      <circle class="k-paper" stroke-width="2" cx="70" cy="184" r="8"/>
+      <path stroke-width="2.2" stroke-dasharray="5 5" d="M80 178 C130 60 250 50 300 128"/>
+      <circle class="k-paper" stroke-width="2" cx="300" cy="128" r="7"/>
+      ${flakes.map(([x, y]) => `<circle class="k-paper" stroke-width="1.2" cx="${x}" cy="${y}" r="2.6"/>`).join('')}`,
+  };
+}
+
+const SCENES = { phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene };
 
 function scene(name) {
   const make = SCENES[name];

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "reviewedAt": "2026-11-29",
   "goal": "Basic conversation at a dinner table (a meal with a Hà Nội family or friends) and understanding basic street talk (sellers, waiters, drivers, neighbours) in Northern Vietnamese. Vocabulary keeps growing, and from issue 6 every issue also teaches one sentence frame and one short dialogue built from known words, alternating between the table and the street (the learner set this goal on 2026-11-22; see docs/PEDAGOGY.md, Conversation).",
   "phases": [
@@ -326,8 +326,8 @@
         "thích",
         "làm"
       ],
-      "notes": "Order set 2026-11-29 from the learner's core 100 list (data/core_100.json) and the frequency list. From the learner's core 100: Tôi không hiểu. Nói chậm thôi. Tôi thích phở. Cần không? Issue 18 (2026-11-29): có, làm, rồi, là (the top of the frequency list); nói, nghe, hiểu, cần, thích next.",
-      "lesson": "lesson-18"
+      "notes": "Order set 2026-11-29 from the learner's core 100 list (data/core_100.json) and the frequency list. From the learner's core 100: Tôi không hiểu. Nói chậm thôi. Tôi thích phở. Cần không? Issue 18 (2026-11-29): có, làm, rồi, là (the top of the frequency list); nói, nghe, hiểu, cần, thích next. Issue 19 (2026-11-30): thích, đây, cần, đang; nói, nghe, hiểu next.",
+      "lesson": "lesson-19"
     },
     {
       "id": "questions",

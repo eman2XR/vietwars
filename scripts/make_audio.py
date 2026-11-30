@@ -33,6 +33,7 @@ def lesson_texts(lesson):
     texts.extend(c["vi"] for c in lesson.get("combos", []))
     texts.extend(x["vi"] for x in lesson.get("situations", []))
     texts.extend([r["vi"] for x in lesson.get("situations", []) for r in (x.get("reply"), x.get("replyMissed")) if r and r.get("vi")])
+    texts.extend([r["vi"] for x in lesson.get("situations", []) + [d.get("check", {}) for d in lesson.get("dialogues", [])] for r in (x.get("replies") or {}).values() if r.get("vi")])
     for d in lesson.get("dialogues", []):
         texts.extend(line["vi"] for line in d.get("lines", []))
         texts.append(d.get("check", {}).get("answer", ""))

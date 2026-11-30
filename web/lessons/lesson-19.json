@@ -1,0 +1,424 @@
+{
+  "id": "lesson-19",
+  "number": 19,
+  "title": "Like it?",
+  "vi": "Thích không?",
+  "theme": "likes and needs (thích, đây, cần, đang); every choice gets a reply; the snow final of 2018",
+  "intro": "Four everyday words: thích (to like), đây (here), cần (to need) and đang (doing it now). This time every answer you pick gets a reply, right or wrong, so you hear what would really happen.",
+  "cover": {
+    "picture": {
+      "kind": "scene",
+      "name": "snowFinal"
+    }
+  },
+  "feature": {
+    "kicker": "Vietnam's football",
+    "title": "A rainbow in the snow",
+    "dek": "In January 2018 a young Vietnamese team few expected much from reached Asia's final, played it in a snowstorm, and came home heroes.",
+    "intro": "Vietnam loves football. In 2016 its under-23 team had finished bottom of the Asian championship, with three defeats. Two years later, under the South Korean coach Park Hang-seo, the same tournament became a story the country still tells.",
+    "beats": [
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "now"
+        },
+        "text": "In the group stage they lost to South Korea, then beat Australia 1–0 and drew with Syria. In the quarter-final against Iraq it was 3–3 after 120 minutes, and Vietnam won on penalties; in the semi-final against Qatar, 2–2, and penalties again."
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "like"
+        },
+        "text": "That made Vietnam the first Southeast Asian team since 1999 to play in the final of an AFC tournament, and the first final of an AFC competition in the country's football history."
+      },
+      {
+        "picture": {
+          "kind": "scene",
+          "name": "snowFinal"
+        },
+        "text": "The final, against Uzbekistan on 27 January 2018 in Changzhou, China, was played in heavy snow at below −2 °C; at half-time the pitch had to be cleared of snow. Nguyễn Quang Hải's curling free kick, Cầu vồng tuyết, the rainbow in the snow, made it 1–1."
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "here"
+        },
+        "text": "Uzbekistan scored the winner in the last minute of extra time. The match is still remembered as Thường Châu tuyết trắng, white-snow Changzhou, and the team received a nationwide welcome when they came home."
+      }
+    ],
+    "sources": [
+      {
+        "title": "2018 AFC U-23 Championship final",
+        "url": "https://en.wikipedia.org/wiki/2018_AFC_U-23_Championship_final"
+      },
+      {
+        "title": "Vietnam national under-23 football team",
+        "url": "https://en.wikipedia.org/wiki/Vietnam_national_under-23_football_team"
+      }
+    ]
+  },
+  "words": [
+    {
+      "vi": "thích",
+      "en": "to like",
+      "picture": {
+        "kind": "icon",
+        "name": "like"
+      },
+      "hook": "A sip of a coffee you love, and a quick, rising \"tick!\" of approval: thích, to like.",
+      "tip": "th is a t with a puff of air; ich is a short \"ick\"; sắc: rise.",
+      "note": "thích: the heart over the coffee. Mình thích cà phê. I like coffee. Thích không? Like it?"
+    },
+    {
+      "vi": "đây",
+      "en": "here; this (pointing)",
+      "picture": {
+        "kind": "icon",
+        "name": "here"
+      },
+      "hook": "You stamp on the spot and call \"day!\", kept level: đây, here.",
+      "tip": "đ is a full d; ây is a short \"uh\" gliding to ee, a little shorter than English \"day\"; level.",
+      "note": "đây: the pin in the map. Ở đây. Here. Đây là bạn mình. This is my friend.",
+      "contrast": [
+        {
+          "vi": "đầy",
+          "en": "full"
+        }
+      ]
+    },
+    {
+      "vi": "cần",
+      "en": "to need",
+      "picture": {
+        "kind": "icon",
+        "name": "need"
+      },
+      "hook": "Thirsty, you reach for the bottle: \"kun...\", sinking: cần, to need.",
+      "tip": "c is a k without a puff of air; â is a short \"uh\"; end on n; huyền: low and falling.",
+      "note": "cần: the hand reaching for the water. Cần gì? Need what? Không cần. No need."
+    },
+    {
+      "vi": "đang",
+      "en": "(doing it) right now, -ing",
+      "picture": {
+        "kind": "icon",
+        "name": "now"
+      },
+      "hook": "Mid-cheer at the match: \"dahng!\", level: đang, doing it right now.",
+      "tip": "đ is a full d; a is long; end on ng; level.",
+      "note": "đang: the fan watching right now. Đang làm gì? What are you doing (now)? Đang ăn. Eating.",
+      "contrast": [
+        {
+          "vi": "đắng",
+          "en": "bitter"
+        }
+      ]
+    }
+  ],
+  "review": [
+    "làm",
+    "rồi",
+    "có",
+    "nâu"
+  ],
+  "grammar": {
+    "title": "Thích, cần, đang: put them before the verb or thing",
+    "text": "Thích and cần go before what you like or need: Thích cà phê. Cần nước. Đang goes before what you are doing now: Đang ăn. Answer with the word alone: Thích! Không cần.",
+    "examples": [
+      {
+        "vi": "Đang làm gì?",
+        "en": "What are you doing (now)?"
+      },
+      {
+        "vi": "Không cần.",
+        "en": "No need."
+      }
+    ]
+  },
+  "combos": [
+    {
+      "vi": "Mình thích cà phê.",
+      "en": "I like coffee."
+    },
+    {
+      "vi": "Cần gì?",
+      "en": "Need what? What do you need?"
+    },
+    {
+      "vi": "Không cần.",
+      "en": "No need."
+    },
+    {
+      "vi": "Đây là bạn mình.",
+      "en": "This is my friend."
+    },
+    {
+      "vi": "Đang làm gì?",
+      "en": "What are you doing (now)?"
+    },
+    {
+      "vi": "Ăn rồi.",
+      "en": "Already eaten."
+    },
+    {
+      "vi": "Có nước không?",
+      "en": "Do you have water?"
+    },
+    {
+      "vi": "Thích nâu đá.",
+      "en": "I like iced milk coffee."
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "What Bà will cook",
+      "setting": "table",
+      "picture": {
+        "kind": "icon",
+        "name": "cook"
+      },
+      "lines": [
+        {
+          "who": "Bà",
+          "vi": "Cháu thích ăn gì?",
+          "en": "What do you like to eat?"
+        },
+        {
+          "who": "You",
+          "vi": "Bún chả!",
+          "en": "Bún chả!",
+          "you": true
+        },
+        {
+          "who": "Bà",
+          "vi": "Ngày mai bà nấu. Cần gì nữa không?",
+          "en": "I'll cook it tomorrow. Need anything else?"
+        }
+      ],
+      "check": {
+        "ask": "You're full. Say your answer aloud first, then pick it. Each answer gets a reply.",
+        "options": [
+          "Không cần.",
+          "Cần bia.",
+          "Đây."
+        ],
+        "answer": "Không cần.",
+        "note": "Không cần: no need. Cần bia: need beer; Đây: here. nữa: more.",
+        "replies": {
+          "Không cần.": {
+            "who": "Bà",
+            "vi": "Ừ!",
+            "en": "OK!"
+          },
+          "Cần bia.": {
+            "who": "Bà",
+            "vi": "Bia? Không có!",
+            "en": "Beer? There isn't any!"
+          },
+          "Đây.": {
+            "who": "Bà",
+            "vi": "Gì?",
+            "en": "What?"
+          }
+        }
+      }
+    }
+  ],
+  "situations": [
+    {
+      "who": "Friend, at a bia hơi corner",
+      "picture": {
+        "kind": "icon",
+        "name": "now"
+      },
+      "vi": "Thích bóng đá không?",
+      "en": "Like football?",
+      "ask": "The match is on. You love football. What do you answer?",
+      "options": [
+        "Thích!",
+        "Không thích.",
+        "Cần."
+      ],
+      "answer": "Thích!",
+      "note": "bóng đá: football.",
+      "replies": {
+        "Thích!": {
+          "who": "Friend",
+          "vi": "Đi xem nhé!",
+          "en": "Let's watch, then!"
+        },
+        "Không thích.": {
+          "who": "Friend",
+          "vi": "Không à?",
+          "en": "No?!"
+        },
+        "Cần.": {
+          "who": "Friend",
+          "vi": "Cần gì?",
+          "en": "Need what?"
+        }
+      }
+    },
+    {
+      "who": "Seller",
+      "picture": {
+        "kind": "icon",
+        "name": "stall"
+      },
+      "vi": "Cần gì?",
+      "en": "What do you need?",
+      "ask": "You are thirsty. What do you answer?",
+      "options": [
+        "Nước.",
+        "Đây.",
+        "Thích."
+      ],
+      "answer": "Nước.",
+      "replies": {
+        "Nước.": {
+          "who": "Seller",
+          "vi": "Đây!",
+          "en": "Here you go!"
+        },
+        "Đây.": {
+          "who": "Seller",
+          "vi": "Gì?",
+          "en": "What?"
+        },
+        "Thích.": {
+          "who": "Seller",
+          "vi": "Thích gì?",
+          "en": "Like what?"
+        }
+      }
+    },
+    {
+      "who": "Seller",
+      "picture": {
+        "kind": "icon",
+        "name": "need"
+      },
+      "vi": "Nước bốn nghìn.",
+      "en": "Water, 4,000.",
+      "ask": "How much is the water?",
+      "options": [
+        "4.000₫",
+        "40.000₫",
+        "14.000₫"
+      ],
+      "answer": "4.000₫",
+      "note": "One number before nghìn: bốn nghìn, 4.000."
+    },
+    {
+      "who": "You, at a market stall",
+      "picture": {
+        "kind": "icon",
+        "name": "like"
+      },
+      "say": "I like this one! (to a friend)",
+      "vi": "Thích cái này.",
+      "accept": [
+        "Thích cái này.",
+        "Mình thích cái này.",
+        "Mình thích cái này lắm."
+      ],
+      "en": "I like this one.",
+      "ask": "Your friend asks which shirt. Point and say you like this one."
+    },
+    {
+      "who": "You, in a crowd",
+      "picture": {
+        "kind": "icon",
+        "name": "here"
+      },
+      "say": "Here! (your friend can't find you)",
+      "vi": "Đây!",
+      "accept": [
+        "Đây!",
+        "Ở đây!",
+        "Mình ở đây!",
+        "Đây này!"
+      ],
+      "en": "Here!",
+      "ask": "Your friend is looking for you in the crowd after the match. Call out."
+    },
+    {
+      "who": "You",
+      "picture": {
+        "kind": "icon",
+        "name": "need"
+      },
+      "say": "No need! (the seller offers a bag)",
+      "vi": "Không cần.",
+      "accept": [
+        "Không cần.",
+        "Không cần đâu.",
+        "Không cần ạ.",
+        "Thôi, không cần.",
+        "Thôi."
+      ],
+      "en": "No need.",
+      "ask": "The seller holds out a plastic bag. You don't need it."
+    },
+    {
+      "who": "Friend, on the phone",
+      "picture": {
+        "kind": "icon",
+        "name": "phone"
+      },
+      "vi": "Đang làm gì?",
+      "en": "What are you doing?",
+      "ask": "You are watching the football. What do you answer?",
+      "options": [
+        "Xem bóng đá.",
+        "Thích.",
+        "Ăn rồi."
+      ],
+      "answer": "Xem bóng đá.",
+      "replies": {
+        "Xem bóng đá.": {
+          "who": "Friend",
+          "vi": "Ở đâu?",
+          "en": "Where?"
+        },
+        "Thích.": {
+          "who": "Friend",
+          "vi": "Thích gì?",
+          "en": "Like what?"
+        },
+        "Ăn rồi.": {
+          "who": "Friend",
+          "vi": "Ăn rồi? Đang làm gì?",
+          "en": "Already eaten? But what are you doing now?"
+        }
+      }
+    },
+    {
+      "who": "Friend",
+      "picture": {
+        "kind": "icon",
+        "name": "intro"
+      },
+      "vi": "Đây là bạn mình.",
+      "en": "This is my friend.",
+      "ask": "Your friend turns to someone next to her. What is she doing?",
+      "options": [
+        "Introducing her friend",
+        "Asking the price",
+        "Saying goodbye"
+      ],
+      "answer": "Introducing her friend"
+    }
+  ],
+  "challenge": {
+    "title": "Street challenge",
+    "text": "Tell someone one thing you like today: Mình thích ... (cà phê, phở, Hà Nội). When a seller offers a bag you don't need, say Không cần."
+  },
+  "stamp": {
+    "label": "Tuyết trắng",
+    "picture": {
+      "kind": "scene",
+      "name": "snowFinal"
+    }
+  }
+}
