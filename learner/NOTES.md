@@ -1,5 +1,7 @@
 Things the learner said in conversation, newest first. Add to this file whenever the learner gives feedback outside the app.
 
+- 2026-11-29 (Ask a question, issue 17): asked how to say this one, what is this, what is that (the editor gave Cái kia gì?), and for more examples (Bia gì? Nước gì?). Issue 17: 85%, Just right, Good.
+
 - 2026-11-29: "keep my rule about keeping sentences short when possible for now. Even if not perfectly correct grammatically or doesn't show politeness, the key is to be able to get the message across for now, in the most basic way." docs/PEDAGOGY.md now says this beats every list and every reviewer's request for fuller forms; sentences from data/sentences_300.json are cut to their bare message before use.
 
 - 2026-11-29: shared 300 Northern beginner sentences by category, saved as data/sentences_300.json. scripts/sentences.py: 16 ready to say; mình would complete 7 more (taught only in combos so far), then có, trời, gì, cho.

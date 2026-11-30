@@ -53,7 +53,9 @@ export function realLifeFor(history, lessons, { max = 3, random = Math.random } 
   const lines = lessons
     .filter((l) => played.has(l.id))
     .flatMap((l) => l.situations || [])
-    .filter((s) => !shownLast.has(s.say ? s.say : s.vi));
+    .filter((s) => !shownLast.has(s.say ? s.say : s.vi))
+    // Short lines only (the learner's Functional first rule): early issues have long bills that newer ones avoid.
+    .filter((s) => s.vi.trim().split(/\s+/).length <= 8);
   const isPrice = (s) => Boolean(s.digits) || (s.options || []).some((o) => /₫/.test(o)) || /\d/.test(s.say || '');
   const ranked = lines
     .map((s) => ({ s, v: (score.get(s.say ? s.say : s.vi) || 0) + (isPrice(s) ? 1.5 : 0) + random() }))

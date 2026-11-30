@@ -1,0 +1,75 @@
+{
+ "talkId": "mx2gkivw-isx3tr",
+ "startedAt": "2026-11-29T23:16:31.009Z",
+ "endedAt": "2026-11-29T23:18:41.214Z",
+ "device": "iPhone",
+ "context": "In issue 17, \"This one!\" (pointing and asking (cái, này, gì, mình); at a bún chả shop; the bún chả Obama ate), on a feedback screen.\nThis issue's new words: cái (thing; the word before an object), gì (what), này (this (right here)), mình (I, me (with friends); oneself).\nThis issue's sentence frame: Cái này. Cái gì? This one. What?\nThis issue's story: The president's bún chả. Bún chả is grilled pork with rice noodles, herbs and a bowl of dipping sauce, and it is thought to come from Hà Nội. In 1959 the food writer Vũ Bằng described Hà Nội as a town \"transfixed by bún chả\".\nIssues played: 1 Phở and friends; 2 Big numbers and prices; 3 One to ten, properly; 4 People and family; 5 At the market; 6 At the table; 7 Getting around; 8 A numbers clinic; 9 Your turn to haggle; 10 Hello in six tones; 11 So hot, so cold; 12 I want to ...; 13 Where is the market?; 14 One iced milk coffee; 15 Mix-up clinic; 16 What time?.\nWords the learner has met: gà (chicken), bò (beef; cow), cá (fish), trăm (hundred), nghìn (thousand), triệu (million), mươi (-ty, the tens (as in 20)), lăm (five, after the tens (as in 15 and 25)), linh (zero (for an empty tens place, as in 105)), rưỡi (and a half (after a unit)), tiền (money), bao nhiêu (how much, how many), đắt (expensive), rẻ (cheap), hơn (-er; more (after the describing word: cheap + more = cheaper)), nữa (more, another), bốn (four), tám (eight), chín (nine (also: ripe, cooked)), ba (three), một (one), hai (two), năm (five (also: year)), sáu (six), bảy (seven), mười (ten), tên (name), tôi (I, me (neutral; safe with strangers)), anh (older brother; you (to a man a bit older)), chị (older sister; you (to a woman a bit older)), em (younger brother or sister; you (to someone younger)), cô (aunt; you (to a woman a bit younger than your parents)), chú (uncle; you (to a man a bit younger than your parents)), ông (grandfather; you (to an old man)), bạn (friend; you (to someone your own age)), bà (grandmother; you (to an old woman)), mua (to buy), quả (fruit; also the counting word for fruit), cam (orange (the fruit)), chuối (banana), cân (a kilo; also: scale, to weigh), thịt (meat), bớt (to take some off (a price); to reduce), hết (in total (of a bill); also: used up, sold out), mời (to invite; please (go ahead, have some)), cháu (grandchild, niece or nephew; I (to your parents' or grandparents' generation)), bát (bowl (a rice bowl)), đũa (chopsticks), canh (soup (a clear broth eaten with rice)), no (full (after eating)), vâng (yes (polite, to someone older)), uống (to drink), xe ôm (motorbike taxi), đâu (where), trái (left (the side)), gần (near, close by), rẽ (to turn (at a corner)), phải (right (the side)), nhăm (five after the tens, a casual spoken form of lăm (as in 25)), mốt (one at the end of 21, 31 ... 91 (11 stays mười một)), tư (four at the end of 24, 34 ... 94 (14 stays mười bốn)), chục (a set of ten things, as sellers count (ten eggs)), hàng (wares, goods; a shop or stall that sells them), được (OK, all right; can be done), lấy (to take; I'll have (at a stall or at the table)), trứng (egg), chào (hello; goodbye), biết (to know (a fact, or how to do something)), khỏe (well, healthy; strong), xin lỗi (sorry; excuse me), gặp (to meet (someone)), nóng (hot), rét (cold (of the weather, and how you feel in it)), đẹp (beautiful, pretty; good-looking), đói (hungry), nấu (to cook), xem (to watch; to look at), ngủ (to sleep), muốn (to want (to)), quán (a small eatery, café or bar), nhà (house; home), chợ (a market), hồ (a lake), đá (ice (also: stone)), nâu (brown; in a Hà Nội café, coffee with milk), đường (sugar (also: road)), ít (a little; few), bia (beer), lạnh (cold (of drinks and food; also of the weather)), hôm nay (today), điện thoại (phone), ngày mai (tomorrow), giờ (o'clock; hour).\nWords they already knew: phở, cơm, bún, bánh mì, rau, nước, trà, cà phê, ngon, đồng.\nWords still weak: gà, bò, nghìn, bao nhiêu, ông, cam, chuối, cháu, đũa, nhăm, xin lỗi, nấu, nâu, đường, bia, lạnh, hôm nay, điện thoại, ngày mai, giờ.",
+ "model": "gemini-2.5-flash-native-audio-latest",
+ "turns": [
+  {
+   "who": "editor",
+   "text": "Xin chào! Ask me anything about this screen, out loud or by typing."
+  },
+  {
+   "who": "you",
+   "text": "How do you say this one now?"
+  },
+  {
+   "who": "editor",
+   "text": "To say \"this one,\" you say \"Cái này.\"\nCái này.\nCái này. This one."
+  },
+  {
+   "who": "you",
+   "text": "我把開來"
+  },
+  {
+   "who": "editor",
+   "text": "That's a good combination of the new words!\n\"Cái này gì\" is close to \"what is this?\"\nCái này gì?\nCái này gì? What is this?"
+  },
+  {
+   "who": "you",
+   "text": "Is it close there or is it is this how you say what is this?"
+  },
+  {
+   "who": "editor",
+   "text": "That is exactly how you say \"what is this?\"\n\"Cái\" means thing, \"này\" means \"this\", and \"gì\" means \"what\", so it's direct."
+  },
+  {
+   "who": "you",
+   "text": "What about what is that?"
+  },
+  {
+   "who": "editor",
+   "text": "For \"what is that,\" you could say \"Cái kia gì?\" using \"kia\" for \"that.\"\nCái kia gì?\nCái kia gì? What is that?"
+  },
+  {
+   "who": "you",
+   "text": "is at the end."
+  },
+  {
+   "who": "editor",
+   "text": "In these simple questions, \"gì\" does typically go at the end. It's a common structure."
+  },
+  {
+   "who": "you",
+   "text": "and give me some other examples."
+  },
+  {
+   "who": "you",
+   "text": "give me some other examples."
+  },
+  {
+   "who": "editor",
+   "text": "Sure, you could say \"Bia gì?\" to ask \"What kind of beer?\"\nBia gì?\nBia gì? What kind of beer? Or \"Nước gì?\" for \"What drink?\"\nNước gì?\nNước gì? What drink?"
+  },
+  {
+   "who": "you",
+   "text": "Nút gì?"
+  },
+  {
+   "who": "editor",
+   "text": "It's \"nước\" gì,\" with \"nước\" meaning drink or water.\nNước gì?\nNước gì? What drink?"
+  }
+ ],
+ "issue": 63
+}

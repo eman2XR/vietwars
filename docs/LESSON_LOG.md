@@ -2,6 +2,10 @@
 
 Why each lesson was planned the way it was, newest first. Written by the `/next-lesson` skill.
 
+## 2026-11-29: Progress review
+
+- See `learner/REVIEW.md`: Just right four issues running, fun Good or Fun three in five, say questions 8 of 8 with tiles; reviews now take only short real-life lines.
+
 ## 2026-11-29: Issue 17, This one! ("The president's bún chả")
 
 - Data: issue 16, 71% first try, 6.1 active minutes; meaning confusions between new and review words (ngày mai taken for giờ, giờ for bớt, lạnh for bớt, điện thoại for biết); typing nai mai, hom ngay, bien thoi; the call's last turn picked Today at 7. The learner shared word lists (data/core_300.json as the main one, data/top_300.json, data/core_100.json) and 300 Northern sentences (data/sentences_300.json), and asked again for the shortest functional lines.

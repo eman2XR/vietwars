@@ -1,30 +1,27 @@
-# Progress review, 2026-11-27
+# Progress review, 2026-11-29
 
 ## Where things stand
 
-- 23 sessions in seven days: 13 issues and 9 reviews (plus one issue closed midway in issue 4). The learner plays every day and keeps the review desk clear.
-- 93 words met and 10 on the known list; 66 of the 93 hold up by meaning (0.8 or more), up from 54 of 85 yesterday. About 76 of the phase target of 300, a quarter of the way. Milestones: 75 reached, Tú tài at 100 is about 7 words away.
-- First try is rising: 61%, 73%, 81% in issues 11 to 13. Listening after the two-at-a-time change: 15/18 and 15/19 (8/15 before). Real life 4/5 twice. Reviews 70%, 100%, 87%.
-- Ratings: difficulty Just right twice (13 not rated), fun OK, OK after Good in issue 11, story Interesting three times running; 5.2 minutes on issue 13's story.
+- 30 sessions in nine days: 17 issues and 12 reviews. The learner plays every day and keeps the review desk clear.
+- About 108 words (97 in the review deck and 11 known); 78 of the 107 met hold up by meaning. Milestone 100, Tú tài, is reached; Cử nhân is at 150.
+- Against the learner's own lists: 87 of the core 300 (data/core_300.json), 56 of the top 300; 31 of the 300 beginner sentences can be said with words already taught (16 before issue 17).
+- Issues 13 to 17: first try 81%, 91%, 78%, 71%, 85%; difficulty "Just right" four times running; fun OK, Good, Fun, OK, Good; story "Interesting" every time.
+- Since the word tiles: say questions 8 of 8 (issues 15 to 17), against 4 of 15 typed before. Real life 15 of 16, dialogue checks 3 of 3.
+- Reviews 70% to 87%; the misses are old number and price lines and rét, nâu, gà, chuối, cam.
 
 ## What is working / what is not
 
-- Working: four concrete words met two at a time, short issues (35 answers, about 10 to 13 minutes), the stories, real life, the new cues after a miss, Ask a question (used for real questions: muốn and về, đi and về, cô for an auntie).
+- Working: Functional first (short lines on both sides), word tiles, the chains (order, call, point and ask), varied formats (fun Good or Fun three times in five), the mix-up clinic, words chosen from the learner's lists and the frequency data, Ask a question (used every issue to go further: Cái kia gì? Nước gì?).
 - Not working:
-  - **Say questions: 4 of 15 right over issues 9 to 13** (1/3, 1/3, 1/3, 1/3, 0/3). The typed answers show the problem is typing a whole sentence without a Vietnamese keyboard, not knowing it: "nam" for Năm nghìn, "toi di nga" for Mình muốn về nhà, "sin loi doi cha" for Xin lỗi chị, chợ ở đâu ạ?.
-  - **Dialogue checks: right in issues 11 and 12, wrong in 8, 9, 10 and 13.** The two that worked asked for the reply the scene itself called for; issue 13's needed an inference (still choosing oranges, so at the market) and failed.
-  - Rush hour gave no feedback per answer (the learner: "I don't see whether I am right or wrong").
-  - Ask a question: the learner wanted it to greet first, a smaller sheet, and fewer microphone prompts.
-  - Fun is stuck at OK outside issue 11.
+  - The review desk's "real life again" was picking long bills from early issues (Hai phở gà, một trà đá, hết một trăm linh năm nghìn ạ.), which break the learner's short-sentence rule and failed again.
+  - Rush hour slipped a little (9 of 12 in issue 17).
+  - New and review words still cross by meaning in listening when both are short function words (cái taken for mình; Mấy giờ rồi? for Mình đói quá.).
 
 ## Changes made
 
-- **Say questions take word tiles** (`sayTiles` in `web/js/lesson.js`): the words of the model answer plus two tone variants, tapped in order into the same answer box (typing still works; the tone keys appear only when typing). The learner is asked to say the line aloud first. Grading is unchanged; events record `tiles`. To beat: 2 of 3 say questions right.
-- **Rush hour shows each answer**: the right option is marked, with "Right" or the word and its meaning, for 0.6 s (right) or 1.3 s (wrong) before the next one.
-- **Ask a question** greets first, keeps the microphone for three minutes after a conversation (so it does not ask again right away), and stays at about half the screen with the transcript scrolling inside.
-- **docs/PEDAGOGY.md**: dialogue checks ask for the reply the scene states, not one that needs an inference; the load ladder keeps issue 14 at four words (issue 12 was 73%, under the 75% needed twice for +1).
+- The review desk takes only short real-life lines (eight syllables or fewer) from earlier issues (`realLifeFor` in web/js/adapt.js, with a test).
+- No rule changes: the last five issues support the current rules (load ladder at four, Functional first, a new headline format each time, a clinic every fifth issue: issue 20).
 
 ## Suggestions for the learner
 
-- On a say question, say the line out loud before you tap the tiles: the tiles check what you said.
-- To stop the microphone prompt for good, allow the microphone for the site in Safari (on the iPhone: the aA button in the address bar, then Website Settings, then Microphone: Allow).
+- Keep asking in Ask a question when a phrase sparks another (that is how Cái kia gì? came up); kia, đó and có are next.

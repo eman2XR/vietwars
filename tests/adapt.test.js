@@ -117,3 +117,9 @@ test('situations in a chain play together and in order', async () => {
     assert.equal(order.length, 6);
   }
 });
+
+test('real life in a review leaves out long lines from early issues', () => {
+  const lessons = [{ id: 'a', situations: [{ vi: 'Hai phở gà, một trà đá, hết một trăm linh năm nghìn ạ.', options: ['x'], answer: 'x' }, { vi: 'Ba nghìn.', options: ['3.000₫'], answer: '3.000₫' }] }];
+  const history = [{ kind: 'lesson', lessonId: 'a', events: [{ t: 'situation', w: 'Hai phở gà, một trà đá, hết một trăm linh năm nghìn ạ.', ok: false }] }];
+  assert.deepEqual(realLifeFor(history, lessons, { max: 3 }).map((s) => s.vi), ['Ba nghìn.']);
+});

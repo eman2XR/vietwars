@@ -1,0 +1,724 @@
+{
+ "schema": 3,
+ "resultId": "b55e775c-aa7d-4525-b46f-a133d5b50159",
+ "kind": "lesson",
+ "lessonId": "lesson-17",
+ "lessonTitle": "This one!",
+ "appVersion": "5",
+ "style": "paper",
+ "device": "iPhone",
+ "startedAt": "2026-11-29T23:08:06.727Z",
+ "finishedAt": "2026-11-29T23:18:43.299Z",
+ "durationSec": 637,
+ "summary": {
+  "firstTryAccuracy": 0.85,
+  "exercises": 27,
+  "bestStreak": 14,
+  "grade": "merit",
+  "speedScore": 260,
+  "speedAnswered": 12,
+  "speedCorrect": 9,
+  "bestCombo": 6
+ },
+ "article": {
+  "readSec": 18,
+  "factsShown": 0
+ },
+ "quiz": null,
+ "situations": {
+  "correct": 8,
+  "total": 8
+ },
+ "dialogues": {
+  "correct": 1,
+  "total": 1
+ },
+ "timing": {
+  "words": 65,
+  "drills": 112,
+  "conversation": 22,
+  "reallife": 78,
+  "rush": 36,
+  "article": 18,
+  "pauses": 1,
+  "longestPauseSec": 69
+ },
+ "toneMarks": "relaxed",
+ "words": [
+  {
+   "vi": "cái",
+   "en": "thing; the word before an object",
+   "failures": 2,
+   "timeSec": 19,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 18,
+   "share": 0.5,
+   "meaning": 0.5,
+   "form": 0.5,
+   "stars": 1,
+   "firstTry": {
+    "listen": false,
+    "spell": true,
+    "type": "wrong"
+   },
+   "attempts": 6,
+   "msMedian": 2933,
+   "known": false
+  },
+  {
+   "vi": "gì",
+   "en": "what",
+   "failures": 0,
+   "timeSec": 15,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 8,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "reverse": true,
+    "type": "tone"
+   },
+   "attempts": 4,
+   "msMedian": 4067,
+   "known": false
+  },
+  {
+   "vi": "này",
+   "en": "this (right here)",
+   "failures": 0,
+   "timeSec": 7,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 14,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "spell": true,
+    "type": "tone"
+   },
+   "attempts": 4,
+   "msMedian": 2033,
+   "known": false
+  },
+  {
+   "vi": "mình",
+   "en": "I, me (with friends); oneself",
+   "failures": 0,
+   "timeSec": 9,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 24,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "spell": true,
+    "type": "tone"
+   },
+   "attempts": 4,
+   "msMedian": 2283,
+   "known": false
+  },
+  {
+   "vi": "ngày mai",
+   "en": "tomorrow",
+   "failures": 0,
+   "timeSec": 2,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 2316,
+   "known": false
+  },
+  {
+   "vi": "giờ",
+   "en": "o'clock; hour",
+   "failures": 0,
+   "timeSec": 3,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 3067,
+   "known": false
+  },
+  {
+   "vi": "điện thoại",
+   "en": "phone",
+   "failures": 0,
+   "timeSec": 3,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 3434,
+   "known": false
+  },
+  {
+   "vi": "biết",
+   "en": "to know (a fact, or how to do something)",
+   "failures": 0,
+   "timeSec": 4,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 3500,
+   "known": false
+  }
+ ],
+ "warmup": [],
+ "toneConfusions": [],
+ "meaningConfusions": [
+  {
+   "target": "cái",
+   "chose": "I, me (with friends); oneself",
+   "t": "listen"
+  },
+  {
+   "target": "Cái này ngon quá!",
+   "chose": "How much is this one?",
+   "t": "listen"
+  },
+  {
+   "target": "Mấy giờ rồi?",
+   "chose": "I'm so hungry. (with friends)",
+   "t": "listen"
+  },
+  {
+   "target": "biết",
+   "chose": "I'm so hungry. (with friends)",
+   "t": "speed"
+  },
+  {
+   "target": "Điện thoại này bao nhiêu?",
+   "chose": "How much is this one?",
+   "t": "speed"
+  },
+  {
+   "target": "cái",
+   "chose": "this (right here)",
+   "t": "speed"
+  }
+ ],
+ "typed": [
+  {
+   "target": "mình",
+   "answer": "minh",
+   "grade": "tone",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 2382
+  },
+  {
+   "target": "cái",
+   "answer": "cay",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1470
+  },
+  {
+   "target": "gì",
+   "answer": "gi",
+   "grade": "tone",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 2021
+  },
+  {
+   "target": "này",
+   "answer": "nay",
+   "grade": "tone",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1841
+  },
+  {
+   "target": "cái",
+   "answer": "cái",
+   "grade": "perfect",
+   "tiles": true,
+   "retry": true
+  }
+ ],
+ "feedback": {
+  "difficulty": "Just right",
+  "fun": "Good",
+  "article": "Interesting",
+  "hardest": [
+   "cái",
+   "mình",
+   "ngày mai"
+  ],
+  "wantNext": null,
+  "note": null
+ },
+ "events": [
+  {
+   "t": "meet",
+   "w": "cái",
+   "ms": 18149
+  },
+  {
+   "t": "meet",
+   "w": "gì",
+   "ms": 8050
+  },
+  {
+   "t": "listen",
+   "w": "gì",
+   "ok": true,
+   "a": "what",
+   "ms": 6118
+  },
+  {
+   "t": "listen",
+   "w": "cái",
+   "ok": true,
+   "a": "thing; the word before an object",
+   "ms": 4533
+  },
+  {
+   "t": "meet",
+   "w": "này",
+   "ms": 13952,
+   "plays": 1
+  },
+  {
+   "t": "meet",
+   "w": "mình",
+   "ms": 24413,
+   "plays": 5
+  },
+  {
+   "t": "listen",
+   "w": "mình",
+   "ok": true,
+   "a": "I, me (with friends); oneself",
+   "ms": 2283
+  },
+  {
+   "t": "listen",
+   "w": "này",
+   "ok": true,
+   "a": "this (right here)",
+   "ms": 1700
+  },
+  {
+   "t": "listen",
+   "w": "mình",
+   "ok": true,
+   "a": "I, me (with friends); oneself",
+   "ms": 1617
+  },
+  {
+   "t": "listen",
+   "w": "ngày mai",
+   "ok": true,
+   "a": "tomorrow",
+   "ms": 2316
+  },
+  {
+   "t": "listen",
+   "w": "này",
+   "ok": true,
+   "a": "this (right here)",
+   "ms": 1250
+  },
+  {
+   "t": "listen",
+   "w": "điện thoại",
+   "ok": true,
+   "a": "phone",
+   "ms": 3434
+  },
+  {
+   "t": "listen",
+   "w": "gì",
+   "ok": true,
+   "a": "what",
+   "ms": 1850
+  },
+  {
+   "t": "listen",
+   "w": "giờ",
+   "ok": true,
+   "a": "o'clock; hour",
+   "ms": 3067
+  },
+  {
+   "t": "listen",
+   "w": "biết",
+   "ok": true,
+   "a": "to know (a fact, or how to do something)",
+   "ms": 3500
+  },
+  {
+   "t": "listen",
+   "w": "cái",
+   "ok": false,
+   "a": "I, me (with friends); oneself",
+   "ms": 2933
+  },
+  {
+   "t": "spell",
+   "w": "mình",
+   "ok": true,
+   "a": "mình",
+   "ms": 1750
+  },
+  {
+   "t": "spell",
+   "w": "này",
+   "ok": true,
+   "a": "này",
+   "ms": 2033
+  },
+  {
+   "t": "spell",
+   "w": "cái",
+   "ok": true,
+   "a": "cái",
+   "ms": 1903
+  },
+  {
+   "t": "listen",
+   "w": "cái",
+   "ok": true,
+   "a": "thing; the word before an object",
+   "ms": 5086,
+   "retry": true
+  },
+  {
+   "t": "reverse",
+   "w": "gì",
+   "ok": true,
+   "a": "gì",
+   "ms": 4067
+  },
+  {
+   "t": "type",
+   "w": "mình",
+   "ok": true,
+   "g": "tone",
+   "a": "minh",
+   "ms": 3571,
+   "hints": 0,
+   "firstKeyMs": 2382
+  },
+  {
+   "t": "type",
+   "w": "cái",
+   "ok": false,
+   "g": "wrong",
+   "a": "cay",
+   "ms": 2146,
+   "hints": 0,
+   "firstKeyMs": 1470
+  },
+  {
+   "t": "type",
+   "w": "gì",
+   "ok": true,
+   "g": "tone",
+   "a": "gi",
+   "ms": 2834,
+   "hints": 0,
+   "firstKeyMs": 2021
+  },
+  {
+   "t": "type",
+   "w": "này",
+   "ok": true,
+   "g": "tone",
+   "a": "nay",
+   "ms": 2513,
+   "hints": 0,
+   "firstKeyMs": 1841
+  },
+  {
+   "t": "type",
+   "w": "cái",
+   "g": "perfect",
+   "a": "cái",
+   "ms": 2696,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "listen",
+   "w": "Cái này ngon quá!",
+   "ok": false,
+   "a": "How much is this one?",
+   "ms": 8202
+  },
+  {
+   "t": "listen",
+   "w": "Cái này bao nhiêu?",
+   "ok": true,
+   "a": "How much is this one?",
+   "ms": 2949
+  },
+  {
+   "t": "listen",
+   "w": "Ngày mai ăn bún chả nhé!",
+   "ok": true,
+   "a": "Bún chả tomorrow, OK?",
+   "ms": 5501
+  },
+  {
+   "t": "listen",
+   "w": "Mấy giờ rồi?",
+   "ok": false,
+   "a": "I'm so hungry. (with friends)",
+   "ms": 4567
+  },
+  {
+   "t": "listen",
+   "w": "Cái này ngon quá!",
+   "ok": true,
+   "a": "This is so good!",
+   "ms": 3400,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "Mình không biết.",
+   "ok": true,
+   "a": "I don't know. (with friends)",
+   "ms": 5617
+  },
+  {
+   "t": "listen",
+   "w": "Điện thoại này bao nhiêu?",
+   "ok": true,
+   "a": "How much is this phone?",
+   "ms": 7318,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "Mấy giờ rồi?",
+   "ok": true,
+   "a": "What time is it?",
+   "ms": 3232,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "Mình đói quá.",
+   "ok": true,
+   "a": "I'm so hungry. (with friends)",
+   "ms": 7767,
+   "plays": 1
+  },
+  {
+   "t": "dialogue",
+   "w": "Lunch with Bà",
+   "ok": true,
+   "a": "Ngon quá!",
+   "ms": 22140
+  },
+  {
+   "t": "situation",
+   "w": "Trà đá ba nghìn.",
+   "ok": true,
+   "a": "3.000₫",
+   "ms": 10584,
+   "plays": 1
+  },
+  {
+   "t": "say",
+   "w": "What? (you didn't catch it)",
+   "ok": true,
+   "g": "tone",
+   "a": "gí",
+   "ms": 13732,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Ngày mai, mười hai giờ.",
+   "ok": true,
+   "a": "Tomorrow at 12",
+   "ms": 5150
+  },
+  {
+   "t": "situation",
+   "w": "Điện thoại này ba triệu.",
+   "ok": true,
+   "a": "Đắt quá!",
+   "ms": 6218
+  },
+  {
+   "t": "say",
+   "w": "What's this? (pointing at the grilled meat)",
+   "ok": true,
+   "g": "perfect",
+   "a": "cái gì",
+   "ms": 14642,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Chả.",
+   "ok": true,
+   "a": "Grilled pork",
+   "ms": 12186,
+   "plays": 1
+  },
+  {
+   "t": "say",
+   "w": "This one! (pointing)",
+   "ok": true,
+   "g": "perfect",
+   "a": "cái này",
+   "ms": 9885,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Năm mươi nghìn.",
+   "ok": true,
+   "a": "50.000₫",
+   "ms": 5216
+  },
+  {
+   "t": "speed",
+   "w": "gì",
+   "ok": true,
+   "a": "what",
+   "ms": 2349
+  },
+  {
+   "t": "speed",
+   "w": "cái",
+   "ok": true,
+   "a": "thing; the word before an object",
+   "ms": 4380
+  },
+  {
+   "t": "speed",
+   "w": "gì",
+   "ok": true,
+   "a": "what",
+   "ms": 2664
+  },
+  {
+   "t": "speed",
+   "w": "biết",
+   "ok": false,
+   "a": "I'm so hungry. (with friends)",
+   "ms": 2198
+  },
+  {
+   "t": "speed",
+   "w": "biết",
+   "ok": true,
+   "a": "to know (a fact, or how to do something)",
+   "ms": 1631
+  },
+  {
+   "t": "speed",
+   "w": "Mình đói quá.",
+   "ok": true,
+   "a": "I'm so hungry. (with friends)",
+   "ms": 7049
+  },
+  {
+   "t": "speed",
+   "w": "Cái này ngon quá!",
+   "ok": true,
+   "a": "This is so good!",
+   "ms": 2815
+  },
+  {
+   "t": "speed",
+   "w": "Mình đói quá.",
+   "ok": true,
+   "a": "I'm so hungry. (with friends)",
+   "ms": 2863
+  },
+  {
+   "t": "speed",
+   "w": "Mình không biết.",
+   "ok": true,
+   "a": "I don't know. (with friends)",
+   "ms": 2417
+  },
+  {
+   "t": "speed",
+   "w": "Ngày mai ăn bún chả nhé!",
+   "ok": true,
+   "a": "Bún chả tomorrow, OK?",
+   "ms": 2550
+  },
+  {
+   "t": "speed",
+   "w": "Điện thoại này bao nhiêu?",
+   "ok": false,
+   "a": "How much is this one?",
+   "ms": 3198
+  },
+  {
+   "t": "speed",
+   "w": "cái",
+   "ok": false,
+   "a": "this (right here)",
+   "ms": 1831
+  }
+ ],
+ "issue": 64
+}
