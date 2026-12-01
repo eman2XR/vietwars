@@ -291,6 +291,8 @@ What the learner said to the editors out loud. Treat requests and complaints as 
 
 Things the learner said in conversation, newest first. Add to this file whenever the learner gives feedback outside the app.
 
+- 2026-12-01 (issue 20 feedback and Ask a question): "Doesnt have to be limited to hanoi, can be about vietnam in general: politics history etc" (stories may now cover all of Vietnam; issue 21 tells the Trưng sisters). In Ask a question asked how to say why; the editor answered gì (what), and the connection then dropped (code 1006) after two minutes. Issue 21 teaches sao (why) and its note says gì is what, sao is why. Issue 20: 83%, Just right, Good, Interesting (read 35 s).
+
 - 2026-11-29 (Ask a question, issue 17): asked how to say this one, what is this, what is that (the editor gave Cái kia gì?), and for more examples (Bia gì? Nước gì?). Issue 17: 85%, Just right, Good.
 
 - 2026-11-29: "keep my rule about keeping sentences short when possible for now. Even if not perfectly correct grammatically or doesn't show politeness, the key is to be able to get the message across for now, in the most basic way." docs/PEDAGOGY.md now says this beats every list and every reviewer's request for fuller forms; sentences from data/sentences_300.json are cut to their bare message before use.
