@@ -1,0 +1,753 @@
+{
+ "schema": 3,
+ "resultId": "7c08975e-55ea-4c81-8eef-b67bc0369725",
+ "kind": "lesson",
+ "lessonId": "lesson-20",
+ "lessonTitle": "Say it again",
+ "appVersion": "5",
+ "style": "paper",
+ "device": "iPhone",
+ "startedAt": "2026-12-01T18:34:24.764Z",
+ "finishedAt": "2026-12-01T18:44:29.189Z",
+ "durationSec": 604,
+ "summary": {
+  "firstTryAccuracy": 0.83,
+  "exercises": 23,
+  "bestStreak": 8,
+  "grade": "merit",
+  "speedScore": 450,
+  "speedAnswered": 11,
+  "speedCorrect": 11,
+  "bestCombo": 11
+ },
+ "article": {
+  "readSec": 35,
+  "factsShown": 0
+ },
+ "quiz": null,
+ "situations": {
+  "correct": 7,
+  "total": 8
+ },
+ "dialogues": {
+  "correct": 1,
+  "total": 1
+ },
+ "timing": {
+  "words": 100,
+  "drills": 109,
+  "conversation": 21,
+  "reallife": 44,
+  "rush": 37,
+  "article": 35,
+  "pauses": 0,
+  "longestPauseSec": 32
+ },
+ "toneMarks": "relaxed",
+ "words": [
+  {
+   "vi": "nói",
+   "en": "to speak, to say",
+   "failures": 2,
+   "timeSec": 16,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 96,
+   "share": 0.75,
+   "meaning": 0.5,
+   "form": 1,
+   "stars": 2,
+   "firstTry": {
+    "listen": false,
+    "spell": true,
+    "type": "tone"
+   },
+   "attempts": 5,
+   "msMedian": 2650,
+   "known": false
+  },
+  {
+   "vi": "hiểu",
+   "en": "to understand",
+   "failures": 3,
+   "timeSec": 17,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 4,
+   "share": 0.5,
+   "meaning": 0.5,
+   "form": 0.5,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "spell": false,
+    "type": "marks"
+   },
+   "attempts": 6,
+   "msMedian": 2919,
+   "known": false
+  },
+  {
+   "vi": "biết",
+   "en": "to know (a fact, or how to do something)",
+   "failures": 0,
+   "timeSec": 8,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 2,
+   "msMedian": 5916,
+   "known": false
+  },
+  {
+   "vi": "bớt",
+   "en": "to take some off (a price); to reduce",
+   "failures": 0,
+   "timeSec": 5,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 2,
+   "msMedian": 2917,
+   "known": false
+  },
+  {
+   "vi": "đẹp",
+   "en": "beautiful, pretty; good-looking",
+   "failures": 0,
+   "timeSec": 6,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 2,
+   "msMedian": 3584,
+   "known": false
+  },
+  {
+   "vi": "gặp",
+   "en": "to meet (someone)",
+   "failures": 1,
+   "timeSec": 7,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 2,
+   "msMedian": 5167,
+   "known": false
+  },
+  {
+   "vi": "rồi",
+   "en": "already; done",
+   "failures": 0,
+   "timeSec": 5,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 2,
+   "msMedian": 3483,
+   "known": false
+  },
+  {
+   "vi": "cái",
+   "en": "thing; the word before an object",
+   "failures": 0,
+   "timeSec": 10,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 2,
+   "msMedian": 8693,
+   "known": false
+  },
+  {
+   "vi": "có",
+   "en": "to have; yes (I have, there is)",
+   "failures": 1,
+   "timeSec": 3,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 2,
+   "msMedian": 1651,
+   "known": false
+  },
+  {
+   "vi": "mình",
+   "en": "I, me (with friends); oneself",
+   "failures": 0,
+   "timeSec": 5,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 2,
+   "msMedian": 3701,
+   "known": false
+  }
+ ],
+ "warmup": [],
+ "toneConfusions": [
+  {
+   "target": "hiểu",
+   "chose": "hiệu"
+  },
+  {
+   "target": "hiểu",
+   "chose": "hiệu"
+  }
+ ],
+ "meaningConfusions": [
+  {
+   "target": "hiểu",
+   "chose": "to speak, to say",
+   "t": "listen"
+  },
+  {
+   "target": "nói",
+   "chose": "to know (a fact, or how to do something)",
+   "t": "listen"
+  },
+  {
+   "target": "nói",
+   "chose": "to understand",
+   "t": "listen"
+  },
+  {
+   "target": "gặp",
+   "chose": "beautiful, pretty; good-looking",
+   "t": "listen"
+  },
+  {
+   "target": "có",
+   "chose": "I, me (with friends); oneself",
+   "t": "listen"
+  },
+  {
+   "target": "Nói lại!",
+   "chose": "to speak Vietnamese",
+   "t": "listen"
+  }
+ ],
+ "typed": [
+  {
+   "target": "nói",
+   "answer": "noi",
+   "grade": "tone",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 3238
+  },
+  {
+   "target": "hiểu",
+   "answer": "hieu",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1690
+  }
+ ],
+ "feedback": {
+  "difficulty": "Just right",
+  "fun": "Good",
+  "article": "Interesting",
+  "hardest": [
+   "hiểu",
+   "cái"
+  ],
+  "wantNext": "Doesnt have to be limited to hanoi, can be about vietnam in general: politics history etc",
+  "note": null
+ },
+ "events": [
+  {
+   "t": "meet",
+   "w": "nói",
+   "ms": 96040,
+   "plays": 5
+  },
+  {
+   "t": "meet",
+   "w": "hiểu",
+   "ms": 3901
+  },
+  {
+   "t": "listen",
+   "w": "nói",
+   "ok": true,
+   "a": "to speak, to say",
+   "ms": 1784
+  },
+  {
+   "t": "listen",
+   "w": "hiểu",
+   "ok": false,
+   "a": "to speak, to say",
+   "ms": 4766
+  },
+  {
+   "t": "listen",
+   "w": "hiểu",
+   "ok": true,
+   "a": "to understand",
+   "ms": 2583,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "gặp",
+   "ok": true,
+   "a": "to meet (someone)",
+   "ms": 5167,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "đẹp",
+   "ok": true,
+   "a": "beautiful, pretty; good-looking",
+   "ms": 3584
+  },
+  {
+   "t": "listen",
+   "w": "bớt",
+   "ok": true,
+   "a": "to take some off (a price); to reduce",
+   "ms": 2917
+  },
+  {
+   "t": "listen",
+   "w": "hiểu",
+   "ok": true,
+   "a": "to understand",
+   "ms": 2134
+  },
+  {
+   "t": "listen",
+   "w": "có",
+   "ok": true,
+   "a": "to have; yes (I have, there is)",
+   "ms": 1584
+  },
+  {
+   "t": "listen",
+   "w": "mình",
+   "ok": true,
+   "a": "I, me (with friends); oneself",
+   "ms": 3701,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "rồi",
+   "ok": true,
+   "a": "already; done",
+   "ms": 3483
+  },
+  {
+   "t": "listen",
+   "w": "nói",
+   "ok": false,
+   "a": "to know (a fact, or how to do something)",
+   "ms": 5067
+  },
+  {
+   "t": "listen",
+   "w": "cái",
+   "ok": true,
+   "a": "thing; the word before an object",
+   "ms": 8693,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "biết",
+   "ok": true,
+   "a": "to know (a fact, or how to do something)",
+   "ms": 5916
+  },
+  {
+   "t": "spell",
+   "w": "nói",
+   "ok": true,
+   "a": "nói",
+   "ms": 2050
+  },
+  {
+   "t": "listen",
+   "w": "nói",
+   "ok": false,
+   "a": "to understand",
+   "ms": 2650,
+   "retry": true
+  },
+  {
+   "t": "spell",
+   "w": "hiểu",
+   "ok": false,
+   "a": "hiệu",
+   "ms": 2934
+  },
+  {
+   "t": "type",
+   "w": "nói",
+   "ok": true,
+   "g": "tone",
+   "a": "noi",
+   "ms": 4041,
+   "hints": 0,
+   "firstKeyMs": 3238
+  },
+  {
+   "t": "type",
+   "w": "hiểu",
+   "ok": true,
+   "g": "marks",
+   "a": "hieu",
+   "ms": 2919,
+   "hints": 0,
+   "firstKeyMs": 1690
+  },
+  {
+   "t": "spell",
+   "w": "hiểu",
+   "ok": false,
+   "a": "hiệu",
+   "ms": 1816,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "bớt",
+   "ok": true,
+   "a": "to take some off (a price); to reduce",
+   "ms": 1800,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "biết",
+   "ok": true,
+   "a": "to know (a fact, or how to do something)",
+   "ms": 2150,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "gặp",
+   "ok": false,
+   "a": "beautiful, pretty; good-looking",
+   "ms": 2150,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "đẹp",
+   "ok": true,
+   "a": "beautiful, pretty; good-looking",
+   "ms": 2300,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "rồi",
+   "ok": true,
+   "a": "already; done",
+   "ms": 1817,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "cái",
+   "ok": true,
+   "a": "thing; the word before an object",
+   "ms": 1066,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "có",
+   "ok": false,
+   "a": "I, me (with friends); oneself",
+   "ms": 1651,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "mình",
+   "ok": true,
+   "a": "I, me (with friends); oneself",
+   "ms": 1667,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "Không hiểu.",
+   "ok": true,
+   "a": "I don't understand.",
+   "ms": 2785
+  },
+  {
+   "t": "listen",
+   "w": "Đẹp quá!",
+   "ok": true,
+   "a": "So beautiful!",
+   "ms": 1917
+  },
+  {
+   "t": "listen",
+   "w": "Hiểu không?",
+   "ok": true,
+   "a": "Understand?",
+   "ms": 3918
+  },
+  {
+   "t": "listen",
+   "w": "Bớt đi!",
+   "ok": true,
+   "a": "Take some off!",
+   "ms": 3015
+  },
+  {
+   "t": "listen",
+   "w": "nói tiếng Việt",
+   "ok": true,
+   "a": "to speak Vietnamese",
+   "ms": 3118
+  },
+  {
+   "t": "listen",
+   "w": "Nói lại!",
+   "ok": false,
+   "a": "to speak Vietnamese",
+   "ms": 5600
+  },
+  {
+   "t": "listen",
+   "w": "xích lô",
+   "ok": true,
+   "a": "a cyclo, a bicycle taxi",
+   "ms": 2850
+  },
+  {
+   "t": "listen",
+   "w": "Nói lại!",
+   "ok": true,
+   "a": "Say it again!",
+   "ms": 3750,
+   "retry": true
+  },
+  {
+   "t": "dialogue",
+   "w": "Bà talks fast",
+   "ok": true,
+   "a": "Không hiểu.",
+   "ms": 20553
+  },
+  {
+   "t": "say",
+   "w": "Ask him to say it again.",
+   "ok": true,
+   "g": "tone",
+   "a": "nõi lại",
+   "ms": 3970,
+   "tiles": true
+  },
+  {
+   "t": "say",
+   "w": "The driver says something long and fast. Tell him you don't understand.",
+   "ok": true,
+   "g": "tone",
+   "a": "khộng hiểu",
+   "ms": 6302,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Đi đâu?",
+   "ok": true,
+   "a": "Hồ.",
+   "ms": 8351
+  },
+  {
+   "t": "situation",
+   "w": "Năm mươi nghìn.",
+   "ok": true,
+   "a": "50.000₫",
+   "ms": 3634
+  },
+  {
+   "t": "say",
+   "w": "Ask the driver to take some off the price.",
+   "ok": true,
+   "g": "tone",
+   "a": "bớt đỉ",
+   "ms": 3917,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Mình có tiền!",
+   "ok": false,
+   "a": "Me? No money.",
+   "ms": 5417
+  },
+  {
+   "t": "situation",
+   "w": "Đẹp không?",
+   "ok": true,
+   "a": "Đẹp quá!",
+   "ms": 4451
+  },
+  {
+   "t": "situation",
+   "w": "Ăn chưa?",
+   "ok": true,
+   "a": "Ăn rồi.",
+   "ms": 8434
+  },
+  {
+   "t": "speed",
+   "w": "bớt",
+   "ok": true,
+   "a": "to take some off (a price); to reduce",
+   "ms": 2200
+  },
+  {
+   "t": "speed",
+   "w": "đẹp",
+   "ok": true,
+   "a": "beautiful, pretty; good-looking",
+   "ms": 4315
+  },
+  {
+   "t": "speed",
+   "w": "rồi",
+   "ok": true,
+   "a": "already; done",
+   "ms": 2715
+  },
+  {
+   "t": "speed",
+   "w": "gặp",
+   "ok": true,
+   "a": "to meet (someone)",
+   "ms": 2414
+  },
+  {
+   "t": "speed",
+   "w": "bớt",
+   "ok": true,
+   "a": "to take some off (a price); to reduce",
+   "ms": 4682
+  },
+  {
+   "t": "speed",
+   "w": "mình",
+   "ok": true,
+   "a": "I, me (with friends); oneself",
+   "ms": 2033
+  },
+  {
+   "t": "speed",
+   "w": "cái",
+   "ok": true,
+   "a": "thing; the word before an object",
+   "ms": 3680
+  },
+  {
+   "t": "speed",
+   "w": "có",
+   "ok": true,
+   "a": "to have; yes (I have, there is)",
+   "ms": 5498
+  },
+  {
+   "t": "speed",
+   "w": "mình",
+   "ok": true,
+   "a": "I, me (with friends); oneself",
+   "ms": 2198
+  },
+  {
+   "t": "speed",
+   "w": "biết",
+   "ok": true,
+   "a": "to know (a fact, or how to do something)",
+   "ms": 4898
+  },
+  {
+   "t": "speed",
+   "w": "mình",
+   "ok": true,
+   "a": "I, me (with friends); oneself",
+   "ms": 2049
+  }
+ ],
+ "issue": 69
+}

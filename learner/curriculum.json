@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "reviewedAt": "2026-11-29",
   "goal": "Basic conversation at a dinner table (a meal with a Hà Nội family or friends) and understanding basic street talk (sellers, waiters, drivers, neighbours) in Northern Vietnamese. Vocabulary keeps growing, and from issue 6 every issue also teaches one sentence frame and one short dialogue built from known words, alternating between the table and the street (the learner set this goal on 2026-11-22; see docs/PEDAGOGY.md, Conversation).",
   "phases": [
@@ -332,14 +332,14 @@
     {
       "id": "clinic-2",
       "title": "Clinic: recent mix-ups, and getting unstuck (nói, hiểu)",
-      "status": "active",
+      "status": "done",
       "lesson": "lesson-20",
       "notes": "Pairs biết/bớt, đẹp/gặp, rồi/cái, có/mình from the confusion data; Không hiểu. Nói lại! as lifesavers; Picture rush. Still open for the next issue or review: đây spelled đầy, đang spelled đắng, typing leeches (gà, cam, chuối, nghìn)."
     },
     {
       "id": "questions",
       "title": "Question words",
-      "status": "planned",
+      "status": "active",
       "candidates": [
         "ai",
         "bao giờ",
@@ -347,7 +347,8 @@
         "tại sao",
         "thế nào"
       ],
-      "notes": "Order set 2026-11-29 from the learner's core 100 list (data/core_100.json) and the frequency list. Core 100 lists khi nào; teach Hà Nội's bao giờ as the main form and accept khi nào."
+      "notes": "sao, ai, nào, ở (the learner asked for why in a talk). Still to teach: bao giờ (when), thế nào (how), mấy.",
+      "lesson": "lesson-21"
     },
     {
       "id": "describing-2",

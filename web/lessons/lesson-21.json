@@ -1,0 +1,480 @@
+{
+  "id": "lesson-21",
+  "number": 21,
+  "title": "Who? Why? Which?",
+  "vi": "Sao không ăn?",
+  "theme": "question words (sao, ai, nào, ở); Bà's quick-fire questions at the table; the Trưng sisters",
+  "intro": "Four question words: sao (why), ai (who), nào (which) and ở (at, in). At the table Bà fires one question after another, and you answer each.",
+  "cover": {
+    "picture": {
+      "kind": "scene",
+      "name": "trungSisters"
+    }
+  },
+  "feature": {
+    "kicker": "Vietnam's history",
+    "title": "Who were the two ladies?",
+    "dek": "Nearly two thousand years ago two sisters raised a rebellion against Han China and ruled for three years. Every Vietnamese child learns their story at school.",
+    "intro": "Hai Bà Trưng, the two ladies Trưng, were Trưng Trắc and her younger sister Trưng Nhị, daughters of a Lạc lord of Mê Linh, today part of Hà Nội. Northern Vietnam had been ruled by the Han since 111 BC.",
+    "beats": [
+      {
+        "word": "sao",
+        "picture": {
+          "kind": "icon",
+          "name": "why"
+        },
+        "text": "Why did they rise? The Han governor, Su Ding (Tô Định in Vietnamese), is remembered for his cruelty; the Vietnamese chronicle Đại Việt sử ký toàn thư says he had Trưng Trắc's husband, Thi Sách, killed. In AD 40 the sisters led the Lạc Việt in revolt, and Su Ding fled."
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "who"
+        },
+        "text": "Who joined them? The uprising spread from the Red River Delta until some sixty-five towns and settlements had joined it, and Trưng Trắc was proclaimed queen: the first woman to rule in Vietnam."
+      },
+      {
+        "picture": {
+          "kind": "scene",
+          "name": "trungSisters"
+        },
+        "text": "Which ending is true? In AD 42 the Han emperor sent the general Ma Yuan with an army of about 20,000. In 43 the sisters were defeated; the Chinese record says they were captured and beheaded, Vietnamese legend that they threw themselves into the Hát River rather than surrender."
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "at"
+        },
+        "text": "Where are they now? They are usually shown riding two war elephants. A central ward of Hà Nội, Hai Bà Trưng (a district until 2025), is named after them, and so are big streets in many cities. In 1962, in Saigon, Madame Nhu had a statue of the sisters put up with her own features; when her brother-in-law's government fell in 1963, crowds tore it down."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Trưng sisters",
+        "url": "https://en.wikipedia.org/wiki/Tr%C6%B0ng_sisters"
+      },
+      {
+        "title": "Hai Bà Trưng",
+        "url": "https://vi.wikipedia.org/wiki/Hai_B%C3%A0_Tr%C6%B0ng"
+      }
+    ]
+  },
+  "words": [
+    {
+      "vi": "sao",
+      "en": "why; how come",
+      "picture": {
+        "kind": "icon",
+        "name": "why"
+      },
+      "hook": "Palms up, shoulders up, a blunt \"So?\" said like \"sow\" and kept level: sao, why?",
+      "tip": "s is a plain s in Hà Nội; ao glides from a to o in one beat, like \"ow\" in cow; ngang: level.",
+      "note": "sao: the shrug. Sao? Why? Sao không ăn? Why aren't you eating? gì is what; sao is why. Không sao: no problem.",
+      "contrast": [
+        {
+          "vi": "sáo",
+          "en": "a bamboo flute"
+        }
+      ]
+    },
+    {
+      "vi": "ai",
+      "en": "who",
+      "picture": {
+        "kind": "icon",
+        "name": "who"
+      },
+      "hook": "A dark figure in the doorway; you narrow your eyes, \"eye?\", kept level: ai, who?",
+      "tip": "ai is \"eye\", one beat; ngang: level.",
+      "note": "ai: the figure in the doorway. Ai đấy? Who's there? Ai đây? Who's this?",
+      "contrast": [
+        {
+          "vi": "ái",
+          "en": "ouch! (a sharp cry when pinched)"
+        }
+      ]
+    },
+    {
+      "vi": "nào",
+      "en": "which",
+      "picture": {
+        "kind": "icon",
+        "name": "which"
+      },
+      "hook": "Your finger hovers between two glasses; your voice sinks while you decide, \"now...\": nào, which?",
+      "tip": "ao is \"ow\" in now, one beat; huyền: low and falling.",
+      "note": "nào: the finger between two glasses. Cái nào? Which one? It goes after the thing: hồ nào, which lake.",
+      "contrast": [
+        {
+          "vi": "não",
+          "en": "brain"
+        }
+      ]
+    },
+    {
+      "vi": "ở",
+      "en": "at, in; to be (somewhere), to live (somewhere)",
+      "picture": {
+        "kind": "icon",
+        "name": "at"
+      },
+      "hook": "You're inside your house and tap the floor, \"uh\", your voice dipping: ở, at, in (here is where I am).",
+      "tip": "ơ is the \"uh\" in \"bird\", without the r; hỏi: it dips; in Hà Nội it often sounds low and falling.",
+      "note": "ở: the person inside the house under the pin. Ở đâu? Where (at)? Ở Hà Nội: in Hà Nội; Cháu ở Hà Nội: I live in Hà Nội.",
+      "contrast": [
+        {
+          "vi": "ợ",
+          "en": "to burp"
+        }
+      ]
+    }
+  ],
+  "review": [
+    "nói",
+    "hiểu",
+    "đây",
+    "đang",
+    "gì",
+    "đâu"
+  ],
+  "grammar": {
+    "title": "The question word sits where the answer goes",
+    "text": "Vietnamese keeps the order of a statement: put the question word where the answer will be. Cháu ở đâu? (You live where?) Ở Hà Nội. Ai đây? (Who's this?) Bạn cháu. Cái nào? (Thing which?) Cái này.",
+    "examples": [
+      {
+        "vi": "Ở đâu?",
+        "en": "Where (at)?"
+      },
+      {
+        "vi": "Cái nào?",
+        "en": "Which one?"
+      }
+    ]
+  },
+  "combos": [
+    {
+      "vi": "Không sao.",
+      "en": "No problem. It's fine."
+    },
+    {
+      "vi": "Nói gì?",
+      "en": "Say what? What did you say?",
+      "note": "Said sharply it can sound annoyed; Gì cơ? is the friendly what?"
+    },
+    {
+      "vi": "Tại sao?",
+      "en": "Why?",
+      "note": "tại: because of; Tại sao? is a fuller why. Sao? alone is enough."
+    },
+    {
+      "vi": "Ai đấy?",
+      "en": "Who's there?",
+      "note": "đấy: there, said at the end."
+    },
+    {
+      "vi": "Cái nào?",
+      "en": "Which one?"
+    },
+    {
+      "vi": "Đang ở đâu?",
+      "en": "Where are you (right now)?",
+      "note": "đang: right now. A phone favourite."
+    },
+    {
+      "vi": "Ở đâu?",
+      "en": "Where (at)?"
+    },
+    {
+      "vi": "Hồ Gươm",
+      "en": "Hoàn Kiếm Lake",
+      "note": "gươm: a sword. Sword Lake is what Hà Nội calls Hoàn Kiếm Lake (issue 12)."
+    },
+    {
+      "vi": "Hiểu không?",
+      "en": "Understand?"
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "Which lake?",
+      "setting": "street",
+      "picture": {
+        "kind": "icon",
+        "name": "cyclo"
+      },
+      "lines": [
+        {
+          "who": "Driver",
+          "vi": "Đi đâu?",
+          "en": "Where to?"
+        },
+        {
+          "who": "You",
+          "vi": "Hồ.",
+          "en": "The lake.",
+          "you": true
+        },
+        {
+          "who": "Driver",
+          "vi": "Hồ nào?",
+          "en": "Which lake?"
+        }
+      ],
+      "check": {
+        "ask": "You want Hoàn Kiếm Lake, in the middle of town. Say your answer aloud first, then pick it.",
+        "options": [
+          "Hồ Gươm.",
+          "Ai?",
+          "Ở đâu?"
+        ],
+        "answer": "Hồ Gươm.",
+        "note": "Hồ Gươm: Sword Lake. Ai?: who?; Ở đâu?: where?",
+        "replies": {
+          "Hồ Gươm.": {
+            "who": "Driver",
+            "vi": "Được!",
+            "en": "OK!"
+          },
+          "Ai?": {
+            "who": "Driver",
+            "vi": "Không hiểu.",
+            "en": "I don't get it."
+          },
+          "Ở đâu?": {
+            "who": "Driver",
+            "vi": "Hồ nào?",
+            "en": "Which lake?"
+          }
+        }
+      }
+    }
+  ],
+  "situations": [
+    {
+      "chain": "ba",
+      "who": "Bà, at the table",
+      "picture": {
+        "kind": "icon",
+        "name": "grandma"
+      },
+      "vi": "Cháu ở đâu?",
+      "en": "Where do you live?",
+      "ask": "You live in Hà Nội now. What do you answer?",
+      "options": [
+        "Ở Hà Nội.",
+        "Ai?",
+        "Hà Nội nào?"
+      ],
+      "answer": "Ở Hà Nội.",
+      "replies": {
+        "Ở Hà Nội.": {
+          "who": "Bà",
+          "vi": "Gần nhỉ!",
+          "en": "Close by, then!"
+        },
+        "Ai?": {
+          "who": "Bà",
+          "vi": "Cháu đấy!",
+          "en": "You!"
+        },
+        "Hà Nội nào?": {
+          "who": "Bà",
+          "vi": "Có hai Hà Nội à?",
+          "en": "There are two Hà Nộis?"
+        }
+      },
+      "note": "Cháu: you, when Bà says it to you. Ai?: who?; Hà Nội nào?: which Hà Nội?"
+    },
+    {
+      "chain": "ba",
+      "who": "Bà, at the table",
+      "picture": {
+        "kind": "icon",
+        "name": "who"
+      },
+      "vi": "Ai đây?",
+      "en": "Who's this?",
+      "ask": "Bà points at a photo of your friend on your phone. What do you answer?",
+      "options": [
+        "Bạn cháu.",
+        "Ở đây.",
+        "Cái nào?"
+      ],
+      "answer": "Bạn cháu.",
+      "note": "Bạn cháu: my friend (cháu: I, to Bà). Ở đây: here; Cái nào?: which one?",
+      "replies": {
+        "Bạn cháu.": {
+          "who": "Bà",
+          "vi": "Đẹp nhỉ!",
+          "en": "Good-looking!"
+        },
+        "Ở đây.": {
+          "who": "Bà",
+          "vi": "Ai ở đây?",
+          "en": "Who's here?"
+        },
+        "Cái nào?": {
+          "who": "Bà",
+          "vi": "Cái này!",
+          "en": "This one!"
+        }
+      }
+    },
+    {
+      "chain": "ba",
+      "who": "Bà, at the table",
+      "picture": {
+        "kind": "icon",
+        "name": "which"
+      },
+      "vi": "Ăn cái nào?",
+      "en": "Which one will you eat?",
+      "ask": "There is gà and cá. You want the fish. What do you answer?",
+      "options": [
+        "Cá.",
+        "Gà.",
+        "Ai ăn?"
+      ],
+      "answer": "Cá.",
+      "replies": {
+        "Cá.": {
+          "who": "Bà",
+          "vi": "Cá đây!",
+          "en": "Here's the fish!"
+        },
+        "Gà.": {
+          "who": "Bà",
+          "vi": "Gà đây!",
+          "en": "Here's the chicken!"
+        },
+        "Ai ăn?": {
+          "who": "Bà",
+          "vi": "Nói gì?",
+          "en": "Say what?"
+        }
+      }
+    },
+    {
+      "chain": "ba",
+      "who": "Bà, at the table",
+      "picture": {
+        "kind": "icon",
+        "name": "why"
+      },
+      "vi": "Sao không ăn?",
+      "en": "Why aren't you eating?",
+      "ask": "You have had two bowls. You are full. What do you answer?",
+      "options": [
+        "No rồi.",
+        "Không sao.",
+        "Cái nào?"
+      ],
+      "answer": "No rồi.",
+      "note": "No rồi: full already. Không sao: no problem.",
+      "replies": {
+        "No rồi.": {
+          "who": "Bà",
+          "vi": "Ăn nữa đi!",
+          "en": "Eat some more!"
+        },
+        "Không sao.": {
+          "who": "Bà",
+          "vi": "Thế ăn đi!",
+          "en": "Then eat!"
+        },
+        "Cái nào?": {
+          "who": "Bà",
+          "vi": "Cơm!",
+          "en": "The rice!"
+        }
+      }
+    },
+    {
+      "chain": "ba",
+      "who": "You, at the table",
+      "picture": {
+        "kind": "icon",
+        "name": "why"
+      },
+      "say": "Bà pushes her own bowl away: Bà không ăn. Ask her why.",
+      "vi": "Sao?",
+      "accept": [
+        "Sao?",
+        "Sao thế?",
+        "Tại sao?",
+        "Sao không ăn?",
+        "Sao bà không ăn?"
+      ],
+      "en": "Why?",
+      "ask": "Say it out loud."
+    },
+    {
+      "who": "You, in the street",
+      "picture": {
+        "kind": "icon",
+        "name": "bump"
+      },
+      "say": "A man bumps your arm and says Xin lỗi! Tell him it's fine.",
+      "vi": "Không sao.",
+      "accept": [
+        "Không sao.",
+        "Không sao!",
+        "Không sao đâu.",
+        "Không sao ạ.",
+        "Không sao đâu ạ.",
+        "Không sao đâu!",
+        "Không sao mà.",
+        "Không có gì."
+      ],
+      "en": "No problem.",
+      "ask": "Say it out loud."
+    },
+    {
+      "who": "You, with a friend",
+      "picture": {
+        "kind": "icon",
+        "name": "where"
+      },
+      "say": "Your friend says a café is great (Ngon lắm!). Ask where it is.",
+      "vi": "Ở đâu?",
+      "accept": [
+        "Ở đâu?",
+        "Quán ở đâu?",
+        "Ở đâu thế?",
+        "Quán đấy ở đâu?",
+        "Ở đâu đấy?",
+        "Quán ở đâu thế?",
+        "Ở đâu vậy?"
+      ],
+      "en": "Where?",
+      "ask": "Say it out loud."
+    },
+    {
+      "who": "Seller",
+      "picture": {
+        "kind": "icon",
+        "name": "stall"
+      },
+      "vi": "Cái này ba mươi nghìn.",
+      "en": "This one is 30,000.",
+      "ask": "You asked Cái nào? (which one?) about two hats. How much is the one the seller picks up?",
+      "options": [
+        "30.000₫",
+        "13.000₫",
+        "3.000₫"
+      ],
+      "answer": "30.000₫",
+      "note": "ba mươi: thirty; mười ba would be thirteen."
+    }
+  ],
+  "challenge": {
+    "title": "Street challenge",
+    "text": "When someone says Xin lỗi! after a bump in the street, smile and say Không sao. And when a friend tells you about a good place, ask Ở đâu?"
+  },
+  "stamp": {
+    "label": "Hai Bà Trưng",
+    "picture": {
+      "kind": "scene",
+      "name": "trungSisters"
+    }
+  }
+}

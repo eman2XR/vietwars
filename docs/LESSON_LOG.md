@@ -2,6 +2,19 @@
 
 Why each lesson was planned the way it was, newest first. Written by the `/next-lesson` skill.
 
+## 2026-12-01: Issue 21, Who? Why? Which? ("Who were the two ladies?")
+
+- Data: issue 20, 83% first try, "Just right", fun "Good", story "Interesting", read 35 s (8 to 12 s before), rush 11/11; misses: hiểu taken for nói, nói for biết, hiểu spelled hiệu, Mình có tiền! taken for Me? No money. Feedback: stories need not be about Hà Nội (Vietnam in general, politics, history). Talk: asked how to say why and was told gì; the connection then dropped.
+- What changes and why:
+  - Words: the question words unit, sao (asked for), ai, nào, ở (frequency ranks 27, 69, 40 and the most-needed syllable for the 300 sentences). Load: four, after 83% with two.
+  - Headline format Question fire (new): Bà's four questions at the table in a chain, then the learner asks her Sao? back.
+  - Review: nói, hiểu, đây, đang, gì, đâu; new `remember` cues for nói, hiểu (lesson 20) and đây, đang (lesson 19, for đầy and đắng).
+  - Story beyond Hà Nội, and political: the Trưng sisters, each beat opening with a question word.
+- Extras: Gươm, tại (vào in a reply was cut with the door scene).
+- Story (sources: en Trưng sisters, vi Hai Bà Trưng): Han rule from 111 BC; Mê Linh; Tô Định and Thi Sách (from the Toàn thư); AD 40; 65 towns; the first woman to rule; Ma Yuan, 20,000, defeat in 43 and the two endings; the elephants; Hai Bà Trưng ward (a district until 2025); Madame Nhu's 1962 statue, torn down in 1963.
+- Pictures: new cover and stamp `trungSisters`; icons why, who, which, at.
+- Reviews: the fact-check found the district dissolved in 2025, softened the schoolbook claim and named the chronicle; the Vietnamese reviewer fixed the cháu gloss and two non-sequitur replies and corrected the đây cue (both have â); the design review added the learner's own Sao?, corrected why = gì in the note and removed a repeated distractor.
+
 ## 2026-11-30: Issue 20, Say it again ("The passenger rides in front")
 
 - Data: issue 19, 75% first try, fun "OK", story "OK", 4.7 active minutes; spell 0/2 (đây as đầy, đang as đắng), type 1/4; confusions across all results: đói/đẹp (4), biết/chào (3), đẹp/gặp, biết/bia, biết/bớt, rồi/cái, có/mình.

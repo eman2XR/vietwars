@@ -1470,6 +1470,43 @@ const ICONS = {
       <path stroke-width="2" d="M58 60 L92 60 L98 72 M84 60 L80 40 M76 40 H86"/>
       ${person(84, 62, 30, { fill: 'k-paper' }).ink}`,
   },
+  // sao: why: a person shrugging, palms up, a question mark overhead.
+  why: {
+    tone: 'cool',
+    seed: 333,
+    ink: `${person(60, 90, 52, { fill: 'k-tint' }).ink}
+      <path stroke-width="2" d="M51.4 52 L38 46 L32 38 M68.6 52 L82 46 L88 38"/>
+      <path stroke-width="2" d="M28 38 h8 M84 38 h8"/>`,
+    crisp: '<text class="k-text" x="60" y="24" font-size="22" text-anchor="middle">?</text>',
+  },
+  // ai: who: a dark figure in a doorway, a question mark on its face.
+  who: {
+    tone: 'earth',
+    seed: 337,
+    ink: `<path class="k-pale" stroke-width="2" d="M34 88 V22 H86 V88"/>
+      <path class="k-dot" d="M44 88 V76 C44 64 50 58 60 58 C70 58 76 64 76 76 V88 Z"/>
+      <circle class="k-paper" stroke-width="2" cx="60" cy="42" r="12"/>`,
+    crisp: '<text class="k-text" x="60" y="48.4" font-size="17" text-anchor="middle">?</text>',
+  },
+  // nào: which: two glasses side by side, a finger hovering between them.
+  which: {
+    tone: 'warm',
+    seed: 339,
+    ink: `<path class="k-paper" stroke-width="2" d="M18 50 L22 88 H44 L48 50 Z M72 50 L76 88 H98 L102 50 Z"/>
+      <path class="k-tint" stroke-width="1.6" d="M20.6 66 L23 86 H43 L45.4 66 Z"/><path class="k-shade" stroke-width="1.6" d="M74.6 62 L77 86 H97 L99.4 62 Z"/>
+      <path stroke-width="2" stroke-dasharray="3 3.4" d="M33 42 C40 26 80 26 87 42"/>
+      <path class="k-paper" stroke-width="2" d="M56 6 V28 C56 32 64 32 64 28 V6 C64 2 56 2 56 6 Z"/>`,
+    crisp: '<text class="k-text" x="60" y="48" font-size="16" text-anchor="middle">?</text>',
+  },
+  // ở: at, in: a person standing inside a house, a pin over the roof.
+  at: {
+    tone: 'leaf',
+    seed: 341,
+    ink: `<path class="k-paper" stroke-width="2" d="M24 88 V50 L60 26 L96 50 V88 Z"/>
+      <path class="k-shade" stroke-width="2" d="M18 52 L60 22 L102 52"/>
+      ${person(60, 88, 40, { fill: 'k-tint' }).ink}
+      <path class="k-tint" stroke-width="1.8" d="M94 26 C89 19 86 16 86 11 C86 6 90 3 94 3 C98 3 102 6 102 11 C102 16 99 19 94 26 Z"/><circle class="k-paper" stroke-width="1.4" cx="94" cy="11" r="3.4"/>`,
+  },
 };
 
 function icon(name) {
@@ -2295,7 +2332,29 @@ function cycloScene() {
   };
 }
 
-const SCENES = { phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene };
+// Cover for issue 21: the Trưng sisters as they are usually shown, each riding a war elephant, banners raised.
+function elephant(x, y, cls) {
+  return `<path class="${cls}" stroke-width="2.4" d="M${x} ${y + 46} C${x} ${y + 8} ${x + 54} ${y - 4} ${x + 92} ${y + 6} C${x + 110} ${y - 6} ${x + 134} ${y + 6} ${x + 134} ${y + 30} C${x + 134} ${y + 52} ${x + 140} ${y + 70} ${x + 150} ${y + 82} L${x + 138} ${y + 86} C${x + 128} ${y + 74} ${x + 122} ${y + 62} ${x + 118} ${y + 54} L${x + 116} ${y + 96} H${x + 98} V${y + 66} H${x + 42} V${y + 96} H${x + 24} V${y + 68} C${x + 8} ${y + 64} ${x} ${y + 58} ${x} ${y + 46} Z"/>
+    <path class="k-shade" stroke-width="2" d="M${x + 96} ${y + 12} C${x + 84} ${y + 20} ${x + 84} ${y + 44} ${x + 100} ${y + 52} C${x + 108} ${y + 40} ${x + 108} ${y + 22} ${x + 96} ${y + 12} Z"/>
+    <circle class="k-dot" cx="${x + 120}" cy="${y + 22}" r="2.2"/>
+    <path class="k-paper" stroke-width="2" d="M${x + 126} ${y + 44} C${x + 136} ${y + 50} ${x + 146} ${y + 48} ${x + 150} ${y + 40}"/>
+    <path class="k-tint" stroke-width="2" d="M${x + 34} ${y + 6} H${x + 82} V${y + 26} H${x + 34} Z"/>`;
+}
+function trungSistersScene() {
+  const a = person(78, 128, 44, { fill: 'k-tint', hair: 'long', dress: true });
+  const b = person(228, 142, 48, { fill: 'k-tint', hair: 'long', dress: true });
+  return {
+    tone: 'warm',
+    paper: blob(200, 124, 176, 104, 113, 11, 0.06),
+    under: '<ellipse class="k-mid" cx="200" cy="216" rx="164" ry="7"/>',
+    ink: `${elephant(20, 110, 'k-pale')}${a.ink}
+      <path stroke-width="2.2" d="M94 104 V54"/><path class="k-shade" stroke-width="2" d="M94 54 L122 60 L94 68 Z"/>
+      ${elephant(170, 120, 'k-paper')}${b.ink}
+      <path stroke-width="2.2" d="M246 116 V64"/><path class="k-tint" stroke-width="2" d="M246 64 L280 71 L246 80 Z"/>`,
+  };
+}
+
+const SCENES = { phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene, trungSisters: trungSistersScene };
 
 function scene(name) {
   const make = SCENES[name];
