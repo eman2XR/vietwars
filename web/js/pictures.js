@@ -1442,6 +1442,34 @@ const ICONS = {
         <path d="M10 84 H112"/>`,
     };
   })(),
+  // nói: to speak: a face in profile with sound waves coming from the mouth.
+  speak: {
+    tone: 'warm',
+    seed: 327,
+    ink: `<path class="k-paper" stroke-width="2" d="M30 84 V66 C22 62 20 50 24 40 C28 26 44 18 58 22 C70 26 74 38 72 48 L78 56 L70 58 C70 64 66 68 58 68 V84"/>
+      <circle class="k-dot" cx="60" cy="38" r="2"/>
+      <path stroke-width="1.8" d="M84 44 q6 8 0 16 M92 38 q10 14 0 28 M100 32 q14 20 0 40"/>`,
+  },
+  // hiểu: to understand: a head with a lit bulb above it.
+  understand: {
+    tone: 'earth',
+    seed: 329,
+    ink: `<g transform="translate(-2 10) scale(0.88)">${BUST.shirt('k-tint')}${BUST.head(44)}${BUST.ears(44)}
+        <path class="k-dot" d="M45.4 45 C44 29 76 29 74.6 45 C70 37 58 35 45.4 45 Z"/>
+        <path stroke-width="1.5" d="M54 50 h3 M64 50 h3 M56 56 q4 3 8 0"/></g>
+      <path class="k-paper" stroke-width="2" d="M92 30 C92 18 112 18 112 30 C112 36 106 38 106 44 H98 C98 38 92 36 92 30 Z M98 48 H106"/>
+      <path stroke-width="1.5" d="M102 8 v-4 M88 16 l-3 -3 M116 16 l3 -3 M84 30 h-4 M120 30 h4"/>`,
+  },
+  // xích lô: a cyclo: the passenger seat in front, the rider pedalling behind.
+  cyclo: {
+    tone: 'leaf',
+    seed: 331,
+    ink: `<circle class="k-paper" stroke-width="2" cx="30" cy="72" r="12"/><circle class="k-paper" stroke-width="2" cx="54" cy="72" r="12"/><circle class="k-paper" stroke-width="2" cx="98" cy="72" r="12"/>
+      <path class="k-tint" stroke-width="2" d="M22 56 C22 40 40 38 56 44 L58 60 H22 Z"/>
+      <path class="k-shade" stroke-width="2" d="M20 40 C30 30 50 30 60 38"/>
+      <path stroke-width="2" d="M58 60 L92 60 L98 72 M84 60 L80 40 M76 40 H86"/>
+      ${person(84, 62, 30, { fill: 'k-paper' }).ink}`,
+  },
 };
 
 function icon(name) {
@@ -2248,7 +2276,26 @@ function snowFinalScene() {
   };
 }
 
-const SCENES = { phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene };
+// Cover for issue 20: a xích lô in the Old Quarter: the passenger seat up front with its hood, the rider pedalling
+// behind, tube houses and a lamp post along the street.
+function cycloScene() {
+  return {
+    tone: 'leaf',
+    paper: blob(200, 126, 172, 102, 109, 11, 0.06),
+    under: '<ellipse class="k-mid" cx="200" cy="214" rx="158" ry="7"/>',
+    ink: `<path class="k-pale" stroke-width="2" d="M40 206 V80 H96 V206 M300 206 V70 H360 V206"/>
+      <path stroke-width="1.5" d="M54 100 h28 v22 h-28 Z M54 140 h28 v22 h-28 Z M314 92 h32 v22 h-32 Z M314 132 h32 v22 h-32 Z"/>
+      <path stroke-width="2" d="M266 206 V96 M258 96 h16 M262 96 c0 -10 8 -10 8 0"/>
+      <circle class="k-paper" stroke-width="2.4" cx="130" cy="186" r="20"/><circle class="k-paper" stroke-width="2.4" cx="176" cy="186" r="20"/><circle class="k-paper" stroke-width="2.4" cx="246" cy="186" r="20"/>
+      <path class="k-tint" stroke-width="2.2" d="M116 160 C116 130 150 124 180 134 L184 162 H116 Z"/>
+      <path class="k-shade" stroke-width="2.2" d="M112 132 C130 110 170 110 188 126 L182 134 C166 122 136 122 120 138 Z"/>
+      <path stroke-width="2.2" d="M184 162 L236 162 L246 186 M222 162 L216 128 M206 128 H226"/>
+      ${person(222, 168, 52, { fill: 'k-paper' }).ink}
+      ${person(150, 156, 34, { fill: 'k-tint', hair: 'long' }).ink}`,
+  };
+}
+
+const SCENES = { phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene };
 
 function scene(name) {
   const make = SCENES[name];

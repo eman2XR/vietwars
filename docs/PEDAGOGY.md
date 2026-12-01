@@ -83,7 +83,7 @@ Fun was "Good" in issues 3 to 5, 9 (the haggle) and 11 (... quá! reactions), an
 | Read the board | reads a chalked price board (`board` on a situation) and works something out (what costs too much, read a price aloud) | 15 |
 | Overheard | hears two neighbours talk (a chain of their lines) and says what is happening | 18 |
 | Map walk | follows spoken directions on a small drawn map and taps where they end up | |
-| Match rush | a rush-hour variant: match pictures to words heard, against the clock | |
+| Picture rush | rush hour in pictures (`"rush": "pictures"`): hear a word, tap its picture among four, against the clock | 20 |
 | Point and ask | points and asks Cái gì?, hears the answer, says Cái này., hears the price (a chain) | 17 |
 | Two endings | every option gets its own reply (`replies` on situations and the dialogue check), funny when wrong | 19 |
 

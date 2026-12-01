@@ -1,0 +1,437 @@
+{
+  "id": "lesson-20",
+  "number": 20,
+  "title": "Say it again",
+  "vi": "Không hiểu. Nói lại!",
+  "theme": "a clinic: the pairs most often taken for each other (biết and bớt, đẹp and gặp, rồi and cái, có and mình), two lifesaving words (nói, hiểu), a picture rush; the xích lô",
+  "intro": "A clinic issue: the pairs of words you have mixed up lately, side by side, and two words to get you out of trouble: nói (to speak) and hiểu (to understand). Rush hour is in pictures this time.",
+  "rush": "pictures",
+  "cover": {
+    "picture": {
+      "kind": "scene",
+      "name": "cyclo"
+    }
+  },
+  "feature": {
+    "kicker": "On three wheels",
+    "title": "The passenger rides in front",
+    "dek": "The xích lô took its name from French, grew out of the rickshaw, and still rolls through Hà Nội's Old Quarter, now mostly for visitors.",
+    "intro": "A xích lô is a three-wheeled bicycle taxi. In Vietnam the passenger sits up front, under a folding hood, and the driver pedals behind.",
+    "beats": [
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "speak"
+        },
+        "text": "The name comes from the French cyclo. It grew out of the rickshaw, pulled by a man on foot; early in the 20th century, bicycle pedals were added."
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "cyclo"
+        },
+        "text": "Who built the first one is disputed. One account credits a Frenchman, Coupeaud, in 1939: to show it off, two hired riders took turns pedalling one from Phnom Penh to Saigon, nearly 200 km, in 17 hours 23 minutes. Others place pedal taxis earlier, in Singapore in the 1920s and in Jakarta and Phnom Penh in 1936."
+      },
+      {
+        "picture": {
+          "kind": "scene",
+          "name": "cyclo"
+        },
+        "text": "From 2009 Hà Nội tightened control of the xích lô, aiming to phase it out. By 2012 about 300 were left, run by four licensed companies for tourism, mostly taking visitors round the Old Quarter and Hoàn Kiếm Lake."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Xích lô",
+        "url": "https://vi.wikipedia.org/wiki/X%C3%ADch_l%C3%B4"
+      },
+      {
+        "title": "Cycle rickshaw",
+        "url": "https://en.wikipedia.org/wiki/Cycle_rickshaw"
+      }
+    ]
+  },
+  "words": [
+    {
+      "vi": "nói",
+      "en": "to speak, to say",
+      "picture": {
+        "kind": "icon",
+        "name": "speak"
+      },
+      "hook": "Words rolling out of your mouth, rising like a question: \"noy?\": nói, to speak.",
+      "tip": "o is an open \"aw\"; nói sounds like \"noy\" in one beat, rising (sắc).",
+      "note": "nói: the face with sound waves. Nói lại! Say it again! Nói tiếng Việt: speak Vietnamese.",
+      "contrast": [
+        {
+          "vi": "nòi",
+          "en": "breed, lineage"
+        }
+      ]
+    },
+    {
+      "vi": "hiểu",
+      "en": "to understand",
+      "picture": {
+        "kind": "icon",
+        "name": "understand"
+      },
+      "hook": "A light bulb switches on above your head and your voice dips: \"hyew\", one beat: hiểu, to understand.",
+      "tip": "iêu glides ee-eh-oo in one beat, close to \"hyew\". Hỏi: it dips; in Hà Nội it often sounds low and falling.",
+      "note": "hiểu: the bulb over the head. Hiểu không? Understand? Không hiểu. I don't understand.",
+      "contrast": [
+        {
+          "vi": "hiệu",
+          "en": "shop (hiệu sách: bookshop)"
+        }
+      ]
+    }
+  ],
+  "review": [
+    "biết",
+    "bớt",
+    "đẹp",
+    "gặp",
+    "rồi",
+    "cái",
+    "có",
+    "mình"
+  ],
+  "mixups": [
+    [
+      "biết",
+      "bớt"
+    ],
+    [
+      "đẹp",
+      "gặp"
+    ],
+    [
+      "rồi",
+      "cái"
+    ],
+    [
+      "có",
+      "mình"
+    ]
+  ],
+  "grammar": {
+    "title": "Không hiểu. Nói lại! Your two lifesavers",
+    "text": "Không before a word says no: Không hiểu, I don't understand. Lại after a verb means again: Nói lại, say it again. Asked Hiểu không?, answer with the word itself: Hiểu! or Không hiểu.",
+    "examples": [
+      {
+        "vi": "Không hiểu.",
+        "en": "I don't understand."
+      },
+      {
+        "vi": "Nói lại!",
+        "en": "Say it again!"
+      }
+    ]
+  },
+  "combos": [
+    {
+      "vi": "Không hiểu.",
+      "en": "I don't understand."
+    },
+    {
+      "vi": "Nói lại!",
+      "en": "Say it again!",
+      "note": "lại: again, after the verb."
+    },
+    {
+      "vi": "Hiểu không?",
+      "en": "Understand?"
+    },
+    {
+      "vi": "nói tiếng Việt",
+      "en": "to speak Vietnamese",
+      "note": "tiếng Việt: the Vietnamese language."
+    },
+    {
+      "vi": "xích lô",
+      "en": "a cyclo, a bicycle taxi",
+      "note": "From the French cyclo: xích lô is just its sound in Vietnamese."
+    },
+    {
+      "vi": "Bớt đi!",
+      "en": "Take some off!",
+      "note": "bớt: the price comes down. biết: to know."
+    },
+    {
+      "vi": "Đẹp quá!",
+      "en": "So beautiful!",
+      "note": "đẹp: a view. gặp: to meet someone."
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "Bà talks fast",
+      "setting": "table",
+      "picture": {
+        "kind": "icon",
+        "name": "grandma"
+      },
+      "lines": [
+        {
+          "who": "Bà",
+          "vi": "Cháu nói tiếng Việt à?",
+          "en": "You speak Vietnamese?"
+        },
+        {
+          "who": "You",
+          "vi": "Một ít!",
+          "en": "A little!",
+          "you": true
+        },
+        {
+          "who": "Bà",
+          "vi": "Hiểu không?",
+          "en": "Understand?"
+        }
+      ],
+      "check": {
+        "ask": "Bà said something long and fast before asking. You didn't catch it. Say your answer aloud first, then pick it.",
+        "options": [
+          "Không hiểu.",
+          "Không có.",
+          "Rồi."
+        ],
+        "answer": "Không hiểu.",
+        "note": "Không hiểu: I don't understand. Không có: there isn't any; Rồi: done, already.",
+        "replies": {
+          "Không hiểu.": {
+            "who": "Bà",
+            "vi": "Bà nói lại nhé!",
+            "en": "I'll say it again!"
+          },
+          "Không có.": {
+            "who": "Bà",
+            "vi": "Không có gì cơ?",
+            "en": "Isn't any what?"
+          },
+          "Rồi.": {
+            "who": "Bà",
+            "vi": "Rồi à? Giỏi!",
+            "en": "Already? Clever!"
+          }
+        }
+      }
+    }
+  ],
+  "situations": [
+    {
+      "chain": "cyclo",
+      "who": "Xích lô driver",
+      "picture": {
+        "kind": "icon",
+        "name": "cyclo"
+      },
+      "vi": "Đi đâu?",
+      "en": "Where to?",
+      "ask": "You want to go to the lake. What do you answer?",
+      "options": [
+        "Hồ.",
+        "Chợ.",
+        "Nhà."
+      ],
+      "answer": "Hồ.",
+      "replies": {
+        "Hồ.": {
+          "who": "Driver",
+          "vi": "Hồ Gươm à? Được!",
+          "en": "Hoàn Kiếm Lake? OK!"
+        },
+        "Chợ.": {
+          "who": "Driver",
+          "vi": "Chợ à? Được!",
+          "en": "The market? OK!"
+        },
+        "Nhà.": {
+          "who": "Driver",
+          "vi": "Nhà ở đâu?",
+          "en": "Where's home?"
+        }
+      }
+    },
+    {
+      "chain": "cyclo",
+      "who": "Xích lô driver",
+      "picture": {
+        "kind": "icon",
+        "name": "cyclo"
+      },
+      "vi": "Năm mươi nghìn.",
+      "en": "50,000.",
+      "ask": "How much does the driver want?",
+      "options": [
+        "50.000₫",
+        "15.000₫",
+        "5.000₫"
+      ],
+      "answer": "50.000₫",
+      "note": "năm mươi: fifty; mười lăm would be fifteen. For a short ride that is a fair start; agree the price before you get in."
+    },
+    {
+      "chain": "cyclo",
+      "who": "You, by the xích lô",
+      "picture": {
+        "kind": "icon",
+        "name": "discount"
+      },
+      "say": "Ask the driver to take some off the price.",
+      "vi": "Bớt đi!",
+      "accept": [
+        "Bớt đi!",
+        "Bớt đi.",
+        "Bớt!",
+        "Bớt.",
+        "Bớt đi anh!",
+        "Bớt đi anh.",
+        "Đắt quá, bớt đi!",
+        "Bớt chút đi!",
+        "Bớt cho em đi!"
+      ],
+      "en": "Take some off!",
+      "ask": "Say it out loud.",
+      "note": "bớt: take some off. biết (to know) would be Không biết, I don't know."
+    },
+    {
+      "who": "You, by the xích lô",
+      "picture": {
+        "kind": "icon",
+        "name": "understand"
+      },
+      "say": "The driver says something long and fast. Tell him you don't understand.",
+      "vi": "Không hiểu.",
+      "accept": [
+        "Không hiểu.",
+        "Không hiểu!",
+        "Em không hiểu.",
+        "Mình không hiểu.",
+        "Tôi không hiểu.",
+        "Không hiểu ạ.",
+        "Em không hiểu ạ."
+      ],
+      "en": "I don't understand.",
+      "ask": "Say it out loud."
+    },
+    {
+      "who": "You, by the xích lô",
+      "picture": {
+        "kind": "icon",
+        "name": "speak"
+      },
+      "say": "Ask him to say it again.",
+      "vi": "Nói lại!",
+      "accept": [
+        "Nói lại!",
+        "Nói lại.",
+        "Nói lại đi.",
+        "Nói lại đi!",
+        "Anh nói lại đi.",
+        "Nói lại đi anh!",
+        "Nói lại được không?",
+        "Anh nói lại được không?"
+      ],
+      "en": "Say it again!",
+      "ask": "Say it out loud.",
+      "note": "lại: again."
+    },
+    {
+      "who": "Friend, by the lake",
+      "picture": {
+        "kind": "icon",
+        "name": "lake"
+      },
+      "vi": "Đẹp không?",
+      "en": "Beautiful?",
+      "ask": "The lake at sunset is lovely. What do you answer?",
+      "options": [
+        "Đẹp quá!",
+        "Gặp rồi!",
+        "Biết rồi."
+      ],
+      "answer": "Đẹp quá!",
+      "replies": {
+        "Đẹp quá!": {
+          "who": "Friend",
+          "vi": "Đẹp nhỉ!",
+          "en": "Lovely, isn't it!"
+        },
+        "Gặp rồi!": {
+          "who": "Friend",
+          "vi": "Gặp ai?",
+          "en": "Met who?"
+        },
+        "Biết rồi.": {
+          "who": "Friend",
+          "vi": "Biết gì?",
+          "en": "Know what?"
+        }
+      }
+    },
+    {
+      "who": "Friend, by the lake",
+      "picture": {
+        "kind": "icon",
+        "name": "bowl"
+      },
+      "vi": "Ăn chưa?",
+      "en": "Eaten yet?",
+      "ask": "You had phở an hour ago. What do you answer?",
+      "options": [
+        "Ăn rồi.",
+        "Ăn cái này.",
+        "Có."
+      ],
+      "answer": "Ăn rồi.",
+      "note": "rồi: already. cái: the word before a thing (cái này, this one).",
+      "replies": {
+        "Ăn rồi.": {
+          "who": "Friend",
+          "vi": "Đi cà phê nhé!",
+          "en": "Let's go for coffee!"
+        },
+        "Ăn cái này.": {
+          "who": "Friend",
+          "vi": "Cái nào?",
+          "en": "Which one?"
+        },
+        "Có.": {
+          "who": "Friend",
+          "vi": "Có gì?",
+          "en": "Have what?"
+        }
+      }
+    },
+    {
+      "who": "Friend, at a coffee shop",
+      "picture": {
+        "kind": "icon",
+        "name": "have"
+      },
+      "vi": "Mình có tiền!",
+      "en": "I've got money!",
+      "ask": "Your friend reaches for the bill. What do they mean?",
+      "options": [
+        "I've got money!",
+        "Got money?",
+        "Me? No money."
+      ],
+      "answer": "I've got money!",
+      "note": "mình: I, me (with friends); có: to have. Có tiền không? would be Got money?"
+    }
+  ],
+  "challenge": {
+    "title": "Street challenge",
+    "text": "Next time someone speaks to you too fast, say Không hiểu, then Nói lại! Most people will smile and say it again, slower."
+  },
+  "stamp": {
+    "label": "Xích lô",
+    "picture": {
+      "kind": "scene",
+      "name": "cyclo"
+    }
+  }
+}

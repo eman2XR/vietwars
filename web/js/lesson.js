@@ -1294,7 +1294,7 @@ export function runSession(root, session, onDone, onQuit) {
       stage.innerHTML = `
         <div class="kicker">Last round</div>
         <h2 class="title vi">${colorize('Giờ cao điểm')}</h2>
-        <p class="dek">Rush hour. ${session.testMode ? 4 : SPEED_SECONDS} seconds, everything from this issue, as fast as Hà Nội traffic. Answers in a row score double, triple, up to five times.</p>
+        <p class="dek">Rush hour. ${session.testMode ? 4 : SPEED_SECONDS} seconds, everything from this issue, as fast as Hà Nội traffic.${lesson?.rush === 'pictures' ? ' Tap the picture for the word you hear.' : ''} Answers in a row score double, triple, up to five times.</p>
         ${footer('<button class="btn primary" data-act="next">Go</button>')}`;
     },
 
@@ -1316,10 +1316,15 @@ export function runSession(root, session, onDone, onQuit) {
         next();
       };
       const ask = () => {
-        const target = pick(step.pool);
-        const opts = choices(target, step.pool, 'en');
+        // Picture rush (lesson.rush === 'pictures'): tap the picture for the word heard, among words that have one.
+        const pictures = lesson?.rush === 'pictures';
+        const pool = pictures ? step.pool.filter((w) => w.picture) : step.pool;
+        const target = pick(pool.length >= 3 ? pool : step.pool);
+        const usePics = pictures && pool.length >= 3;
+        const opts = choices(target, usePics ? pool : step.pool, 'en');
         const askedAt = Date.now();
-        q.innerHTML = `${listenTop(target.vi)}${optionButtons(opts, (o) => esc(o.en), 'en')}`;
+        q.innerHTML = `${listenTop(target.vi)}${optionButtons(opts, usePics ? (o) => `${pic(o, 'small')}<span class="sr-only">${esc(o.en)}</span>` : (o) => esc(o.en), 'en')}`;
+        if (usePics) q.querySelector('.options')?.classList.add('pic-options');
         play(target.vi);
         let answered = false;
         q.querySelectorAll('.opt').forEach((b) =>

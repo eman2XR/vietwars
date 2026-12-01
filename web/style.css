@@ -743,3 +743,10 @@ textarea { width: 100%; padding: 12px; border-radius: var(--radius); border: 1px
 .board-row:last-child { border-bottom: none; }
 .board .vi, .board .vi span { color: #f3efe3 !important; }
 .board-price { font-variant-numeric: tabular-nums; font-weight: 600; }
+
+/* Picture rush: the options are pictures in a two-by-two grid */
+.options.pic-options { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.options.pic-options .opt { flex-direction: column; justify-content: center; padding: 8px; min-height: 120px; border: 1px solid var(--rule); border-radius: var(--radius); }
+.options.pic-options .opt-n { display: none; }
+.options.pic-options .pic-wrap.small { width: 100%; max-width: 140px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

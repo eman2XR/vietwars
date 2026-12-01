@@ -104,3 +104,5 @@ A situation may carry `"chain": "name"`: situations with the same chain play one
 A situation may carry `"board": { "title": "...", "items": [{ "vi": "Bia hơi", "price": "15.000₫" }] }`: a chalked price board shown instead of the picture, for questions the learner answers by reading it. A lesson may list `"mixups": [["đói", "đẹp"], ...]`: pairs of earlier words shown side by side and told apart by ear (practice), before the grammar note; a clinic uses them.
 
 A situation with options, and a dialogue's `check`, may carry `"replies": { "<option>": { "who": "...", "vi": "...", "en": "..." } }`: the reply to each option, shown and played after the learner picks it (the Two endings format).
+
+A lesson may set `"rush": "pictures"`: rush hour then shows four pictures instead of English meanings, and the learner taps the picture for the word heard (words without a picture are left out of the options).

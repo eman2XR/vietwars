@@ -316,7 +316,7 @@
     {
       "id": "core-verbs",
       "title": "Everyday verbs, part 2",
-      "status": "active",
+      "status": "done",
       "candidates": [
         "là",
         "nói",
@@ -328,6 +328,13 @@
       ],
       "notes": "Order set 2026-11-29 from the learner's core 100 list (data/core_100.json) and the frequency list. From the learner's core 100: Tôi không hiểu. Nói chậm thôi. Tôi thích phở. Cần không? Issue 18 (2026-11-29): có, làm, rồi, là (the top of the frequency list); nói, nghe, hiểu, cần, thích next. Issue 19 (2026-11-30): thích, đây, cần, đang; nói, nghe, hiểu next.",
       "lesson": "lesson-19"
+    },
+    {
+      "id": "clinic-2",
+      "title": "Clinic: recent mix-ups, and getting unstuck (nói, hiểu)",
+      "status": "active",
+      "lesson": "lesson-20",
+      "notes": "Pairs biết/bớt, đẹp/gặp, rồi/cái, có/mình from the confusion data; Không hiểu. Nói lại! as lifesavers; Picture rush. Still open for the next issue or review: đây spelled đầy, đang spelled đắng, typing leeches (gà, cam, chuối, nghìn)."
     },
     {
       "id": "questions",
@@ -464,7 +471,7 @@
     }
   ],
   "notes": "",
-  "clinics": "Every fifth issue is a clinic built from leeches and mix-ups (docs/PEDAGOGY.md, Variety): issue 15 was the first; issue 20 is next.",
+  "clinics": "Every fifth issue is a clinic built from leeches and mix-ups (docs/PEDAGOGY.md, Variety): issues 15 and 20 were clinics; issue 25 is next.",
   "functionalFirst": "2026-11-28: the learner asked for the shortest functional sentences for now (Một cà phê sữa đá, not Cho anh một ...). Polite frames (cho + pronoun, cháu ... ạ) become their own unit in phase 2.",
   "frequency": "2026-11-29: python3 scripts/frequency.py: 47 of the top 300 spoken syllables taught or known (26% of their uses). Next units favour the top of the list.",
   "core100": "2026-11-29: the learner shared a list of 100 core words (data/core_100.json); 49 learned. The next units come from it, in this order."

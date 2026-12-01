@@ -2,6 +2,19 @@
 
 Why each lesson was planned the way it was, newest first. Written by the `/next-lesson` skill.
 
+## 2026-11-30: Issue 20, Say it again ("The passenger rides in front")
+
+- Data: issue 19, 75% first try, fun "OK", story "OK", 4.7 active minutes; spell 0/2 (đây as đầy, đang as đắng), type 1/4; confusions across all results: đói/đẹp (4), biết/chào (3), đẹp/gặp, biết/bia, biết/bớt, rồi/cái, có/mình.
+- What changes and why:
+  - Clinic (every fifth issue): mix-ups biết/bớt, đẹp/gặp, rồi/cái, có/mình (đói/đẹp and biết/chào had issue 15's clinic and the review desk); those eight words under review; new `remember` cues for rồi, có and gặp.
+  - Two new words only, both survival: nói and hiểu, for Không hiểu. and Nói lại! (frequency top 100, and the learner's goal of street talk).
+  - Fun (OK): headline format Picture rush (new, `rush: "pictures"` in the engine): rush hour shows four pictures instead of English meanings. Replies kept on most options (Two endings).
+  - Real life in mix-up form: wrong options are short lines on the partner word (Gặp rồi!, Biết rồi., Ăn cái này.), and có/mình by ear (Mình có tiền!).
+- Extras: lại, tiếng Việt, xích lô.
+- Story (sources: vi Xích lô, en Cycle rickshaw): the French cyclo; from the rickshaw; the disputed origin (Coupeaud 1939, Phnom Penh to Saigon in 17h23m by two hired riders; Singapore 1920s; Jakarta and Phnom Penh 1936); the passenger in front; Hà Nội tightening control from 2009, about 300 left by 2012.
+- Pictures: new cover and stamp `cyclo`; icons speak, understand, cyclo.
+- Reviews: the fact-check corrected who rode in 1939 and dated the 300 to 2012, and moved the haggle to before getting in; the Vietnamese reviewer replaced Không có gì? (heard as "you're welcome") with Không có gì cơ?, gave hiểu a one-beat hook and the contrast hiệu, and widened `accept`; the design review made the mix-up distractors real lines, moved the bulb picture to the hiểu line and cut an engine description from the check. Not taken: politer forms in the challenge (Functional first).
+
 ## 2026-11-30: Issue 19, Like it? ("A rainbow in the snow")
 
 - Data: issue 18, 81% first try, fun "OK" and story "OK" (issue 17: Good, Interesting); misses: rồi taken for cái, có for mình, rồi spelled rối, là typed as minh; rush hour 7/9.

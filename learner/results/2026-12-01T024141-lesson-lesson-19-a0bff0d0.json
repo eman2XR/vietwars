@@ -1,0 +1,790 @@
+{
+ "schema": 3,
+ "resultId": "a0bff0d0-f6c4-4dc1-bb54-a5edba177785",
+ "kind": "lesson",
+ "lessonId": "lesson-19",
+ "lessonTitle": "Like it?",
+ "appVersion": "5",
+ "style": "paper",
+ "device": "iPhone",
+ "startedAt": "2026-12-01T02:34:30.406Z",
+ "finishedAt": "2026-12-01T02:41:41.580Z",
+ "durationSec": 431,
+ "summary": {
+  "firstTryAccuracy": 0.75,
+  "exercises": 28,
+  "bestStreak": 13,
+  "grade": "merit",
+  "speedScore": 400,
+  "speedAnswered": 14,
+  "speedCorrect": 12,
+  "bestCombo": 8
+ },
+ "article": {
+  "readSec": 12,
+  "factsShown": 0
+ },
+ "quiz": null,
+ "situations": {
+  "correct": 7,
+  "total": 8
+ },
+ "dialogues": {
+  "correct": 1,
+  "total": 1
+ },
+ "timing": {
+  "words": 24,
+  "drills": 122,
+  "conversation": 21,
+  "reallife": 67,
+  "rush": 35,
+  "article": 12,
+  "pauses": 0,
+  "longestPauseSec": 31
+ },
+ "toneMarks": "relaxed",
+ "words": [
+  {
+   "vi": "thích",
+   "en": "to like",
+   "failures": 2,
+   "timeSec": 12,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 2,
+   "share": 0.75,
+   "meaning": 1,
+   "form": 0,
+   "stars": 2,
+   "firstTry": {
+    "listen": true,
+    "reverse": true,
+    "type": "wrong"
+   },
+   "attempts": 5,
+   "msMedian": 1934,
+   "known": false
+  },
+  {
+   "vi": "đây",
+   "en": "here; this (pointing)",
+   "failures": 4,
+   "timeSec": 18,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 1,
+   "share": 0.5,
+   "meaning": 1,
+   "form": 0,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "spell": false,
+    "type": "wrong"
+   },
+   "attempts": 6,
+   "msMedian": 3083,
+   "known": false
+  },
+  {
+   "vi": "cần",
+   "en": "to need",
+   "failures": 1,
+   "timeSec": 14,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 12,
+   "share": 0.75,
+   "meaning": 1,
+   "form": 0,
+   "stars": 2,
+   "firstTry": {
+    "listen": true,
+    "reverse": true,
+    "type": "wrong"
+   },
+   "attempts": 5,
+   "msMedian": 2676,
+   "known": false
+  },
+  {
+   "vi": "đang",
+   "en": "(doing it) right now, -ing",
+   "failures": 2,
+   "timeSec": 14,
+   "replays": 0,
+   "hints": 1,
+   "revealed": false,
+   "studySec": 9,
+   "share": 0.75,
+   "meaning": 1,
+   "form": 0.5,
+   "stars": 2,
+   "firstTry": {
+    "listen": true,
+    "spell": false,
+    "type": "marks"
+   },
+   "attempts": 5,
+   "msMedian": 2033,
+   "known": false
+  },
+  {
+   "vi": "làm",
+   "en": "to do; to work",
+   "failures": 0,
+   "timeSec": 3,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 2600,
+   "known": false
+  },
+  {
+   "vi": "rồi",
+   "en": "already; done",
+   "failures": 0,
+   "timeSec": 6,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 5583,
+   "known": false
+  },
+  {
+   "vi": "có",
+   "en": "to have; yes (I have, there is)",
+   "failures": 0,
+   "timeSec": 4,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 3916,
+   "known": false
+  },
+  {
+   "vi": "nâu",
+   "en": "brown; in a Hà Nội café, coffee with milk",
+   "failures": 0,
+   "timeSec": 2,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 1900,
+   "known": false
+  }
+ ],
+ "warmup": [],
+ "toneConfusions": [
+  {
+   "target": "đây",
+   "chose": "đầy"
+  },
+  {
+   "target": "đang",
+   "chose": "đắng"
+  },
+  {
+   "target": "đây",
+   "chose": "đầy"
+  },
+  {
+   "target": "đang",
+   "chose": "đắng"
+  }
+ ],
+ "meaningConfusions": [
+  {
+   "target": "Đây là bạn mình.",
+   "chose": "What are you doing (now)?",
+   "t": "listen"
+  },
+  {
+   "target": "Mình thích cà phê.",
+   "chose": "I like iced milk coffee.",
+   "t": "listen"
+  },
+  {
+   "target": "Không cần.",
+   "chose": "already; done",
+   "t": "speed"
+  },
+  {
+   "target": "Cần gì?",
+   "chose": "What are you doing (now)?",
+   "t": "speed"
+  }
+ ],
+ "typed": [
+  {
+   "target": "thích",
+   "answer": "tich",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 2123
+  },
+  {
+   "target": "cần",
+   "answer": "canh",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1649
+  },
+  {
+   "target": "thích",
+   "answer": "thỉch",
+   "grade": "tone",
+   "tiles": true,
+   "retry": true
+  },
+  {
+   "target": "đang",
+   "answer": "dang",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 1,
+   "keys": 0,
+   "firstKeyMs": 4918
+  },
+  {
+   "target": "đây",
+   "answer": "cay",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 3736
+  },
+  {
+   "target": "cần",
+   "answer": "cần",
+   "grade": "perfect",
+   "tiles": true,
+   "retry": true
+  },
+  {
+   "target": "đây",
+   "answer": "đầy",
+   "grade": "tone",
+   "tiles": true,
+   "retry": true
+  }
+ ],
+ "feedback": {
+  "difficulty": null,
+  "fun": "OK",
+  "article": "OK",
+  "hardest": [
+   "đây",
+   "cần",
+   "đang"
+  ],
+  "wantNext": null,
+  "note": null
+ },
+ "events": [
+  {
+   "t": "meet",
+   "w": "thích",
+   "ms": 1824
+  },
+  {
+   "t": "meet",
+   "w": "đây",
+   "ms": 1334
+  },
+  {
+   "t": "listen",
+   "w": "thích",
+   "ok": true,
+   "a": "to like",
+   "ms": 1417
+  },
+  {
+   "t": "listen",
+   "w": "đây",
+   "ok": true,
+   "a": "here; this (pointing)",
+   "ms": 3083
+  },
+  {
+   "t": "meet",
+   "w": "cần",
+   "ms": 11723,
+   "plays": 1
+  },
+  {
+   "t": "meet",
+   "w": "đang",
+   "ms": 9367,
+   "plays": 2
+  },
+  {
+   "t": "listen",
+   "w": "cần",
+   "ok": true,
+   "a": "to need",
+   "ms": 3501
+  },
+  {
+   "t": "listen",
+   "w": "đang",
+   "ok": true,
+   "a": "(doing it) right now, -ing",
+   "ms": 2033
+  },
+  {
+   "t": "listen",
+   "w": "thích",
+   "ok": true,
+   "a": "to like",
+   "ms": 1735
+  },
+  {
+   "t": "listen",
+   "w": "có",
+   "ok": true,
+   "a": "to have; yes (I have, there is)",
+   "ms": 3916
+  },
+  {
+   "t": "listen",
+   "w": "làm",
+   "ok": true,
+   "a": "to do; to work",
+   "ms": 2600
+  },
+  {
+   "t": "listen",
+   "w": "đang",
+   "ok": true,
+   "a": "(doing it) right now, -ing",
+   "ms": 2183
+  },
+  {
+   "t": "listen",
+   "w": "cần",
+   "ok": true,
+   "a": "to need",
+   "ms": 3067
+  },
+  {
+   "t": "listen",
+   "w": "rồi",
+   "ok": true,
+   "a": "already; done",
+   "ms": 5583
+  },
+  {
+   "t": "listen",
+   "w": "nâu",
+   "ok": true,
+   "a": "brown; in a Hà Nội café, coffee with milk",
+   "ms": 1900
+  },
+  {
+   "t": "listen",
+   "w": "đây",
+   "ok": true,
+   "a": "here; this (pointing)",
+   "ms": 1501
+  },
+  {
+   "t": "reverse",
+   "w": "cần",
+   "ok": true,
+   "a": "cần",
+   "ms": 1884
+  },
+  {
+   "t": "spell",
+   "w": "đây",
+   "ok": false,
+   "a": "đầy",
+   "ms": 1799
+  },
+  {
+   "t": "spell",
+   "w": "đang",
+   "ok": false,
+   "a": "đắng",
+   "ms": 1267
+  },
+  {
+   "t": "reverse",
+   "w": "thích",
+   "ok": true,
+   "a": "thích",
+   "ms": 1934
+  },
+  {
+   "t": "type",
+   "w": "thích",
+   "ok": false,
+   "g": "wrong",
+   "a": "tich",
+   "ms": 3065,
+   "hints": 0,
+   "firstKeyMs": 2123
+  },
+  {
+   "t": "spell",
+   "w": "đây",
+   "ok": false,
+   "a": "đầy",
+   "ms": 2666,
+   "retry": true
+  },
+  {
+   "t": "spell",
+   "w": "đang",
+   "ok": false,
+   "a": "đắng",
+   "ms": 1899,
+   "retry": true
+  },
+  {
+   "t": "type",
+   "w": "cần",
+   "ok": false,
+   "g": "wrong",
+   "a": "canh",
+   "ms": 2676,
+   "hints": 0,
+   "firstKeyMs": 1649
+  },
+  {
+   "t": "type",
+   "w": "thích",
+   "g": "tone",
+   "a": "thỉch",
+   "ms": 3351,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "type",
+   "w": "đang",
+   "ok": true,
+   "g": "marks",
+   "a": "dang",
+   "ms": 6868,
+   "hints": 1,
+   "firstKeyMs": 4918
+  },
+  {
+   "t": "type",
+   "w": "đây",
+   "ok": false,
+   "g": "wrong",
+   "a": "cay",
+   "ms": 4946,
+   "hints": 0,
+   "firstKeyMs": 3736
+  },
+  {
+   "t": "type",
+   "w": "cần",
+   "g": "perfect",
+   "a": "cần",
+   "ms": 2668,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "type",
+   "w": "đây",
+   "g": "tone",
+   "a": "đầy",
+   "ms": 3771,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "listen",
+   "w": "Ăn rồi.",
+   "ok": true,
+   "a": "Already eaten.",
+   "ms": 3037
+  },
+  {
+   "t": "listen",
+   "w": "Thích nâu đá.",
+   "ok": true,
+   "a": "I like iced milk coffee.",
+   "ms": 4692
+  },
+  {
+   "t": "listen",
+   "w": "Cần gì?",
+   "ok": true,
+   "a": "Need what? What do you need?",
+   "ms": 3738
+  },
+  {
+   "t": "listen",
+   "w": "Đây là bạn mình.",
+   "ok": false,
+   "a": "What are you doing (now)?",
+   "ms": 9283,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "Có nước không?",
+   "ok": true,
+   "a": "Do you have water?",
+   "ms": 3877
+  },
+  {
+   "t": "listen",
+   "w": "Không cần.",
+   "ok": true,
+   "a": "No need.",
+   "ms": 8942,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "Mình thích cà phê.",
+   "ok": false,
+   "a": "I like iced milk coffee.",
+   "ms": 3350
+  },
+  {
+   "t": "listen",
+   "w": "Đây là bạn mình.",
+   "ok": true,
+   "a": "This is my friend.",
+   "ms": 5089,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "Đang làm gì?",
+   "ok": true,
+   "a": "What are you doing (now)?",
+   "ms": 5792
+  },
+  {
+   "t": "listen",
+   "w": "Mình thích cà phê.",
+   "ok": true,
+   "a": "I like coffee.",
+   "ms": 2655,
+   "retry": true
+  },
+  {
+   "t": "dialogue",
+   "w": "What Bà will cook",
+   "ok": true,
+   "a": "Không cần.",
+   "ms": 20969
+  },
+  {
+   "t": "situation",
+   "w": "Thích bóng đá không?",
+   "ok": true,
+   "a": "Thích!",
+   "ms": 7557
+  },
+  {
+   "t": "situation",
+   "w": "Cần gì?",
+   "ok": true,
+   "a": "Nước.",
+   "ms": 2928
+  },
+  {
+   "t": "situation",
+   "w": "Đang làm gì?",
+   "ok": true,
+   "a": "Xem bóng đá.",
+   "ms": 10346
+  },
+  {
+   "t": "say",
+   "w": "Here! (your friend can't find you)",
+   "ok": true,
+   "g": "tone",
+   "a": "đẫy",
+   "ms": 9464,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Nước bốn nghìn.",
+   "ok": true,
+   "a": "4.000₫",
+   "ms": 5230
+  },
+  {
+   "t": "say",
+   "w": "I like this one! (to a friend)",
+   "ok": false,
+   "g": "wrong",
+   "a": "cái này thỉch",
+   "ms": 12897,
+   "tiles": true
+  },
+  {
+   "t": "say",
+   "w": "No need! (the seller offers a bag)",
+   "ok": true,
+   "g": "tone",
+   "a": "khồng cần",
+   "ms": 13040,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Đây là bạn mình.",
+   "ok": true,
+   "a": "Introducing her friend",
+   "ms": 5701
+  },
+  {
+   "t": "speed",
+   "w": "Mình thích cà phê.",
+   "ok": true,
+   "a": "I like coffee.",
+   "ms": 2052
+  },
+  {
+   "t": "speed",
+   "w": "Đây là bạn mình.",
+   "ok": true,
+   "a": "This is my friend.",
+   "ms": 3049
+  },
+  {
+   "t": "speed",
+   "w": "đang",
+   "ok": true,
+   "a": "(doing it) right now, -ing",
+   "ms": 2121
+  },
+  {
+   "t": "speed",
+   "w": "Thích nâu đá.",
+   "ok": true,
+   "a": "I like iced milk coffee.",
+   "ms": 2089
+  },
+  {
+   "t": "speed",
+   "w": "Thích nâu đá.",
+   "ok": true,
+   "a": "I like iced milk coffee.",
+   "ms": 1444
+  },
+  {
+   "t": "speed",
+   "w": "Đây là bạn mình.",
+   "ok": true,
+   "a": "This is my friend.",
+   "ms": 1815
+  },
+  {
+   "t": "speed",
+   "w": "nâu",
+   "ok": true,
+   "a": "brown; in a Hà Nội café, coffee with milk",
+   "ms": 1407
+  },
+  {
+   "t": "speed",
+   "w": "Đang làm gì?",
+   "ok": true,
+   "a": "What are you doing (now)?",
+   "ms": 2910
+  },
+  {
+   "t": "speed",
+   "w": "Không cần.",
+   "ok": false,
+   "a": "already; done",
+   "ms": 3644
+  },
+  {
+   "t": "speed",
+   "w": "rồi",
+   "ok": true,
+   "a": "already; done",
+   "ms": 4877
+  },
+  {
+   "t": "speed",
+   "w": "rồi",
+   "ok": true,
+   "a": "already; done",
+   "ms": 1608
+  },
+  {
+   "t": "speed",
+   "w": "có",
+   "ok": true,
+   "a": "to have; yes (I have, there is)",
+   "ms": 2665
+  },
+  {
+   "t": "speed",
+   "w": "đây",
+   "ok": true,
+   "a": "here; this (pointing)",
+   "ms": 2785
+  },
+  {
+   "t": "speed",
+   "w": "Cần gì?",
+   "ok": false,
+   "a": "What are you doing (now)?",
+   "ms": 2682
+  }
+ ],
+ "issue": 67
+}
