@@ -276,6 +276,9 @@ Notes the learner sent from the Ask page. Act on them in the next plan; all note
 
 What the learner said to the editors out loud. Treat requests and complaints as feedback; full transcripts are in `learner/talks/`.
 
+- 2026-12-02T02:56 (In issue 21, "Who? Why? Which?" (question words (sao, ai, nào, ở); Bà's quick-fire questions at the table; the Trưng sis): What is the what does this mean by the finger between two glasses? / Can you leave some feedback to update this visual.
+- 2026-12-02T02:55 (In issue 21, "Who? Why? Which?" (question words (sao, ai, nào, ở); Bà's quick-fire questions at the table; the Trưng sis): 6 isn't it also.
+- 2026-12-01T20:11 (On the Ask page, where the learner can also send written feedback to the editors.): If you didn't hear what somebody said, how what would you say in Vietnamese?
 - 2026-12-01T20:09 (On the Ask page, where the learner can also send written feedback to the editors.): That's cozy in here. / I didn't say cozy. I said / B G i / How is why in Vietnamese? / Can you give me some phrases, common phrases that use it?
 - 2026-11-29T23:16 (In issue 17, "This one!" (pointing and asking (cái, này, gì, mình); at a bún chả shop; the bún chả Obama ate), on a feed): How do you say this one now? / 我把開來 / Is it close there or is it is this how you say what is this? / What about what is that? / is at the end. / and give me some other examples. / give me some other examples. / Nút gì?
 - 2026-11-29T03:24 (In issue 16, "What time?" (time (hôm nay, ngày mai, giờ) and the phone (điện thoại); a phone call from Bà; Tết and the l): Is this really how Vietnamese people say? / phone or is there a more modern way?
@@ -283,9 +286,6 @@ What the learner said to the editors out loud. Treat requests and complaints as 
 - 2026-11-28T20:04 (In issue 15, "Mix-up clinic" (a clinic: the words most often taken for each other (đói and đẹp, biết and chào, gặp and k): Help me pronounce / called in Vietnam. / lang / लाइन
 - 2026-11-28T19:07 (In a spaced review, on a type screen.): page doesn't say anything.
 - 2026-11-28T19:06 (In a spaced review, on a type screen.): also means dog right.
-- 2026-11-28T18:59 (In issue 14, "One iced milk coffee" (ordering at a Hà Nội café (đá, nâu, đường, ít); an order in three turns; Hà Nội's c): Here as well, I think they should just say / uh without the anger
-- 2026-11-28T18:58 (In issue 14, "One iced milk coffee" (ordering at a Hà Nội café (đá, nâu, đường, ít); an order in three turns; Hà Nội's c): What is the ad here? / Is it necessary that I learned this now? Are they likely to say this to me like this? / Can you send a feedback to the editors to simplify things here as well.
-- 2026-11-28T18:36 (In issue 14, "One brown, please" (ordering at a Hà Nội café (đá, nâu, đường, ít); an order in three turns; Hà Nội's coff): Can you hear me? / So when I've ordered coffee in Vietnam before / I usually say / not this brown coffee. / Aber da ist
 
 ## Notes from the learner outside the app
 

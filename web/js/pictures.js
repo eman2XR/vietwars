@@ -1488,15 +1488,15 @@ const ICONS = {
       <circle class="k-paper" stroke-width="2" cx="60" cy="42" r="12"/>`,
     crisp: '<text class="k-text" x="60" y="48.4" font-size="17" text-anchor="middle">?</text>',
   },
-  // nào: which: two glasses side by side, a finger hovering between them.
+  // nào: which: a bowl and a glass, a big question mark between them with an arrow to each: this one, or that one?
   which: {
     tone: 'warm',
     seed: 339,
-    ink: `<path class="k-paper" stroke-width="2" d="M18 50 L22 88 H44 L48 50 Z M72 50 L76 88 H98 L102 50 Z"/>
-      <path class="k-tint" stroke-width="1.6" d="M20.6 66 L23 86 H43 L45.4 66 Z"/><path class="k-shade" stroke-width="1.6" d="M74.6 62 L77 86 H97 L99.4 62 Z"/>
-      <path stroke-width="2" stroke-dasharray="3 3.4" d="M33 42 C40 26 80 26 87 42"/>
-      <path class="k-paper" stroke-width="2" d="M56 6 V28 C56 32 64 32 64 28 V6 C64 2 56 2 56 6 Z"/>`,
-    crisp: '<text class="k-text" x="60" y="48" font-size="16" text-anchor="middle">?</text>',
+    ink: `<path class="k-paper" stroke-width="2" d="M8 64 H48 C48 80 40 88 28 88 C16 88 8 80 8 64 Z"/><path stroke-width="1.6" d="M16 58 c2 -4 -2 -6 0 -10 M28 58 c2 -4 -2 -6 0 -10 M40 58 c2 -4 -2 -6 0 -10"/>
+      <path class="k-paper" stroke-width="2" d="M78 54 L82 88 H102 L106 54 Z"/><path class="k-shade" stroke-width="1.6" d="M80.4 66 L82.6 86 H101.4 L103.6 66 Z"/>
+      <path stroke-width="2.2" d="M48 30 C38 30 30 36 28 44 M24 39 L28 45 L34 41 M72 30 C82 30 90 36 92 46 M86 42 L92 47 L96 40"/>
+      <circle class="k-tint" stroke-width="2" cx="60" cy="26" r="15"/>`,
+    crisp: '<text class="k-text" x="60" y="33" font-size="21" text-anchor="middle">?</text>',
   },
   // ở: at, in: a person standing inside a house, a pin over the roof.
   at: {

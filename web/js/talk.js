@@ -174,18 +174,38 @@ export function openTalk() {
     log.innerHTML = '<p class="hint">Add your Gemini key in Settings, under Ask a question.</p>';
     return end;
   }
-  connect(key, `${RULES}\n\nWhat is on screen and what the learner knows:\n${context}`, {
+  const instruction = `${RULES}\n\nWhat is on screen and what the learner knows:\n${context}`;
+  let retries = 0;
+  // A dropped connection (Gemini sometimes closes a live session with 1006 or 1007) is reopened once by itself, with
+  // the conversation so far, so the learner can carry on without starting again.
+  const resume = () => {
+    const so = turns.filter((t) => t.who !== 'note' && t.text.trim()).map((t) => `${t.who === 'you' ? 'Learner' : 'Editor'}: ${t.text.trim()}`);
+    return so.length ? `${instruction}\n\nThe connection dropped and was reopened. The conversation so far (do not greet again; wait for the learner):\n${so.join('\n')}` : instruction;
+  };
+  const start = (text) => connect(key, text, {
     status: (s) => (status.textContent = s),
     heard: (t) => say('you', t),
     spoke: (t) => say('editor', t),
     turnDone: closeTurns,
     // The greeting is the app's own, so the learner knows the editor is listening; Gemini answers from the first question.
     ready: () => {
+      if (retries) return;
       say('editor', 'Xin chào! Ask me anything about this screen, out loud or by typing.');
       closeTurns();
       playClip('Xin chào!');
     },
     dropped: (msg) => {
+      if (retries < 1 && !ended) {
+        retries += 1;
+        status.textContent = 'Reconnecting...';
+        live?.close();
+        live = null;
+        start(resume()).then((l) => {
+          live = l;
+          if (ended) l?.close();
+        });
+        return;
+      }
       say('note', msg);
       closeTurns();
     },
@@ -194,7 +214,8 @@ export function openTalk() {
       status.textContent = 'Not connected';
       log.insertAdjacentHTML('beforeend', `<p class="hint">${esc(msg)}</p>`);
     },
-  }).then((l) => {
+  });
+  start(instruction).then((l) => {
     live = l;
     if (ended) l?.close();
   });

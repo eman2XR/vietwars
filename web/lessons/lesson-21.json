@@ -74,7 +74,8 @@
           "vi": "sáo",
           "en": "a bamboo flute"
         }
-      ]
+      ],
+      "remember": "sao, why, is level and ends in o (\"sow?\", a shrug). sáu, six, rises and ends in u (\"sow!\", six fingers up)."
     },
     {
       "vi": "ai",
@@ -100,9 +101,9 @@
         "kind": "icon",
         "name": "which"
       },
-      "hook": "Your finger hovers between two glasses; your voice sinks while you decide, \"now...\": nào, which?",
+      "hook": "A bowl or a glass? Your eyes go from one to the other and your voice sinks while you decide, \"now...\": nào, which?",
       "tip": "ao is \"ow\" in now, one beat; huyền: low and falling.",
-      "note": "nào: the finger between two glasses. Cái nào? Which one? It goes after the thing: hồ nào, which lake.",
+      "note": "nào: the question mark between the bowl and the glass. Cái nào? Which one? It goes after the thing: hồ nào, which lake.",
       "contrast": [
         {
           "vi": "não",
