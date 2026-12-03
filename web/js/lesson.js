@@ -632,6 +632,9 @@ export function runSession(root, session, onDone, onQuit) {
 
   function render() {
     const step = S.steps[S.i];
+    // Closing the keyboard before the next screen: on iOS a sticky Continue bar otherwise stays pinned to the
+    // keyboard-shortened viewport, in the middle of the screen over the answer.
+    if (document.activeElement && document.activeElement !== document.body) document.activeElement.blur?.();
     S.answered = false;
     S.plays = 0;
     S.stepStart = Date.now();

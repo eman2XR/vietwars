@@ -400,6 +400,21 @@ function coverArt(lesson) {
   return lesson?.cover?.picture ? picture(lesson.cover.picture) : '';
 }
 
+// When the on-screen keyboard closes, iOS can leave sticky and fixed bars measured against the shorter viewport until
+// the page scrolls; a one-pixel scroll and back makes it measure again.
+if (window.visualViewport) {
+  let tall = window.visualViewport.height;
+  window.visualViewport.addEventListener('resize', () => {
+    const h = window.visualViewport.height;
+    if (h > tall + 40) {
+      const y = window.scrollY;
+      window.scrollTo(0, y + 1);
+      requestAnimationFrame(() => window.scrollTo(0, y));
+    }
+    tall = h;
+  });
+}
+
 function home() {
   const p = store.progress();
   const deck = store.deck();
