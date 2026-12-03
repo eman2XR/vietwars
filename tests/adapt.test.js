@@ -154,3 +154,15 @@ test('the tone pick offers the written form and two forms with another tone', as
     assert.equal(new Set(f).size, 3, vi);
   }
 });
+
+test('a tone rush offers four tones, the right one included, never hỏi with huyền', async () => {
+  const { toneChoices } = await import('../web/js/lesson.js');
+  for (const t of ['ngang', 'huyen', 'sac', 'hoi', 'nga', 'nang']) {
+    for (let i = 0; i < 20; i++) {
+      const o = toneChoices(t).map((x) => x.en);
+      assert.equal(o.length, 4);
+      assert.ok(o.includes(t));
+      assert.ok(!(o.includes('hoi') && o.includes('huyen')), `${t}: ${o}`);
+    }
+  }
+});

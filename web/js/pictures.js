@@ -1533,6 +1533,33 @@ const ICONS = {
       <path stroke-width="2" d="M38.5 66 L46 78 M25.5 66 L20 76"/>
       <path stroke-width="2.2" stroke-dasharray="3 3.4" d="M40 30 C52 16 70 18 80 32"/><path stroke-width="2.2" d="M74 30 L80 33 L82 26"/>`,
   },
+  // ngồi: to sit: a person seen from the side on a low plastic stool, the Hà Nội way.
+  sit: {
+    tone: 'warm',
+    seed: 351,
+    ink: `<path class="k-tint" stroke-width="2" d="M36 66 H64 L62 88 M38 66 L40 88 M42 78 H58"/>
+      <path class="k-paper" stroke-width="2" d="M44 34 C44 30 58 30 60 34 L62 64 H44 Z"/>
+      <path stroke-width="2.4" d="M50 64 H82 L86 88 M60 42 L74 54 L84 50"/>
+      <circle class="k-paper" cx="52" cy="22" r="8"/><path class="k-dot" d="M44 21 C43 11 61 11 60 21 C56 16 48 16 44 21 Z"/>`,
+  },
+  // đợi: to wait: a person standing by a clock, the hands moving on.
+  wait: {
+    tone: 'cool',
+    seed: 353,
+    ink: `${person(36, 88, 56, { fill: 'k-tint' }).ink}
+      <circle class="k-paper" stroke-width="2.2" cx="86" cy="42" r="22"/><path stroke-width="2.4" d="M86 42 V28 M86 42 L96 48"/>
+      <path stroke-width="1.6" stroke-dasharray="2.4 3" d="M60 20 C66 14 74 14 78 18"/>`,
+    crisp: '<circle class="k-dot" cx="86" cy="42" r="2"/>',
+  },
+  // thử: to try: a hat tried on in front of a mirror.
+  try: {
+    tone: 'earth',
+    seed: 357,
+    ink: `<path class="k-pale" stroke-width="2" d="M70 12 H108 V84 H70 Z"/><path stroke-width="1.4" d="M76 22 L84 14 M76 34 L96 14"/>
+      ${person(40, 88, 52, { fill: 'k-tint' }).ink}
+      <path class="k-shade" stroke-width="2" d="M24 40 C30 26 50 26 56 40 Z M20 40 H60"/>
+      <circle class="k-paper" stroke-width="1.6" cx="89" cy="50" r="7"/><path class="k-shade" stroke-width="1.6" d="M80 46 C83 40 95 40 98 46 Z M78 46 H100"/>`,
+  },
 };
 
 function icon(name) {
@@ -2399,7 +2426,22 @@ function caveScene() {
   };
 }
 
-const SCENES = { phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene, trungSisters: trungSistersScene, cave: caveScene };
+// Cover for issue 23: an open dictionary of 1651 style, a quill, and a few Vietnamese letters with their two kinds of
+// mark written large on the page.
+function dictionaryScene() {
+  return {
+    tone: 'earth',
+    paper: blob(200, 124, 176, 104, 121, 11, 0.06),
+    under: '<ellipse class="k-mid" cx="200" cy="214" rx="150" ry="7"/>',
+    ink: `<path class="k-shade" stroke-width="2.2" d="M52 196 L60 58 C110 48 160 54 200 66 C240 54 290 48 340 58 L348 196 C300 186 240 190 200 204 C160 190 100 186 52 196 Z"/>
+      <path class="k-paper" stroke-width="2.2" d="M64 186 L70 66 C112 58 160 62 196 74 L196 192 C158 180 108 178 64 186 Z M204 74 C240 62 288 58 330 66 L336 186 C292 178 242 180 204 192 Z"/>
+      <path stroke-width="1.4" d="M224 150 C260 142 300 142 320 146 M224 162 C260 154 300 154 320 158 M224 174 C258 166 296 166 318 170 M84 150 C120 144 160 146 184 154 M84 162 C120 156 160 158 184 166 M86 174 C120 168 158 170 182 178"/>
+      <path class="k-tint" stroke-width="2" d="M330 36 C350 30 368 40 372 50 C356 52 342 60 300 120 C318 74 324 56 330 36 Z"/><path stroke-width="1.6" d="M300 120 L294 132"/>`,
+    crisp: `<text class="k-text" x="132" y="128" font-size="48" text-anchor="middle">ồ ợ</text><text class="k-text" x="268" y="128" font-size="48" text-anchor="middle">ử ă</text>`,
+  };
+}
+
+const SCENES = { phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene, trungSisters: trungSistersScene, cave: caveScene, dictionary: dictionaryScene };
 
 function scene(name) {
   const make = SCENES[name];

@@ -1,6 +1,6 @@
 // Runs a lesson (an issue of the magazine) or a review: builds the sequence, renders each step and records every answer.
 
-import { colorize, contourSVG, tonesOf, TONES, grade, escapeHTML as esc, nfc, applyKey, withTone, tokens, stripAll } from './vi.js';
+import { colorize, contourSVG, tonesOf, syllableTone, TONES, grade, escapeHTML as esc, nfc, applyKey, withTone, tokens, stripAll } from './vi.js';
 import { play, playAll, stop } from './audio.js';
 import { picture } from './pictures.js';
 
@@ -121,21 +121,37 @@ export function sayTiles(vi) {
   return shuffle([...words, ...extra]);
 }
 
+// Four tones to choose from in a tone rush: the right one and three others, never hỏi together with huyền (the
+// audio voice's hỏi falls like huyền, so that pair cannot be told apart by ear here).
+export function toneChoices(tone) {
+  const clash = { hoi: 'huyen', huyen: 'hoi' }[tone] || (Math.random() < 0.5 ? 'hoi' : 'huyen');
+  const others = shuffle(TONE_KEYS.filter((t) => t !== tone && t !== clash)).slice(0, 3);
+  return shuffle([tone, ...others]).map((t) => ({ en: t, vi: t }));
+}
+
 // Written forms for the tone pick after a typed answer with the right letters: the word as written plus two forms with
 // another tone on one syllable. Learners who type without a Vietnamese keyboard show here whether they know the marks.
 export function writtenForms(vi) {
   const syl = tokens(vi);
-  const tones = ['ngang', 'huyen', 'sac', 'hoi', 'nga', 'nang'];
   const target = syl.join(' ');
+  const tones = tonesOf(target);
   const out = new Set();
+  // The learner's habit first (review of 2026-12-03: most wrong picks were the falling tone): the falling form, or the
+  // level form for a word that falls, on one syllable.
+  const i0 = Math.floor(Math.random() * syl.length);
+  const habit = tones[i0] === 'huyen' ? 'ngang' : 'huyen';
+  out.add(syl.map((x, k) => (k === i0 ? withTone(x, habit) : x)).join(' '));
+  // Then the same tones without a letter mark (ô, ơ, ư, â, ê, ă, đ), when the word has one: letter marks are tested too.
+  const bare = syl.map((x) => withTone(stripMarks(x), syllableTone(x))).join(' ');
+  if (bare !== target) out.add(bare);
   for (const i of shuffle(syl.map((_, k) => k))) {
-    for (const t of shuffle(tones)) {
+    for (const t of shuffle(['ngang', 'huyen', 'sac', 'hoi', 'nga', 'nang'])) {
       const v = syl.map((x, k) => (k === i ? withTone(x, t) : x)).join(' ');
       if (v !== target && out.size < 2) out.add(v);
     }
-    if (out.size >= 2) break;
   }
-  return shuffle([target, ...out]);
+  out.delete(target);
+  return shuffle([target, ...[...out].slice(0, 2)]);
 }
 
 // A price board, as chalked up at a stall or a bia hơi corner: the learner reads it to answer.
@@ -535,6 +551,9 @@ export function runSession(root, session, onDone, onQuit) {
     if (w && w.sit && !step.dialogue) lines.push(`The real-life line on screen: ${w.say ? `the learner must say ${w.say}; the model answer is ${w.vi}` : `${w.vi} (${w.en})`}. Question: ${w.ask}`);
     if (step.beat) lines.push(`The story beat on screen: ${step.beat.text}`);
     if (step.dialogue) lines.push(`The dialogue on screen, "${step.dialogue.title}": ${step.dialogue.lines.map((l) => `${l.who}: ${l.vi} (${l.en})`).join(' / ')}. Then the learner picks what to say: ${step.dialogue.check.ask}`);
+    // The text actually on screen, so the editor can see the options, the tone keys or the tone pick the learner means.
+    const shown = (stage?.innerText || '').replace(/\s+/g, ' ').trim().slice(0, 700);
+    if (shown) lines.push(`Text on screen now: ${shown}`);
     if (lesson) {
       lines.push(`This issue's new words: ${lesson.words.map((x) => `${x.vi} (${x.en})`).join(', ')}.`);
       if (lesson.grammar) lines.push(`This issue's sentence frame: ${lesson.grammar.title}`);
@@ -1038,7 +1057,8 @@ export function runSession(root, session, onDone, onQuit) {
               const good = nfc(picked) === tokens(w.vi).join(' ');
               record({ t: 'marks', w: w.vi, ok: good, a: picked, retry: Boolean(step.retry) || undefined });
               flash(good);
-              finish(good ? 'Yes, with the marks it is written:' : 'Not that one. It is written:');
+              const named = tonesOf(w.vi).map((t) => `${TONES[t].name}, ${TONES[t].feel}`).join('; ');
+              finish(good ? `Yes: ${named}. It is written:` : `Not that one. The tone is ${named}. It is written:`);
             }),
           );
           return;
@@ -1338,7 +1358,7 @@ export function runSession(root, session, onDone, onQuit) {
       stage.innerHTML = `
         <div class="kicker">Last round</div>
         <h2 class="title vi">${colorize('Giờ cao điểm')}</h2>
-        <p class="dek">Rush hour. ${session.testMode ? 4 : SPEED_SECONDS} seconds, everything from this issue, as fast as Hà Nội traffic.${lesson?.rush === 'pictures' ? ' Tap the picture for the word you hear.' : ''} Answers in a row score double, triple, up to five times.</p>
+        <p class="dek">Rush hour. ${session.testMode ? 4 : SPEED_SECONDS} seconds, everything from this issue, as fast as Hà Nội traffic.${lesson?.rush === 'pictures' ? ' Tap the picture for the word you hear.' : lesson?.rush === 'tones' ? ' Tap the tone of the word you hear.' : ''} Answers in a row score double, triple, up to five times.</p>
         ${footer('<button class="btn primary" data-act="next">Go</button>')}`;
     },
 
@@ -1362,13 +1382,24 @@ export function runSession(root, session, onDone, onQuit) {
       const ask = () => {
         // Picture rush (lesson.rush === 'pictures'): tap the picture for the word heard, among words that have one.
         const pictures = lesson?.rush === 'pictures';
-        const pool = pictures ? step.pool.filter((w) => w.picture) : step.pool;
+        // Tone rush (lesson.rush === 'tones'): tap the tone of a one-syllable word heard.
+        const toneRush = lesson?.rush === 'tones';
+        const single = step.pool.filter((w) => tokens(w.vi).length === 1);
+        const useTones = toneRush && single.length >= 3;
+        const pool = useTones ? single : pictures ? step.pool.filter((w) => w.picture) : step.pool;
         const target = pick(pool.length >= 3 ? pool : step.pool);
         const usePics = pictures && pool.length >= 3;
-        const opts = choices(target, usePics ? pool : step.pool, 'en');
+        const opts = useTones ? toneChoices(tonesOf(target.vi)[0]) : choices(target, usePics ? pool : step.pool, 'en');
+        const answer = useTones ? tonesOf(target.vi)[0] : target.en;
         const askedAt = Date.now();
-        q.innerHTML = `${listenTop(target.vi)}${optionButtons(opts, usePics ? (o) => `${pic(o, 'small')}<span class="sr-only">${esc(o.en)}</span>` : (o) => esc(o.en), 'en')}`;
+        const label = useTones
+          ? (o) => `<span class="tone-opt">${contourSVG(o.en, { width: 34, height: 20 })}<span>${esc(TONES[o.en].name)}</span><small>${esc(TONES[o.en].sample)}</small></span>`
+          : usePics
+            ? (o) => `${pic(o, 'small')}<span class="sr-only">${esc(o.en)}</span>`
+            : (o) => esc(o.en);
+        q.innerHTML = `${listenTop(target.vi)}${optionButtons(opts, label, 'en')}`;
         if (usePics) q.querySelector('.options')?.classList.add('pic-options');
+        if (useTones) q.querySelector('.options')?.classList.add('tone-options');
         play(target.vi);
         let answered = false;
         q.querySelectorAll('.opt').forEach((b) =>
@@ -1376,8 +1407,8 @@ export function runSession(root, session, onDone, onQuit) {
             if (over || answered) return;
             answered = true;
             const chosen = opts[Number(b.dataset.i)];
-            const ok = chosen.en === target.en;
-            S.events.push({ t: 'speed', w: target.vi, ok, a: chosen.en, ms: Date.now() - askedAt, at: Date.now() - S.started });
+            const ok = chosen.en === answer;
+            S.events.push({ t: 'speed', w: target.vi, ok, a: chosen.en, ms: Date.now() - askedAt, at: Date.now() - S.started, tone: useTones || undefined });
             const sp = S.speed;
             sp.answered += 1;
             if (ok) {
@@ -1394,12 +1425,12 @@ export function runSession(root, session, onDone, onQuit) {
             q.querySelectorAll('.opt').forEach((o) => {
               o.disabled = true;
               const en = opts[Number(o.dataset.i)].en;
-              if (en === target.en) o.classList.add('correct');
+              if (en === answer) o.classList.add('correct');
               else if (o === b) o.classList.add('wrong');
             });
             const verdict = stage.querySelector('.speed-verdict');
             verdict.className = `speed-verdict ${ok ? 'ok' : 'no'}`;
-            verdict.innerHTML = ok ? 'Right' : `<span class="vi">${colorize(target.vi)}</span>: ${esc(target.en)}`;
+            verdict.innerHTML = ok ? 'Right' : `<span class="vi">${colorize(target.vi)}</span>: ${esc(useTones ? `${TONES[answer].name}, ${TONES[answer].feel}` : target.en)}`;
             setTimeout(() => {
               if (over) return;
               verdict.textContent = '';

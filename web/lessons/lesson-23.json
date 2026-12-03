@@ -1,0 +1,377 @@
+{
+  "id": "lesson-23",
+  "number": 23,
+  "title": "Sit, wait, try",
+  "vi": "Ngồi đây! Đợi chút!",
+  "theme": "the two kinds of mark, letter marks and tone marks (ngồi, đợi, thử); a tone rush; how Vietnamese came to be written in Latin letters",
+  "intro": "Ngồi (to sit), đợi (to wait), thử (to try): three words for the street, each with two marks on one letter.",
+  "rush": "tones",
+  "cover": {
+    "picture": {
+      "kind": "scene",
+      "name": "dictionary"
+    }
+  },
+  "feature": {
+    "kicker": "The story of the script",
+    "title": "Written by missionaries, made national by Vietnamese",
+    "dek": "For most of its history, writing in Vietnam meant Chinese characters. The letters and marks you are learning were first worked out by Jesuit missionaries trying to learn the language.",
+    "intro": "Until the 20th century, books and government papers in Vietnam were written in Literary Chinese, and from the 12th century some native words were also written in chữ Nôm, characters adapted from Chinese ones and new ones built from Chinese parts.",
+    "beats": [
+      {
+        "word": "ngồi",
+        "picture": {
+          "kind": "icon",
+          "name": "sit"
+        },
+        "text": "From about 1620 Portuguese and Italian Jesuits, starting with Francisco de Pina, wrote the language in Latin letters to learn it. Alexandre de Rhodes built on their work; his Vietnamese–Portuguese–Latin dictionary was printed in Rome in 1651."
+      },
+      {
+        "picture": {
+          "kind": "scene",
+          "name": "dictionary"
+        },
+        "text": "The spelling borrowed from the languages the missionaries knew: largely Portuguese, with gh and gi from Italian. To write the sounds and tones of Vietnamese they stacked marks: one letter can carry a mark for the vowel and another for the tone, as in the ồ of ngồi."
+      },
+      {
+        "picture": {
+          "kind": "scene",
+          "name": "dictionary"
+        },
+        "text": "For two hundred years the script stayed mostly within the Catholic community; even Catholic texts were more often written in chữ Nôm. Its name, chữ Quốc ngữ, the script of the national language, appears by 1867 in the Saigon newspaper Gia Định Báo, the year the scholar Trương Vĩnh Ký published grammars in it."
+      },
+      {
+        "text": "In 1906 a decree of Emperor Thành Thái let parents choose whether their children studied in Chinese characters or in the new script. Writers from the south and reformers such as the Tonkin Free School (1907–1908) spread it, and from 1910 the French administration enforced it in schools. Since the 1920s Vietnamese has mostly been written this way."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vietnamese alphabet",
+        "url": "https://en.wikipedia.org/wiki/Vietnamese_alphabet"
+      }
+    ]
+  },
+  "words": [
+    {
+      "vi": "ngồi",
+      "en": "to sit",
+      "picture": {
+        "kind": "icon",
+        "name": "sit"
+      },
+      "hook": "You drop onto a low plastic stool with a sigh, \"ngoy...\", your voice sinking as you sit: ngồi, to sit.",
+      "tip": "ng is the ng of \"sing\", at the start; ô is a closed \"oh\"; ôi is one beat, like \"oy\"; huyền: low and falling. Two marks: the hat on o, the falling mark above it.",
+      "note": "ngồi: the person on the stool. Ngồi đây! Sit here! Ngồi đi! Sit down!",
+      "contrast": [
+        {
+          "vi": "ngôi",
+          "en": "the counting word for houses (ngôi nhà, a house)"
+        }
+      ]
+    },
+    {
+      "vi": "đợi",
+      "en": "to wait",
+      "picture": {
+        "kind": "icon",
+        "name": "wait"
+      },
+      "hook": "The seller holds up one finger and her voice drops heavily, \"duh-y!\", cut short: đợi, wait.",
+      "tip": "đ is an English d (plain d without the bar is a z sound in Hà Nội); ơ is the \"uh\" of \"bird\"; ơi is one beat; nặng: low and cut short. Two marks: the hook on o makes ơ, the dot below is the tone.",
+      "note": "đợi: the person by the clock. Đợi chút! Wait a moment! Đợi ai? Waiting for who?",
+      "contrast": [
+        {
+          "vi": "đời",
+          "en": "life, a lifetime"
+        }
+      ]
+    },
+    {
+      "vi": "thử",
+      "en": "to try (on, out)",
+      "picture": {
+        "kind": "icon",
+        "name": "try"
+      },
+      "hook": "Hat on, a look in the mirror, a grin and a doubtful \"too...\" through spread lips, the voice dropping: thử, to try.",
+      "tip": "th is a t with a puff of air; ư is \"oo\" with the lips spread, as in a smile; hỏi: it dips; in this audio it sounds low and falling. Two marks: the hook on u makes ư, the small hook above is the tone.",
+      "note": "thử: the hat in the mirror. Thử đi! Try it! Thử được không? Can I try it?",
+      "contrast": [
+        {
+          "vi": "thư",
+          "en": "a letter (post)"
+        }
+      ]
+    }
+  ],
+  "review": [
+    "nào",
+    "hơn",
+    "nói",
+    "chợ",
+    "sáu",
+    "nghìn"
+  ],
+  "grammar": {
+    "title": "Two kinds of mark",
+    "text": "Letter marks make a new letter: ă (a bowl, like an upside-down hat), â ê ô (a hat), ơ ư (a hook on the side), đ (a bar). Ăn has ă; vâng has â. Tone marks set the pitch, one per syllable: à falls, á rises, ả (a small hook above) dips, ã rises with a break, ạ drops short; no mark is level. Ngồi: ô + à. Đợi: ơ + ạ. Thử: ư + ả.",
+    "examples": [
+      {
+        "vi": "Ngồi đi!",
+        "en": "Sit down!"
+      },
+      {
+        "vi": "Đợi chút!",
+        "en": "Wait a moment!"
+      }
+    ]
+  },
+  "combos": [
+    {
+      "vi": "Ngồi đây!",
+      "en": "Sit here!"
+    },
+    {
+      "vi": "Đợi chút!",
+      "en": "Wait a moment!",
+      "note": "chút: a little bit (of time)."
+    },
+    {
+      "vi": "Thử đi!",
+      "en": "Try it!"
+    },
+    {
+      "vi": "Thử được không?",
+      "en": "Can I try it?"
+    },
+    {
+      "vi": "Cái nào rẻ hơn?",
+      "en": "Which one is cheaper?"
+    },
+    {
+      "vi": "Đợi ai?",
+      "en": "Waiting for who?"
+    },
+    {
+      "vi": "Nói lại!",
+      "en": "Say it again!",
+      "note": "lại: again (issue 20)."
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "At the bus stop",
+      "setting": "street",
+      "picture": {
+        "kind": "icon",
+        "name": "wait"
+      },
+      "lines": [
+        {
+          "who": "Neighbour",
+          "vi": "Đợi ai?",
+          "en": "Who are you waiting for?"
+        },
+        {
+          "who": "You",
+          "vi": "Đợi bạn.",
+          "en": "A friend.",
+          "you": true
+        },
+        {
+          "who": "Neighbour",
+          "vi": "Ngồi đây không?",
+          "en": "Want to sit here?"
+        }
+      ],
+      "check": {
+        "ask": "Your feet hurt and the trà đá stall by the bus stop has a free stool. Say your answer aloud first, then pick it.",
+        "options": [
+          "Cảm ơn!",
+          "Thử đi!",
+          "Cái nào?"
+        ],
+        "answer": "Cảm ơn!",
+        "note": "Cảm ơn: thanks. Thử đi: try it; Cái nào?: which one? ghế: a chair or stool.",
+        "replies": {
+          "Cảm ơn!": {
+            "who": "Neighbour",
+            "vi": "Ngồi đi!",
+            "en": "Sit, sit!"
+          },
+          "Thử đi!": {
+            "who": "Neighbour",
+            "vi": "Thử gì?",
+            "en": "Try what?"
+          },
+          "Cái nào?": {
+            "who": "Neighbour",
+            "vi": "Ghế này!",
+            "en": "This stool!"
+          }
+        }
+      }
+    }
+  ],
+  "situations": [
+    {
+      "who": "Friend, at a café",
+      "picture": {
+        "kind": "icon",
+        "name": "sit"
+      },
+      "vi": "Ngồi đây!",
+      "en": "Sit here!",
+      "ask": "Your friend pats the stool next to them. What do they mean?",
+      "options": [
+        "Sit here!",
+        "Wait here!",
+        "Try this!"
+      ],
+      "answer": "Sit here!"
+    },
+    {
+      "who": "Seller, busy on the phone",
+      "picture": {
+        "kind": "icon",
+        "name": "wait"
+      },
+      "vi": "Đợi chút!",
+      "en": "Wait a moment!",
+      "ask": "You ask for a price and the seller holds up a finger. What does she say?",
+      "options": [
+        "Wait a moment!",
+        "Sit down!",
+        "Try it!"
+      ],
+      "answer": "Wait a moment!"
+    },
+    {
+      "chain": "hat",
+      "who": "You, at a hat stall",
+      "picture": {
+        "kind": "icon",
+        "name": "try"
+      },
+      "say": "You like a hat. Ask if you can try it on.",
+      "vi": "Thử được không?",
+      "accept": [
+        "Thử được không?",
+        "Thử được không ạ?",
+        "Em thử được không?",
+        "Mình thử được không?",
+        "Thử nhé?",
+        "Cho thử nhé?",
+        "Cho em thử được không?",
+        "Cho mình thử nhé?",
+        "Tôi thử được không?",
+        "Thử được chứ?",
+        "Thử nhé!",
+        "Em đội thử được không?"
+      ],
+      "en": "Can I try it?",
+      "ask": "Say it out loud."
+    },
+    {
+      "chain": "hat",
+      "who": "Hat seller",
+      "picture": {
+        "kind": "icon",
+        "name": "try"
+      },
+      "vi": "Thử đi! Cái này sáu mươi nghìn.",
+      "en": "Try it! This one's 60,000.",
+      "ask": "How much is the hat?",
+      "options": [
+        "60.000₫",
+        "16.000₫",
+        "6.000₫"
+      ],
+      "answer": "60.000₫",
+      "note": "sáu mươi: sixty; mười sáu would be sixteen."
+    },
+    {
+      "chain": "hat",
+      "who": "You, at the hat stall",
+      "picture": {
+        "kind": "icon",
+        "name": "stall"
+      },
+      "say": "That is a lot. Ask which one is cheaper.",
+      "vi": "Cái nào rẻ hơn?",
+      "accept": [
+        "Cái nào rẻ hơn?",
+        "Cái nào rẻ hơn ạ?",
+        "Có cái nào rẻ hơn không?",
+        "Rẻ hơn không?",
+        "Có cái nào rẻ hơn không ạ?",
+        "Có cái rẻ hơn không?",
+        "Cái nào rẻ?",
+        "Rẻ hơn?"
+      ],
+      "en": "Which one is cheaper?",
+      "ask": "Say it out loud."
+    },
+    {
+      "who": "Bà, at the table",
+      "picture": {
+        "kind": "icon",
+        "name": "grandma"
+      },
+      "vi": "Ngồi đi cháu!",
+      "en": "Sit down, dear!",
+      "ask": "Bà points at the chair next to her. What do you answer?",
+      "options": [
+        "Vâng!",
+        "Đợi ai?",
+        "Cái nào?"
+      ],
+      "answer": "Vâng!",
+      "replies": {
+        "Vâng!": {
+          "who": "Bà",
+          "vi": "Ăn đi!",
+          "en": "Eat up!"
+        },
+        "Đợi ai?": {
+          "who": "Bà",
+          "vi": "Đợi gì? Ngồi!",
+          "en": "Wait for what? Sit!"
+        },
+        "Cái nào?": {
+          "who": "Bà",
+          "vi": "Ghế này!",
+          "en": "This chair!"
+        }
+      }
+    },
+    {
+      "who": "Friend, on the phone",
+      "picture": {
+        "kind": "icon",
+        "name": "phone"
+      },
+      "vi": "Đợi mình ở chợ nhé!",
+      "en": "Wait for me at the market!",
+      "ask": "Where should you wait?",
+      "options": [
+        "At the market",
+        "At home",
+        "At the lake"
+      ],
+      "answer": "At the market",
+      "note": "chợ: the market. ở chợ: at the market."
+    }
+  ],
+  "challenge": {
+    "title": "Street challenge",
+    "text": "At a stall, point at something and ask Thử được không? Then look at a sign or a menu and find one letter with two marks on it, like ồ or ợ."
+  },
+  "stamp": {
+    "label": "Chữ Quốc ngữ",
+    "picture": {
+      "kind": "scene",
+      "name": "dictionary"
+    }
+  }
+}

@@ -1,0 +1,722 @@
+{
+ "schema": 3,
+ "resultId": "5dbd2a1f-5b69-410f-8cd0-b108ecb3d289",
+ "kind": "lesson",
+ "lessonId": "lesson-22",
+ "lessonTitle": "Big or small?",
+ "appVersion": "5",
+ "style": "paper",
+ "device": "iPhone",
+ "startedAt": "2026-12-03T18:03:24.572Z",
+ "finishedAt": "2026-12-03T18:30:22.876Z",
+ "durationSec": 1618,
+ "summary": {
+  "firstTryAccuracy": 0.88,
+  "exercises": 26,
+  "bestStreak": 9,
+  "grade": "merit",
+  "speedScore": 230,
+  "speedAnswered": 11,
+  "speedCorrect": 8,
+  "bestCombo": 6
+ },
+ "article": {
+  "readSec": 17,
+  "factsShown": 0
+ },
+ "quiz": null,
+ "situations": {
+  "correct": 5,
+  "total": 8
+ },
+ "dialogues": {
+  "correct": 1,
+  "total": 1
+ },
+ "timing": {
+  "words": 18,
+  "drills": 615,
+  "conversation": 212,
+  "reallife": 206,
+  "rush": 34,
+  "article": 17,
+  "pauses": 4,
+  "longestPauseSec": 566
+ },
+ "toneMarks": "relaxed",
+ "words": [
+  {
+   "vi": "to",
+   "en": "big",
+   "failures": 2,
+   "timeSec": 18,
+   "replays": 2,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 8,
+   "share": 0.75,
+   "meaning": 1,
+   "form": 0.5,
+   "stars": 2,
+   "firstTry": {
+    "listen": true,
+    "spell": false,
+    "type": "perfect"
+   },
+   "attempts": 5,
+   "msMedian": 1683,
+   "known": false
+  },
+  {
+   "vi": "nhỏ",
+   "en": "small",
+   "failures": 0,
+   "timeSec": 243,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 3,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "spell": true,
+    "type": "tone"
+   },
+   "attempts": 4,
+   "msMedian": 3132,
+   "known": false
+  },
+  {
+   "vi": "về",
+   "en": "to go home, to go back",
+   "failures": 0,
+   "timeSec": 13,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 7,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "spell": true,
+    "type": "marks"
+   },
+   "attempts": 4,
+   "msMedian": 2819,
+   "known": false
+  },
+  {
+   "vi": "ai",
+   "en": "who",
+   "failures": 0,
+   "timeSec": 6,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 5538,
+   "known": false
+  },
+  {
+   "vi": "nào",
+   "en": "which",
+   "failures": 1,
+   "timeSec": 8,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "listen": false
+   },
+   "attempts": 2,
+   "msMedian": 4652,
+   "known": false
+  },
+  {
+   "vi": "ở",
+   "en": "at, in; to be (somewhere), to live (somewhere)",
+   "failures": 0,
+   "timeSec": 2,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 2349,
+   "known": false
+  },
+  {
+   "vi": "nóng",
+   "en": "hot",
+   "failures": 0,
+   "timeSec": 7,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 6867,
+   "known": false
+  },
+  {
+   "vi": "muốn",
+   "en": "to want (to)",
+   "failures": 0,
+   "timeSec": 2,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 2468,
+   "known": false
+  },
+  {
+   "vi": "nữa",
+   "en": "more, another",
+   "failures": 0,
+   "timeSec": 5,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 5267,
+   "known": false
+  }
+ ],
+ "warmup": [],
+ "toneConfusions": [
+  {
+   "target": "to",
+   "chose": "tỏ"
+  },
+  {
+   "target": "to",
+   "chose": "tỏ"
+  }
+ ],
+ "meaningConfusions": [
+  {
+   "target": "nào",
+   "chose": "hot",
+   "t": "listen"
+  },
+  {
+   "target": "Nóng đấy!",
+   "chose": "Go home.",
+   "t": "listen"
+  },
+  {
+   "target": "ở",
+   "chose": "Where's your home?",
+   "t": "speed"
+  },
+  {
+   "target": "Về nhà.",
+   "chose": "at, in; to be (somewhere), to live (somewhere)",
+   "t": "speed"
+  },
+  {
+   "target": "nào",
+   "chose": "at, in; to be (somewhere), to live (somewhere)",
+   "t": "speed"
+  }
+ ],
+ "typed": [
+  {
+   "target": "nhỏ",
+   "answer": "nho",
+   "grade": "tone",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 234777
+  },
+  {
+   "target": "to",
+   "answer": "to",
+   "grade": "perfect",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 5873
+  },
+  {
+   "target": "về",
+   "answer": "ve",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 4526
+  }
+ ],
+ "feedback": {
+  "difficulty": "Just right",
+  "fun": "OK",
+  "article": "Interesting",
+  "hardest": [
+   "nào"
+  ],
+  "wantNext": null,
+  "note": "I’m pretty familiar with vietnams main attractions like this case so i would like to learn things that are less known"
+ },
+ "events": [
+  {
+   "t": "meet",
+   "w": "to",
+   "ms": 7810,
+   "plays": 1
+  },
+  {
+   "t": "meet",
+   "w": "nhỏ",
+   "ms": 3068
+  },
+  {
+   "t": "listen",
+   "w": "to",
+   "ok": true,
+   "a": "big",
+   "ms": 1683
+  },
+  {
+   "t": "listen",
+   "w": "nhỏ",
+   "ok": true,
+   "a": "small",
+   "ms": 1666
+  },
+  {
+   "t": "story",
+   "w": "to",
+   "ms": 6733
+  },
+  {
+   "t": "meet",
+   "w": "về",
+   "ms": 7163
+  },
+  {
+   "t": "listen",
+   "w": "về",
+   "ok": true,
+   "a": "to go home, to go back",
+   "ms": 1599
+  },
+  {
+   "t": "listen",
+   "w": "ở",
+   "ok": true,
+   "a": "at, in; to be (somewhere), to live (somewhere)",
+   "ms": 2349
+  },
+  {
+   "t": "listen",
+   "w": "ai",
+   "ok": true,
+   "a": "who",
+   "ms": 5538,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "nóng",
+   "ok": true,
+   "a": "hot",
+   "ms": 6867,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "muốn",
+   "ok": true,
+   "a": "to want (to)",
+   "ms": 2468
+  },
+  {
+   "t": "listen",
+   "w": "nữa",
+   "ok": true,
+   "a": "more, another",
+   "ms": 5267
+  },
+  {
+   "t": "listen",
+   "w": "nhỏ",
+   "ok": true,
+   "a": "small",
+   "ms": 3132
+  },
+  {
+   "t": "listen",
+   "w": "nào",
+   "ok": false,
+   "a": "hot",
+   "ms": 3488,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "to",
+   "ok": true,
+   "a": "big",
+   "ms": 7259,
+   "plays": 2
+  },
+  {
+   "t": "listen",
+   "w": "về",
+   "ok": true,
+   "a": "to go home, to go back",
+   "ms": 2772,
+   "plays": 1
+  },
+  {
+   "t": "spell",
+   "w": "to",
+   "ok": false,
+   "a": "tỏ",
+   "ms": 1163
+  },
+  {
+   "t": "listen",
+   "w": "nào",
+   "ok": true,
+   "a": "which",
+   "ms": 4652,
+   "retry": true
+  },
+  {
+   "t": "spell",
+   "w": "về",
+   "ok": true,
+   "a": "về",
+   "ms": 2819
+  },
+  {
+   "t": "spell",
+   "w": "nhỏ",
+   "ok": true,
+   "a": "nhỏ",
+   "ms": 1467
+  },
+  {
+   "t": "spell",
+   "w": "to",
+   "ok": false,
+   "a": "tỏ",
+   "ms": 1501,
+   "retry": true
+  },
+  {
+   "t": "type",
+   "w": "nhỏ",
+   "ok": true,
+   "g": "tone",
+   "a": "nho",
+   "ms": 236762,
+   "hints": 0,
+   "firstKeyMs": 234777
+  },
+  {
+   "t": "marks",
+   "w": "nhỏ",
+   "ok": false,
+   "a": "nhò",
+   "ms": 243424
+  },
+  {
+   "t": "type",
+   "w": "to",
+   "ok": true,
+   "g": "perfect",
+   "a": "to",
+   "ms": 6816,
+   "hints": 0,
+   "firstKeyMs": 5873
+  },
+  {
+   "t": "type",
+   "w": "về",
+   "ok": true,
+   "g": "marks",
+   "a": "ve",
+   "ms": 5618,
+   "hints": 0,
+   "firstKeyMs": 4526
+  },
+  {
+   "t": "marks",
+   "w": "về",
+   "ok": true,
+   "a": "về",
+   "ms": 9375
+  },
+  {
+   "t": "listen",
+   "w": "bát nhỏ",
+   "ok": true,
+   "a": "a small bowl",
+   "ms": 5281
+  },
+  {
+   "t": "listen",
+   "w": "Nhà ở đâu?",
+   "ok": true,
+   "a": "Where's your home?",
+   "ms": 2612
+  },
+  {
+   "t": "listen",
+   "w": "Về nhà.",
+   "ok": true,
+   "a": "Go home.",
+   "ms": 6451,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "Nóng đấy!",
+   "ok": false,
+   "a": "Go home.",
+   "ms": 8199,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "Mình về đây!",
+   "ok": true,
+   "a": "I'm off home now!",
+   "ms": 4877
+  },
+  {
+   "t": "listen",
+   "w": "cam to",
+   "ok": true,
+   "a": "big oranges",
+   "ms": 1782
+  },
+  {
+   "t": "listen",
+   "w": "Muốn ăn nữa không?",
+   "ok": true,
+   "a": "Want some more?",
+   "ms": 6055
+  },
+  {
+   "t": "listen",
+   "w": "Nóng đấy!",
+   "ok": true,
+   "a": "Careful, it's hot!",
+   "ms": 8733,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "To quá!",
+   "ok": true,
+   "a": "So big!",
+   "ms": 6281
+  },
+  {
+   "t": "dialogue",
+   "w": "One more bowl",
+   "ok": true,
+   "a": "Vâng, bát nhỏ.",
+   "ms": 212212,
+   "plays": 8
+  },
+  {
+   "t": "say",
+   "w": "It is late. Tell Bà you're going home.",
+   "ok": true,
+   "g": "perfect",
+   "a": "cháu về",
+   "ms": 25558,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Đi đâu?",
+   "ok": true,
+   "a": "Về nhà.",
+   "ms": 2635
+  },
+  {
+   "t": "say",
+   "w": "The driver asks where home is. Your home is near the lake. Tell him.",
+   "ok": true,
+   "g": "tone",
+   "a": "gẩn hồ",
+   "ms": 13580,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Bát nào?",
+   "ok": false,
+   "a": "Bát nhỏ.",
+   "ms": 6813,
+   "plays": 1
+  },
+  {
+   "t": "situation",
+   "w": "Lấy cam nào?",
+   "ok": true,
+   "a": "Cam nhỏ.",
+   "ms": 27927,
+   "plays": 4
+  },
+  {
+   "t": "say",
+   "w": "Your friend asks what the big oranges cost. Read the price off the board.",
+   "ok": true,
+   "g": "perfect",
+   "a": "năm mươi",
+   "ms": 106478,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Ai về?",
+   "ok": false,
+   "a": "Ở đây.",
+   "ms": 11935,
+   "plays": 1
+  },
+  {
+   "t": "situation",
+   "w": "Chuối mười lăm nghìn.",
+   "ok": false,
+   "a": "5.000₫",
+   "ms": 11439
+  },
+  {
+   "t": "speed",
+   "w": "Muốn ăn nữa không?",
+   "ok": true,
+   "a": "Want some more?",
+   "ms": 5124
+  },
+  {
+   "t": "speed",
+   "w": "ở",
+   "ok": true,
+   "a": "at, in; to be (somewhere), to live (somewhere)",
+   "ms": 2164
+  },
+  {
+   "t": "speed",
+   "w": "muốn",
+   "ok": true,
+   "a": "to want (to)",
+   "ms": 2282
+  },
+  {
+   "t": "speed",
+   "w": "muốn",
+   "ok": true,
+   "a": "to want (to)",
+   "ms": 1611
+  },
+  {
+   "t": "speed",
+   "w": "Nhà ở đâu?",
+   "ok": true,
+   "a": "Where's your home?",
+   "ms": 3161
+  },
+  {
+   "t": "speed",
+   "w": "nóng",
+   "ok": true,
+   "a": "hot",
+   "ms": 2245
+  },
+  {
+   "t": "speed",
+   "w": "ở",
+   "ok": false,
+   "a": "Where's your home?",
+   "ms": 3677
+  },
+  {
+   "t": "speed",
+   "w": "ai",
+   "ok": true,
+   "a": "who",
+   "ms": 4715
+  },
+  {
+   "t": "speed",
+   "w": "về",
+   "ok": true,
+   "a": "to go home, to go back",
+   "ms": 2549
+  },
+  {
+   "t": "speed",
+   "w": "Về nhà.",
+   "ok": false,
+   "a": "at, in; to be (somewhere), to live (somewhere)",
+   "ms": 1911
+  },
+  {
+   "t": "speed",
+   "w": "nào",
+   "ok": false,
+   "a": "at, in; to be (somewhere), to live (somewhere)",
+   "ms": 4474
+  }
+ ],
+ "issue": 78
+}

@@ -750,3 +750,8 @@ textarea { width: 100%; padding: 12px; border-radius: var(--radius); border: 1px
 .options.pic-options .opt-n { display: none; }
 .options.pic-options .pic-wrap.small { width: 100%; max-width: 140px; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.options.tone-options { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.options.tone-options .opt { justify-content: center; min-height: 64px; }
+.options.tone-options .opt-n { display: none; }
+.tone-opt { display: flex; align-items: center; gap: 8px; font-weight: 700; }
+.tone-opt small { font-family: var(--serif); font-size: 1.1rem; color: var(--muted); }

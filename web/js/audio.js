@@ -5,6 +5,9 @@ import { nfc } from './vi.js';
 let clips = {};
 const player = typeof Audio === 'undefined' ? null : new Audio();
 if (player) player.preload = 'auto';
+// Automated checks (?test in the address, or window.vwSilent) stay silent: clips play muted and nothing is spoken.
+const silent = typeof location !== 'undefined' && (new URLSearchParams(location.search).has('test') || Boolean(globalThis.vwSilent));
+if (player && silent) player.muted = true;
 
 export async function loadAudio() {
   try {
@@ -37,7 +40,7 @@ export function hasClip(text) {
 }
 
 function speak(text, slow) {
-  if (!('speechSynthesis' in window)) return;
+  if (silent || !('speechSynthesis' in window)) return;
   const u = new SpeechSynthesisUtterance(text);
   u.lang = 'vi-VN';
   u.rate = slow ? 0.6 : 0.9;

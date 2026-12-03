@@ -86,6 +86,7 @@ Fun was "Good" in issues 3 to 5, 9 (the haggle) and 11 (... quá! reactions), an
 | Picture rush | rush hour in pictures (`"rush": "pictures"`): hear a word, tap its picture among four, against the clock | 20 |
 | Point and ask | points and asks Cái gì?, hears the answer, says Cái này., hears the price (a chain) | 17 |
 | Question fire | Bà fires a chain of questions at the table, then the learner asks one back (a chain ending in a say line) | 21 |
+| Tone rush | rush hour asks the tone of each one-syllable word heard (`"rush": "tones"`), four tones per question, never hỏi with huyền (the audio voice's hỏi falls) | 23 |
 | Two endings | every option gets its own reply (`replies` on situations and the dialogue check), funny when wrong | 19 |
 
 **Rhythm.** Alternate table and street (Conversation, above). Vary the kind of story (history or legend, food, a place, language, people, a craft). And every fifth issue is a **clinic** (issue 8 was one, "Just right"): no new topic, its words are the learner's leeches and mix-ups (the review desk's confusions and the struggle table), taught with new hooks, `remember` cues and pictures, in a format that has not been used recently.

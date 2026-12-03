@@ -105,4 +105,4 @@ A situation may carry `"board": { "title": "...", "items": [{ "vi": "Bia hơi", 
 
 A situation with options, and a dialogue's `check`, may carry `"replies": { "<option>": { "who": "...", "vi": "...", "en": "..." } }`: the reply to each option, shown and played after the learner picks it (the Two endings format).
 
-A lesson may set `"rush": "pictures"`: rush hour then shows four pictures instead of English meanings, and the learner taps the picture for the word heard (words without a picture are left out of the options).
+A lesson may set `"rush": "pictures"`: rush hour then shows four pictures instead of English meanings, and the learner taps the picture for the word heard (words without a picture are left out of the options). `"rush": "tones"` asks instead for the tone of each one-syllable word heard, among four tones, never hỏi together with huyền; its answers are recorded as `speed` events with `tone: true` and `a` the tone picked.

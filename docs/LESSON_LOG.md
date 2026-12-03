@@ -2,6 +2,21 @@
 
 Why each lesson was planned the way it was, newest first. Written by the `/next-lesson` skill.
 
+## 2026-12-03: Issue 23, Sit, wait, try ("Written by missionaries, made national by Vietnamese")
+
+- Data: issue 22, 88% first try, "Just right", fun OK, story Interesting (note: wants lesser-known things than the main attractions); review 73%; the new tone pick after typing: 4 of 10, most wrong picks the falling tone (hơn as hờn, nói as nòi, chợ as chờ). Talk: asked when a mark is a tone and when a letter, and was told wrongly that vâng has ă.
+- What changes and why:
+  - Words: ngồi, đợi, thử (each completes beginner sentences: Mời bạn ngồi, Đợi chút!, Thử đi!), chosen because each carries a letter mark and a tone mark on one letter (ồ, ợ, ử). Load: three (ladder keep after 88%).
+  - Grammar: the two kinds of mark, as a key; it corrects the editor (ăn has ă, vâng has â).
+  - Headline format Tone rush (new, `rush: "tones"`).
+  - Review: nào, hơn, nói, chợ, sáu, nghìn (the tone-pick misses).
+  - Engine: the tone pick now offers the falling form (the learner's habit) and the form without letter marks, and names the tone in its verdict; Talk gets the text on screen and the facts about the marks; test pages are silent.
+  - Story, lesser-known: how Vietnamese came to be written in Latin letters.
+- Extras: chút, ghế.
+- Story (source: en Vietnamese alphabet): Literary Chinese and chữ Nôm; Pina from about 1620; de Rhodes's 1651 dictionary in Rome; Portuguese and Italian spelling; two hundred years in the Catholic community; Gia Định Báo and Trương Vĩnh Ký in 1867; Thành Thái's 1906 decree, the Tonkin Free School, French enforcement from 1910; mostly this script since the 1920s.
+- Pictures: new cover and stamp `dictionary`; icons sit, wait, try.
+- Reviews: the fact-check retitled the story to credit Vietnamese who spread the script and softened "printed" and "almost only"; the Vietnamese reviewer fixed the thử and đợi hooks and the đ tip; the design review cut design talk from the intro, rewrote the grammar as a key, chose the one-mark contrast ngôi and proposed the tone-pick changes.
+
 ## 2026-12-02: Issue 22, Big or small? ("The biggest cave in the world")
 
 - Data: issue 21, 65% first try, fun Good, story Interesting, 9.9 active minutes; listening mixed the question words with each other and with đang, đâu and nói; spelled ai as ái and ở as ợ; typed nào as nau and ở as a. Review of today: 60% of typed answers carry no tone marks; a 45-word review was too long.

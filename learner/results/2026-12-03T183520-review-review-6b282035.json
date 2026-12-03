@@ -1,0 +1,1041 @@
+{
+ "schema": 3,
+ "resultId": "6b282035-cec9-4cf6-a7a3-495474d2471a",
+ "kind": "review",
+ "lessonId": "review",
+ "lessonTitle": "Review",
+ "appVersion": "5",
+ "style": "paper",
+ "device": "iPhone",
+ "startedAt": "2026-12-03T18:30:27.095Z",
+ "finishedAt": "2026-12-03T18:35:20.900Z",
+ "durationSec": 294,
+ "summary": {
+  "firstTryAccuracy": 0.73,
+  "exercises": 30,
+  "bestStreak": 9,
+  "grade": "merit",
+  "speedScore": 0,
+  "speedAnswered": 0,
+  "speedCorrect": 0,
+  "bestCombo": 0
+ },
+ "article": null,
+ "quiz": null,
+ "situations": {
+  "correct": 0,
+  "total": 3
+ },
+ "dialogues": null,
+ "timing": {
+  "drills": 208,
+  "reallife": 38,
+  "article": 0,
+  "pauses": 0,
+  "longestPauseSec": 36
+ },
+ "toneMarks": "relaxed",
+ "words": [
+  {
+   "vi": "nói",
+   "en": "to speak, to say",
+   "failures": 0,
+   "timeSec": 9,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "tone"
+   },
+   "attempts": 3,
+   "msMedian": 2324,
+   "known": false
+  },
+  {
+   "vi": "gà",
+   "en": "chicken",
+   "failures": 1,
+   "timeSec": 9,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0.5,
+   "meaning": 1,
+   "form": 0,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "type": "wrong"
+   },
+   "attempts": 3,
+   "msMedian": 3644,
+   "known": false
+  },
+  {
+   "vi": "nghìn",
+   "en": "thousand",
+   "failures": 0,
+   "timeSec": 6,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "tone"
+   },
+   "attempts": 2,
+   "msMedian": 4082,
+   "known": false
+  },
+  {
+   "vi": "bao nhiêu",
+   "en": "how much, how many",
+   "failures": 0,
+   "timeSec": 13,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "marks"
+   },
+   "attempts": 2,
+   "msMedian": 11030,
+   "known": false
+  },
+  {
+   "vi": "hơn",
+   "en": "-er; more (after the describing word: cheap + more = cheaper)",
+   "failures": 0,
+   "timeSec": 5,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "marks"
+   },
+   "attempts": 2,
+   "msMedian": 2771,
+   "known": false
+  },
+  {
+   "vi": "sáu",
+   "en": "six",
+   "failures": 0,
+   "timeSec": 9,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "tone"
+   },
+   "attempts": 2,
+   "msMedian": 5200,
+   "known": false
+  },
+  {
+   "vi": "bạn",
+   "en": "friend; you (to someone your own age)",
+   "failures": 1,
+   "timeSec": 9,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0.5,
+   "meaning": 1,
+   "form": 0,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "type": "wrong"
+   },
+   "attempts": 3,
+   "msMedian": 2957,
+   "known": false
+  },
+  {
+   "vi": "quả",
+   "en": "fruit; also the counting word for fruit",
+   "failures": 2,
+   "timeSec": 13,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0.5,
+   "meaning": 1,
+   "form": 0,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "type": "wrong"
+   },
+   "attempts": 3,
+   "msMedian": 3487,
+   "known": false
+  },
+  {
+   "vi": "cam",
+   "en": "orange (the fruit)",
+   "failures": 1,
+   "timeSec": 7,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0.5,
+   "meaning": 1,
+   "form": 0,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "type": "wrong"
+   },
+   "attempts": 3,
+   "msMedian": 2805,
+   "known": false
+  },
+  {
+   "vi": "cân",
+   "en": "a kilo; also: scale, to weigh",
+   "failures": 1,
+   "timeSec": 9,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0.5,
+   "meaning": 1,
+   "form": 0,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "type": "wrong"
+   },
+   "attempts": 3,
+   "msMedian": 2970,
+   "known": false
+  },
+  {
+   "vi": "canh",
+   "en": "soup (a clear broth eaten with rice)",
+   "failures": 0,
+   "timeSec": 7,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "perfect"
+   },
+   "attempts": 2,
+   "msMedian": 4302,
+   "known": false
+  },
+  {
+   "vi": "nhăm",
+   "en": "five after the tens, a casual spoken form of lăm (as in 25)",
+   "failures": 1,
+   "timeSec": 15,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0.5,
+   "meaning": 1,
+   "form": 0,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "type": "wrong"
+   },
+   "attempts": 3,
+   "msMedian": 4484,
+   "known": false
+  },
+  {
+   "vi": "lấy",
+   "en": "to take; I'll have (at a stall or at the table)",
+   "failures": 1,
+   "timeSec": 12,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0.5,
+   "meaning": 0,
+   "form": 1,
+   "stars": 1,
+   "firstTry": {
+    "listen": false,
+    "type": "marks"
+   },
+   "attempts": 3,
+   "msMedian": 3341,
+   "known": false
+  },
+  {
+   "vi": "nấu",
+   "en": "to cook",
+   "failures": 1,
+   "timeSec": 9,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0.5,
+   "meaning": 0,
+   "form": 1,
+   "stars": 1,
+   "firstTry": {
+    "listen": false,
+    "type": "marks"
+   },
+   "attempts": 3,
+   "msMedian": 2332,
+   "known": false
+  },
+  {
+   "vi": "chợ",
+   "en": "a market",
+   "failures": 0,
+   "timeSec": 6,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "marks"
+   },
+   "attempts": 2,
+   "msMedian": 3512,
+   "known": false
+  }
+ ],
+ "warmup": [],
+ "toneConfusions": [],
+ "meaningConfusions": [
+  {
+   "target": "nấu",
+   "chose": "small",
+   "t": "listen"
+  },
+  {
+   "target": "lấy",
+   "chose": "(doing it) right now, -ing",
+   "t": "listen"
+  }
+ ],
+ "typed": [
+  {
+   "target": "lấy",
+   "answer": "lay",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1533
+  },
+  {
+   "target": "cân",
+   "answer": "canh",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1977,
+   "dictation": true
+  },
+  {
+   "target": "hơn",
+   "answer": "hon",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1927
+  },
+  {
+   "target": "cam",
+   "answer": "camh",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1698,
+   "dictation": true
+  },
+  {
+   "target": "bạn",
+   "answer": "gap",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1764
+  },
+  {
+   "target": "cân",
+   "answer": "cân",
+   "grade": "perfect",
+   "tiles": true,
+   "retry": true
+  },
+  {
+   "target": "gà",
+   "answer": "ca",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1802,
+   "deletes": 2,
+   "dictation": true
+  },
+  {
+   "target": "cam",
+   "answer": "cam",
+   "grade": "perfect",
+   "tiles": true,
+   "retry": true
+  },
+  {
+   "target": "bạn",
+   "answer": "bạn",
+   "grade": "perfect",
+   "tiles": true,
+   "retry": true
+  },
+  {
+   "target": "nói",
+   "answer": "noi",
+   "grade": "tone",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1480
+  },
+  {
+   "target": "gà",
+   "answer": "gà",
+   "grade": "perfect",
+   "tiles": true,
+   "retry": true
+  },
+  {
+   "target": "chợ",
+   "answer": "cho",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 2057,
+   "dictation": true
+  },
+  {
+   "target": "sáu",
+   "answer": "sau",
+   "grade": "tone",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 3605
+  },
+  {
+   "target": "bao nhiêu",
+   "answer": "bao nhieu",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1886,
+   "deletes": 5,
+   "dictation": true
+  },
+  {
+   "target": "canh",
+   "answer": "canh",
+   "grade": "perfect",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 2247
+  },
+  {
+   "target": "nhăm",
+   "answer": "ngham",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1610,
+   "deletes": 4,
+   "dictation": true
+  },
+  {
+   "target": "nấu",
+   "answer": "nau",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1653
+  },
+  {
+   "target": "nghìn",
+   "answer": "nghin",
+   "grade": "tone",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1978,
+   "dictation": true
+  },
+  {
+   "target": "quả",
+   "answer": "canh",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1424
+  },
+  {
+   "target": "nhăm",
+   "answer": "nhăm",
+   "grade": "perfect",
+   "tiles": true,
+   "retry": true
+  },
+  {
+   "target": "quả",
+   "answer": "quạ",
+   "grade": "tone",
+   "tiles": true,
+   "retry": true
+  }
+ ],
+ "feedback": {
+  "difficulty": null,
+  "fun": null,
+  "article": null,
+  "hardest": [
+   "gà",
+   "bạn",
+   "quả",
+   "cam",
+   "cân",
+   "nhăm",
+   "lấy",
+   "nấu"
+  ],
+  "wantNext": null,
+  "note": null
+ },
+ "events": [
+  {
+   "t": "listen",
+   "w": "chợ",
+   "ok": true,
+   "a": "a market",
+   "ms": 2483
+  },
+  {
+   "t": "listen",
+   "w": "nghìn",
+   "ok": true,
+   "a": "thousand",
+   "ms": 1630
+  },
+  {
+   "t": "listen",
+   "w": "bạn",
+   "ok": true,
+   "a": "friend; you (to someone your own age)",
+   "ms": 2957
+  },
+  {
+   "t": "listen",
+   "w": "sáu",
+   "ok": true,
+   "a": "six",
+   "ms": 3651
+  },
+  {
+   "t": "listen",
+   "w": "nhăm",
+   "ok": true,
+   "a": "five after the tens, a casual spoken form of lăm (as in 25)",
+   "ms": 2808
+  },
+  {
+   "t": "listen",
+   "w": "canh",
+   "ok": true,
+   "a": "soup (a clear broth eaten with rice)",
+   "ms": 2480
+  },
+  {
+   "t": "listen",
+   "w": "cam",
+   "ok": true,
+   "a": "orange (the fruit)",
+   "ms": 1392
+  },
+  {
+   "t": "listen",
+   "w": "hơn",
+   "ok": true,
+   "a": "-er; more (after the describing word: cheap + more = cheaper)",
+   "ms": 2530
+  },
+  {
+   "t": "listen",
+   "w": "cân",
+   "ok": true,
+   "a": "a kilo; also: scale, to weigh",
+   "ms": 2734
+  },
+  {
+   "t": "listen",
+   "w": "nấu",
+   "ok": false,
+   "a": "small",
+   "ms": 4187
+  },
+  {
+   "t": "listen",
+   "w": "quả",
+   "ok": true,
+   "a": "fruit; also the counting word for fruit",
+   "ms": 6983
+  },
+  {
+   "t": "listen",
+   "w": "nói",
+   "ok": true,
+   "a": "to speak, to say",
+   "ms": 4456
+  },
+  {
+   "t": "listen",
+   "w": "bao nhiêu",
+   "ok": true,
+   "a": "how much, how many",
+   "ms": 2257
+  },
+  {
+   "t": "listen",
+   "w": "nấu",
+   "ok": true,
+   "a": "to cook",
+   "ms": 2006,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "gà",
+   "ok": true,
+   "a": "chicken",
+   "ms": 1967
+  },
+  {
+   "t": "listen",
+   "w": "lấy",
+   "ok": false,
+   "a": "(doing it) right now, -ing",
+   "ms": 7029
+  },
+  {
+   "t": "listen",
+   "w": "lấy",
+   "ok": true,
+   "a": "to take; I'll have (at a stall or at the table)",
+   "ms": 1793,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "hiểu",
+   "ok": true,
+   "a": "to understand",
+   "ms": 1153,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "nói",
+   "ok": true,
+   "a": "to speak, to say",
+   "ms": 1893,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "đói",
+   "ok": true,
+   "a": "hungry",
+   "ms": 3093,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "đẹp",
+   "ok": true,
+   "a": "beautiful, pretty; good-looking",
+   "ms": 800,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "gặp",
+   "ok": true,
+   "a": "to meet (someone)",
+   "ms": 1709,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "đẹp",
+   "ok": true,
+   "a": "beautiful, pretty; good-looking",
+   "ms": 1500,
+   "retry": true
+  },
+  {
+   "t": "type",
+   "w": "lấy",
+   "ok": true,
+   "g": "marks",
+   "a": "lay",
+   "ms": 3341,
+   "hints": 0,
+   "firstKeyMs": 1533
+  },
+  {
+   "t": "marks",
+   "w": "lấy",
+   "ok": true,
+   "a": "lấy",
+   "ms": 7310
+  },
+  {
+   "t": "type",
+   "w": "cân",
+   "ok": false,
+   "g": "wrong",
+   "a": "canh",
+   "ms": 2970,
+   "dictation": true,
+   "hints": 0,
+   "firstKeyMs": 1977
+  },
+  {
+   "t": "type",
+   "w": "hơn",
+   "ok": true,
+   "g": "marks",
+   "a": "hon",
+   "ms": 2771,
+   "hints": 0,
+   "firstKeyMs": 1927
+  },
+  {
+   "t": "marks",
+   "w": "hơn",
+   "ok": false,
+   "a": "hờn",
+   "ms": 7635
+  },
+  {
+   "t": "type",
+   "w": "cam",
+   "ok": false,
+   "g": "wrong",
+   "a": "camh",
+   "ms": 3042,
+   "dictation": true,
+   "hints": 0,
+   "firstKeyMs": 1698
+  },
+  {
+   "t": "type",
+   "w": "bạn",
+   "ok": false,
+   "g": "wrong",
+   "a": "gap",
+   "ms": 4129,
+   "hints": 0,
+   "firstKeyMs": 1764
+  },
+  {
+   "t": "type",
+   "w": "cân",
+   "g": "perfect",
+   "a": "cân",
+   "ms": 3670,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "type",
+   "w": "gà",
+   "ok": false,
+   "g": "wrong",
+   "a": "ca",
+   "ms": 3644,
+   "dictation": true,
+   "hints": 0,
+   "firstKeyMs": 1802,
+   "deletes": 2
+  },
+  {
+   "t": "type",
+   "w": "cam",
+   "g": "perfect",
+   "a": "cam",
+   "ms": 2805,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "type",
+   "w": "bạn",
+   "g": "perfect",
+   "a": "bạn",
+   "ms": 2033,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "type",
+   "w": "nói",
+   "ok": true,
+   "g": "tone",
+   "a": "noi",
+   "ms": 2324,
+   "hints": 0,
+   "firstKeyMs": 1480
+  },
+  {
+   "t": "marks",
+   "w": "nói",
+   "ok": false,
+   "a": "nòi",
+   "ms": 4395
+  },
+  {
+   "t": "type",
+   "w": "gà",
+   "g": "perfect",
+   "a": "gà",
+   "ms": 3657,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "type",
+   "w": "chợ",
+   "ok": true,
+   "g": "marks",
+   "a": "cho",
+   "ms": 3512,
+   "dictation": true,
+   "hints": 0,
+   "firstKeyMs": 2057
+  },
+  {
+   "t": "marks",
+   "w": "chợ",
+   "ok": false,
+   "a": "chờ",
+   "ms": 6048
+  },
+  {
+   "t": "type",
+   "w": "sáu",
+   "ok": true,
+   "g": "tone",
+   "a": "sau",
+   "ms": 5200,
+   "hints": 0,
+   "firstKeyMs": 3605
+  },
+  {
+   "t": "marks",
+   "w": "sáu",
+   "ok": false,
+   "a": "sau",
+   "ms": 6891
+  },
+  {
+   "t": "type",
+   "w": "bao nhiêu",
+   "ok": true,
+   "g": "marks",
+   "a": "bao nhieu",
+   "ms": 11030,
+   "dictation": true,
+   "hints": 0,
+   "firstKeyMs": 1886,
+   "deletes": 5
+  },
+  {
+   "t": "marks",
+   "w": "bao nhiêu",
+   "ok": true,
+   "a": "bao nhiêu",
+   "ms": 17374
+  },
+  {
+   "t": "type",
+   "w": "canh",
+   "ok": true,
+   "g": "perfect",
+   "a": "canh",
+   "ms": 4302,
+   "hints": 0,
+   "firstKeyMs": 2247
+  },
+  {
+   "t": "type",
+   "w": "nhăm",
+   "ok": false,
+   "g": "wrong",
+   "a": "ngham",
+   "ms": 7675,
+   "dictation": true,
+   "hints": 0,
+   "firstKeyMs": 1610,
+   "deletes": 4
+  },
+  {
+   "t": "type",
+   "w": "nấu",
+   "ok": true,
+   "g": "marks",
+   "a": "nau",
+   "ms": 2332,
+   "hints": 0,
+   "firstKeyMs": 1653
+  },
+  {
+   "t": "marks",
+   "w": "nấu",
+   "ok": true,
+   "a": "nấu",
+   "ms": 5665
+  },
+  {
+   "t": "type",
+   "w": "nghìn",
+   "ok": true,
+   "g": "tone",
+   "a": "nghin",
+   "ms": 4082,
+   "dictation": true,
+   "hints": 0,
+   "firstKeyMs": 1978
+  },
+  {
+   "t": "marks",
+   "w": "nghìn",
+   "ok": false,
+   "a": "nghín",
+   "ms": 5768
+  },
+  {
+   "t": "type",
+   "w": "quả",
+   "ok": false,
+   "g": "wrong",
+   "a": "canh",
+   "ms": 2485,
+   "hints": 0,
+   "firstKeyMs": 1424
+  },
+  {
+   "t": "type",
+   "w": "nhăm",
+   "g": "perfect",
+   "a": "nhăm",
+   "ms": 4484,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "type",
+   "w": "quả",
+   "g": "tone",
+   "a": "quạ",
+   "ms": 3487,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Thịt lợn trăm hai một cân.",
+   "ok": false,
+   "a": "12.000₫",
+   "ms": 7531,
+   "plays": 1
+  },
+  {
+   "t": "say",
+   "w": "20.000₫ a hand",
+   "ok": false,
+   "g": "wrong",
+   "a": "hai một",
+   "ms": 25807,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Chuối mười lăm nghìn.",
+   "ok": false,
+   "a": "5.000₫",
+   "ms": 4867
+  }
+ ],
+ "issue": 79
+}
