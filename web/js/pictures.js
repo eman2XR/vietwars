@@ -1507,6 +1507,32 @@ const ICONS = {
       ${person(60, 88, 40, { fill: 'k-tint' }).ink}
       <path class="k-tint" stroke-width="1.8" d="M94 26 C89 19 86 16 86 11 C86 6 90 3 94 3 C98 3 102 6 102 11 C102 16 99 19 94 26 Z"/><circle class="k-paper" stroke-width="1.4" cx="94" cy="11" r="3.4"/>`,
   },
+  // to: big: a big bowl, steaming, next to a small one drawn faintly.
+  big: {
+    tone: 'warm',
+    seed: 343,
+    ink: `<path class="k-pale" stroke-width="1.6" d="M88 74 H108 C108 82 104 86 98 86 C92 86 88 82 88 74 Z"/>
+      <path class="k-tint" stroke-width="2.4" d="M10 46 H80 C80 72 66 88 45 88 C24 88 10 72 10 46 Z"/>
+      <path stroke-width="1.8" d="M26 38 c3 -6 -3 -9 0 -15 M45 36 c3 -6 -3 -9 0 -15 M64 38 c3 -6 -3 -9 0 -15"/>`,
+  },
+  // nhỏ: small: the same pair, this time the small bowl inked and the big one faint.
+  small: {
+    tone: 'cool',
+    seed: 347,
+    ink: `<path class="k-pale" stroke-width="1.6" stroke-dasharray="3 3" d="M10 46 H80 C80 72 66 88 45 88 C24 88 10 72 10 46 Z"/>
+      <path class="k-tint" stroke-width="2.4" d="M86 70 H110 C110 80 105 86 98 86 C91 86 86 80 86 70 Z"/>
+      <path stroke-width="1.6" d="M94 64 c2 -4 -2 -6 0 -10 M102 64 c2 -4 -2 -6 0 -10"/>`,
+  },
+  // về: to go home, to go back: a person walking towards a house, an arrow curving home.
+  goHome: {
+    tone: 'leaf',
+    seed: 349,
+    ink: `<path class="k-paper" stroke-width="2" d="M72 88 V58 L92 44 L112 58 V88 Z"/><path class="k-shade" stroke-width="2" d="M68 60 L92 42 L116 60"/>
+      <path class="k-dot" d="M86 88 V72 H98 V88 Z"/>
+      ${person(32, 88, 46, { fill: 'k-tint' }).ink}
+      <path stroke-width="2" d="M38.5 66 L46 78 M25.5 66 L20 76"/>
+      <path stroke-width="2.2" stroke-dasharray="3 3.4" d="M40 30 C52 16 70 18 80 32"/><path stroke-width="2.2" d="M74 30 L80 33 L82 26"/>`,
+  },
 };
 
 function icon(name) {
@@ -2354,7 +2380,26 @@ function trungSistersScene() {
   };
 }
 
-const SCENES = { phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene, trungSisters: trungSistersScene };
+// Cover for issue 22: inside Sơn Đoòng: a shaft of sunlight through the collapsed roof, trees growing on the cave floor,
+// and two tiny explorers.
+function caveScene() {
+  return {
+    tone: 'cool',
+    paper: blob(200, 124, 176, 104, 117, 11, 0.06),
+    under: '',
+    ink: `<path class="k-dot" d="M20 214 V44 C40 34 60 40 76 32 C96 24 120 34 150 28 L170 26 C176 34 184 36 196 34 C208 36 220 32 230 26 L250 28 C280 34 304 24 324 32 C340 40 360 34 380 44 V214 Z"/>
+      <path class="k-paper" stroke-width="1.6" d="M170 26 C176 34 184 36 196 34 C208 36 220 32 230 26 C220 20 180 20 170 26 Z"/>
+      <path class="k-pale" d="M174 32 L226 32 L276 196 L124 196 Z"/>
+      <ellipse class="k-paper" cx="200" cy="200" rx="92" ry="12"/>
+      <path class="k-tint" stroke-width="2" d="M166 198 C162 164 170 150 178 140 C174 126 188 114 198 122 C208 112 226 122 220 138 C232 148 230 170 218 198 Z"/>
+      <path stroke-width="2" d="M196 198 V150 M196 168 L184 156 M196 160 L208 148"/>
+      <path class="k-shade" stroke-width="2" d="M128 200 C128 186 134 178 142 176 C150 178 156 186 156 200 Z M238 200 C238 190 242 184 248 182 C254 184 258 190 258 200 Z"/>
+      ${person(266, 204, 18, { fill: 'k-paper' }).ink}
+      ${person(280, 204, 16, { fill: 'k-tint' }).ink}`,
+  };
+}
+
+const SCENES = { phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene, trungSisters: trungSistersScene, cave: caveScene };
 
 function scene(name) {
   const make = SCENES[name];

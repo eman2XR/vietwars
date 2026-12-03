@@ -249,7 +249,8 @@ def check_lesson(r, entry, lesson, earlier_words, audio, known_words, warmed=fro
         check_limit(r, lid, lesson, field)
 
     words = lesson.get("words", [])
-    low = 2 if lesson.get("mixups") else 4  # a clinic teaches few new words and brings back mix-ups instead
+    # A clinic teaches few new words and brings back mix-ups instead; otherwise the load ladder in docs/PEDAGOGY.md starts at 3.
+    low = 2 if lesson.get("mixups") else 3
     if not low <= len(words) <= 16:
         r.error(lid, f"has {len(words)} words; use {low} to 16")
     seen = set()

@@ -2,6 +2,20 @@
 
 Why each lesson was planned the way it was, newest first. Written by the `/next-lesson` skill.
 
+## 2026-12-02: Issue 22, Big or small? ("The biggest cave in the world")
+
+- Data: issue 21, 65% first try, fun Good, story Interesting, 9.9 active minutes; listening mixed the question words with each other and with đang, đâu and nói; spelled ai as ái and ở as ợ; typed nào as nau and ở as a. Review of today: 60% of typed answers carry no tone marks; a 45-word review was too long.
+- What changes and why:
+  - Load: three words (the new rule: at most two abstract words of one job, and a clinic does not reset the ladder): to and nhỏ, two pictured opposites, and về (frequency rank 56; completes three of the 300 sentences).
+  - Contrasts aimed at the typing data: về against vé (ê typed as e, 21 times), nhỏ against nho (hỏi left out).
+  - Review in context: ai (Ai về?), nào (Lấy cam nào?, Bát nào?), ở (Nhà ở đâu?, Ở đây à?), nóng (Nóng đấy!), muốn and nữa (the dialogue).
+  - Headline format Read the board (last in issue 15): the price board decides the answer (30.000₫ buys the small oranges), then the learner reads the other price aloud.
+  - Story from beyond Hà Nội: Sơn Đoòng.
+- Extras: thôi, ngoan, chứ ai, đấy (particle).
+- Story (sources: en and vi Hang Sơn Đoòng): Phong Nha–Kẻ Bàng in Quảng Trị (Quảng Bình until 2025); over 5 km, 200 m by 150 m; the New York block and the 747; Hồ Khanh in 1990, forgetting the place, 2008 and the British explorers in 2009; trees under the collapsed roof; the first tourists in 2013 at US$3,000; the September to December closure; the cable car dropped; the 70 m stalagmite and the cave pearls.
+- Pictures: new cover and stamp `cave`; icons big, small, goHome.
+- Reviews: the fact-check moved the stalagmite to the measured 70 m, fixed the source link and named who dropped the cable car; the Vietnamese reviewer matched the banana price to the board, made the challenge Cam to bao nhiêu? and fixed Ai về ấy!; the design review made the board decide the answer, brought ai back as Ai về?, replaced a picture that gave the answer away and a throwaway distractor, and gave nhỏ its own hook. Not taken: Cháu về ạ and Cháu no rồi ạ as models (Functional first; they are accepted), tô as a contrast (a Southern word for bowl).
+
 - 2026-12-02: progress review (learner/REVIEW.md): review rounds of 15, hesitation slows a word down, a tone pick after typed answers, scripts/typing_patterns.py, 15 new remember cues, at most two abstract words of one job per issue.
 
 ## 2026-12-01: Issue 21, Who? Why? Which? ("Who were the two ladies?")

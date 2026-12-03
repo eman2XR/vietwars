@@ -1,0 +1,491 @@
+{
+  "id": "lesson-22",
+  "number": 22,
+  "title": "Big or small?",
+  "vi": "Cam to hay nhỏ?",
+  "theme": "describing size and going home (to, nhỏ, về); a fruit stall's board; the cave of Sơn Đoòng",
+  "intro": "Three words: to (big), nhỏ (small) and về (to go home). At a fruit stall you read the board, and at the end of the day you go home.",
+  "cover": {
+    "picture": {
+      "kind": "scene",
+      "name": "cave"
+    }
+  },
+  "feature": {
+    "kicker": "Vietnam's wonders",
+    "title": "The biggest cave in the world",
+    "dek": "A man looking for fragrant wood found its entrance in 1990, forgot where it was, and found it again eighteen years later.",
+    "intro": "Hang Sơn Đoòng, in Phong Nha–Kẻ Bàng National Park in Quảng Trị province (Quảng Bình until the 2025 merger), near the border with Laos, is the largest known cave passage in the world.",
+    "beats": [
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "big"
+        },
+        "text": "Its main passage is more than 5 km long, about 200 m high and 150 m wide. A whole New York block, skyscrapers included, would fit inside, and a Boeing 747 could fly through without touching the sides.",
+        "word": "to"
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "goHome"
+        },
+        "text": "In 1990 Hồ Khanh, a local man searching the forest for agarwood, found its entrance; the roar of water and a strong wind kept him out, and by the time he got home he had forgotten where it was. Years later he told British cave explorers about it, found it again in 2008, and in 2009 led them there."
+      },
+      {
+        "picture": {
+          "kind": "scene",
+          "name": "cave"
+        },
+        "text": "Where the roof has fallen in, sunlight reaches the floor and trees grow inside the cave. The first tourists went in in 2013, at US$3,000 each. Permits are limited, the cave closes from September to December for the rains, and a plan for a cable car into it was dropped by the provincial government after environmentalists and locals objected."
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "small"
+        },
+        "text": "Its tallest stalagmite is about 70 m high. Beyond a 60 m wall, which the explorers named the Great Wall of Vietnam, they found something small: cave pearls the size of baseballs."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hang Sơn Đoòng",
+        "url": "https://en.wikipedia.org/wiki/Hang_S%C6%A1n_%C4%90o%C3%B2ng"
+      },
+      {
+        "title": "Hang Sơn Đoòng (Vietnamese Wikipedia)",
+        "url": "https://vi.wikipedia.org/wiki/Hang_S%C6%A1n_%C4%90o%C3%B2ng"
+      }
+    ]
+  },
+  "words": [
+    {
+      "vi": "to",
+      "en": "big",
+      "picture": {
+        "kind": "icon",
+        "name": "big"
+      },
+      "hook": "Arms spread wide round a huge bowl of phở: \"taw!\", flat and level: to, big.",
+      "tip": "t is the t of \"stop\", with no puff of air; o is an open \"aw\"; ngang: level.",
+      "note": "to: the big steaming bowl. It goes after the thing: bát to, a big bowl; cam to, big oranges. To quá! So big!",
+      "contrast": [
+        {
+          "vi": "tỏ",
+          "en": "to show (as in tỏ tình, to declare your love)"
+        }
+      ]
+    },
+    {
+      "vi": "nhỏ",
+      "en": "small",
+      "picture": {
+        "kind": "icon",
+        "name": "small"
+      },
+      "hook": "A kitten's tiny mew, dipping: \"nyaw?\": nhỏ, small.",
+      "tip": "nh is the ny of \"canyon\"; o is an open \"aw\"; hỏi: it dips low and lifts slightly at the end; in this audio it sounds low and falling.",
+      "note": "nhỏ: the little bowl. Bát nhỏ, a small bowl.",
+      "contrast": [
+        {
+          "vi": "nho",
+          "en": "grapes"
+        }
+      ]
+    },
+    {
+      "vi": "về",
+      "en": "to go home, to go back",
+      "picture": {
+        "kind": "icon",
+        "name": "goHome"
+      },
+      "hook": "Waving goodbye at the door, your voice sinking as you head off: \"vay...\": về, to go home.",
+      "tip": "v is a real v in Hà Nội; ê is the \"ay\" of \"say\", without the y glide; huyền: low and falling.",
+      "note": "về: the walk home. Về nhà, go home. Mình về đây! I'm off home now.",
+      "contrast": [
+        {
+          "vi": "vé",
+          "en": "a ticket"
+        }
+      ]
+    }
+  ],
+  "review": [
+    "ai",
+    "nào",
+    "ở",
+    "nóng",
+    "muốn",
+    "nữa"
+  ],
+  "grammar": {
+    "title": "The describing word goes after the thing",
+    "text": "Say the thing first, then what it is like: cam to, big oranges; bát nhỏ, a small bowl; nhà to, a big house. To ask which, add nào: Cam nào? Which oranges?",
+    "examples": [
+      {
+        "vi": "Cam to.",
+        "en": "The big oranges."
+      },
+      {
+        "vi": "Bát nhỏ.",
+        "en": "A small bowl."
+      }
+    ]
+  },
+  "combos": [
+    {
+      "vi": "cam to",
+      "en": "big oranges"
+    },
+    {
+      "vi": "bát nhỏ",
+      "en": "a small bowl"
+    },
+    {
+      "vi": "To quá!",
+      "en": "So big!",
+      "note": "quá: so, too (after the describing word)."
+    },
+    {
+      "vi": "Về nhà.",
+      "en": "Go home."
+    },
+    {
+      "vi": "Mình về đây!",
+      "en": "I'm off home now!",
+      "note": "đây at the end: right now, off I go."
+    },
+    {
+      "vi": "Nhà ở đâu?",
+      "en": "Where's your home?"
+    },
+    {
+      "vi": "Muốn ăn nữa không?",
+      "en": "Want some more?"
+    },
+    {
+      "vi": "Nóng đấy!",
+      "en": "Careful, it's hot!",
+      "note": "đấy at the end points it out: watch it."
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "One more bowl",
+      "setting": "table",
+      "picture": {
+        "kind": "icon",
+        "name": "grandma"
+      },
+      "lines": [
+        {
+          "who": "Bà",
+          "vi": "Muốn ăn nữa không?",
+          "en": "Want some more?"
+        },
+        {
+          "who": "You",
+          "vi": "No rồi.",
+          "en": "I'm full.",
+          "you": true
+        },
+        {
+          "who": "Bà",
+          "vi": "Bát nhỏ thôi!",
+          "en": "Just a small bowl!"
+        }
+      ],
+      "check": {
+        "ask": "You could manage a little more. Say your answer aloud first, then pick it.",
+        "options": [
+          "Vâng, bát nhỏ.",
+          "Bát to!",
+          "Ai?"
+        ],
+        "answer": "Vâng, bát nhỏ.",
+        "note": "thôi: just, only. Vâng: yes (to someone older).",
+        "replies": {
+          "Vâng, bát nhỏ.": {
+            "who": "Bà",
+            "vi": "Ngoan quá!",
+            "en": "Good child!"
+          },
+          "Bát to!": {
+            "who": "Bà",
+            "vi": "Ơ! Đói à?",
+            "en": "Oh! Hungry, are you?"
+          },
+          "Ai?": {
+            "who": "Bà",
+            "vi": "Cháu chứ ai!",
+            "en": "You, who else!"
+          }
+        }
+      }
+    }
+  ],
+  "situations": [
+    {
+      "chain": "fruit",
+      "who": "Fruit seller",
+      "board": {
+        "title": "Hoa quả",
+        "items": [
+          {
+            "vi": "Cam to",
+            "price": "50.000₫"
+          },
+          {
+            "vi": "Cam nhỏ",
+            "price": "30.000₫"
+          },
+          {
+            "vi": "Chuối",
+            "price": "15.000₫"
+          }
+        ]
+      },
+      "vi": "Lấy cam nào?",
+      "en": "Which oranges will you take?",
+      "ask": "You have 30.000₫ for a kilo. What do you answer?",
+      "options": [
+        "Cam to.",
+        "Cam nhỏ.",
+        "Chuối."
+      ],
+      "answer": "Cam nhỏ.",
+      "note": "Prices on the board are for a kilo (một cân); bananas are often sold by the bunch (nải). hoa quả: fruit.",
+      "replies": {
+        "Cam to.": {
+          "who": "Seller",
+          "vi": "Năm mươi nghìn đấy!",
+          "en": "That's 50,000, mind!"
+        },
+        "Cam nhỏ.": {
+          "who": "Seller",
+          "vi": "Cam nhỏ đây!",
+          "en": "Small ones, here!"
+        },
+        "Chuối.": {
+          "who": "Seller",
+          "vi": "Chuối đây!",
+          "en": "Bananas, here!"
+        }
+      }
+    },
+    {
+      "chain": "fruit",
+      "who": "You, at the fruit stall",
+      "board": {
+        "title": "Hoa quả",
+        "items": [
+          {
+            "vi": "Cam to",
+            "price": "50.000₫"
+          },
+          {
+            "vi": "Cam nhỏ",
+            "price": "30.000₫"
+          },
+          {
+            "vi": "Chuối",
+            "price": "15.000₫"
+          }
+        ]
+      },
+      "say": "Your friend asks what the big oranges cost. Read the price off the board.",
+      "vi": "Năm mươi nghìn.",
+      "accept": [
+        "Năm mươi nghìn.",
+        "Năm mươi.",
+        "Cam to năm mươi nghìn.",
+        "Năm mươi nghìn một cân.",
+        "Năm chục.",
+        "Năm chục nghìn.",
+        "Năm mươi nghìn ạ.",
+        "Năm mươi nghìn đồng."
+      ],
+      "en": "50,000.",
+      "ask": "Read it out loud."
+    },
+    {
+      "who": "Seller",
+      "picture": {
+        "kind": "icon",
+        "name": "stall"
+      },
+      "vi": "Chuối mười lăm nghìn.",
+      "en": "Bananas, 15,000.",
+      "ask": "How much are the bananas?",
+      "options": [
+        "15.000₫",
+        "50.000₫",
+        "5.000₫"
+      ],
+      "answer": "15.000₫",
+      "note": "mười lăm: fifteen; năm mươi would be fifty."
+    },
+    {
+      "who": "Bà, at the table",
+      "picture": {
+        "kind": "icon",
+        "name": "bowl"
+      },
+      "vi": "Bát nào?",
+      "en": "Which bowl?",
+      "ask": "Bà holds up a big bowl and a small one. You are starving. What do you answer?",
+      "options": [
+        "Bát to!",
+        "Bát nhỏ.",
+        "Ở đâu?"
+      ],
+      "answer": "Bát to!",
+      "replies": {
+        "Bát to!": {
+          "who": "Bà",
+          "vi": "Nóng đấy!",
+          "en": "Careful, it's hot!"
+        },
+        "Bát nhỏ.": {
+          "who": "Bà",
+          "vi": "Ít thế?",
+          "en": "That little?"
+        },
+        "Ở đâu?": {
+          "who": "Bà",
+          "vi": "Đây này!",
+          "en": "Right here!"
+        }
+      }
+    },
+    {
+      "who": "You, at Bà's door",
+      "picture": {
+        "kind": "icon",
+        "name": "goHome"
+      },
+      "say": "It is late. Tell Bà you're going home.",
+      "vi": "Cháu về.",
+      "accept": [
+        "Cháu về.",
+        "Cháu về ạ.",
+        "Cháu về đây.",
+        "Cháu về đây ạ.",
+        "Cháu xin phép về ạ.",
+        "Về.",
+        "Về ạ.",
+        "Cháu về nhà.",
+        "Cháu về nhé.",
+        "Cháu về nhé bà.",
+        "Bà ơi, cháu về ạ.",
+        "Cháu chào bà, cháu về ạ."
+      ],
+      "en": "I'm going home.",
+      "ask": "Say it out loud.",
+      "note": "Cháu: I, to Bà."
+    },
+    {
+      "who": "Friend, at a bia hơi corner",
+      "picture": {
+        "kind": "icon",
+        "name": "beer"
+      },
+      "vi": "Ai về?",
+      "en": "Who's heading home?",
+      "ask": "It's late and you're tired. What do you answer?",
+      "options": [
+        "Mình.",
+        "Ở đây.",
+        "Cái nào?"
+      ],
+      "answer": "Mình.",
+      "replies": {
+        "Mình.": {
+          "who": "Friend",
+          "vi": "Ừ, mai gặp!",
+          "en": "OK, see you tomorrow!"
+        },
+        "Ở đây.": {
+          "who": "Friend",
+          "vi": "Thế uống tiếp!",
+          "en": "Then another drink!"
+        },
+        "Cái nào?": {
+          "who": "Friend",
+          "vi": "Ai về ấy!",
+          "en": "Who's going home, I said!"
+        }
+      }
+    },
+    {
+      "chain": "xeom",
+      "who": "Xe ôm driver",
+      "picture": {
+        "kind": "icon",
+        "name": "where"
+      },
+      "vi": "Đi đâu?",
+      "en": "Where to?",
+      "ask": "You want to go home. What do you answer?",
+      "options": [
+        "Về nhà.",
+        "Nhà to.",
+        "Ở đây."
+      ],
+      "answer": "Về nhà.",
+      "replies": {
+        "Về nhà.": {
+          "who": "Driver",
+          "vi": "Nhà ở đâu?",
+          "en": "Where's home?"
+        },
+        "Nhà to.": {
+          "who": "Driver",
+          "vi": "Nhà to ở đâu?",
+          "en": "And where's this big house?"
+        },
+        "Ở đây.": {
+          "who": "Driver",
+          "vi": "Ở đây à? Thế xuống!",
+          "en": "Here? Then hop off!"
+        }
+      }
+    },
+    {
+      "chain": "xeom",
+      "who": "You, on the xe ôm",
+      "picture": {
+        "kind": "icon",
+        "name": "lake"
+      },
+      "say": "The driver asks where home is. Your home is near the lake. Tell him.",
+      "vi": "Gần hồ.",
+      "accept": [
+        "Gần hồ.",
+        "Ở gần hồ.",
+        "Nhà gần hồ.",
+        "Nhà ở gần hồ.",
+        "Cạnh hồ.",
+        "Ở cạnh hồ.",
+        "Gần hồ thôi.",
+        "Hồ.",
+        "Gần hồ ạ.",
+        "Gần Hồ Gươm."
+      ],
+      "en": "Near the lake.",
+      "ask": "Say it out loud."
+    }
+  ],
+  "challenge": {
+    "title": "Street challenge",
+    "text": "At a fruit stall, point and ask Cam to bao nhiêu? and then Cam nhỏ? When you leave a friend's place, say Mình về đây!"
+  },
+  "stamp": {
+    "label": "Sơn Đoòng",
+    "picture": {
+      "kind": "scene",
+      "name": "cave"
+    }
+  }
+}

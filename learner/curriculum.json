@@ -339,7 +339,7 @@
     {
       "id": "questions",
       "title": "Question words",
-      "status": "active",
+      "status": "done",
       "candidates": [
         "ai",
         "bao giờ",
@@ -353,7 +353,7 @@
     {
       "id": "describing-2",
       "title": "Good, bad, big, small",
-      "status": "planned",
+      "status": "active",
       "candidates": [
         "tốt",
         "xấu",
@@ -364,7 +364,8 @@
         "dễ",
         "khó"
       ],
-      "notes": "Order set 2026-11-29 from the learner's core 100 list (data/core_100.json) and the frequency list. Core 100 describing words; never teach a pair of opposites in the same group of two."
+      "notes": "to, nhỏ (with về, after the review's rule of at most two abstract words of one job). Still to teach: tốt, xấu, mới, cũ; bé as Hà Nội's small.",
+      "lesson": "lesson-22"
     },
     {
       "id": "places-2",
