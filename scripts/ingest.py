@@ -22,6 +22,9 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import typing_patterns  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 LEARNER = ROOT / "learner"
 RESULTS = LEARNER / "results"
@@ -389,6 +392,10 @@ def summary_md(p):
     if st.get("phaseSeconds"):
         ph = st["phaseSeconds"]
         lines += ["", "Time spent (all finished sessions): " + ", ".join(f"{k} {round(v / 60, 1)} min" for k, v in ph.items() if k not in ("pauses", "longestPauseSec")) + (f"; long pauses (over a minute): {ph.get('pauses', 0)}" if 'pauses' in ph else "")]
+    results = [json.loads(x.read_text(encoding="utf-8")) for x in sorted(RESULTS.glob("*.json"))]
+    typing = typing_patterns.report_lines(typing_patterns.analyse(results))
+    if typing:
+        lines += ["", "## Typing patterns (scripts/typing_patterns.py)", ""] + typing
     if p["toneConfusions"]:
         lines += ["", "## Tone and spelling confusions (heard -> picked)", ""]
         lines += [f"- {k}: {v}" for k, v in p["toneConfusions"].items()]

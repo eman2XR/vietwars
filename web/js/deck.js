@@ -2,7 +2,7 @@
 // Mac (scripts/reviews.mjs), by replaying finished results in the order they were finished.
 
 import { nfc } from './vi.js';
-import { schedule, outcomeFor } from './srs.js';
+import { schedule, outcomeFor, hesitant } from './srs.js';
 
 // Typed answers that prove a word is known when the learner also tapped "I know it".
 export const VERIFIED = new Set(['perfect', 'tone', 'marks', 'sound']);
@@ -20,7 +20,9 @@ export function deckFromResult(deck, result, { siteKnown = [], provenKnown = [],
       continue;
     }
     const card = deck[w.vi] || { lesson: lessonOf(w.vi) };
-    const outcome = result.kind === 'review' ? (w.share >= 1 ? 'good' : 'again') : outcomeFor(w.share || 0);
+    let outcome = result.kind === 'review' ? (w.share >= 1 ? 'good' : 'again') : outcomeFor(w.share || 0);
+    // Time, replays and hints count too: a right answer that needed them moves the word on less far.
+    if (hesitant(w)) outcome = { easy: 'good', good: 'hard' }[outcome] || outcome;
     deck[w.vi] = schedule(card, outcome, now);
   }
   for (const m of result.warmup || []) {

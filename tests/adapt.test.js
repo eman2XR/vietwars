@@ -123,3 +123,34 @@ test('real life in a review leaves out long lines from early issues', () => {
   const history = [{ kind: 'lesson', lessonId: 'a', events: [{ t: 'situation', w: 'Hai phở gà, một trà đá, hết một trăm linh năm nghìn ạ.', ok: false }] }];
   assert.deepEqual(realLifeFor(history, lessons, { max: 3 }).map((s) => s.vi), ['Ba nghìn.']);
 });
+
+test('a right answer with hints, replays or a long pause moves the word on less far', async () => {
+  const { buildDeck } = await import('../web/js/deck.js');
+  const at = '2026-12-01T10:00:00Z';
+  const res = (w) => ({ kind: 'review', finishedAt: at, words: [{ vi: 'x', share: 1, ...w }] });
+  const start = { kind: 'lesson', finishedAt: '2026-11-30T10:00:00Z', words: [{ vi: 'x', share: 0.7 }] };
+  const easy = buildDeck([start, res({})]).x.box;
+  const hinted = buildDeck([start, res({ hints: 1 })]).x.box;
+  const slow = buildDeck([start, res({ msMedian: 9000 })]).x.box;
+  assert.equal(easy, 2);
+  assert.equal(hinted, 1, 'a hint keeps the word in its box');
+  assert.equal(slow, 1, 'a slow answer keeps the word in its box');
+});
+
+test('a review round takes at most 15 words, weakest first', async () => {
+  const { reviewRound, ROUND } = await import('../web/js/srs.js');
+  const deck = Object.fromEntries(Array.from({ length: 30 }, (_, i) => [`w${i}`, { box: i % 3, due: i }]));
+  const round = reviewRound(deck, Object.keys(deck));
+  assert.equal(round.length, ROUND);
+  assert.ok(round.slice(0, 10).every((vi) => deck[vi].box === 0));
+});
+
+test('the tone pick offers the written form and two forms with another tone', async () => {
+  const { writtenForms } = await import('../web/js/lesson.js');
+  for (const vi of ['điện thoại', 'ở', 'nào']) {
+    const f = writtenForms(vi);
+    assert.equal(f.length, 3, vi);
+    assert.ok(f.includes(vi), vi);
+    assert.equal(new Set(f).size, 3, vi);
+  }
+});

@@ -1,0 +1,877 @@
+{
+ "schema": 3,
+ "resultId": "90826605-0858-4c15-99cb-2f86d0d77180",
+ "kind": "lesson",
+ "lessonId": "lesson-21",
+ "lessonTitle": "Who? Why? Which?",
+ "appVersion": "5",
+ "style": "paper",
+ "device": "iPhone",
+ "startedAt": "2026-12-02T02:54:33.510Z",
+ "finishedAt": "2026-12-02T21:18:49.692Z",
+ "durationSec": 66256,
+ "summary": {
+  "firstTryAccuracy": 0.65,
+  "exercises": 31,
+  "bestStreak": 6,
+  "grade": "complete",
+  "speedScore": 130,
+  "speedAnswered": 8,
+  "speedCorrect": 6,
+  "bestCombo": 4
+ },
+ "article": {
+  "readSec": 15,
+  "factsShown": 0
+ },
+ "quiz": null,
+ "situations": {
+  "correct": 7,
+  "total": 8
+ },
+ "dialogues": {
+  "correct": 1,
+  "total": 1
+ },
+ "timing": {
+  "words": 130,
+  "drills": 283,
+  "conversation": 12,
+  "reallife": 116,
+  "rush": 36,
+  "article": 15,
+  "pauses": 4,
+  "longestPauseSec": 65304
+ },
+ "toneMarks": "relaxed",
+ "words": [
+  {
+   "vi": "sao",
+   "en": "why; how come",
+   "failures": 0,
+   "timeSec": 13,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 37,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "reverse": true,
+    "type": "perfect"
+   },
+   "attempts": 4,
+   "msMedian": 3269,
+   "known": false
+  },
+  {
+   "vi": "ai",
+   "en": "who",
+   "failures": 2,
+   "timeSec": 18,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 10,
+   "share": 0.75,
+   "meaning": 1,
+   "form": 0.5,
+   "stars": 2,
+   "firstTry": {
+    "listen": true,
+    "spell": false,
+    "type": "perfect"
+   },
+   "attempts": 5,
+   "msMedian": 3414,
+   "known": false
+  },
+  {
+   "vi": "nào",
+   "en": "which",
+   "failures": 2,
+   "timeSec": 23,
+   "replays": 0,
+   "hints": 1,
+   "revealed": false,
+   "studySec": 64,
+   "share": 0.5,
+   "meaning": 0.5,
+   "form": 0.5,
+   "stars": 1,
+   "firstTry": {
+    "listen": false,
+    "spell": true,
+    "type": "wrong"
+   },
+   "attempts": 6,
+   "msMedian": 3517,
+   "known": false
+  },
+  {
+   "vi": "ở",
+   "en": "at, in; to be (somewhere), to live (somewhere)",
+   "failures": 2,
+   "timeSec": 15,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 19,
+   "share": 0.5,
+   "meaning": 1,
+   "form": 0,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "spell": false,
+    "type": "wrong"
+   },
+   "attempts": 6,
+   "msMedian": 3132,
+   "known": false
+  },
+  {
+   "vi": "nói",
+   "en": "to speak, to say",
+   "failures": 1,
+   "timeSec": 15,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "listen": false
+   },
+   "attempts": 2,
+   "msMedian": 9439,
+   "known": false
+  },
+  {
+   "vi": "hiểu",
+   "en": "to understand",
+   "failures": 0,
+   "timeSec": 3,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 2971,
+   "known": false
+  },
+  {
+   "vi": "đây",
+   "en": "here; this (pointing)",
+   "failures": 0,
+   "timeSec": 7,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 6567,
+   "known": false
+  },
+  {
+   "vi": "đang",
+   "en": "(doing it) right now, -ing",
+   "failures": 0,
+   "timeSec": 4,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 4018,
+   "known": false
+  },
+  {
+   "vi": "gì",
+   "en": "what",
+   "failures": 0,
+   "timeSec": 2,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 2417,
+   "known": false
+  },
+  {
+   "vi": "đâu",
+   "en": "where",
+   "failures": 0,
+   "timeSec": 5,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 4584,
+   "known": false
+  }
+ ],
+ "warmup": [],
+ "toneConfusions": [
+  {
+   "target": "ai",
+   "chose": "ái"
+  },
+  {
+   "target": "ở",
+   "chose": "ợ"
+  },
+  {
+   "target": "ai",
+   "chose": "ái"
+  }
+ ],
+ "meaningConfusions": [
+  {
+   "target": "nào",
+   "chose": "(doing it) right now, -ing",
+   "t": "listen"
+  },
+  {
+   "target": "nói",
+   "chose": "to understand",
+   "t": "listen"
+  },
+  {
+   "target": "Nói gì?",
+   "chose": "Which one?",
+   "t": "listen"
+  },
+  {
+   "target": "Cái nào?",
+   "chose": "Where (at)?",
+   "t": "listen"
+  },
+  {
+   "target": "Ai đấy?",
+   "chose": "Where (at)?",
+   "t": "listen"
+  },
+  {
+   "target": "Không sao.",
+   "chose": "Why?",
+   "t": "listen"
+  },
+  {
+   "target": "Nói gì?",
+   "chose": "No problem. It's fine.",
+   "t": "listen"
+  },
+  {
+   "target": "Hồ Gươm",
+   "chose": "Which one?",
+   "t": "listen"
+  },
+  {
+   "target": "Nói gì?",
+   "chose": "here; this (pointing)",
+   "t": "speed"
+  },
+  {
+   "target": "ai",
+   "chose": "Where (at)?",
+   "t": "speed"
+  }
+ ],
+ "typed": [
+  {
+   "target": "nào",
+   "answer": "nau",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 1,
+   "keys": 0,
+   "firstKeyMs": 5189
+  },
+  {
+   "target": "ai",
+   "answer": "ai",
+   "grade": "perfect",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 2154
+  },
+  {
+   "target": "nào",
+   "answer": "nào",
+   "grade": "perfect",
+   "tiles": true,
+   "retry": true
+  },
+  {
+   "target": "sao",
+   "answer": "sao",
+   "grade": "perfect",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 2408,
+   "deletes": 2
+  },
+  {
+   "target": "ở",
+   "answer": "a",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 2872
+  },
+  {
+   "target": "ở",
+   "answer": "ở",
+   "grade": "perfect",
+   "tiles": true,
+   "retry": true
+  }
+ ],
+ "feedback": {
+  "difficulty": null,
+  "fun": "Good",
+  "article": "Interesting",
+  "hardest": [
+   "ai",
+   "nào",
+   "ở",
+   "nói",
+   "đây",
+   "đang",
+   "gì",
+   "đâu"
+  ],
+  "wantNext": null,
+  "note": null
+ },
+ "events": [
+  {
+   "t": "meet",
+   "w": "sao",
+   "ms": 36811,
+   "plays": 1
+  },
+  {
+   "t": "meet",
+   "w": "ai",
+   "ms": 10184,
+   "plays": 2
+  },
+  {
+   "t": "listen",
+   "w": "sao",
+   "ok": true,
+   "a": "why; how come",
+   "ms": 1718
+  },
+  {
+   "t": "listen",
+   "w": "ai",
+   "ok": true,
+   "a": "who",
+   "ms": 3414
+  },
+  {
+   "t": "story",
+   "w": "sao",
+   "ms": 16558
+  },
+  {
+   "t": "meet",
+   "w": "nào",
+   "ms": 63685,
+   "plays": 1
+  },
+  {
+   "t": "meet",
+   "w": "ở",
+   "ms": 19079,
+   "plays": 2
+  },
+  {
+   "t": "listen",
+   "w": "nào",
+   "ok": true,
+   "a": "which",
+   "ms": 3081
+  },
+  {
+   "t": "listen",
+   "w": "ở",
+   "ok": true,
+   "a": "at, in; to be (somewhere), to live (somewhere)",
+   "ms": 1968
+  },
+  {
+   "t": "listen",
+   "w": "nào",
+   "ok": false,
+   "a": "(doing it) right now, -ing",
+   "ms": 3517
+  },
+  {
+   "t": "listen",
+   "w": "đang",
+   "ok": true,
+   "a": "(doing it) right now, -ing",
+   "ms": 4018
+  },
+  {
+   "t": "listen",
+   "w": "ở",
+   "ok": true,
+   "a": "at, in; to be (somewhere), to live (somewhere)",
+   "ms": 1700
+  },
+  {
+   "t": "listen",
+   "w": "đây",
+   "ok": true,
+   "a": "here; this (pointing)",
+   "ms": 6567
+  },
+  {
+   "t": "listen",
+   "w": "nào",
+   "ok": true,
+   "a": "which",
+   "ms": 2650,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "đâu",
+   "ok": true,
+   "a": "where",
+   "ms": 4584
+  },
+  {
+   "t": "listen",
+   "w": "ai",
+   "ok": true,
+   "a": "who",
+   "ms": 5600
+  },
+  {
+   "t": "listen",
+   "w": "nói",
+   "ok": false,
+   "a": "to understand",
+   "ms": 9439,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "hiểu",
+   "ok": true,
+   "a": "to understand",
+   "ms": 2971
+  },
+  {
+   "t": "listen",
+   "w": "gì",
+   "ok": true,
+   "a": "what",
+   "ms": 2417
+  },
+  {
+   "t": "listen",
+   "w": "sao",
+   "ok": true,
+   "a": "why; how come",
+   "ms": 3152
+  },
+  {
+   "t": "listen",
+   "w": "nói",
+   "ok": true,
+   "a": "to speak, to say",
+   "ms": 5317,
+   "retry": true
+  },
+  {
+   "t": "spell",
+   "w": "nào",
+   "ok": true,
+   "a": "nào",
+   "ms": 2553
+  },
+  {
+   "t": "reverse",
+   "w": "sao",
+   "ok": true,
+   "a": "sao",
+   "ms": 3269
+  },
+  {
+   "t": "spell",
+   "w": "ai",
+   "ok": false,
+   "a": "ái",
+   "ms": 2632
+  },
+  {
+   "t": "spell",
+   "w": "ở",
+   "ok": false,
+   "a": "ợ",
+   "ms": 3150
+  },
+  {
+   "t": "type",
+   "w": "nào",
+   "ok": false,
+   "g": "wrong",
+   "a": "nau",
+   "ms": 5789,
+   "hints": 1,
+   "firstKeyMs": 5189
+  },
+  {
+   "t": "type",
+   "w": "ai",
+   "ok": true,
+   "g": "perfect",
+   "a": "ai",
+   "ms": 2730,
+   "hints": 0,
+   "firstKeyMs": 2154
+  },
+  {
+   "t": "spell",
+   "w": "ai",
+   "ok": false,
+   "a": "ái",
+   "ms": 3751,
+   "retry": true
+  },
+  {
+   "t": "spell",
+   "w": "ở",
+   "ok": true,
+   "a": "ở",
+   "ms": 1984,
+   "retry": true
+  },
+  {
+   "t": "type",
+   "w": "nào",
+   "g": "perfect",
+   "a": "nào",
+   "ms": 5350,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "type",
+   "w": "sao",
+   "ok": true,
+   "g": "perfect",
+   "a": "sao",
+   "ms": 5135,
+   "hints": 0,
+   "firstKeyMs": 2408,
+   "deletes": 2
+  },
+  {
+   "t": "type",
+   "w": "ở",
+   "ok": false,
+   "g": "wrong",
+   "a": "a",
+   "ms": 3132,
+   "hints": 0,
+   "firstKeyMs": 2872
+  },
+  {
+   "t": "type",
+   "w": "ở",
+   "g": "perfect",
+   "a": "ở",
+   "ms": 3203,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "listen",
+   "w": "Ở đâu?",
+   "ok": true,
+   "a": "Where (at)?",
+   "ms": 1901
+  },
+  {
+   "t": "listen",
+   "w": "Đang ở đâu?",
+   "ok": true,
+   "a": "Where are you (right now)?",
+   "ms": 3134
+  },
+  {
+   "t": "listen",
+   "w": "Hiểu không?",
+   "ok": true,
+   "a": "Understand?",
+   "ms": 2800
+  },
+  {
+   "t": "listen",
+   "w": "Nói gì?",
+   "ok": false,
+   "a": "Which one?",
+   "ms": 5934
+  },
+  {
+   "t": "listen",
+   "w": "Cái nào?",
+   "ok": false,
+   "a": "Where (at)?",
+   "ms": 8732
+  },
+  {
+   "t": "listen",
+   "w": "Ai đấy?",
+   "ok": false,
+   "a": "Where (at)?",
+   "ms": 6818
+  },
+  {
+   "t": "listen",
+   "w": "Không sao.",
+   "ok": false,
+   "a": "Why?",
+   "ms": 4652
+  },
+  {
+   "t": "listen",
+   "w": "Nói gì?",
+   "ok": false,
+   "a": "No problem. It's fine.",
+   "ms": 12750,
+   "retry": true,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "Cái nào?",
+   "ok": true,
+   "a": "Which one?",
+   "ms": 6483,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "Ai đấy?",
+   "ok": true,
+   "a": "Who's there?",
+   "ms": 82653,
+   "retry": true,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "Không sao.",
+   "ok": true,
+   "a": "No problem. It's fine.",
+   "ms": 4935,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "Tại sao?",
+   "ok": true,
+   "a": "Why?",
+   "ms": 7683
+  },
+  {
+   "t": "listen",
+   "w": "Hồ Gươm",
+   "ok": false,
+   "a": "Which one?",
+   "ms": 10853,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "Hồ Gươm",
+   "ok": true,
+   "a": "Hoàn Kiếm Lake",
+   "ms": 1832,
+   "retry": true
+  },
+  {
+   "t": "dialogue",
+   "w": "Which lake?",
+   "ok": true,
+   "a": "Hồ Gươm.",
+   "ms": 11656
+  },
+  {
+   "t": "say",
+   "w": "A man bumps your arm and says Xin lỗi! Tell him it's fine.",
+   "ok": true,
+   "g": "perfect",
+   "a": "không sao",
+   "ms": 10328,
+   "tiles": true
+  },
+  {
+   "t": "say",
+   "w": "Your friend says a café is great (Ngon lắm!). Ask where it is.",
+   "ok": true,
+   "g": "perfect",
+   "a": "ở đâu",
+   "ms": 23329,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Cháu ở đâu?",
+   "ok": true,
+   "a": "Ở Hà Nội.",
+   "ms": 12750
+  },
+  {
+   "t": "situation",
+   "w": "Ai đây?",
+   "ok": true,
+   "a": "Bạn cháu.",
+   "ms": 14617,
+   "plays": 1
+  },
+  {
+   "t": "situation",
+   "w": "Ăn cái nào?",
+   "ok": false,
+   "a": "Gà.",
+   "ms": 12317
+  },
+  {
+   "t": "situation",
+   "w": "Sao không ăn?",
+   "ok": true,
+   "a": "No rồi.",
+   "ms": 17099,
+   "plays": 1
+  },
+  {
+   "t": "say",
+   "w": "Bà pushes her own bowl away: Bà không ăn. Ask her why.",
+   "ok": true,
+   "g": "perfect",
+   "a": "sao",
+   "ms": 12117,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Cái này ba mươi nghìn.",
+   "ok": true,
+   "a": "30.000₫",
+   "ms": 13034
+  },
+  {
+   "t": "speed",
+   "w": "Nói gì?",
+   "ok": false,
+   "a": "here; this (pointing)",
+   "ms": 5848
+  },
+  {
+   "t": "speed",
+   "w": "đây",
+   "ok": true,
+   "a": "here; this (pointing)",
+   "ms": 5497
+  },
+  {
+   "t": "speed",
+   "w": "ở",
+   "ok": true,
+   "a": "at, in; to be (somewhere), to live (somewhere)",
+   "ms": 2247
+  },
+  {
+   "t": "speed",
+   "w": "hiểu",
+   "ok": true,
+   "a": "to understand",
+   "ms": 2548
+  },
+  {
+   "t": "speed",
+   "w": "Ai đấy?",
+   "ok": true,
+   "a": "Who's there?",
+   "ms": 3747
+  },
+  {
+   "t": "speed",
+   "w": "ai",
+   "ok": false,
+   "a": "Where (at)?",
+   "ms": 3532
+  },
+  {
+   "t": "speed",
+   "w": "đâu",
+   "ok": true,
+   "a": "where",
+   "ms": 3350
+  },
+  {
+   "t": "speed",
+   "w": "nói",
+   "ok": true,
+   "a": "to speak, to say",
+   "ms": 9429
+  }
+ ],
+ "issue": 75
+}

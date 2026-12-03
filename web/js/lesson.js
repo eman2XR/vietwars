@@ -121,6 +121,23 @@ export function sayTiles(vi) {
   return shuffle([...words, ...extra]);
 }
 
+// Written forms for the tone pick after a typed answer with the right letters: the word as written plus two forms with
+// another tone on one syllable. Learners who type without a Vietnamese keyboard show here whether they know the marks.
+export function writtenForms(vi) {
+  const syl = tokens(vi);
+  const tones = ['ngang', 'huyen', 'sac', 'hoi', 'nga', 'nang'];
+  const target = syl.join(' ');
+  const out = new Set();
+  for (const i of shuffle(syl.map((_, k) => k))) {
+    for (const t of shuffle(tones)) {
+      const v = syl.map((x, k) => (k === i ? withTone(x, t) : x)).join(' ');
+      if (v !== target && out.size < 2) out.add(v);
+    }
+    if (out.size >= 2) break;
+  }
+  return shuffle([target, ...out]);
+}
+
 // A price board, as chalked up at a stall or a bia hơi corner: the learner reads it to answer.
 function boardHTML(board) {
   return `<div class="board" role="table" aria-label="${esc(board.title || 'Price board')}">
@@ -995,11 +1012,35 @@ export function runSession(root, session, onDone, onQuit) {
           wrong: 'Not quite. It is:',
         }[g];
         stage.classList.add('answered', `graded-${ok ? 'perfect' : g}`);
-        stage.querySelector('.feedback-slot').innerHTML = `<div class="verdict">${esc(msg)}</div>${answerBox(w, g === 'wrong' || revealed)}`;
-        play(w.vi);
         const btn = stage.querySelector('[data-act=check]');
-        btn.textContent = 'Continue';
-        btn.focus({ preventScroll: true });
+        const finish = (text) => {
+          stage.querySelector('.feedback-slot').innerHTML = `<div class="verdict">${esc(text)}</div>${answerBox(w, g === 'wrong' || revealed)}`;
+          play(w.vi);
+          btn.style.display = '';
+          btn.textContent = 'Continue';
+          btn.focus({ preventScroll: true });
+        };
+        if ((g === 'tone' || g === 'marks') && !revealed) {
+          // The letters are right; the marks are asked as a tap, so the keyboard is not what is being tested.
+          const forms = writtenForms(w.vi);
+          btn.style.display = 'none';
+          stage.querySelector('.feedback-slot').innerHTML = `<div class="verdict">Right letters. Now tap how it is written:</div><div class="options mark-pick">${forms
+            .map((f, i) => `<button type="button" class="opt" data-form="${esc(f)}"><span class="opt-n">${i + 1}</span><span class="opt-label"><span class="vi opt-vi">${colorize(f)}</span></span></button>`)
+            .join('')}</div>`;
+          stage.querySelectorAll('.mark-pick .opt').forEach((b) =>
+            b.addEventListener('click', () => {
+              if (stage.querySelector('.mark-pick').dataset.done) return;
+              stage.querySelector('.mark-pick').dataset.done = '1';
+              const picked = b.dataset.form;
+              const good = nfc(picked) === tokens(w.vi).join(' ');
+              record({ t: 'marks', w: w.vi, ok: good, a: picked, retry: Boolean(step.retry) || undefined });
+              flash(good);
+              finish(good ? 'Yes, with the marks it is written:' : 'Not that one. It is written:');
+            }),
+          );
+          return;
+        }
+        finish(msg);
       });
     },
 

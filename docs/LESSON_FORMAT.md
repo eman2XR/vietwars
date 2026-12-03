@@ -84,7 +84,7 @@ After each session the site saves a result and posts it as a GitHub issue (marke
 - `warmup[]`: `vi`, `ok`, `ms`
 - `toneConfusions[]`, `meaningConfusions[]`, `typed[]` (target, answer, grade: perfect, tone, marks, sound or wrong; hints; keys pressed; dictation)
 - `feedback`: `difficulty`, `fun`, `article` (the story: Skipped it, OK, Interesting, Loved it), `hardest[]`, `wantNext`, `note` (or null if skipped)
-- `events[]`: every answer in order (`t`: listen, spell, reverse, type, situation, say (a price said aloud by typing it; `w` is the price shown, `g` the closest grade over `accept`), speed, meet (time on a word card), story (time on a beat), known; `w` word, `ok` or `g`, `a` answer, `ms` time to answer, `plays` audio replays, `hints`, `firstKeyMs`, `deletes`, `revealed`, `tiles`, and flags `retry`, `warmup`, `dictation`, `mixup` (a review's mix-up practice, recorded with `retry` so it is not a first try))
+- `events[]`: every answer in order (`t`: listen, spell, reverse, type, situation, say (a price said aloud by typing it; `w` is the price shown, `g` the closest grade over `accept`), speed, marks (after a typed answer with the right letters but missing marks, the written form tapped among three; `ok`, `a` the form tapped; not scored), meet (time on a word card), story (time on a beat), known; `w` word, `ok` or `g`, `a` answer, `ms` time to answer, `plays` audio replays, `hints`, `firstKeyMs`, `deletes`, `revealed`, `tiles`, and flags `retry`, `warmup`, `dictation`, `mixup` (a review's mix-up practice, recorded with `retry` so it is not a first try))
 
 Schema 1 (lesson 1) and schema 2 (the short-lived battle version, with a `battle` object) are still read by `ingest.py` and by the site's sync.
 

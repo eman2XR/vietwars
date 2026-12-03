@@ -268,6 +268,10 @@ class Run:
                     page.fill(".type-input", ["cha", "xyz", "nuwowcs"][typed % 3])
                 typed += 1
                 page.click("[data-act=check]")
+                if page.locator(".mark-pick .opt").count():
+                    # Right letters without the marks: the learner taps the written form before going on.
+                    self.first(page, f"{label}-type-marks")
+                    page.locator(".mark-pick .opt").first.click()
                 self.first(page, f"{label}-type-answered")
                 page.click("[data-act=check]")
             elif step == "speed":

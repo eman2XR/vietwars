@@ -2,6 +2,8 @@
 
 Why each lesson was planned the way it was, newest first. Written by the `/next-lesson` skill.
 
+- 2026-12-02: progress review (learner/REVIEW.md): review rounds of 15, hesitation slows a word down, a tone pick after typed answers, scripts/typing_patterns.py, 15 new remember cues, at most two abstract words of one job per issue.
+
 ## 2026-12-01: Issue 21, Who? Why? Which? ("Who were the two ladies?")
 
 - Data: issue 20, 83% first try, "Just right", fun "Good", story "Interesting", read 35 s (8 to 12 s before), rush 11/11; misses: hiểu taken for nói, nói for biết, hiểu spelled hiệu, Mình có tiền! taken for Me? No money. Feedback: stories need not be about Hà Nội (Vietnam in general, politics, history). Talk: asked how to say why and was told gì; the connection then dropped.

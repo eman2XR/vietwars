@@ -3,7 +3,7 @@
 import { colorize, escapeHTML as esc, nfc } from './vi.js';
 import { loadAudio, play, preload } from './audio.js';
 import { store, localDay, streak } from './store.js';
-import { dueWords, nextDue, INTERVAL_DAYS } from './srs.js';
+import { dueWords, nextDue, INTERVAL_DAYS, ROUND, reviewRound } from './srs.js';
 import { deckFromResult } from './deck.js';
 import { lessonSteps, reviewSteps, runSession, stampHTML } from './lesson.js';
 import { queue, flush, testToken, pullResults, queueFeedback, REPO } from './sync.js';
@@ -302,10 +302,10 @@ function startSession(kind, lesson, opts = {}) {
     words = [...lesson.words, ...review];
   } else {
     // A review also takes words that fall due in the next 12 hours, so finishing one clears the desk for the rest of the day.
-    const due = dueWords(store.deck(), Date.now() + 12 * 3600000)
-      .filter((vi) => !KNOWN.has(vi))
-      .map((vi) => WORDS.get(vi))
-      .filter(Boolean);
+    // A round is at most ROUND words, weakest first; the rest wait for the next round.
+    const deck = store.deck();
+    const all = dueWords(deck, Date.now() + 12 * 3600000).filter((vi) => !KNOWN.has(vi) && WORDS.has(vi));
+    const due = reviewRound(deck, all).map((vi) => WORDS.get(vi));
     if (!due.length) {
       location.hash = '#/';
       return;
@@ -423,7 +423,8 @@ function home() {
   if (notice) store.saveSettings({ ...store.settings(), notice: null });
 
   let reviewHTML;
-  if (due.length) reviewHTML = `<div class="review-text"><div class="label">Review desk</div><p><b>${due.length} word${due.length === 1 ? '' : 's'}</b> due today, before they fade.</p></div><a class="btn primary small" href="#/review">Review</a>`;
+  if (due.length > ROUND) reviewHTML = `<div class="review-text"><div class="label">Review desk</div><p><b>${due.length} words</b> due today. Reviews go in rounds of ${ROUND}, weakest first: do one now, the next one later.</p></div><a class="btn primary small" href="#/review">Review ${ROUND}</a>`;
+  else if (due.length) reviewHTML = `<div class="review-text"><div class="label">Review desk</div><p><b>${due.length} word${due.length === 1 ? '' : 's'}</b> due today, before they fade.</p></div><a class="btn primary small" href="#/review">Review</a>`;
   else if (nd) reviewHTML = `<div class="review-text"><div class="label">Review desk</div><p>All caught up. Next review ${esc(relative(nd))}.</p></div>`;
   else reviewHTML = '<div class="review-text"><div class="label">Review desk</div><p>Words you learn come back here at growing intervals, just before you would forget them.</p></div>';
 
