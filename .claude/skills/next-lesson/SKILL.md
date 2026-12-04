@@ -45,6 +45,8 @@ Put this list in the plan and in the lesson log entry under "What changes and wh
 
 ## 3. Plan
 
+The app adds up to 12 words due for review to every issue when it starts (a Words coming back part, about two answers each; docs/PEDAGOGY.md), so the issue's own part, which `plan.mjs` counts, should stay near 35 answers. List the issue's own `review` words only for words it uses in context.
+
 Write a short plan before any content and show it in your final message:
 
 - Theme and why: the learner's `wantNext`, otherwise the next `planned` unit in `learner/curriculum.json` (reorder units if the data says so). Every fifth issue (15, 20, ...) is a clinic built from the leeches and mix-ups instead (docs/PEDAGOGY.md, Variety).
