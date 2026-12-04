@@ -166,3 +166,25 @@ test('a tone rush offers four tones, the right one included, never hỏi with hu
     }
   }
 });
+
+test('words due for review come back inside an issue: heard, then typed', async () => {
+  const { lessonSteps } = await import('../web/js/lesson.js');
+  const lesson = { id: 't', words: [{ vi: 'xx', en: 'x word' }, { vi: 'yy', en: 'y word' }] };
+  const due = [{ vi: 'đói', en: 'hungry' }, { vi: 'nấu', en: 'to cook' }];
+  const steps = lessonSteps(lesson, { due });
+  assert.ok(steps.some((s) => s.type === 'stage' && s.title === 'Words coming back'));
+  for (const w of due) {
+    assert.equal(steps.filter((s) => s.type === 'listen' && s.word === w).length, 1, w.vi);
+    assert.equal(steps.filter((s) => s.type === 'type' && s.word === w).length, 1, w.vi);
+  }
+});
+
+test('a deck word answered in an issue counts as a review; one not answered keeps its place', async () => {
+  const { buildDeck } = await import('../web/js/deck.js');
+  const first = { kind: 'lesson', finishedAt: '2026-12-01T10:00:00Z', words: [{ vi: 'x', share: 0.7, attempts: 2 }, { vi: 'y', share: 0.7, attempts: 2 }] };
+  const later = { kind: 'lesson', finishedAt: '2026-12-05T10:00:00Z', words: [{ vi: 'x', share: 1, attempts: 2 }, { vi: 'y', share: 0, attempts: 0 }] };
+  const before = buildDeck([first]);
+  const deck = buildDeck([first, later]);
+  assert.equal(deck.x.box, before.x.box + 1, 'right inside an issue moves one step, as in a review');
+  assert.deepEqual(deck.y, before.y, 'not answered: unchanged');
+});

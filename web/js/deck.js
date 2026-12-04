@@ -4,6 +4,10 @@
 import { nfc } from './vi.js';
 import { schedule, outcomeFor, hesitant } from './srs.js';
 
+// From this date due words are reviewed inside issues, and a deck word answered in an issue counts as a review; earlier
+// results keep the rule they were played under, so the deck does not shift under the learner.
+const IN_ISSUE_FROM = Date.parse('2026-12-04T12:00:00Z');
+
 // Typed answers that prove a word is known when the learner also tapped "I know it".
 export const VERIFIED = new Set(['perfect', 'tone', 'marks', 'sound']);
 
@@ -19,8 +23,12 @@ export function deckFromResult(deck, result, { siteKnown = [], provenKnown = [],
       delete deck[w.vi];
       continue;
     }
+    // A word already in the deck but never answered in this session (a resumed issue can drop one) keeps its place.
+    if (deck[w.vi] && !w.attempts && w.attempts !== undefined) continue;
     const card = deck[w.vi] || { lesson: lessonOf(w.vi) };
-    let outcome = result.kind === 'review' ? (w.share >= 1 ? 'good' : 'again') : outcomeFor(w.share || 0);
+    // A word already in the deck is being reviewed, in a review or inside an issue: right moves it on one step.
+    const reviewed = result.kind === 'review' || (Boolean(deck[w.vi]) && now >= IN_ISSUE_FROM);
+    let outcome = reviewed ? (w.share >= 1 ? 'good' : 'again') : outcomeFor(w.share || 0);
     // Time, replays and hints count too: a right answer that needed them moves the word on less far.
     if (hesitant(w)) outcome = { easy: 'good', good: 'hard' }[outcome] || outcome;
     deck[w.vi] = schedule(card, outcome, now);

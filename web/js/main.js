@@ -4,6 +4,9 @@ import { colorize, escapeHTML as esc, nfc } from './vi.js';
 import { loadAudio, play, preload } from './audio.js';
 import { store, localDay, streak } from './store.js';
 import { dueWords, nextDue, INTERVAL_DAYS, ROUND, reviewRound } from './srs.js';
+
+// How many words due for review an issue takes in; the rest come in the next issue, or on the review desk when no issue is waiting.
+const DUE_IN_ISSUE = 12;
 import { deckFromResult } from './deck.js';
 import { lessonSteps, reviewSteps, runSession, stampHTML } from './lesson.js';
 import { queue, flush, testToken, pullResults, queueFeedback, REPO } from './sync.js';
@@ -297,9 +300,22 @@ function startSession(kind, lesson, opts = {}) {
     const review = (lesson.review || []).map((vi) => WORDS.get(nfc(vi))).filter((w) => w && !KNOWN.has(nfc(w.vi)));
     warmup = lesson.warmup || [];
     const mixups = (lesson.mixups || []).map(([a, b]) => ({ a: WORDS.get(nfc(a)), b: WORDS.get(nfc(b)) })).filter((p) => p.a && p.b && !KNOWN.has(nfc(p.a.vi)) && !KNOWN.has(nfc(p.b.vi)));
-    steps = lessonSteps(lesson, { review, warmup, mixups });
+    // Words due for review come back inside the issue, at most DUE_IN_ISSUE, weakest first.
+    const deck = store.deck();
+    const own = new Set([...lesson.words, ...review].map((w) => nfc(w.vi)));
+    const dueAll = dueWords(deck, Date.now() + 12 * 3600000).filter((vi) => !KNOWN.has(vi) && WORDS.has(vi) && !own.has(nfc(vi)));
+    const due = reviewRound(deck, dueAll, DUE_IN_ISSUE).map((vi) => WORDS.get(vi));
+    const seen = new Set(mixups.map((m) => [nfc(m.a.vi), nfc(m.b.vi)].sort().join('|')));
+    for (const m of mixupsFor(store.history(), WORDS, due, { known: KNOWN, max: 2 })) {
+      const k = [nfc(m.a.vi), nfc(m.b.vi)].sort().join('|');
+      if (!seen.has(k)) {
+        seen.add(k);
+        mixups.push(m);
+      }
+    }
+    steps = lessonSteps(lesson, { review, warmup, mixups, due });
     extraAudio = mixups.flatMap((m) => [m.a.vi, m.b.vi]);
-    words = [...lesson.words, ...review];
+    words = [...lesson.words, ...review, ...due];
   } else {
     // A review also takes words that fall due in the next 12 hours, so finishing one clears the desk for the rest of the day.
     // A round is at most ROUND words, weakest first; the rest wait for the next round.
@@ -438,7 +454,9 @@ function home() {
   if (notice) store.saveSettings({ ...store.settings(), notice: null });
 
   let reviewHTML;
-  if (due.length > ROUND) reviewHTML = `<div class="review-text"><div class="label">Review desk</div><p><b>${due.length} words</b> due today. Reviews go in rounds of ${ROUND}, weakest first: do one now, the next one later.</p></div><a class="btn primary small" href="#/review">Review ${ROUND}</a>`;
+  const waiting = current && states[currentIdx] === 'open';
+  if (due.length && waiting) reviewHTML = `<div class="review-text"><div class="label">Review desk</div><p><b>${due.length} word${due.length === 1 ? '' : 's'}</b> due: ${due.length > DUE_IN_ISSUE ? `${DUE_IN_ISSUE} of them come` : due.length === 1 ? 'it comes' : 'they come'} back inside issue ${current.number}, so there is nothing to review separately.</p></div>`;
+  else if (due.length > ROUND) reviewHTML = `<div class="review-text"><div class="label">Review desk</div><p><b>${due.length} words</b> due today. Reviews go in rounds of ${ROUND}, weakest first: do one now, the next one later.</p></div><a class="btn primary small" href="#/review">Review ${ROUND}</a>`;
   else if (due.length) reviewHTML = `<div class="review-text"><div class="label">Review desk</div><p><b>${due.length} word${due.length === 1 ? '' : 's'}</b> due today, before they fade.</p></div><a class="btn primary small" href="#/review">Review</a>`;
   else if (nd) reviewHTML = `<div class="review-text"><div class="label">Review desk</div><p>All caught up. Next review ${esc(relative(nd))}.</p></div>`;
   else reviewHTML = '<div class="review-text"><div class="label">Review desk</div><p>Words you learn come back here at growing intervals, just before you would forget them.</p></div>';

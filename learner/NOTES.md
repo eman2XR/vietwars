@@ -1,5 +1,7 @@
 Things the learner said in conversation, newest first. Add to this file whenever the learner gives feedback outside the app.
 
+- 2026-12-04: "From now on can you make the word reviews be part of the lessons. I don't like that I have to do a lesson and review words separately." Due words (up to 12, weakest first) now come back inside each issue in a Words coming back part; the home page and the reminders no longer ask for a separate review while an issue is waiting (docs/PEDAGOGY.md).
+
 - 2026-12-04 (issue 23 note and Ask a question, on the tone rush): "The rush hour part didn't seem to show me the right answers - was different than the voice"; in a talk, "I think these are all incorrect." The engine marked the right tones, but the choices were tone names with a sample letter (huyền à, sắc á), not the word heard; they now show the word written with each tone (chơ, chợ, chở, chỡ). Issue 23: 80%, fun Good, story Interesting, tone rush 0 of 4.
 
 - 2026-12-03 (issue 22 note and Ask a question): "I'm pretty familiar with Vietnam's main attractions like this case so I would like to learn things that are less known." In a talk asked when a mark is a tone and when it is a letter; the editor could not see the screen and said vâng has ă (it has â). Talk now gets the text on screen and the facts about the marks; issue 23 teaches the two kinds of mark. Also asked that tests run silently (they now do). Issue 22: 88%, Just right, fun OK, story Interesting.

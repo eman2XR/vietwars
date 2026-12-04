@@ -188,7 +188,7 @@ const PART_SIZE = 8;
 const MAX_SPELL = 3;
 
 // Builds an issue. More than eight new words are split into two parts, each met and practised on its own, before the shared finale.
-export function lessonSteps(lesson, { review = [], warmup = [], mixups = [] } = {}) {
+export function lessonSteps(lesson, { review = [], warmup = [], mixups = [], due = [] } = {}) {
   const words = lesson.words;
   const steps = [{ type: 'feature' }];
   // Beats play in file order. A beat tied to a new word waits until that word has been met; an untied beat waits for the next part, practise or real-life screen.
@@ -244,6 +244,15 @@ export function lessonSteps(lesson, { review = [], warmup = [], mixups = [] } = 
     // Review words are only heard here; typing them from memory belongs to the spaced reviews.
     shuffle(part).forEach((w) => steps.push({ type: 'type', word: w }));
   });
+  // Words due for spaced review come back inside the issue (the learner asked on 2026-12-04 not to review separately):
+  // the meaning by ear, then typed from meaning or from hearing, as on the review desk.
+  if (due.length) {
+    const duePool = [...due, ...words, ...review];
+    steps.push({ type: 'stage', beat: looseBeat(), title: 'Words coming back', text: `${due.length} word${due.length === 1 ? '' : 's'} from earlier issues, due today. Pick the meaning, then type ${due.length === 1 ? 'it' : 'each one'}.` });
+    steps.push(...storySteps());
+    shuffle(due).forEach((w) => steps.push({ type: 'listen', word: w, pool: duePool }));
+    shuffle(due).forEach((w, i) => steps.push({ type: 'type', word: w, dictation: i % 2 === 1 }));
+  }
   // A clinic's mix-ups: pairs the learner has taken for each other, side by side and then told apart by ear.
   if (mixups.length) {
     steps.push({ type: 'stage', beat: looseBeat(), title: 'Mix-ups', text: 'Words you have taken for each other. Look at both, then pick the one you hear.' });

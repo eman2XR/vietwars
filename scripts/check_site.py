@@ -446,7 +446,14 @@ class Run:
         }""")
         page.wait_for_selector(".review-card.is-due")
         self.first(page, "home-due")
-        page.click(".review-card .btn")
+        # While an issue is waiting its due words come back inside it, so the home page has no separate Review button;
+        # the review desk itself is still reached by its address (and from the home page once every issue is played).
+        if page.locator(".review-card .btn").count():
+            page.click(".review-card .btn")
+        else:
+            if "inside issue" not in page.inner_text(".review-card"):
+                self.errors.append("the review card neither offers a review nor says the words come back inside the issue")
+            page.evaluate("location.hash = '#/review'")
         if self.play_session(page, "review"):
             page.wait_for_selector(".send-status:not([data-state=sending])")
         if len([x for x in self.posts if MARKER.search(x["body"]) and '"partial": true' not in x["body"]]) != 2:

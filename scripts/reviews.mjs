@@ -28,9 +28,18 @@ function localDay(t) {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 }
 
+// The newest issue not yet played, if any: its due words are reviewed inside it, so no separate reminder is sent.
+function waitingIssue() {
+  const index = JSON.parse(readFileSync(`${ROOT}web/lessons/index.json`, 'utf8')).lessons;
+  const played = new Set(loadResults().filter((r) => r.kind === 'lesson' && !r.partial).map((r) => r.lessonId));
+  return index.find((l) => !played.has(l.id)) || null;
+}
+
 async function notify() {
   const { due } = dueNow();
   if (!due.length) return console.log('no words due');
+  const waiting = waitingIssue();
+  if (waiting) return console.log(`${due.length} due; they come back inside ${waiting.id}, so no reminder`);
   const state = existsSync(STATE) ? JSON.parse(readFileSync(STATE, 'utf8')) : {};
   const today = localDay(Date.now());
   if (state.reviewDay === today) return console.log(`${due.length} due; a reminder was already sent today`);
