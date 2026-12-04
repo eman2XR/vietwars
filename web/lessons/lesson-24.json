@@ -1,0 +1,416 @@
+{
+  "id": "lesson-24",
+  "number": 24,
+  "title": "The visit",
+  "vi": "Mời vào! Xong chưa?",
+  "theme": "an evening at Bà's from the door to the last bowl (vào, món, xong, tuổi); ... chưa? done yet?; the cat in the Vietnamese zodiac",
+  "intro": "Bà has asked you to dinner. Buy oranges on the way, then knock: four words for the evening, vào (to come in), món (a dish), xong (done) and tuổi (age).",
+  "cover": {
+    "picture": {
+      "kind": "scene",
+      "name": "zodiac"
+    }
+  },
+  "feature": {
+    "kicker": "Counting age",
+    "title": "One year old at birth",
+    "dek": "In Vietnam you can be two years older than your passport says, and everyone turns a year older on the same day.",
+    "intro": "At a first meeting, or at Bà's table, someone will soon ask Bao nhiêu tuổi? How old are you? It is not nosy: the answer decides how you talk to each other.",
+    "beats": [
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "age"
+        },
+        "text": "Vietnamese choose the words for you and I by who is older: anh, chị, em, cô, chú, bà. So strangers often ask each other's age when they first meet, to know which words to use."
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "finished"
+        },
+        "text": "Traditional age, tuổi ta (our age), counts a year in the womb, tuổi mụ, so a baby is one at birth, and everyone adds a year at the lunar New Year, not on their birthday. That makes it one or two more than tuổi Tây, Western age."
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "dish"
+        },
+        "text": "Many older people, especially in the countryside, still use it, and Bà may give her age this way. South Korea, which counted age in a similar way, officially switched to Western age on 28 June 2023."
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "age"
+        },
+        "text": "Knowing someone's tuổi tells you which word for I to use. The plain I, tôi, began as a noun meaning servant, as in vua tôi, the king and his servants. Today it is the equal I between adults, in formal talk and with strangers your own age; with someone older, like Bà, you say cháu."
+      }
+    ],
+    "sources": [
+      {
+        "title": "East Asian age reckoning",
+        "url": "https://en.wikipedia.org/wiki/East_Asian_age_reckoning"
+      },
+      {
+        "title": "Pronouns in Vietnamese",
+        "url": "https://en.wikipedia.org/wiki/Pronouns_in_Vietnamese"
+      }
+    ]
+  },
+  "words": [
+    {
+      "vi": "vào",
+      "en": "to come in, to go in",
+      "picture": {
+        "kind": "icon",
+        "name": "comeIn"
+      },
+      "hook": "Bà holds the door wide and waves you in, her voice sinking warmly: \"vow...\": vào, come in.",
+      "tip": "v is a real v in Hà Nội; ao is the \"ow\" of \"now\", one beat; huyền: low and falling. It rhymes with nào (which), so listen for the v.",
+      "note": "vào: the arrow through the door. Mời vào! Please come in! Vào đi! Go on in!",
+      "remember": "vào: v for the way in, through the door (Vào đi!); nào: n for which one? (Cái nào?)."
+    },
+    {
+      "vi": "món",
+      "en": "a dish (of food)",
+      "picture": {
+        "kind": "icon",
+        "name": "dish"
+      },
+      "hook": "Bà sets down one more plate and announces it, rising proudly: \"mon!\": món, a dish.",
+      "tip": "o is an open \"aw\"; món is one beat, ending on a clear n; sắc: rising.",
+      "note": "món: the plate on the table. Món này ngon! This dish is good. Món gì? What dish?",
+      "contrast": [
+        {
+          "vi": "mòn",
+          "en": "worn away"
+        }
+      ]
+    },
+    {
+      "vi": "xong",
+      "en": "finished, done (a task, a meal)",
+      "picture": {
+        "kind": "icon",
+        "name": "finished"
+      },
+      "hook": "Last bowl on the stack, you flick the towel: \"sawng\", flat and pleased: xong, done.",
+      "tip": "x is a plain s in Hà Nội; ong is a short \"awng\", the lips closing round at the end; ngang: level.",
+      "note": "xong: the stack of washed bowls. Xong chưa? Finished? Xong rồi! Done!",
+      "contrast": [
+        {
+          "vi": "xông",
+          "en": "to rush in; to steam (xông hơi)"
+        }
+      ]
+    },
+    {
+      "vi": "tuổi",
+      "en": "age, years old; the animal of your birth year",
+      "picture": {
+        "kind": "icon",
+        "name": "age"
+      },
+      "hook": "Bà looks you up and down and asks, her voice dipping low: \"twoy?\": tuổi, how old?",
+      "tip": "t with no puff of air; uôi glides oo-oh-ee in one beat; hỏi: it dips; in this audio it sounds low and falling.",
+      "note": "tuổi: the three people of different ages. Bao nhiêu tuổi? How old? Hai mươi bảy tuổi: twenty-seven. Tuổi gì? Which animal year?",
+      "contrast": [
+        {
+          "vi": "tươi",
+          "en": "fresh (rau tươi)"
+        }
+      ]
+    }
+  ],
+  "review": [
+    "nào",
+    "sáu",
+    "nói",
+    "đợi",
+    "ngồi",
+    "bao nhiêu"
+  ],
+  "grammar": {
+    "title": "... chưa? Done yet?",
+    "text": "Put chưa at the end to ask whether something has happened yet: Xong chưa? Finished? Ăn chưa? Eaten yet? Answer yes with rồi: Xong rồi. Answer not yet with Chưa.",
+    "examples": [
+      {
+        "vi": "Xong chưa?",
+        "en": "Finished yet?"
+      },
+      {
+        "vi": "Xong rồi!",
+        "en": "Done!"
+      }
+    ]
+  },
+  "combos": [
+    {
+      "vi": "Mời vào!",
+      "en": "Please come in!"
+    },
+    {
+      "vi": "Món này ngon!",
+      "en": "This dish is good!"
+    },
+    {
+      "vi": "Xong chưa?",
+      "en": "Finished yet?",
+      "note": "chưa: yet? (at the end of a question)."
+    },
+    {
+      "vi": "Bao nhiêu tuổi?",
+      "en": "How old?"
+    },
+    {
+      "vi": "Tuổi gì?",
+      "en": "Which animal year?"
+    },
+    {
+      "vi": "tuổi mèo",
+      "en": "the year of the cat",
+      "note": "mèo: a cat."
+    },
+    {
+      "vi": "Bà nói gì?",
+      "en": "What did Bà say?"
+    },
+    {
+      "vi": "Ngồi đi, đợi chút!",
+      "en": "Sit down, wait a moment!",
+      "note": "chút: a moment, a little."
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "In the lane",
+      "setting": "street",
+      "picture": {
+        "kind": "icon",
+        "name": "comeIn"
+      },
+      "lines": [
+        {
+          "who": "Neighbour",
+          "vi": "Đi đâu đấy?",
+          "en": "Where are you off to?"
+        },
+        {
+          "who": "You",
+          "vi": "Vào nhà bà.",
+          "en": "Going in to Bà's.",
+          "you": true
+        },
+        {
+          "who": "Neighbour",
+          "vi": "Ăn cơm chưa?",
+          "en": "Eaten yet?"
+        }
+      ],
+      "check": {
+        "ask": "You're on your way to dinner, so you haven't eaten. Say your answer aloud first, then pick it.",
+        "options": [
+          "Chưa!",
+          "Xong rồi.",
+          "Tuổi mèo."
+        ],
+        "answer": "Chưa!",
+        "note": "Chưa: not yet. To say yes: Ăn rồi. Tuổi mèo: the year of the cat.",
+        "replies": {
+          "Chưa!": {
+            "who": "Neighbour",
+            "vi": "Vào ăn đi!",
+            "en": "Go in and eat, then!"
+          },
+          "Xong rồi.": {
+            "who": "Neighbour",
+            "vi": "Nhanh thế!",
+            "en": "That was quick!"
+          },
+          "Tuổi mèo.": {
+            "who": "Neighbour",
+            "vi": "Gì cơ?",
+            "en": "What?"
+          }
+        }
+      }
+    }
+  ],
+  "situations": [
+    {
+      "chain": "visit",
+      "who": "Fruit seller, on the way",
+      "picture": {
+        "kind": "icon",
+        "name": "stall"
+      },
+      "vi": "Cam sáu mươi nghìn một cân.",
+      "en": "Oranges, 60,000 a kilo.",
+      "ask": "You buy oranges for Bà on the way. How much?",
+      "options": [
+        "60.000₫",
+        "16.000₫",
+        "6.000₫"
+      ],
+      "answer": "60.000₫",
+      "note": "sáu mươi nghìn: 60.000; mười sáu nghìn: 16.000; sáu nghìn: 6.000. một cân: a kilo."
+    },
+    {
+      "chain": "visit",
+      "who": "Bà, at the door",
+      "picture": {
+        "kind": "icon",
+        "name": "comeIn"
+      },
+      "vi": "Vào đi! Ngồi đi!",
+      "en": "Come in! Sit down!",
+      "ask": "Bà opens the door. What is she saying?",
+      "options": [
+        "Come in! Sit down!",
+        "Come in! Speak up!",
+        "Come in! Wait!"
+      ],
+      "answer": "Come in! Sit down!"
+    },
+    {
+      "chain": "visit",
+      "who": "You, at the table",
+      "picture": {
+        "kind": "icon",
+        "name": "dish"
+      },
+      "say": "You taste Bà's dish. Tell her this dish is good.",
+      "vi": "Món này ngon!",
+      "accept": [
+        "Món này ngon!",
+        "Món này ngon quá!",
+        "Ngon quá!",
+        "Ngon!",
+        "Món này ngon quá bà ơi!",
+        "Ngon quá bà ơi!",
+        "Ngon lắm!",
+        "Món này ngon lắm!",
+        "Ngon quá ạ!"
+      ],
+      "en": "This dish is good!",
+      "ask": "Say it out loud."
+    },
+    {
+      "chain": "visit",
+      "who": "You, at the table",
+      "picture": {
+        "kind": "icon",
+        "name": "age"
+      },
+      "say": "Bà asks Cháu bao nhiêu tuổi? Tell her you are twenty-seven.",
+      "vi": "Hai mươi bảy tuổi.",
+      "accept": [
+        "Hai mươi bảy tuổi.",
+        "Hai mươi bảy.",
+        "Cháu hai mươi bảy tuổi.",
+        "Hai mươi bảy tuổi ạ.",
+        "Cháu hai mươi bảy tuổi ạ.",
+        "Hai mươi bảy rồi.",
+        "Hai mươi bảy ạ.",
+        "Cháu hai mươi bảy.",
+        "Hai bảy.",
+        "Hai bảy tuổi.",
+        "Hai bảy ạ.",
+        "Hai bảy tuổi ạ.",
+        "Cháu hai bảy.",
+        "Cháu hai bảy tuổi.",
+        "Hai mươi bảy tuổi rồi."
+      ],
+      "en": "Twenty-seven.",
+      "ask": "Say it out loud."
+    },
+    {
+      "chain": "visit",
+      "who": "Bà, at the table",
+      "picture": {
+        "kind": "scene",
+        "name": "zodiac"
+      },
+      "vi": "Tuổi gì?",
+      "en": "Which animal year?",
+      "ask": "You were born in 1999, a year of the cat. What do you answer?",
+      "options": [
+        "Tuổi mèo.",
+        "Tuổi sáu.",
+        "Nào?"
+      ],
+      "answer": "Tuổi mèo.",
+      "replies": {
+        "Tuổi mèo.": {
+          "who": "Bà",
+          "vi": "Giống bà!",
+          "en": "Same as me!"
+        },
+        "Tuổi sáu.": {
+          "who": "Bà",
+          "vi": "Sáu tuổi à?",
+          "en": "Six years old, are you?"
+        },
+        "Nào?": {
+          "who": "Bà",
+          "vi": "Con gì?",
+          "en": "Which animal?"
+        }
+      },
+      "note": "Sáu tuổi: six years old (number first). Tuổi mèo: the year of the cat."
+    },
+    {
+      "chain": "visit",
+      "who": "You, at the table",
+      "picture": {
+        "kind": "icon",
+        "name": "finished"
+      },
+      "say": "Bà asks Xong chưa? Your bowl is empty. Tell her you're done.",
+      "vi": "Xong rồi.",
+      "accept": [
+        "Xong rồi.",
+        "Xong rồi ạ.",
+        "Xong.",
+        "Cháu xong rồi.",
+        "Cháu xong rồi ạ.",
+        "Xong rồi bà ạ.",
+        "Rồi.",
+        "Rồi ạ.",
+        "Xong rồi bà ơi.",
+        "Cháu xong rồi bà ạ."
+      ],
+      "en": "Done.",
+      "ask": "Say it out loud."
+    },
+    {
+      "chain": "visit",
+      "who": "Bà, at the door",
+      "picture": {
+        "kind": "icon",
+        "name": "goHome"
+      },
+      "vi": "Mai lại vào nhé!",
+      "en": "Come again tomorrow!",
+      "ask": "You are leaving. What does Bà say?",
+      "options": [
+        "Come again tomorrow!",
+        "Come in now!",
+        "Finished tomorrow!"
+      ],
+      "answer": "Come again tomorrow!",
+      "note": "mai: tomorrow (ngày mai); lại: again."
+    }
+  ],
+  "challenge": {
+    "title": "Street challenge",
+    "text": "Ask a Vietnamese friend Tuổi gì? and see which animal they are. When a friend is busy, ask Xong chưa?"
+  },
+  "stamp": {
+    "label": "Tuổi mèo",
+    "picture": {
+      "kind": "scene",
+      "name": "zodiac"
+    }
+  }
+}

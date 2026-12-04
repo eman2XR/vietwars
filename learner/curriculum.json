@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "reviewedAt": "2026-12-02",
   "goal": "Basic conversation at a dinner table (a meal with a Hà Nội family or friends) and understanding basic street talk (sellers, waiters, drivers, neighbours) in Northern Vietnamese. Vocabulary keeps growing, and from issue 6 every issue also teaches one sentence frame and one short dialogue built from known words, alternating between the table and the street (the learner set this goal on 2026-11-22; see docs/PEDAGOGY.md, Conversation).",
   "phases": [
@@ -370,9 +370,16 @@
     {
       "id": "marks",
       "title": "The two kinds of mark, with ngồi, đợi, thử",
-      "status": "active",
+      "status": "done",
       "lesson": "lesson-23",
       "notes": "The learner asked when a mark is a tone and when a letter (talk of 2026-12-03); tone picks after typing were 4 of 10. Tone rush once; check the rating before using it again."
+    },
+    {
+      "id": "visit",
+      "title": "An evening at Bà's: vào, món, xong, tuổi",
+      "status": "active",
+      "lesson": "lesson-24",
+      "notes": "tuổi as age and birth-year animal; ... chưa? / rồi. Next: places-2 or transport, and the weak meanings nói, đợi, nào."
     },
     {
       "id": "places-2",

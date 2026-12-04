@@ -2,6 +2,20 @@
 
 Why each lesson was planned the way it was, newest first. Written by the `/next-lesson` skill.
 
+## 2026-12-04: Issue 24, The visit ("One year old at birth")
+
+- Data: issue 23, 80% first try, fun Good, story Interesting (31 s); listening confused nào with sáu and nói with đợi; say lines with the wrong order (cái hơn rẻ, không thử đước); the tone rush 0 of 4, and the learner felt its answers did not match the voice: the choices were tone names, not the word (fixed: they now show the word written with each tone).
+- What changes and why:
+  - Words: vào, món, xong, tuổi; load four after 88% and 80% (ladder +1); xong is the only abstract one of its job, tuổi is pictured as three ages.
+  - Grammar: ... chưa? with rồi and Chưa.
+  - Headline format The visit (new): one chain through an evening at Bà's, from a fruit stall to the door, with three things the learner says first (Món này ngon!, Hai mươi bảy tuổi., Xong rồi.).
+  - Review: nào, sáu, nói, đợi, ngồi, bao nhiêu, with nói and đợi tested as meanings at the door; a remember cue for vào against nào.
+  - Story, lesser-known: traditional age counting and why age is asked (the cat in the zodiac was cut: issue 16 told it).
+- Extras: mèo, chút, lại.
+- Story (sources: en East Asian age reckoning, en Pronouns in Vietnamese): pronouns by age, strangers asking age; tuổi ta and tuổi mụ, a year older at the lunar New Year, tuổi Tây; still used by older people; South Korea's switch on 28 June 2023; tôi from servant, vua tôi.
+- Pictures: new cover and stamp `zodiac`; icons comeIn, dish, finished, age.
+- Reviews: the fact-check found that a thirty-year-old cannot be a cat (the age is now 27, born 1999), softened tôi and the cat explanation, and added the kilo to the oranges; the Vietnamese reviewer gave Bà Vào đi! at the door and added contrasts xông and tươi; the design review found the cat story repeated issue 16, turned two of Bà's questions into lines the learner says, and tested nói and đợi at the door.
+
 ## 2026-12-03: Issue 23, Sit, wait, try ("Written by missionaries, made national by Vietnamese")
 
 - Data: issue 22, 88% first try, "Just right", fun OK, story Interesting (note: wants lesser-known things than the main attractions); review 73%; the new tone pick after typing: 4 of 10, most wrong picks the falling tone (hơn as hờn, nói as nòi, chợ as chờ). Talk: asked when a mark is a tone and when a letter, and was told wrongly that vâng has ă.

@@ -1560,6 +1560,35 @@ const ICONS = {
       <path class="k-shade" stroke-width="2" d="M24 40 C30 26 50 26 56 40 Z M20 40 H60"/>
       <circle class="k-paper" stroke-width="1.6" cx="89" cy="50" r="7"/><path class="k-shade" stroke-width="1.6" d="M80 46 C83 40 95 40 98 46 Z M78 46 H100"/>`,
   },
+  // vào: to come in, to go in: an open door with an arrow going through it.
+  comeIn: {
+    tone: 'leaf',
+    seed: 359,
+    ink: `<path class="k-pale" stroke-width="2" d="M60 88 V14 H100 V88"/><path class="k-tint" stroke-width="2" d="M60 14 L80 22 V84 L60 88 Z"/><circle class="k-dot" cx="75" cy="54" r="1.8"/>
+      <path stroke-width="2.6" d="M12 56 H52 M42 46 L52 56 L42 66"/>`,
+  },
+  // món: a dish: one plate of food among the bowls on the table.
+  dish: {
+    tone: 'warm',
+    seed: 361,
+    ink: `<ellipse class="k-paper" stroke-width="2.2" cx="60" cy="62" rx="44" ry="16"/><ellipse class="k-pale" stroke-width="1.6" cx="60" cy="60" rx="32" ry="10"/>
+      <path class="k-tint" stroke-width="1.8" d="M38 58 C42 46 54 44 60 50 C66 42 80 46 82 58 Z"/>
+      <path stroke-width="2" d="M70 24 L96 54 M78 20 L100 50"/>`,
+  },
+  // xong: finished, done: a stack of washed bowls with a tick beside it.
+  finished: {
+    tone: 'cool',
+    seed: 363,
+    ink: `<path class="k-paper" stroke-width="2" d="M18 80 H66 C66 88 18 88 18 80 Z M20 70 H64 C64 78 20 78 20 70 Z M22 60 H62 C62 68 22 68 22 60 Z"/>
+      <path stroke-width="3" d="M76 50 L88 64 L106 32"/>`,
+  },
+  // tuổi: age: a child, an adult and an old woman with a stick, side by side by height.
+  age: {
+    tone: 'earth',
+    seed: 367,
+    ink: `${person(24, 88, 34, { fill: 'k-tint' }).ink}${person(58, 88, 62, { fill: 'k-paper' }).ink}${person(94, 88, 52, { fill: 'k-tint', hair: 'long', dress: true }).ink}
+      <path stroke-width="2" d="M106 60 V88"/>`,
+  },
 };
 
 function icon(name) {
@@ -2441,7 +2470,27 @@ function dictionaryScene() {
   };
 }
 
-const SCENES = { phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene, trungSisters: trungSistersScene, cave: caveScene, dictionary: dictionaryScene };
+// Cover for issue 24: the twelve animals of the Vietnamese zodiac as twelve marks round a lacquer tray, the cat (mèo)
+// sitting in the middle where other countries put the rabbit.
+function zodiacScene() {
+  const marks = Array.from({ length: 12 }, (_, i) => {
+    const a = (i / 12) * Math.PI * 2 - Math.PI / 2;
+    const x = 200 + Math.cos(a) * 92;
+    const y = 124 + Math.sin(a) * 92;
+    return `<circle class="${i === 3 ? 'k-tint' : 'k-pale'}" stroke-width="1.8" cx="${n1(x)}" cy="${n1(y)}" r="${i === 3 ? 11 : 8}"/>`;
+  }).join('');
+  return {
+    tone: 'warm',
+    paper: blob(200, 124, 150, 112, 127, 11, 0.05),
+    under: '',
+    ink: `<circle class="k-shade" stroke-width="2.4" cx="200" cy="124" r="112"/><circle class="k-paper" stroke-width="1.6" cx="200" cy="124" r="74"/>${marks}
+      <path class="k-dot" d="M176 176 C168 150 174 128 188 118 L184 92 L196 106 C200 104 206 104 210 106 L222 92 L218 118 C232 128 236 150 226 176 Z"/>
+      <path class="k-dot" stroke-width="3" d="M226 172 C246 170 252 154 244 144"/>`,
+    crisp: '<circle class="k-paper" cx="194" cy="126" r="2.4"/><circle class="k-paper" cx="210" cy="126" r="2.4"/>',
+  };
+}
+
+const SCENES = { phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene, trungSisters: trungSistersScene, cave: caveScene, dictionary: dictionaryScene, zodiac: zodiacScene };
 
 function scene(name) {
   const make = SCENES[name];
