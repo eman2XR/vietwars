@@ -1,0 +1,27 @@
+{
+ "talkId": "mx8nf2ur-mbzhqj",
+ "startedAt": "2026-12-04T07:14:51.321Z",
+ "endedAt": "2026-12-04T07:15:07.449Z",
+ "device": "iPhone",
+ "context": "In issue 23, \"Sit, wait, try\" (the two kinds of mark, letter marks and tone marks (ngồi, đợi, thử); a tone rush; how Vietnamese came to be written in Latin letters), on a speed screen.\nText on screen now: 0 pts Slow ngang a huyền à ngã ã nặng ạ\nThis issue's new words: ngồi (to sit), đợi (to wait), thử (to try (on, out)).\nThis issue's sentence frame: Two kinds of mark\nThis issue's story: Written by missionaries, made national by Vietnamese. Until the 20th century, books and government papers in Vietnam were written in Literary Chinese, and from the 12th century some native words were also written in chữ Nôm, characters adapted from Chinese ones and new ones built from Chinese parts.\nIssues played: 1 Phở and friends; 2 Big numbers and prices; 3 One to ten, properly; 4 People and family; 5 At the market; 6 At the table; 7 Getting around; 8 A numbers clinic; 9 Your turn to haggle; 10 Hello in six tones; 11 So hot, so cold; 12 I want to ...; 13 Where is the market?; 14 One iced milk coffee; 15 Mix-up clinic; 16 What time?; 17 This one!; 18 Eaten already?; 19 Like it?; 20 Say it again; 21 Who? Why? Which?; 22 Big or small?.\nWords the learner has met: gà (chicken), bò (beef; cow), cá (fish), trăm (hundred), nghìn (thousand), triệu (million), mươi (-ty, the tens (as in 20)), lăm (five, after the tens (as in 15 and 25)), linh (zero (for an empty tens place, as in 105)), rưỡi (and a half (after a unit)), tiền (money), bao nhiêu (how much, how many), đắt (expensive), rẻ (cheap), hơn (-er; more (after the describing word: cheap + more = cheaper)), nữa (more, another), bốn (four), tám (eight), chín (nine (also: ripe, cooked)), ba (three), một (one), hai (two), năm (five (also: year)), sáu (six), bảy (seven), mười (ten), tên (name), tôi (I, me (neutral; safe with strangers)), anh (older brother; you (to a man a bit older)), chị (older sister; you (to a woman a bit older)), em (younger brother or sister; you (to someone younger)), cô (aunt; you (to a woman a bit younger than your parents)), chú (uncle; you (to a man a bit younger than your parents)), ông (grandfather; you (to an old man)), bạn (friend; you (to someone your own age)), bà (grandmother; you (to an old woman)), mua (to buy), quả (fruit; also the counting word for fruit), cam (orange (the fruit)), chuối (banana), cân (a kilo; also: scale, to weigh), thịt (meat), bớt (to take some off (a price); to reduce), hết (in total (of a bill); also: used up, sold out), mời (to invite; please (go ahead, have some)), cháu (grandchild, niece or nephew; I (to your parents' or grandparents' generation)), bát (bowl (a rice bowl)), đũa (chopsticks), canh (soup (a clear broth eaten with rice)), no (full (after eating)), vâng (yes (polite, to someone older)), uống (to drink), xe ôm (motorbike taxi), đâu (where), trái (left (the side)), gần (near, close by), rẽ (to turn (at a corner)), phải (right (the side)), nhăm (five after the tens, a casual spoken form of lăm (as in 25)), mốt (one at the end of 21, 31 ... 91 (11 stays mười một)), tư (four at the end of 24, 34 ... 94 (14 stays mười bốn)), chục (a set of ten things, as sellers count (ten eggs)), hàng (wares, goods; a shop or stall that sells them), được (OK, all right; can be done), lấy (to take; I'll have (at a stall or at the table)), trứng (egg), chào (hello; goodbye), biết (to know (a fact, or how to do something)), khỏe (well, healthy; strong), xin lỗi (sorry; excuse me), gặp (to meet (someone)), nóng (hot), rét (cold (of the weather, and how you feel in it)), đẹp (beautiful, pretty; good-looking), đói (hungry), nấu (to cook), xem (to watch; to look at), ngủ (to sleep), muốn (to want (to)), quán (a small eatery, café or bar), nhà (house; home), chợ (a market), hồ (a lake), đá (ice (also: stone)), nâu (brown; in a Hà Nội café, coffee with milk), đường (sugar (also: road)), ít (a little; few), bia (beer), lạnh (cold (of drinks and food; also of the weather)), hôm nay (today), điện thoại (phone), ngày mai (tomorrow), giờ (o'clock; hour), cái (thing; the word before an object), gì (what), này (this (right here)), mình (I, me (with friends); oneself), có (to have; yes (I have, there is)), làm (to do; to work), rồi (already; done), là (to be (is, am, are, with a name or a thing)), thích (to like), đây (here; this (pointing)), cần (to need), đang ((doing it) right now, -ing), nói (to speak, to say), hiểu (to understand), sao (why; how come), ai (who), nào (which), ở (at, in; to be (somewhere), to live (somewhere)), to (big), nhỏ (small), về (to go home, to go back).\nWords they already knew: phở, cơm, bún, bánh mì, rau, nước, trà, cà phê, ngon, đồng.\nWords still weak: gà, nghìn, bao nhiêu, hơn, ba, sáu, bạn, quả, cam, chuối, cân, canh, gần, nhăm, lấy, nấu, chợ, điện thoại, giờ, này, là, thích, cần, nói, nào, to.",
+ "model": "gemini-2.5-flash-native-audio-latest",
+ "turns": [
+  {
+   "who": "editor",
+   "text": "Xin chào! Ask me anything about this screen, out loud or by typing."
+  },
+  {
+   "who": "you",
+   "text": "think these are all incorrect."
+  },
+  {
+   "who": "you",
+   "text": "leave the feedback."
+  },
+  {
+   "who": "editor",
+   "text": "Thank you, the editors do read every conversation. The marks on the screen represent the four"
+  }
+ ],
+ "issue": 80
+}

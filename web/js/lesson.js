@@ -1358,7 +1358,7 @@ export function runSession(root, session, onDone, onQuit) {
       stage.innerHTML = `
         <div class="kicker">Last round</div>
         <h2 class="title vi">${colorize('Giờ cao điểm')}</h2>
-        <p class="dek">Rush hour. ${session.testMode ? 4 : SPEED_SECONDS} seconds, everything from this issue, as fast as Hà Nội traffic.${lesson?.rush === 'pictures' ? ' Tap the picture for the word you hear.' : lesson?.rush === 'tones' ? ' Tap the tone of the word you hear.' : ''} Answers in a row score double, triple, up to five times.</p>
+        <p class="dek">Rush hour. ${session.testMode ? 4 : SPEED_SECONDS} seconds, everything from this issue, as fast as Hà Nội traffic.${lesson?.rush === 'pictures' ? ' Tap the picture for the word you hear.' : lesson?.rush === 'tones' ? ' Hear a word, then tap how it is written: each choice is the same word with a different tone mark.' : ''} Answers in a row score double, triple, up to five times.</p>
         ${footer('<button class="btn primary" data-act="next">Go</button>')}`;
     },
 
@@ -1393,7 +1393,7 @@ export function runSession(root, session, onDone, onQuit) {
         const answer = useTones ? tonesOf(target.vi)[0] : target.en;
         const askedAt = Date.now();
         const label = useTones
-          ? (o) => `<span class="tone-opt">${contourSVG(o.en, { width: 34, height: 20 })}<span>${esc(TONES[o.en].name)}</span><small>${esc(TONES[o.en].sample)}</small></span>`
+          ? (o) => `<span class="tone-opt"><span class="vi tone-word">${esc(withTone(nfc(target.vi), o.en))}</span><small>${contourSVG(o.en, { width: 26, height: 16 })}${esc(TONES[o.en].name)}</small></span>`
           : usePics
             ? (o) => `${pic(o, 'small')}<span class="sr-only">${esc(o.en)}</span>`
             : (o) => esc(o.en);

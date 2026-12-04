@@ -1,0 +1,689 @@
+{
+ "schema": 3,
+ "resultId": "4b1eed10-69a5-4a71-a11a-477ca70cdf41",
+ "kind": "lesson",
+ "lessonId": "lesson-23",
+ "lessonTitle": "Sit, wait, try",
+ "appVersion": "5",
+ "style": "paper",
+ "device": "iPhone",
+ "startedAt": "2026-12-04T07:06:43.537Z",
+ "finishedAt": "2026-12-04T07:15:58.432Z",
+ "durationSec": 555,
+ "summary": {
+  "firstTryAccuracy": 0.8,
+  "exercises": 25,
+  "bestStreak": 14,
+  "grade": "merit",
+  "speedScore": 0,
+  "speedAnswered": 4,
+  "speedCorrect": 0,
+  "bestCombo": 0
+ },
+ "article": {
+  "readSec": 31,
+  "factsShown": 0
+ },
+ "quiz": null,
+ "situations": {
+  "correct": 4,
+  "total": 7
+ },
+ "dialogues": {
+  "correct": 1,
+  "total": 1
+ },
+ "timing": {
+  "words": 21,
+  "drills": 152,
+  "conversation": 28,
+  "reallife": 92,
+  "rush": 38,
+  "article": 31,
+  "pauses": 0,
+  "longestPauseSec": 42
+ },
+ "toneMarks": "relaxed",
+ "words": [
+  {
+   "vi": "ngồi",
+   "en": "to sit",
+   "failures": 0,
+   "timeSec": 14,
+   "replays": 0,
+   "hints": 1,
+   "revealed": false,
+   "studySec": 4,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "spell": true,
+    "type": "marks"
+   },
+   "attempts": 4,
+   "msMedian": 2866,
+   "known": false
+  },
+  {
+   "vi": "đợi",
+   "en": "to wait",
+   "failures": 1,
+   "timeSec": 20,
+   "replays": 0,
+   "hints": 1,
+   "revealed": false,
+   "studySec": 9,
+   "share": 0.75,
+   "meaning": 0.5,
+   "form": 1,
+   "stars": 2,
+   "firstTry": {
+    "listen": true,
+    "spell": true,
+    "type": "marks"
+   },
+   "attempts": 5,
+   "msMedian": 3583,
+   "known": false
+  },
+  {
+   "vi": "thử",
+   "en": "to try (on, out)",
+   "failures": 0,
+   "timeSec": 10,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 8,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "spell": true,
+    "type": "marks"
+   },
+   "attempts": 4,
+   "msMedian": 1852,
+   "known": false
+  },
+  {
+   "vi": "nào",
+   "en": "which",
+   "failures": 2,
+   "timeSec": 10,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "listen": false
+   },
+   "attempts": 2,
+   "msMedian": 7283,
+   "known": false
+  },
+  {
+   "vi": "hơn",
+   "en": "-er; more (after the describing word: cheap + more = cheaper)",
+   "failures": 0,
+   "timeSec": 2,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 2016,
+   "known": false
+  },
+  {
+   "vi": "nói",
+   "en": "to speak, to say",
+   "failures": 1,
+   "timeSec": 12,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "listen": false
+   },
+   "attempts": 2,
+   "msMedian": 9367,
+   "known": false
+  },
+  {
+   "vi": "chợ",
+   "en": "a market",
+   "failures": 0,
+   "timeSec": 2,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 2417,
+   "known": false
+  },
+  {
+   "vi": "sáu",
+   "en": "six",
+   "failures": 1,
+   "timeSec": 5,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "listen": false
+   },
+   "attempts": 2,
+   "msMedian": 3200,
+   "known": false
+  },
+  {
+   "vi": "nghìn",
+   "en": "thousand",
+   "failures": 0,
+   "timeSec": 2,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 1767,
+   "known": false
+  }
+ ],
+ "warmup": [],
+ "toneConfusions": [],
+ "meaningConfusions": [
+  {
+   "target": "đợi",
+   "chose": "to speak, to say",
+   "t": "listen"
+  },
+  {
+   "target": "sáu",
+   "chose": "which",
+   "t": "listen"
+  },
+  {
+   "target": "nào",
+   "chose": "six",
+   "t": "listen"
+  },
+  {
+   "target": "nói",
+   "chose": "to wait",
+   "t": "listen"
+  },
+  {
+   "target": "nào",
+   "chose": "to try (on, out)",
+   "t": "listen"
+  },
+  {
+   "target": "Đợi ai?",
+   "chose": "Sit here!",
+   "t": "listen"
+  },
+  {
+   "target": "nào",
+   "chose": "nang",
+   "t": "speed"
+  },
+  {
+   "target": "ngồi",
+   "chose": "ngang",
+   "t": "speed"
+  },
+  {
+   "target": "ngồi",
+   "chose": "ngang",
+   "t": "speed"
+  },
+  {
+   "target": "ngồi",
+   "chose": "sac",
+   "t": "speed"
+  }
+ ],
+ "typed": [
+  {
+   "target": "thử",
+   "answer": "thu",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 2822
+  },
+  {
+   "target": "ngồi",
+   "answer": "ngoi",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 1,
+   "keys": 0,
+   "firstKeyMs": 5350
+  },
+  {
+   "target": "đợi",
+   "answer": "doi",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 1,
+   "keys": 0,
+   "firstKeyMs": 6259
+  }
+ ],
+ "feedback": {
+  "difficulty": null,
+  "fun": "Good",
+  "article": "Interesting",
+  "hardest": [
+   "nào",
+   "nói",
+   "sáu"
+  ],
+  "wantNext": null,
+  "note": "The rush hour part didnt seems to shkw me the right asnwers - was different than the vioice"
+ },
+ "events": [
+  {
+   "t": "meet",
+   "w": "ngồi",
+   "ms": 3649
+  },
+  {
+   "t": "meet",
+   "w": "đợi",
+   "ms": 9400
+  },
+  {
+   "t": "listen",
+   "w": "ngồi",
+   "ok": true,
+   "a": "to sit",
+   "ms": 1934
+  },
+  {
+   "t": "listen",
+   "w": "đợi",
+   "ok": false,
+   "a": "to speak, to say",
+   "ms": 2829
+  },
+  {
+   "t": "story",
+   "w": "ngồi",
+   "ms": 1750
+  },
+  {
+   "t": "meet",
+   "w": "thử",
+   "ms": 7785
+  },
+  {
+   "t": "listen",
+   "w": "thử",
+   "ok": true,
+   "a": "to try (on, out)",
+   "ms": 1314
+  },
+  {
+   "t": "listen",
+   "w": "đợi",
+   "ok": true,
+   "a": "to wait",
+   "ms": 3583,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "sáu",
+   "ok": false,
+   "a": "which",
+   "ms": 3200
+  },
+  {
+   "t": "listen",
+   "w": "đợi",
+   "ok": true,
+   "a": "to wait",
+   "ms": 3701
+  },
+  {
+   "t": "listen",
+   "w": "nào",
+   "ok": false,
+   "a": "six",
+   "ms": 2767
+  },
+  {
+   "t": "listen",
+   "w": "nói",
+   "ok": false,
+   "a": "to wait",
+   "ms": 9367
+  },
+  {
+   "t": "listen",
+   "w": "sáu",
+   "ok": true,
+   "a": "six",
+   "ms": 1717,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "ngồi",
+   "ok": true,
+   "a": "to sit",
+   "ms": 2167
+  },
+  {
+   "t": "listen",
+   "w": "nào",
+   "ok": false,
+   "a": "to try (on, out)",
+   "ms": 7283,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "nói",
+   "ok": true,
+   "a": "to speak, to say",
+   "ms": 2983,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "hơn",
+   "ok": true,
+   "a": "-er; more (after the describing word: cheap + more = cheaper)",
+   "ms": 2016
+  },
+  {
+   "t": "listen",
+   "w": "thử",
+   "ok": true,
+   "a": "to try (on, out)",
+   "ms": 1852
+  },
+  {
+   "t": "listen",
+   "w": "nghìn",
+   "ok": true,
+   "a": "thousand",
+   "ms": 1767
+  },
+  {
+   "t": "listen",
+   "w": "chợ",
+   "ok": true,
+   "a": "a market",
+   "ms": 2417
+  },
+  {
+   "t": "spell",
+   "w": "thử",
+   "ok": true,
+   "a": "thử",
+   "ms": 1750
+  },
+  {
+   "t": "spell",
+   "w": "đợi",
+   "ok": true,
+   "a": "đợi",
+   "ms": 2051
+  },
+  {
+   "t": "spell",
+   "w": "ngồi",
+   "ok": true,
+   "a": "ngồi",
+   "ms": 2866
+  },
+  {
+   "t": "type",
+   "w": "thử",
+   "ok": true,
+   "g": "marks",
+   "a": "thu",
+   "ms": 5000,
+   "hints": 0,
+   "firstKeyMs": 2822
+  },
+  {
+   "t": "marks",
+   "w": "thử",
+   "ok": true,
+   "a": "thử",
+   "ms": 8863
+  },
+  {
+   "t": "type",
+   "w": "ngồi",
+   "ok": true,
+   "g": "marks",
+   "a": "ngoi",
+   "ms": 7280,
+   "hints": 1,
+   "firstKeyMs": 5350
+  },
+  {
+   "t": "marks",
+   "w": "ngồi",
+   "ok": false,
+   "a": "ngôi",
+   "ms": 10128
+  },
+  {
+   "t": "type",
+   "w": "đợi",
+   "ok": true,
+   "g": "marks",
+   "a": "doi",
+   "ms": 7757,
+   "hints": 1,
+   "firstKeyMs": 6259
+  },
+  {
+   "t": "marks",
+   "w": "đợi",
+   "ok": false,
+   "a": "dọi",
+   "ms": 9972
+  },
+  {
+   "t": "listen",
+   "w": "Đợi chút!",
+   "ok": true,
+   "a": "Wait a moment!",
+   "ms": 1917
+  },
+  {
+   "t": "listen",
+   "w": "Ngồi đây!",
+   "ok": true,
+   "a": "Sit here!",
+   "ms": 5467
+  },
+  {
+   "t": "listen",
+   "w": "Nói lại!",
+   "ok": true,
+   "a": "Say it again!",
+   "ms": 3634
+  },
+  {
+   "t": "listen",
+   "w": "Đợi ai?",
+   "ok": false,
+   "a": "Sit here!",
+   "ms": 3067
+  },
+  {
+   "t": "listen",
+   "w": "Thử đi!",
+   "ok": true,
+   "a": "Try it!",
+   "ms": 6538,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "Thử được không?",
+   "ok": true,
+   "a": "Can I try it?",
+   "ms": 3012
+  },
+  {
+   "t": "listen",
+   "w": "Cái nào rẻ hơn?",
+   "ok": true,
+   "a": "Which one is cheaper?",
+   "ms": 4996
+  },
+  {
+   "t": "listen",
+   "w": "Đợi ai?",
+   "ok": true,
+   "a": "Waiting for who?",
+   "ms": 14568,
+   "retry": true,
+   "plays": 1
+  },
+  {
+   "t": "dialogue",
+   "w": "At the bus stop",
+   "ok": true,
+   "a": "Cảm ơn!",
+   "ms": 27513
+  },
+  {
+   "t": "situation",
+   "w": "Đợi mình ở chợ nhé!",
+   "ok": false,
+   "a": "At home",
+   "ms": 7786
+  },
+  {
+   "t": "situation",
+   "w": "Ngồi đây!",
+   "ok": true,
+   "a": "Sit here!",
+   "ms": 6325
+  },
+  {
+   "t": "say",
+   "w": "You like a hat. Ask if you can try it on.",
+   "ok": false,
+   "g": "wrong",
+   "a": "không thử đước",
+   "ms": 9211,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Thử đi! Cái này sáu mươi nghìn.",
+   "ok": true,
+   "a": "60.000₫",
+   "ms": 11636,
+   "plays": 1
+  },
+  {
+   "t": "say",
+   "w": "That is a lot. Ask which one is cheaper.",
+   "ok": false,
+   "g": "wrong",
+   "a": "cái hơn rẻ",
+   "ms": 38179,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Đợi chút!",
+   "ok": true,
+   "a": "Wait a moment!",
+   "ms": 9538
+  },
+  {
+   "t": "situation",
+   "w": "Ngồi đi cháu!",
+   "ok": true,
+   "a": "Vâng!",
+   "ms": 9758
+  },
+  {
+   "t": "speed",
+   "w": "nào",
+   "ok": false,
+   "a": "nang",
+   "ms": 7846
+  },
+  {
+   "t": "speed",
+   "w": "ngồi",
+   "ok": false,
+   "a": "ngang",
+   "ms": 8185
+  },
+  {
+   "t": "speed",
+   "w": "ngồi",
+   "ok": false,
+   "a": "ngang",
+   "ms": 21062
+  },
+  {
+   "t": "speed",
+   "w": "ngồi",
+   "ok": false,
+   "a": "sac",
+   "ms": 744
+  }
+ ],
+ "issue": 81
+}
