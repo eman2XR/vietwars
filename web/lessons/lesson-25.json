@@ -1,0 +1,453 @@
+{
+  "id": "lesson-25",
+  "number": 25,
+  "title": "Right or wrong?",
+  "vi": "Đúng rồi!",
+  "theme": "a clinic: the sounds the learner spells as other words (cần and canh, gà and cà), the mix-ups ngồi and nói, vào and nào, cần and này; two new words, học and đúng; the Diên Hồng conference",
+  "intro": "Two new words: học (to study) and đúng (right). Then: cần or canh? gà or cà?",
+  "cover": {
+    "picture": {
+      "kind": "scene",
+      "name": "dienHong"
+    }
+  },
+  "feature": {
+    "kicker": "Vietnam's history",
+    "title": "Fight or make peace? Ask the elders",
+    "dek": "In 1284, with a huge Yuan army about to invade, a Vietnamese emperor invited the country's elders to the palace and asked them what to do.",
+    "intro": "In the 1280s the Yuan, the Mongol dynasty of Kublai Khan that had just finished conquering China's Song dynasty, was preparing to invade Đại Việt. The chronicle Đại Việt sử ký toàn thư records 500,000 men coming from the north and nearly 100,000 more from Champa in the south.",
+    "beats": [
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "study"
+        },
+        "text": "In 1284 the retired emperor Trần Thánh Tông called the elders of the whole country to a banquet on the steps of the Diên Hồng hall in Thăng Long, today's Hà Nội, and asked them: make peace, or fight? Men who had spent their lives in the mud of the rice fields were invited into the palace to discuss the fate of the country."
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "right"
+        },
+        "text": "The historian Ngô Sĩ Liên, finishing his chronicle in 1479, thought the court already had its plans: Thánh Tông wanted to see how firmly the people stood behind him and to fire them up, while honouring the old custom of asking the elders for counsel. The elders went home and carried the court's decision to their villages."
+      },
+      {
+        "picture": {
+          "kind": "scene",
+          "name": "dienHong"
+        },
+        "text": "Đại Việt fought, and the Yuan invasions of 1285 and 1287–1288 ended in heavy Yuan defeats, though Đại Việt then sent tribute to the Yuan to keep the peace. Diên Hồng is seen in Vietnam as the first democratic conference in its history, and the main hall of the National Assembly in Hà Nội is named after it."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hội nghị Diên Hồng",
+        "url": "https://vi.wikipedia.org/wiki/H%E1%BB%99i_ngh%E1%BB%8B_Di%C3%AAn_H%E1%BB%93ng"
+      },
+      {
+        "title": "Mongol invasions of Vietnam",
+        "url": "https://en.wikipedia.org/wiki/Mongol_invasions_of_Vietnam"
+      },
+      {
+        "title": "Đại Việt sử ký toàn thư",
+        "url": "https://en.wikipedia.org/wiki/%C4%90%E1%BA%A1i_Vi%E1%BB%87t_s%E1%BB%AD_k%C3%BD_to%C3%A0n_th%C6%B0"
+      }
+    ]
+  },
+  "words": [
+    {
+      "vi": "học",
+      "en": "to study, to learn",
+      "picture": {
+        "kind": "icon",
+        "name": "study"
+      },
+      "hook": "You shut the heavy book with a thud: \"hawk!\", low and clipped: học, to study.",
+      "tip": "h as in \"hat\"; oc is a short \"awk\", and in Hà Nội the lips close at the end; nặng: low and cut short.",
+      "note": "học: the person at the open book. Mình học tiếng Việt. I'm learning Vietnamese.",
+      "contrast": [
+        {
+          "vi": "hóc",
+          "en": "stuck in the throat (a fish bone)"
+        }
+      ]
+    },
+    {
+      "vi": "đúng",
+      "en": "right, correct",
+      "picture": {
+        "kind": "icon",
+        "name": "right"
+      },
+      "hook": "Thumbs up, and your voice rises with it: \"doong!\": đúng, right!",
+      "tip": "đ is an English d; ung is \"oong\", and in Hà Nội the lips close at the end, as in học; sắc: rising.",
+      "note": "đúng: the raised thumb. Đúng rồi! That's right! Đúng không? Right? Không đúng: not right.",
+      "contrast": [
+        {
+          "vi": "đụng",
+          "en": "to bump into"
+        }
+      ]
+    }
+  ],
+  "review": [
+    "ngồi",
+    "nói",
+    "vào",
+    "nào",
+    "cần",
+    "này"
+  ],
+  "mixups": [
+    [
+      "ngồi",
+      "nói"
+    ],
+    [
+      "vào",
+      "nào"
+    ],
+    [
+      "cần",
+      "này"
+    ]
+  ],
+  "spell": [
+    {
+      "vi": "cần",
+      "contrast": [
+        {
+          "vi": "cành",
+          "en": "a branch"
+        }
+      ]
+    },
+    {
+      "vi": "cân",
+      "contrast": [
+        {
+          "vi": "canh",
+          "en": "soup"
+        }
+      ]
+    },
+    {
+      "vi": "gà",
+      "contrast": [
+        {
+          "vi": "cà",
+          "en": "aubergine"
+        }
+      ]
+    }
+  ],
+  "grammar": {
+    "title": "Đúng rồi! Đúng không?",
+    "text": "Đúng rồi! means that's right. To check that something is right, add không: Đúng không? Right? Answer Đúng rồi! or Không đúng.",
+    "examples": [
+      {
+        "vi": "Đúng rồi!",
+        "en": "That's right!"
+      },
+      {
+        "vi": "Đúng không?",
+        "en": "Right?"
+      }
+    ]
+  },
+  "combos": [
+    {
+      "vi": "Đúng rồi!",
+      "en": "That's right!"
+    },
+    {
+      "vi": "Đúng không?",
+      "en": "Right?"
+    },
+    {
+      "vi": "học tiếng Việt",
+      "en": "to study Vietnamese",
+      "note": "tiếng Việt: the Vietnamese language."
+    },
+    {
+      "vi": "một cân",
+      "en": "one kilo",
+      "note": "cân: a kilo, ends in n."
+    },
+    {
+      "vi": "Cái nào?",
+      "en": "Which one?",
+      "note": "nào: which. vào: come in."
+    },
+    {
+      "vi": "Nói đi!",
+      "en": "Go on, say it!",
+      "note": "nói: speak. ngồi: sit."
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "What are you studying?",
+      "setting": "table",
+      "picture": {
+        "kind": "icon",
+        "name": "grandma"
+      },
+      "lines": [
+        {
+          "who": "Bà",
+          "vi": "Cháu học gì?",
+          "en": "What are you studying?"
+        },
+        {
+          "who": "You",
+          "vi": "Tiếng Việt.",
+          "en": "Vietnamese.",
+          "you": true
+        },
+        {
+          "who": "Bà",
+          "vi": "Khó không?",
+          "en": "Is it hard?"
+        }
+      ],
+      "check": {
+        "ask": "It is hard, but you love it. Say your answer aloud first, then pick it.",
+        "options": [
+          "Khó quá!",
+          "Đúng không?",
+          "Vào."
+        ],
+        "answer": "Khó quá!",
+        "note": "khó: hard, difficult. Đúng không?: right?; Vào: come in.",
+        "replies": {
+          "Khó quá!": {
+            "who": "Bà",
+            "vi": "Học đi! Cháu giỏi!",
+            "en": "Study hard! You're clever!"
+          },
+          "Đúng không?": {
+            "who": "Bà",
+            "vi": "Đúng gì?",
+            "en": "Right about what?"
+          },
+          "Vào.": {
+            "who": "Bà",
+            "vi": "Vào đâu?",
+            "en": "Into where?"
+          }
+        }
+      }
+    }
+  ],
+  "situations": [
+    {
+      "who": "Friend",
+      "picture": {
+        "kind": "icon",
+        "name": "study"
+      },
+      "vi": "Học tiếng Việt à?",
+      "en": "Studying Vietnamese?",
+      "ask": "You are. What do you answer?",
+      "options": [
+        "Đúng rồi!",
+        "Ngồi rồi.",
+        "Vào rồi."
+      ],
+      "answer": "Đúng rồi!",
+      "replies": {
+        "Đúng rồi!": {
+          "who": "Friend",
+          "vi": "Giỏi quá!",
+          "en": "Great!"
+        },
+        "Ngồi rồi.": {
+          "who": "Friend",
+          "vi": "Ngồi đâu?",
+          "en": "Sat where?"
+        },
+        "Vào rồi.": {
+          "who": "Friend",
+          "vi": "Vào đâu?",
+          "en": "Gone in where?"
+        }
+      }
+    },
+    {
+      "who": "Bà, at the table",
+      "picture": {
+        "kind": "icon",
+        "name": "grandma"
+      },
+      "vi": "Cần gì không?",
+      "en": "Need anything?",
+      "ask": "You have everything you need. What do you answer?",
+      "options": [
+        "Không cần.",
+        "Không canh.",
+        "Ngồi đây."
+      ],
+      "answer": "Không cần.",
+      "note": "cần, with n: need. canh, with nh: soup.",
+      "replies": {
+        "Không cần.": {
+          "who": "Bà",
+          "vi": "Ừ, ăn đi!",
+          "en": "OK, eat up!"
+        },
+        "Không canh.": {
+          "who": "Bà",
+          "vi": "Canh à? Đây!",
+          "en": "Soup? Here!"
+        },
+        "Ngồi đây.": {
+          "who": "Bà",
+          "vi": "Ngồi rồi mà!",
+          "en": "You're already sitting!"
+        }
+      }
+    },
+    {
+      "who": "Bà, at the table",
+      "picture": {
+        "kind": "icon",
+        "name": "chicken"
+      },
+      "vi": "Ăn gà không?",
+      "en": "Want some chicken?",
+      "ask": "You love chicken. What do you answer?",
+      "options": [
+        "Ăn gà!",
+        "Ăn cà!",
+        "Cái này."
+      ],
+      "answer": "Ăn gà!",
+      "note": "gà, with g: chicken. cà, with c: aubergine.",
+      "replies": {
+        "Ăn gà!": {
+          "who": "Bà",
+          "vi": "Gà đây!",
+          "en": "Chicken, here!"
+        },
+        "Ăn cà!": {
+          "who": "Bà",
+          "vi": "Cà à? Có!",
+          "en": "Aubergine? There's some!"
+        },
+        "Cái này.": {
+          "who": "Bà",
+          "vi": "Cái nào?",
+          "en": "Which one?"
+        }
+      }
+    },
+    {
+      "who": "Waiter, at a family restaurant",
+      "picture": {
+        "kind": "icon",
+        "name": "bowl"
+      },
+      "vi": "Canh ba mươi nghìn.",
+      "en": "A bowl of soup for the table, 30,000.",
+      "ask": "How much is the soup?",
+      "options": [
+        "30.000₫",
+        "13.000₫",
+        "3.000₫"
+      ],
+      "answer": "30.000₫",
+      "note": "canh: soup. ba mươi: thirty; mười ba would be thirteen."
+    },
+    {
+      "chain": "fruit",
+      "who": "You, at a fruit stall",
+      "picture": {
+        "kind": "icon",
+        "name": "stall"
+      },
+      "say": "Tell the seller you want one kilo of oranges.",
+      "vi": "Một cân cam.",
+      "accept": [
+        "Một cân cam.",
+        "Một cân.",
+        "Lấy một cân.",
+        "Lấy một cân cam.",
+        "Cho một cân cam.",
+        "Một cân cam ạ.",
+        "Cho mình một cân cam.",
+        "Bán một cân cam.",
+        "Lấy cho một cân cam."
+      ],
+      "en": "One kilo of oranges.",
+      "ask": "Say it out loud."
+    },
+    {
+      "chain": "fruit",
+      "who": "Fruit seller",
+      "picture": {
+        "kind": "icon",
+        "name": "stall"
+      },
+      "vi": "Một cân, năm mươi nghìn.",
+      "en": "One kilo, 50,000.",
+      "ask": "Oranges are 50.000₫ a kilo. Is that right?",
+      "options": [
+        "Đúng.",
+        "Không đúng.",
+        "Ngồi."
+      ],
+      "answer": "Đúng.",
+      "note": "năm mươi nghìn: 50.000₫. đúng: right.",
+      "replies": {
+        "Đúng.": {
+          "who": "Seller",
+          "vi": "Đây!",
+          "en": "Here you are!"
+        },
+        "Không đúng.": {
+          "who": "Seller",
+          "vi": "Đúng mà!",
+          "en": "It is right!"
+        },
+        "Ngồi.": {
+          "who": "Seller",
+          "vi": "Gì cơ?",
+          "en": "What?"
+        }
+      }
+    },
+    {
+      "who": "You, with a friend",
+      "picture": {
+        "kind": "icon",
+        "name": "study"
+      },
+      "say": "A friend asks what you're up to these days. Say you're learning Vietnamese.",
+      "vi": "Mình học tiếng Việt.",
+      "accept": [
+        "Mình học tiếng Việt.",
+        "Học tiếng Việt.",
+        "Mình đang học tiếng Việt.",
+        "Đang học tiếng Việt.",
+        "Tôi học tiếng Việt.",
+        "Em học tiếng Việt.",
+        "Tớ học tiếng Việt.",
+        "Tớ đang học tiếng Việt."
+      ],
+      "en": "I'm learning Vietnamese.",
+      "ask": "Say it out loud."
+    }
+  ],
+  "challenge": {
+    "title": "Street challenge",
+    "text": "When a friend guesses right, say: Đúng rồi! (That's right!)"
+  },
+  "stamp": {
+    "label": "Diên Hồng",
+    "picture": {
+      "kind": "scene",
+      "name": "dienHong"
+    }
+  }
+}

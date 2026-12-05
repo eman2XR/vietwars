@@ -188,7 +188,7 @@ const PART_SIZE = 8;
 const MAX_SPELL = 3;
 
 // Builds an issue. More than eight new words are split into two parts, each met and practised on its own, before the shared finale.
-export function lessonSteps(lesson, { review = [], warmup = [], mixups = [], due = [] } = {}) {
+export function lessonSteps(lesson, { review = [], warmup = [], mixups = [], due = [], spell = [] } = {}) {
   const words = lesson.words;
   const steps = [{ type: 'feature' }];
   // Beats play in file order. A beat tied to a new word waits until that word has been met; an untied beat waits for the next part, practise or real-life screen.
@@ -252,6 +252,14 @@ export function lessonSteps(lesson, { review = [], warmup = [], mixups = [], due
     steps.push(...storySteps());
     shuffle(due).forEach((w) => steps.push({ type: 'listen', word: w, pool: duePool }));
     shuffle(due).forEach((w, i) => steps.push({ type: 'type', word: w, dictation: i % 2 === 1 }));
+  }
+  // A sound clinic (lesson.spell): words the learner keeps misspelling, each heard against the word they turn into.
+  if (spell.length) {
+    steps.push({ type: 'stage', beat: looseBeat(), title: 'Sound clinic', text: 'Listen: which one is it? Then type it.' });
+    steps.push(...storySteps());
+    shuffle(spell).forEach((w) => steps.push({ type: 'spell', word: w }));
+    // The slips happen when typing from memory, so each word is then typed from its meaning.
+    shuffle(spell).forEach((w) => steps.push({ type: 'type', word: w }));
   }
   // A clinic's mix-ups: pairs the learner has taken for each other, side by side and then told apart by ear.
   if (mixups.length) {
@@ -899,7 +907,7 @@ export function runSession(root, session, onDone, onQuit) {
     },
 
     spell(step) {
-      const opts = shuffle([step.word, ...step.word.contrast]);
+      const opts = shuffle([step.word, ...(step.word.contrast || [])]);
       choiceExercise(step, {
         prompt: 'Which spelling did you hear?',
         top: listenTop(step.word.vi),

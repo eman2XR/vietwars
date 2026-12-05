@@ -188,3 +188,15 @@ test('a deck word answered in an issue counts as a review; one not answered keep
   assert.equal(deck.x.box, before.x.box + 1, 'right inside an issue moves one step, as in a review');
   assert.deepEqual(deck.y, before.y, 'not answered: unchanged');
 });
+
+test('a sound clinic hears each listed word against the word it turns into', async () => {
+  const { lessonSteps } = await import('../web/js/lesson.js');
+  const lesson = { id: 't', words: [{ vi: 'xx', en: 'x word' }, { vi: 'yy', en: 'y word' }] };
+  const spell = [{ vi: 'cần', en: 'to need', contrast: [{ vi: 'canh', en: 'soup' }] }, { vi: 'gà', en: 'chicken', contrast: [{ vi: 'cà', en: 'aubergine' }] }];
+  const steps = lessonSteps(lesson, { spell });
+  assert.ok(steps.some((s) => s.type === 'stage' && s.title === 'Sound clinic'));
+  for (const w of spell) {
+    assert.ok(steps.some((s) => s.type === 'spell' && s.word === w && s.word.contrast.length === 1), w.vi);
+    assert.ok(steps.some((s) => s.type === 'type' && s.word === w && !s.dictation), `${w.vi} typed from meaning`);
+  }
+});

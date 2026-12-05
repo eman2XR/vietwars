@@ -1589,6 +1589,22 @@ const ICONS = {
     ink: `${person(24, 88, 34, { fill: 'k-tint' }).ink}${person(58, 88, 62, { fill: 'k-paper' }).ink}${person(94, 88, 52, { fill: 'k-tint', hair: 'long', dress: true }).ink}
       <path stroke-width="2" d="M106 60 V88"/>`,
   },
+  // học: to study: a person bent over an open book, a lamp above.
+  study: {
+    tone: 'earth',
+    seed: 371,
+    ink: `<path class="k-paper" stroke-width="2" d="M24 80 L60 72 L96 80 L96 58 L60 50 L24 58 Z"/><path stroke-width="1.6" d="M60 50 V72 M32 64 L52 60 M32 70 L52 66 M68 60 L88 64 M68 66 L88 70"/>
+      <circle class="k-paper" cx="60" cy="28" r="9"/><path class="k-dot" d="M51 27 C50 16 70 16 69 27 C65 22 55 22 51 27 Z"/>
+      <path stroke-width="2" d="M50 40 C50 36 70 36 70 40 L72 50 M50 40 L48 50"/>
+      <path class="k-tint" stroke-width="1.8" d="M94 10 L104 24 H84 Z M94 24 V30"/>`,
+  },
+  // đúng: right, correct: a raised thumb next to a tick.
+  right: {
+    tone: 'leaf',
+    seed: 373,
+    ink: `<path class="k-paper" stroke-width="2.2" d="M34 84 V52 H46 L56 30 C58 24 66 24 66 32 L62 46 H82 C88 46 90 52 86 56 C90 58 90 64 86 66 C90 68 89 74 84 76 C87 78 86 84 80 84 Z M34 52 H22 V84 H34"/>
+      <path stroke-width="3" d="M92 24 L100 34 L114 14"/>`,
+  },
 };
 
 function icon(name) {
@@ -2490,7 +2506,22 @@ function zodiacScene() {
   };
 }
 
-const SCENES = { phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene, trungSisters: trungSistersScene, cave: caveScene, dictionary: dictionaryScene, zodiac: zodiacScene };
+// Cover for issue 25: the Diên Hồng conference of 1284: village elders with walking sticks, before a palace hall
+// with curved eaves.
+function dienHongScene() {
+  const elder = (x, h, cls) => `${person(x, 206, h, { fill: cls, hair: 'tuft' }).ink}<path stroke-width="2.2" d="M${x + h * 0.26} ${206 - h * 0.55} V206"/>`;
+  return {
+    tone: 'warm',
+    paper: blob(200, 124, 176, 104, 131, 11, 0.06),
+    under: '<ellipse class="k-mid" cx="200" cy="210" rx="160" ry="7"/>',
+    ink: `<path class="k-shade" stroke-width="2.4" d="M70 96 C110 92 150 70 200 54 C250 70 290 92 330 96 C318 104 300 102 290 100 H110 C100 102 82 104 70 96 Z"/>
+      <path class="k-pale" stroke-width="2.2" d="M110 100 H290 V150 H110 Z"/><path stroke-width="2" d="M130 100 V150 M170 100 V150 M230 100 V150 M270 100 V150"/>
+      <path class="k-tint" stroke-width="2" d="M96 150 H304 V162 H96 Z"/>
+      ${elder(120, 48, 'k-paper')}${elder(170, 52, 'k-tint')}${elder(230, 50, 'k-paper')}${elder(280, 46, 'k-tint')}`,
+  };
+}
+
+const SCENES = { phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene, trungSisters: trungSistersScene, cave: caveScene, dictionary: dictionaryScene, zodiac: zodiacScene, dienHong: dienHongScene };
 
 function scene(name) {
   const make = SCENES[name];

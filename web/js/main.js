@@ -313,9 +313,12 @@ function startSession(kind, lesson, opts = {}) {
         mixups.push(m);
       }
     }
-    steps = lessonSteps(lesson, { review, warmup, mixups, due });
-    extraAudio = mixups.flatMap((m) => [m.a.vi, m.b.vi]);
-    words = [...lesson.words, ...review, ...due];
+    // A sound clinic: taught words, each with the word the learner turns it into (lesson.spell).
+    const spell = (lesson.spell || []).map((x) => ({ w: WORDS.get(nfc(x.vi)), contrast: x.contrast })).filter((x) => x.w && !KNOWN.has(nfc(x.w.vi))).map((x) => ({ ...x.w, contrast: x.contrast }));
+    steps = lessonSteps(lesson, { review, warmup, mixups, due, spell });
+    extraAudio = [...mixups.flatMap((m) => [m.a.vi, m.b.vi]), ...spell.flatMap((w) => [w.vi, ...w.contrast.map((c) => c.vi)])];
+    const counted = new Set([...lesson.words, ...review, ...due].map((w) => nfc(w.vi)));
+    words = [...lesson.words, ...review, ...due, ...spell.filter((w) => !counted.has(nfc(w.vi)))];
   } else {
     // A review also takes words that fall due in the next 12 hours, so finishing one clears the desk for the rest of the day.
     // A round is at most ROUND words, weakest first; the rest wait for the next round.

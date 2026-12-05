@@ -29,6 +29,9 @@ def lesson_texts(lesson):
     for w in lesson.get("words", []):
         texts.append(w["vi"])
         texts.extend(c["vi"] for c in w.get("contrast", []))
+    for x in lesson.get("spell", []):
+        texts.append(x["vi"])
+        texts.extend(c["vi"] for c in x.get("contrast", []))
     texts.extend(w["vi"] for w in lesson.get("warmup", []))
     texts.extend(c["vi"] for c in lesson.get("combos", []))
     texts.extend(x["vi"] for x in lesson.get("situations", []))

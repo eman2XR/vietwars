@@ -2,6 +2,20 @@
 
 Why each lesson was planned the way it was, newest first. Written by the `/next-lesson` skill.
 
+## 2026-12-05: Issue 25, Right or wrong? ("Fight or make peace? Ask the elders")
+
+- Data: issue 24, 80% first try with 22 words (12 of them due words brought in), 12.8 active minutes, no ratings; typed cần and cân as canh, gà as ca, thích as thic, giờ as gi; listening took ngồi for nói, vào for tuổi, cần for này; tone picks 3 of 8.
+- What changes and why:
+  - Clinic (every fifth issue): mix-ups ngồi/nói, vào/nào, cần/này; two new words, học and đúng (Mình học tiếng Việt. Đúng rồi!).
+  - Headline format Sound clinic (new, `spell` in the engine): cần against cành and cân against canh (only n against nh), gà against cà, picked by ear and then typed from their meaning, since the slips happen when typing from memory.
+  - Real life puts the slips in context: Không canh. (Bà: Canh à? Đây!), Ăn cà! (Cà à? Có!).
+  - Load: the issue's own part cut to 27 answers, as up to 12 due words come in at the start.
+  - Story, lesser-known: the Diên Hồng conference of 1284.
+- Extras: khó, giỏi, cành, cà.
+- Story (sources: vi Hội nghị Diên Hồng, en Mongol invasions of Vietnam, en Đại Việt sử ký toàn thư): the Yuan after the Song; the Toàn thư's 500,000 and nearly 100,000; Trần Thánh Tông's banquet on the steps of the Diên Hồng hall; Ngô Sĩ Liên's view in 1479; the defeats of 1285 and 1287–1288 and the tribute after; the first democratic conference; the National Assembly's Diên Hồng hall. Not used: the elders' answer "Đánh!", which no reachable source states.
+- Pictures: new cover and stamp `dienHong`; icons study, right.
+- Reviews: the fact-check removed "the largest army in the world", put the banquet on the hall's steps and gave Ngô Sĩ Liên's view in full; the Vietnamese reviewer fixed the cà phê gloss and the đúng tip; the design review made the clinic type the words too, isolated n against nh (cành), dropped a tone-only pair and a trick price question, and cut the intro and challenge to functional lines.
+
 ## 2026-12-04: Issue 24, The visit ("One year old at birth")
 
 - Data: issue 23, 80% first try, fun Good, story Interesting (31 s); listening confused nào with sáu and nói with đợi; say lines with the wrong order (cái hơn rẻ, không thử đước); the tone rush 0 of 4, and the learner felt its answers did not match the voice: the choices were tone names, not the word (fixed: they now show the word written with each tone).

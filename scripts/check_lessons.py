@@ -335,9 +335,22 @@ def check_lesson(r, entry, lesson, earlier_words, audio, known_words, warmed=fro
         if nfc(vi).lower() in known_words:
             r.error(f"{lid}.review", f"{vi!r} is a known word (web/lessons/known.json); known words are never reviewed")
 
+    # A sound clinic (spell): taught words, each with one or two look-alike words the learner turns it into.
+    for i, x in enumerate(lesson.get("spell", [])):
+        where = f"{lid}.spell[{i}]"
+        if nfc(x.get("vi", "")).lower() not in earlier_words:
+            r.error(where, f"{x.get('vi')!r} was not taught in an earlier lesson")
+        if not x.get("contrast"):
+            r.error(where, "needs a contrast: the word it is mistaken for")
+        for c in x.get("contrast", []):
+            check_text(r, f"{where}.contrast", c.get("vi", ""))
+            if not c.get("en"):
+                r.error(where, f"contrast {c.get('vi')!r} needs an en gloss")
+
     if audio is not None:
         texts = [w["vi"] for w in words if "vi" in w]
         texts += [c["vi"] for w in words for c in w.get("contrast", [])]
+        texts += [t for x in lesson.get("spell", []) for t in [x.get("vi", "")] + [c["vi"] for c in x.get("contrast", [])]]
         texts += [c["vi"] for c in lesson.get("combos", [])]
         texts += [x["vi"] for x in (g or {}).get("examples", [])]
         texts += [w["vi"] for w in lesson.get("warmup", [])]

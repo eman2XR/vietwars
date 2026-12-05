@@ -1,0 +1,1529 @@
+{
+ "schema": 3,
+ "resultId": "efe226ff-50fd-4184-b3f8-10f775ca5664",
+ "kind": "lesson",
+ "lessonId": "lesson-24",
+ "lessonTitle": "The visit",
+ "appVersion": "5",
+ "style": "paper",
+ "device": "iPhone",
+ "startedAt": "2026-12-05T01:32:14.673Z",
+ "finishedAt": "2026-12-05T01:48:07.541Z",
+ "durationSec": 953,
+ "summary": {
+  "firstTryAccuracy": 0.8,
+  "exercises": 54,
+  "bestStreak": 13,
+  "grade": "merit",
+  "speedScore": 160,
+  "speedAnswered": 8,
+  "speedCorrect": 7,
+  "bestCombo": 4
+ },
+ "article": {
+  "readSec": 11,
+  "factsShown": 0
+ },
+ "quiz": null,
+ "situations": {
+  "correct": 6,
+  "total": 7
+ },
+ "dialogues": {
+  "correct": 1,
+  "total": 1
+ },
+ "timing": {
+  "words": 35,
+  "drills": 393,
+  "conversation": 26,
+  "reallife": 265,
+  "rush": 38,
+  "article": 11,
+  "pauses": 1,
+  "longestPauseSec": 215
+ },
+ "toneMarks": "relaxed",
+ "words": [
+  {
+   "vi": "vào",
+   "en": "to come in, to go in",
+   "failures": 1,
+   "timeSec": 21,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 8,
+   "share": 0.75,
+   "meaning": 0.67,
+   "form": 1,
+   "stars": 2,
+   "firstTry": {
+    "listen": false,
+    "reverse": true,
+    "type": "tone"
+   },
+   "attempts": 5,
+   "msMedian": 3217,
+   "known": false
+  },
+  {
+   "vi": "món",
+   "en": "a dish (of food)",
+   "failures": 2,
+   "timeSec": 13,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 6,
+   "share": 0.75,
+   "meaning": 1,
+   "form": 0.5,
+   "stars": 2,
+   "firstTry": {
+    "listen": true,
+    "spell": false,
+    "type": "tone"
+   },
+   "attempts": 5,
+   "msMedian": 1984,
+   "known": false
+  },
+  {
+   "vi": "xong",
+   "en": "finished, done (a task, a meal)",
+   "failures": 0,
+   "timeSec": 14,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 18,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "spell": true,
+    "type": "perfect"
+   },
+   "attempts": 4,
+   "msMedian": 3616,
+   "known": false
+  },
+  {
+   "vi": "tuổi",
+   "en": "age, years old; the animal of your birth year",
+   "failures": 0,
+   "timeSec": 21,
+   "replays": 0,
+   "hints": 1,
+   "revealed": false,
+   "studySec": 3,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "spell": true,
+    "type": "marks"
+   },
+   "attempts": 4,
+   "msMedian": 3317,
+   "known": false
+  },
+  {
+   "vi": "nào",
+   "en": "which",
+   "failures": 0,
+   "timeSec": 5,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 4784,
+   "known": false
+  },
+  {
+   "vi": "sáu",
+   "en": "six",
+   "failures": 0,
+   "timeSec": 2,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 1699,
+   "known": false
+  },
+  {
+   "vi": "nói",
+   "en": "to speak, to say",
+   "failures": 0,
+   "timeSec": 8,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 2,
+   "msMedian": 6050,
+   "known": false
+  },
+  {
+   "vi": "đợi",
+   "en": "to wait",
+   "failures": 0,
+   "timeSec": 8,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 7567,
+   "known": false
+  },
+  {
+   "vi": "ngồi",
+   "en": "to sit",
+   "failures": 1,
+   "timeSec": 6,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "listen": false
+   },
+   "attempts": 2,
+   "msMedian": 3450,
+   "known": false
+  },
+  {
+   "vi": "bao nhiêu",
+   "en": "how much, how many",
+   "failures": 0,
+   "timeSec": 2,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 2034,
+   "known": false
+  },
+  {
+   "vi": "điện thoại",
+   "en": "phone",
+   "failures": 0,
+   "timeSec": 14,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "marks"
+   },
+   "attempts": 2,
+   "msMedian": 11467,
+   "known": false
+  },
+  {
+   "vi": "giờ",
+   "en": "o'clock; hour",
+   "failures": 2,
+   "timeSec": 12,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0.5,
+   "meaning": 1,
+   "form": 0,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "type": "wrong"
+   },
+   "attempts": 3,
+   "msMedian": 3235,
+   "known": false
+  },
+  {
+   "vi": "này",
+   "en": "this (right here)",
+   "failures": 0,
+   "timeSec": 6,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "tone"
+   },
+   "attempts": 2,
+   "msMedian": 4402,
+   "known": false
+  },
+  {
+   "vi": "thích",
+   "en": "to like",
+   "failures": 2,
+   "timeSec": 10,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0.5,
+   "meaning": 1,
+   "form": 0,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "type": "wrong"
+   },
+   "attempts": 3,
+   "msMedian": 3118,
+   "known": false
+  },
+  {
+   "vi": "cần",
+   "en": "to need",
+   "failures": 4,
+   "timeSec": 20,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": 0,
+   "stars": 0,
+   "firstTry": {
+    "listen": false,
+    "type": "wrong"
+   },
+   "attempts": 4,
+   "msMedian": 5867,
+   "known": false
+  },
+  {
+   "vi": "gà",
+   "en": "chicken",
+   "failures": 1,
+   "timeSec": 8,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0.5,
+   "meaning": 1,
+   "form": 0,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "type": "wrong"
+   },
+   "attempts": 3,
+   "msMedian": 2533,
+   "known": false
+  },
+  {
+   "vi": "bạn",
+   "en": "friend; you (to someone your own age)",
+   "failures": 0,
+   "timeSec": 12,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "perfect"
+   },
+   "attempts": 2,
+   "msMedian": 9717,
+   "known": false
+  },
+  {
+   "vi": "quả",
+   "en": "fruit; also the counting word for fruit",
+   "failures": 0,
+   "timeSec": 7,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "tone"
+   },
+   "attempts": 2,
+   "msMedian": 4251,
+   "known": false
+  },
+  {
+   "vi": "cam",
+   "en": "orange (the fruit)",
+   "failures": 0,
+   "timeSec": 6,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "perfect"
+   },
+   "attempts": 2,
+   "msMedian": 3920,
+   "known": false
+  },
+  {
+   "vi": "cân",
+   "en": "a kilo; also: scale, to weigh",
+   "failures": 1,
+   "timeSec": 9,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0.5,
+   "meaning": 1,
+   "form": 0,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "type": "wrong"
+   },
+   "attempts": 3,
+   "msMedian": 3351,
+   "known": false
+  },
+  {
+   "vi": "nhăm",
+   "en": "five after the tens, a casual spoken form of lăm (as in 25)",
+   "failures": 0,
+   "timeSec": 18,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "marks"
+   },
+   "attempts": 2,
+   "msMedian": 16152,
+   "known": false
+  },
+  {
+   "vi": "lấy",
+   "en": "to take; I'll have (at a stall or at the table)",
+   "failures": 0,
+   "timeSec": 6,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "marks"
+   },
+   "attempts": 2,
+   "msMedian": 3967,
+   "known": false
+  }
+ ],
+ "warmup": [],
+ "toneConfusions": [
+  {
+   "target": "món",
+   "chose": "mòn"
+  },
+  {
+   "target": "món",
+   "chose": "mòn"
+  }
+ ],
+ "meaningConfusions": [
+  {
+   "target": "ngồi",
+   "chose": "to speak, to say",
+   "t": "listen"
+  },
+  {
+   "target": "vào",
+   "chose": "age, years old; the animal of your birth year",
+   "t": "listen"
+  },
+  {
+   "target": "cần",
+   "chose": "this (right here)",
+   "t": "listen"
+  },
+  {
+   "target": "cần",
+   "chose": "finished, done (a task, a meal)",
+   "t": "listen"
+  },
+  {
+   "target": "hiểu",
+   "chose": "to speak, to say",
+   "t": "listen"
+  },
+  {
+   "target": "Bà nói gì?",
+   "chose": "Finished yet?",
+   "t": "listen"
+  },
+  {
+   "target": "Tuổi gì?",
+   "chose": "Sit down, wait a moment!",
+   "t": "listen"
+  },
+  {
+   "target": "ngồi",
+   "chose": "which",
+   "t": "speed"
+  }
+ ],
+ "typed": [
+  {
+   "target": "vào",
+   "answer": "vao",
+   "grade": "tone",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 2272
+  },
+  {
+   "target": "tuổi",
+   "answer": "tuoi",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 1,
+   "keys": 0,
+   "firstKeyMs": 7756,
+   "deletes": 2
+  },
+  {
+   "target": "xong",
+   "answer": "xong",
+   "grade": "perfect",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 2503
+  },
+  {
+   "target": "món",
+   "answer": "mon",
+   "grade": "tone",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 3926
+  },
+  {
+   "target": "thích",
+   "answer": "thic",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1741
+  },
+  {
+   "target": "cân",
+   "answer": "canh",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1273,
+   "dictation": true
+  },
+  {
+   "target": "cam",
+   "answer": "cam",
+   "grade": "perfect",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1493
+  },
+  {
+   "target": "bạn",
+   "answer": "bạn",
+   "grade": "perfect",
+   "accepted": true,
+   "hints": 0,
+   "keys": 1,
+   "firstKeyMs": 1624,
+   "dictation": true
+  },
+  {
+   "target": "thích",
+   "answer": "thich",
+   "grade": "tone",
+   "tiles": true,
+   "retry": true
+  },
+  {
+   "target": "cân",
+   "answer": "cân",
+   "grade": "perfect",
+   "tiles": true,
+   "retry": true
+  },
+  {
+   "target": "nhăm",
+   "answer": "nham",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 14342
+  },
+  {
+   "target": "lấy",
+   "answer": "lay",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1490,
+   "dictation": true
+  },
+  {
+   "target": "giờ",
+   "answer": "gi",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1641
+  },
+  {
+   "target": "điện thoại",
+   "answer": "dien thoai",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 2406,
+   "deletes": 3,
+   "dictation": true
+  },
+  {
+   "target": "gà",
+   "answer": "ca",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1658
+  },
+  {
+   "target": "quả",
+   "answer": "qua",
+   "grade": "tone",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1874,
+   "dictation": true
+  },
+  {
+   "target": "giờ",
+   "answer": "giở",
+   "grade": "tone",
+   "tiles": true,
+   "retry": true
+  },
+  {
+   "target": "này",
+   "answer": "nay",
+   "grade": "tone",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 2159
+  },
+  {
+   "target": "gà",
+   "answer": "gà",
+   "grade": "perfect",
+   "tiles": true,
+   "retry": true
+  },
+  {
+   "target": "cần",
+   "answer": "canh",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1441,
+   "dictation": true
+  },
+  {
+   "target": "cần",
+   "answer": "cân",
+   "grade": "tone",
+   "tiles": true,
+   "retry": true
+  }
+ ],
+ "feedback": {
+  "difficulty": null,
+  "fun": null,
+  "article": null,
+  "hardest": [
+   "vào",
+   "món",
+   "xong",
+   "ngồi",
+   "giờ",
+   "thích",
+   "cần",
+   "gà",
+   "cân"
+  ],
+  "wantNext": null,
+  "note": null
+ },
+ "events": [
+  {
+   "t": "meet",
+   "w": "vào",
+   "ms": 7616
+  },
+  {
+   "t": "meet",
+   "w": "món",
+   "ms": 6234
+  },
+  {
+   "t": "listen",
+   "w": "món",
+   "ok": true,
+   "a": "a dish (of food)",
+   "ms": 1984
+  },
+  {
+   "t": "listen",
+   "w": "vào",
+   "ok": true,
+   "a": "to come in, to go in",
+   "ms": 1633
+  },
+  {
+   "t": "meet",
+   "w": "xong",
+   "ms": 17553
+  },
+  {
+   "t": "meet",
+   "w": "tuổi",
+   "ms": 3117
+  },
+  {
+   "t": "listen",
+   "w": "xong",
+   "ok": true,
+   "a": "finished, done (a task, a meal)",
+   "ms": 2166
+  },
+  {
+   "t": "listen",
+   "w": "tuổi",
+   "ok": true,
+   "a": "age, years old; the animal of your birth year",
+   "ms": 3317
+  },
+  {
+   "t": "listen",
+   "w": "ngồi",
+   "ok": false,
+   "a": "to speak, to say",
+   "ms": 2717
+  },
+  {
+   "t": "listen",
+   "w": "vào",
+   "ok": false,
+   "a": "age, years old; the animal of your birth year",
+   "ms": 9118,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "bao nhiêu",
+   "ok": true,
+   "a": "how much, how many",
+   "ms": 2034
+  },
+  {
+   "t": "listen",
+   "w": "sáu",
+   "ok": true,
+   "a": "six",
+   "ms": 1699
+  },
+  {
+   "t": "listen",
+   "w": "ngồi",
+   "ok": true,
+   "a": "to sit",
+   "ms": 3450,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "vào",
+   "ok": true,
+   "a": "to come in, to go in",
+   "ms": 3217,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "xong",
+   "ok": true,
+   "a": "finished, done (a task, a meal)",
+   "ms": 3616
+  },
+  {
+   "t": "listen",
+   "w": "nào",
+   "ok": true,
+   "a": "which",
+   "ms": 4784
+  },
+  {
+   "t": "listen",
+   "w": "nói",
+   "ok": true,
+   "a": "to speak, to say",
+   "ms": 6050
+  },
+  {
+   "t": "listen",
+   "w": "đợi",
+   "ok": true,
+   "a": "to wait",
+   "ms": 7567
+  },
+  {
+   "t": "listen",
+   "w": "món",
+   "ok": true,
+   "a": "a dish (of food)",
+   "ms": 2133
+  },
+  {
+   "t": "listen",
+   "w": "tuổi",
+   "ok": true,
+   "a": "age, years old; the animal of your birth year",
+   "ms": 2515
+  },
+  {
+   "t": "spell",
+   "w": "tuổi",
+   "ok": true,
+   "a": "tuổi",
+   "ms": 2850
+  },
+  {
+   "t": "spell",
+   "w": "xong",
+   "ok": true,
+   "a": "xong",
+   "ms": 3034
+  },
+  {
+   "t": "reverse",
+   "w": "vào",
+   "ok": true,
+   "a": "vào",
+   "ms": 2166
+  },
+  {
+   "t": "spell",
+   "w": "món",
+   "ok": false,
+   "a": "mòn",
+   "ms": 1548
+  },
+  {
+   "t": "type",
+   "w": "vào",
+   "ok": true,
+   "g": "tone",
+   "a": "vao",
+   "ms": 4838,
+   "hints": 0,
+   "firstKeyMs": 2272
+  },
+  {
+   "t": "marks",
+   "w": "vào",
+   "ok": false,
+   "a": "váo",
+   "ms": 6567
+  },
+  {
+   "t": "type",
+   "w": "tuổi",
+   "ok": true,
+   "g": "marks",
+   "a": "tuoi",
+   "ms": 12150,
+   "hints": 1,
+   "firstKeyMs": 7756,
+   "deletes": 2
+  },
+  {
+   "t": "marks",
+   "w": "tuổi",
+   "ok": false,
+   "a": "tuỏi",
+   "ms": 14099
+  },
+  {
+   "t": "type",
+   "w": "xong",
+   "ok": true,
+   "g": "perfect",
+   "a": "xong",
+   "ms": 5099,
+   "hints": 0,
+   "firstKeyMs": 2503
+  },
+  {
+   "t": "spell",
+   "w": "món",
+   "ok": false,
+   "a": "mòn",
+   "ms": 1933,
+   "retry": true
+  },
+  {
+   "t": "type",
+   "w": "món",
+   "ok": true,
+   "g": "tone",
+   "a": "mon",
+   "ms": 5388,
+   "hints": 0,
+   "firstKeyMs": 3926
+  },
+  {
+   "t": "marks",
+   "w": "món",
+   "ok": true,
+   "a": "món",
+   "ms": 7419
+  },
+  {
+   "t": "listen",
+   "w": "quả",
+   "ok": true,
+   "a": "fruit; also the counting word for fruit",
+   "ms": 2651
+  },
+  {
+   "t": "listen",
+   "w": "cần",
+   "ok": false,
+   "a": "this (right here)",
+   "ms": 6934
+  },
+  {
+   "t": "listen",
+   "w": "cân",
+   "ok": true,
+   "a": "a kilo; also: scale, to weigh",
+   "ms": 1716
+  },
+  {
+   "t": "listen",
+   "w": "nhăm",
+   "ok": true,
+   "a": "five after the tens, a casual spoken form of lăm (as in 25)",
+   "ms": 2199
+  },
+  {
+   "t": "listen",
+   "w": "gà",
+   "ok": true,
+   "a": "chicken",
+   "ms": 2285
+  },
+  {
+   "t": "listen",
+   "w": "cần",
+   "ok": false,
+   "a": "finished, done (a task, a meal)",
+   "ms": 5867,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "lấy",
+   "ok": true,
+   "a": "to take; I'll have (at a stall or at the table)",
+   "ms": 1900
+  },
+  {
+   "t": "listen",
+   "w": "thích",
+   "ok": true,
+   "a": "to like",
+   "ms": 1600
+  },
+  {
+   "t": "listen",
+   "w": "này",
+   "ok": true,
+   "a": "this (right here)",
+   "ms": 1999
+  },
+  {
+   "t": "listen",
+   "w": "điện thoại",
+   "ok": true,
+   "a": "phone",
+   "ms": 2299
+  },
+  {
+   "t": "listen",
+   "w": "cam",
+   "ok": true,
+   "a": "orange (the fruit)",
+   "ms": 1835
+  },
+  {
+   "t": "listen",
+   "w": "bạn",
+   "ok": true,
+   "a": "friend; you (to someone your own age)",
+   "ms": 1986
+  },
+  {
+   "t": "listen",
+   "w": "giờ",
+   "ok": true,
+   "a": "o'clock; hour",
+   "ms": 2017
+  },
+  {
+   "t": "type",
+   "w": "thích",
+   "ok": false,
+   "g": "wrong",
+   "a": "thic",
+   "ms": 5167,
+   "hints": 0,
+   "firstKeyMs": 1741
+  },
+  {
+   "t": "type",
+   "w": "cân",
+   "ok": false,
+   "g": "wrong",
+   "a": "canh",
+   "ms": 3784,
+   "dictation": true,
+   "hints": 0,
+   "firstKeyMs": 1273
+  },
+  {
+   "t": "type",
+   "w": "cam",
+   "ok": true,
+   "g": "perfect",
+   "a": "cam",
+   "ms": 3920,
+   "hints": 0,
+   "firstKeyMs": 1493
+  },
+  {
+   "t": "type",
+   "w": "bạn",
+   "ok": true,
+   "g": "perfect",
+   "a": "bạn",
+   "ms": 9717,
+   "dictation": true,
+   "hints": 0,
+   "firstKeyMs": 1624
+  },
+  {
+   "t": "type",
+   "w": "thích",
+   "g": "tone",
+   "a": "thich",
+   "ms": 3118,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "type",
+   "w": "cân",
+   "g": "perfect",
+   "a": "cân",
+   "ms": 3351,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "type",
+   "w": "nhăm",
+   "ok": true,
+   "g": "marks",
+   "a": "nham",
+   "ms": 16152,
+   "hints": 0,
+   "firstKeyMs": 14342
+  },
+  {
+   "t": "marks",
+   "w": "nhăm",
+   "ok": true,
+   "a": "nhăm",
+   "ms": 18419
+  },
+  {
+   "t": "type",
+   "w": "lấy",
+   "ok": true,
+   "g": "marks",
+   "a": "lay",
+   "ms": 3967,
+   "dictation": true,
+   "hints": 0,
+   "firstKeyMs": 1490
+  },
+  {
+   "t": "marks",
+   "w": "lấy",
+   "ok": false,
+   "a": "láy",
+   "ms": 8250
+  },
+  {
+   "t": "type",
+   "w": "giờ",
+   "ok": false,
+   "g": "wrong",
+   "a": "gi",
+   "ms": 3235,
+   "hints": 0,
+   "firstKeyMs": 1641
+  },
+  {
+   "t": "type",
+   "w": "điện thoại",
+   "ok": true,
+   "g": "marks",
+   "a": "dien thoai",
+   "ms": 11467,
+   "dictation": true,
+   "hints": 0,
+   "firstKeyMs": 2406,
+   "deletes": 3
+  },
+  {
+   "t": "marks",
+   "w": "điện thoại",
+   "ok": false,
+   "a": "diẹn thoại",
+   "ms": 12867
+  },
+  {
+   "t": "type",
+   "w": "gà",
+   "ok": false,
+   "g": "wrong",
+   "a": "ca",
+   "ms": 3667,
+   "hints": 0,
+   "firstKeyMs": 1658
+  },
+  {
+   "t": "type",
+   "w": "quả",
+   "ok": true,
+   "g": "tone",
+   "a": "qua",
+   "ms": 4251,
+   "dictation": true,
+   "hints": 0,
+   "firstKeyMs": 1874
+  },
+  {
+   "t": "marks",
+   "w": "quả",
+   "ok": false,
+   "a": "quà",
+   "ms": 5767
+  },
+  {
+   "t": "type",
+   "w": "giờ",
+   "g": "tone",
+   "a": "giở",
+   "ms": 6984,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "type",
+   "w": "này",
+   "ok": true,
+   "g": "tone",
+   "a": "nay",
+   "ms": 4402,
+   "hints": 0,
+   "firstKeyMs": 2159
+  },
+  {
+   "t": "marks",
+   "w": "này",
+   "ok": true,
+   "a": "này",
+   "ms": 7634
+  },
+  {
+   "t": "type",
+   "w": "gà",
+   "g": "perfect",
+   "a": "gà",
+   "ms": 2533,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "type",
+   "w": "cần",
+   "ok": false,
+   "g": "wrong",
+   "a": "canh",
+   "ms": 3885,
+   "dictation": true,
+   "hints": 0,
+   "firstKeyMs": 1441
+  },
+  {
+   "t": "type",
+   "w": "cần",
+   "g": "tone",
+   "a": "cân",
+   "ms": 3167,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "listen",
+   "w": "hiểu",
+   "ok": false,
+   "a": "to speak, to say",
+   "ms": 1317,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "nói",
+   "ok": true,
+   "a": "to speak, to say",
+   "ms": 1584,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "đẹp",
+   "ok": true,
+   "a": "beautiful, pretty; good-looking",
+   "ms": 1850,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "gặp",
+   "ok": true,
+   "a": "to meet (someone)",
+   "ms": 2033,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "Bà nói gì?",
+   "ok": false,
+   "a": "Finished yet?",
+   "ms": 7751
+  },
+  {
+   "t": "listen",
+   "w": "Tuổi gì?",
+   "ok": false,
+   "a": "Sit down, wait a moment!",
+   "ms": 11184
+  },
+  {
+   "t": "listen",
+   "w": "Xong chưa?",
+   "ok": true,
+   "a": "Finished yet?",
+   "ms": 3350
+  },
+  {
+   "t": "listen",
+   "w": "Mời vào!",
+   "ok": true,
+   "a": "Please come in!",
+   "ms": 25168,
+   "plays": 2
+  },
+  {
+   "t": "listen",
+   "w": "Bà nói gì?",
+   "ok": true,
+   "a": "What did Bà say?",
+   "ms": 3283,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "Tuổi gì?",
+   "ok": true,
+   "a": "Which animal year?",
+   "ms": 7367,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "tuổi mèo",
+   "ok": true,
+   "a": "the year of the cat",
+   "ms": 2400
+  },
+  {
+   "t": "listen",
+   "w": "Món này ngon!",
+   "ok": true,
+   "a": "This dish is good!",
+   "ms": 3000
+  },
+  {
+   "t": "listen",
+   "w": "Ngồi đi, đợi chút!",
+   "ok": true,
+   "a": "Sit down, wait a moment!",
+   "ms": 9067,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "Bao nhiêu tuổi?",
+   "ok": true,
+   "a": "How old?",
+   "ms": 7534
+  },
+  {
+   "t": "dialogue",
+   "w": "In the lane",
+   "ok": true,
+   "a": "Chưa!",
+   "ms": 26253
+  },
+  {
+   "t": "situation",
+   "w": "Cam sáu mươi nghìn một cân.",
+   "ok": false,
+   "a": "16.000₫",
+   "ms": 11286,
+   "plays": 1
+  },
+  {
+   "t": "situation",
+   "w": "Vào đi! Ngồi đi!",
+   "ok": true,
+   "a": "Come in! Sit down!",
+   "ms": 5936
+  },
+  {
+   "t": "say",
+   "w": "You taste Bà's dish. Tell her this dish is good.",
+   "ok": true,
+   "g": "tone",
+   "a": "món nạy ngon",
+   "ms": 9101,
+   "tiles": true
+  },
+  {
+   "t": "say",
+   "w": "Bà asks Cháu bao nhiêu tuổi? Tell her you are twenty-seven.",
+   "ok": true,
+   "g": "perfect",
+   "a": "hai mươi bảy",
+   "ms": 13534,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Tuổi gì?",
+   "ok": true,
+   "a": "Tuổi mèo.",
+   "ms": 5285
+  },
+  {
+   "t": "say",
+   "w": "Bà asks Xong chưa? Your bowl is empty. Tell her you're done.",
+   "ok": true,
+   "g": "perfect",
+   "a": "xong rồi",
+   "ms": 211501,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Mai lại vào nhé!",
+   "ok": true,
+   "a": "Come again tomorrow!",
+   "ms": 8701
+  },
+  {
+   "t": "speed",
+   "w": "sáu",
+   "ok": true,
+   "a": "six",
+   "ms": 2250
+  },
+  {
+   "t": "speed",
+   "w": "xong",
+   "ok": true,
+   "a": "finished, done (a task, a meal)",
+   "ms": 4030
+  },
+  {
+   "t": "speed",
+   "w": "nói",
+   "ok": true,
+   "a": "to speak, to say",
+   "ms": 3781
+  },
+  {
+   "t": "speed",
+   "w": "Mời vào!",
+   "ok": true,
+   "a": "Please come in!",
+   "ms": 10077
+  },
+  {
+   "t": "speed",
+   "w": "ngồi",
+   "ok": false,
+   "a": "which",
+   "ms": 6183
+  },
+  {
+   "t": "speed",
+   "w": "Tuổi gì?",
+   "ok": true,
+   "a": "Which animal year?",
+   "ms": 5197
+  },
+  {
+   "t": "speed",
+   "w": "Ngồi đi, đợi chút!",
+   "ok": true,
+   "a": "Sit down, wait a moment!",
+   "ms": 5532
+  },
+  {
+   "t": "speed",
+   "w": "sáu",
+   "ok": true,
+   "a": "six",
+   "ms": 1415
+  }
+ ],
+ "issue": 82
+}
