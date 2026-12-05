@@ -1,0 +1,481 @@
+{
+  "id": "lesson-26",
+  "number": 26,
+  "title": "Ding ding",
+  "vi": "Dừng đây!",
+  "theme": "getting about (xe, vé, dừng, xuống), each from the story; a bus and a xe ôm; Hà Nội's trams, 1901 to 1991",
+  "intro": "Get on, pay, stop, get off: xe (a vehicle), vé (a ticket), dừng (to stop), xuống (to get off).",
+  "cover": {
+    "picture": {
+      "kind": "scene",
+      "name": "tram"
+    }
+  },
+  "feature": {
+    "kicker": "Hà Nội that was",
+    "title": "When Hà Nội had trams",
+    "dek": "For ninety years trams ran through Hà Nội, from Hoàn Kiếm lake out to the villages around it. The last one stopped in 1991.",
+    "intro": "Hà Nội's trams, called tàu điện, were built by the French from 1900 and opened in 1901: the second tram system in Vietnam, after Saigon's. At their largest they ran five lines, 30.4 km in all.",
+    "beats": [
+      {
+        "picture": {
+          "kind": "scene",
+          "name": "tram"
+        },
+        "text": "The first three lines were planned in 1899 to start from the same square by Hoàn Kiếm lake and run out to the villages of Bạch Mai, Giấy and Thái Hà. Later the lines were extended to the market at Bưởi and the town of Hà Đông. The tram was also called xe điện, the electric vehicle (xe).",
+        "word": "xe"
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "ticket"
+        },
+        "text": "In 1902 a ticket (vé) for one line cost 8 xu in first class and 5 xu in second; children under five rode free, older children paid half. In French times the first car had two classes, cushioned seats in first and hard benches in second, and baskets and carrying poles hung outside the last car."
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "stop"
+        },
+        "text": "In 1915 the line was extended to the town of Hà Đông, but it had to stop (dừng) on the near side of the Đơ bridge, which was too weak to carry the trams."
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "getOff"
+        },
+        "text": "In 1984 and 1985 the tram company tried a trolleybus on car tyres, with a steering wheel and three doors on one side for getting on and off (lên, xuống). Without money to upgrade and build more, the trial was not a great success, and by the early 1990s the trams and trolleybuses had all stopped."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Tàu điện Hà Nội (1901–1991)",
+        "url": "https://vi.wikipedia.org/wiki/T%C3%A0u_%C4%91i%E1%BB%87n_H%C3%A0_N%E1%BB%99i_(1901%E2%80%931991)"
+      }
+    ]
+  },
+  "words": [
+    {
+      "vi": "xe",
+      "en": "a vehicle (motorbike, car, bus)",
+      "picture": {
+        "kind": "icon",
+        "name": "vehicle"
+      },
+      "hook": "A motorbike pulls up beside you and the driver nods: \"seh\", flat and level: xe, a vehicle.",
+      "tip": "x is a plain s in Hà Nội; e is the open \"e\" of \"bed\"; ngang: level.",
+      "note": "xe: the motorbike. xe máy, motorbike; xe buýt, bus; xe ôm, motorbike taxi.",
+      "contrast": [
+        {
+          "vi": "xé",
+          "en": "to tear"
+        }
+      ]
+    },
+    {
+      "vi": "vé",
+      "en": "a ticket",
+      "picture": {
+        "kind": "icon",
+        "name": "ticket"
+      },
+      "hook": "The conductor holds up your ticket, voice rising: \"veh?\": vé, a ticket.",
+      "tip": "v is a real v; e is the open \"e\" of \"bed\"; sắc: rising. về (to go home) has ê and falls.",
+      "note": "vé: the paper ticket. Hai vé: two tickets. Vé bao nhiêu? How much is a ticket?",
+      "contrast": [
+        {
+          "vi": "ve",
+          "en": "a cicada"
+        }
+      ]
+    },
+    {
+      "vi": "dừng",
+      "en": "to stop",
+      "picture": {
+        "kind": "icon",
+        "name": "stop"
+      },
+      "hook": "Hand up, the bike slows, your voice sinking with it: \"zung...\": dừng, stop.",
+      "tip": "d is a z in Hà Nội; ư is \"oo\" with the lips spread; ưng is one beat; huyền: low and falling.",
+      "note": "dừng: the raised hand. Dừng đây! Stop here! Dừng lại! Stop!",
+      "contrast": [
+        {
+          "vi": "dựng",
+          "en": "to build, to put up"
+        }
+      ]
+    },
+    {
+      "vi": "xuống",
+      "en": "to get off, to go down",
+      "picture": {
+        "kind": "icon",
+        "name": "getOff"
+      },
+      "hook": "Off the bus with one step down and a rising \"swoong!\": xuống, get off.",
+      "tip": "x is a plain s; uô glides oo to oh in one beat, then ng; sắc: rising.",
+      "note": "xuống: stepping down from the bus. Xuống xe: get off. Cho xuống đây! Let me off here! Not xong (done).",
+      "contrast": [
+        {
+          "vi": "xuồng",
+          "en": "a small boat"
+        }
+      ]
+    }
+  ],
+  "review": [
+    "cần",
+    "gần",
+    "to"
+  ],
+  "grammar": {
+    "title": "xe and the kind of vehicle",
+    "text": "xe goes before the kind: xe máy, motorbike; xe buýt, bus; xe ôm, motorbike taxi. Get on is lên xe, get off is xuống xe.",
+    "examples": [
+      {
+        "vi": "Xuống xe!",
+        "en": "Get off!"
+      },
+      {
+        "vi": "Lên xe!",
+        "en": "Get on!"
+      }
+    ]
+  },
+  "combos": [
+    {
+      "vi": "xe máy",
+      "en": "a motorbike",
+      "note": "máy: a machine."
+    },
+    {
+      "vi": "xe buýt",
+      "en": "a bus",
+      "note": "buýt: from the French bus."
+    },
+    {
+      "vi": "Lên xe!",
+      "en": "Get on!",
+      "note": "lên: up, on. xuống: down, off."
+    },
+    {
+      "vi": "Dừng đây!",
+      "en": "Stop here!"
+    },
+    {
+      "vi": "Hai vé.",
+      "en": "Two tickets."
+    },
+    {
+      "vi": "Cần vé không?",
+      "en": "Need a ticket?",
+      "note": "cần, with â and n: need."
+    },
+    {
+      "vi": "Gần đây.",
+      "en": "Near here.",
+      "note": "gần, with â and n: near."
+    },
+    {
+      "vi": "Xe to quá!",
+      "en": "What a big bus!",
+      "note": "quá: so, after the describing word. to: big."
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "At the bus stop",
+      "setting": "street",
+      "picture": {
+        "kind": "icon",
+        "name": "vehicle"
+      },
+      "lines": [
+        {
+          "who": "Old man",
+          "vi": "Đi đâu?",
+          "en": "Where are you going?"
+        },
+        {
+          "who": "You",
+          "vi": "Chợ.",
+          "en": "The market.",
+          "you": true
+        },
+        {
+          "who": "Old man",
+          "vi": "Xe này! Lên đi!",
+          "en": "This bus! Get on!"
+        }
+      ],
+      "check": {
+        "ask": "You get on. What do you ask the conductor? Say it aloud first, then pick it.",
+        "options": [
+          "Vé bao nhiêu?",
+          "Dừng đây!",
+          "Xuống không?"
+        ],
+        "answer": "Vé bao nhiêu?",
+        "note": "Vé bao nhiêu?: how much is a ticket? Dừng đây!: stop here!; Xuống không?: getting off?",
+        "replies": {
+          "Vé bao nhiêu?": {
+            "who": "Conductor",
+            "vi": "Tám nghìn.",
+            "en": "8,000."
+          },
+          "Dừng đây!": {
+            "who": "Conductor",
+            "vi": "Chưa đi!",
+            "en": "We haven't left yet!"
+          },
+          "Xuống không?": {
+            "who": "Conductor",
+            "vi": "Ai xuống?",
+            "en": "Who's getting off?"
+          }
+        }
+      }
+    }
+  ],
+  "situations": [
+    {
+      "chain": "fare",
+      "who": "Ticket seller",
+      "board": {
+        "title": "Vé",
+        "items": [
+          {
+            "vi": "Xe buýt",
+            "price": "8.000₫"
+          },
+          {
+            "vi": "Xe ôm",
+            "price": "30.000₫"
+          }
+        ]
+      },
+      "vi": "Mấy vé?",
+      "en": "How many tickets?",
+      "ask": "You and a friend take the bus. Read the board: what do two tickets cost?",
+      "options": [
+        "16.000₫",
+        "80.000₫",
+        "60.000₫"
+      ],
+      "answer": "16.000₫",
+      "note": "tám nghìn: 8.000; two are 16.000 (mười sáu nghìn)."
+    },
+    {
+      "chain": "fare",
+      "who": "You, at the bus stop",
+      "board": {
+        "title": "Vé",
+        "items": [
+          {
+            "vi": "Xe buýt",
+            "price": "8.000₫"
+          },
+          {
+            "vi": "Xe ôm",
+            "price": "30.000₫"
+          }
+        ]
+      },
+      "say": "Your friend asks what the bus costs. Read it off the board.",
+      "vi": "Tám nghìn.",
+      "accept": [
+        "Tám nghìn.",
+        "Tám nghìn",
+        "Xe buýt tám nghìn.",
+        "Tám.",
+        "Tám nghìn một vé.",
+        "Tám nghìn đồng.",
+        "Tám nghìn ạ."
+      ],
+      "en": "8,000.",
+      "ask": "Read it out loud."
+    },
+    {
+      "who": "You, at the ticket window",
+      "picture": {
+        "kind": "icon",
+        "name": "ticket"
+      },
+      "say": "You and a friend want to go in. Ask for two tickets.",
+      "vi": "Hai vé.",
+      "accept": [
+        "Hai vé.",
+        "Hai vé!",
+        "Cho hai vé.",
+        "Hai vé ạ.",
+        "Lấy hai vé.",
+        "Cho mình hai vé.",
+        "Cho em hai vé.",
+        "Cho hai vé ạ.",
+        "Hai vé nhé.",
+        "Lấy hai vé ạ.",
+        "Cho tôi hai vé."
+      ],
+      "en": "Two tickets.",
+      "ask": "Say it out loud."
+    },
+    {
+      "who": "Friend",
+      "picture": {
+        "kind": "icon",
+        "name": "vehicle"
+      },
+      "vi": "Đi xe gì?",
+      "en": "Going by what?",
+      "ask": "You're taking a motorbike taxi. What do you answer?",
+      "options": [
+        "Xe ôm.",
+        "Vé xe.",
+        "Xuống xe."
+      ],
+      "answer": "Xe ôm.",
+      "replies": {
+        "Xe ôm.": {
+          "who": "Friend",
+          "vi": "Được!",
+          "en": "OK!"
+        },
+        "Vé xe.": {
+          "who": "Friend",
+          "vi": "Vé gì?",
+          "en": "What ticket?"
+        },
+        "Xuống xe.": {
+          "who": "Friend",
+          "vi": "Chưa lên!",
+          "en": "You haven't got on!"
+        }
+      }
+    },
+    {
+      "chain": "xeom",
+      "who": "Xe ôm driver",
+      "picture": {
+        "kind": "icon",
+        "name": "vehicle"
+      },
+      "vi": "Dừng đâu?",
+      "en": "Stop where?",
+      "ask": "Your home is near the market. What do you answer?",
+      "options": [
+        "Gần chợ.",
+        "Xuống xe.",
+        "Vé."
+      ],
+      "answer": "Gần chợ.",
+      "note": "gần: â plus n, sounds like \"gun\".",
+      "replies": {
+        "Gần chợ.": {
+          "who": "Driver",
+          "vi": "Được!",
+          "en": "OK!"
+        },
+        "Xuống xe.": {
+          "who": "Driver",
+          "vi": "Ở đây à?",
+          "en": "Here?"
+        },
+        "Vé.": {
+          "who": "Driver",
+          "vi": "Vé gì?",
+          "en": "What ticket?"
+        }
+      }
+    },
+    {
+      "chain": "xeom",
+      "who": "You, on the xe ôm",
+      "picture": {
+        "kind": "icon",
+        "name": "stop"
+      },
+      "say": "There's the market. Tell the driver to stop here.",
+      "vi": "Dừng đây!",
+      "accept": [
+        "Dừng đây!",
+        "Dừng đây.",
+        "Dừng ở đây!",
+        "Dừng lại!",
+        "Anh dừng đây!",
+        "Dừng đây anh!",
+        "Cho dừng đây!",
+        "Dừng đây ạ!",
+        "Dừng đây nhé!",
+        "Dừng ở đây.",
+        "Cho em xuống đây!",
+        "Cho xuống đây!",
+        "Em xuống đây!",
+        "Đỗ đây!"
+      ],
+      "en": "Stop here!",
+      "ask": "Say it out loud."
+    },
+    {
+      "who": "Bus conductor",
+      "picture": {
+        "kind": "icon",
+        "name": "getOff"
+      },
+      "vi": "Xuống không?",
+      "en": "Getting off?",
+      "ask": "This is your stop. What do you answer?",
+      "options": [
+        "Xuống!",
+        "Lên!",
+        "Vé."
+      ],
+      "answer": "Xuống!",
+      "replies": {
+        "Xuống!": {
+          "who": "Conductor",
+          "vi": "Xuống đi!",
+          "en": "Off you get!"
+        },
+        "Lên!": {
+          "who": "Conductor",
+          "vi": "Lên rồi! Xuống đi!",
+          "en": "You're on already! Off you get!"
+        },
+        "Vé.": {
+          "who": "Conductor",
+          "vi": "Có vé rồi!",
+          "en": "You've got a ticket!"
+        }
+      }
+    },
+    {
+      "who": "Friend, at the bus stop",
+      "picture": {
+        "kind": "icon",
+        "name": "vehicle"
+      },
+      "vi": "Xe đến rồi!",
+      "en": "The bus is here!",
+      "ask": "What does your friend say?",
+      "options": [
+        "The bus is here!",
+        "The ticket is here!",
+        "Stop here!"
+      ],
+      "answer": "The bus is here!",
+      "note": "đến: to come, to arrive (issue 18)."
+    }
+  ],
+  "challenge": {
+    "title": "Street challenge",
+    "text": "On your next xe ôm or Grab bike ride, say Dừng đây! when you get there."
+  },
+  "stamp": {
+    "label": "Tàu điện",
+    "picture": {
+      "kind": "scene",
+      "name": "tram"
+    }
+  }
+}

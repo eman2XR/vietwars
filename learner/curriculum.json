@@ -384,7 +384,7 @@
     {
       "id": "clinic-3",
       "title": "Clinic: sounds spelled as other words, and học, đúng",
-      "status": "active",
+      "status": "done",
       "lesson": "lesson-25",
       "notes": "Sound clinic (cần/cành, cân/canh, gà/cà); mix-ups ngồi/nói, vào/nào, cần/này. Next: places-2, transport, time-2."
     },
@@ -404,14 +404,15 @@
     {
       "id": "transport",
       "title": "Getting around town",
-      "status": "planned",
+      "status": "active",
       "candidates": [
         "xe máy",
         "ô tô",
         "đến",
         "bán"
       ],
-      "notes": "Order set 2026-11-29 from the learner's core 100 list (data/core_100.json) and the frequency list. Core 100."
+      "notes": "xe, vé, dừng, xuống from the story of Hà Nội's trams. Still: lên taught as a word, đi bộ, xe buýt numbers.",
+      "lesson": "lesson-26"
     },
     {
       "id": "time-2",

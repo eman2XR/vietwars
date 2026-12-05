@@ -1605,6 +1605,38 @@ const ICONS = {
     ink: `<path class="k-paper" stroke-width="2.2" d="M34 84 V52 H46 L56 30 C58 24 66 24 66 32 L62 46 H82 C88 46 90 52 86 56 C90 58 90 64 86 66 C90 68 89 74 84 76 C87 78 86 84 80 84 Z M34 52 H22 V84 H34"/>
       <path stroke-width="3" d="M92 24 L100 34 L114 14"/>`,
   },
+  // xe: a vehicle: a Hà Nội motorbike from the side.
+  vehicle: {
+    tone: 'cool',
+    seed: 379,
+    ink: `<circle class="k-paper" stroke-width="2.4" cx="28" cy="72" r="13"/><circle class="k-paper" stroke-width="2.4" cx="92" cy="72" r="13"/>
+      <path class="k-tint" stroke-width="2.2" d="M28 72 L44 52 H70 L80 60 L92 72 M44 52 L40 44 H54 M70 52 L78 34 H88"/>
+      <path class="k-shade" stroke-width="2" d="M46 46 H68 C70 46 70 52 68 52 H46 Z"/>`,
+  },
+  // vé: a ticket: a paper ticket with a torn stub and a punched hole.
+  ticket: {
+    tone: 'warm',
+    seed: 383,
+    ink: `<path class="k-paper" stroke-width="2.2" d="M14 30 H106 V44 C100 44 100 56 106 56 V70 H14 V56 C20 56 20 44 14 44 Z"/>
+      <path stroke-width="1.6" stroke-dasharray="3 3" d="M80 32 V68"/><path stroke-width="1.6" d="M26 42 H66 M26 50 H60 M26 58 H52"/>`,
+    crisp: '<circle class="k-dot" cx="92" cy="50" r="3"/>',
+  },
+  // dừng: to stop: a raised hand, palm out, in front of an oncoming bike.
+  stop: {
+    tone: 'earth',
+    seed: 389,
+    ink: `<path class="k-paper" stroke-width="2.2" d="M46 88 V58 L40 34 C39 29 46 28 47 33 L52 50 V24 C52 19 59 19 59 24 V48 V20 C59 15 66 15 66 20 V48 V24 C66 19 73 19 73 24 V52 V34 C73 29 80 29 80 34 V62 C80 74 74 80 74 88 Z"/>
+      <path stroke-width="2" d="M90 40 h14 M92 52 h16 M90 64 h14"/>`,
+  },
+  // xuống: to get off, to go down: a person stepping down from a bus door onto the pavement.
+  getOff: {
+    tone: 'leaf',
+    seed: 397,
+    ink: `<path class="k-pale" stroke-width="2" d="M60 14 H110 V78 H60 Z"/><path class="k-paper" stroke-width="2" d="M66 26 H84 V78 H66 Z"/>
+      <path stroke-width="2.2" d="M60 78 H112 M66 66 H84"/>
+      ${person(40, 88, 44, { fill: 'k-tint' }).ink}
+      <path stroke-width="2.4" d="M56 50 C50 56 50 62 54 66 M52 62 L56 68"/>`,
+  },
 };
 
 function icon(name) {
@@ -2521,7 +2553,24 @@ function dienHongScene() {
   };
 }
 
-const SCENES = { phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene, trungSisters: trungSistersScene, cave: caveScene, dictionary: dictionaryScene, zodiac: zodiacScene, dienHong: dienHongScene };
+// Cover for issue 26: an old Hà Nội tram, two cars on rails under the overhead wire, a trolley pole reaching up.
+function tramScene() {
+  const car = (x, cls) => `<path class="${cls}" stroke-width="2.4" d="M${x} 186 V122 C${x} 112 ${x + 6} 108 ${x + 14} 108 H${x + 106} C${x + 114} 108 ${x + 120} 112 ${x + 120} 122 V186 Z"/>
+    <path class="k-paper" stroke-width="1.8" d="M${x + 12} 124 h22 v24 h-22 Z M${x + 42} 124 h22 v24 h-22 Z M${x + 72} 124 h22 v24 h-22 Z"/>
+    <path stroke-width="2" d="M${x + 100} 124 V184 M${x} 162 H${x + 120}"/>
+    <circle class="k-paper" stroke-width="2" cx="${x + 26}" cy="192" r="8"/><circle class="k-paper" stroke-width="2" cx="${x + 94}" cy="192" r="8"/>`;
+  return {
+    tone: 'leaf',
+    paper: blob(200, 124, 176, 104, 137, 11, 0.06),
+    under: '<path class="k-mid" d="M30 204 H370 V210 H30 Z"/>',
+    ink: `<path stroke-width="1.6" d="M20 52 H380"/>
+      ${car(66, 'k-tint')}${car(194, 'k-pale')}
+      <path stroke-width="2" d="M160 108 L196 52 M286 108 L322 52"/>
+      <path stroke-width="2.4" d="M30 200 H370"/>`,
+  };
+}
+
+const SCENES = { phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene, trungSisters: trungSistersScene, cave: caveScene, dictionary: dictionaryScene, zodiac: zodiacScene, dienHong: dienHongScene, tram: tramScene };
 
 function scene(name) {
   const make = SCENES[name];

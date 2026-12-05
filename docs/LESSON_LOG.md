@@ -2,6 +2,18 @@
 
 Why each lesson was planned the way it was, newest first. Written by the `/next-lesson` skill.
 
+## 2026-12-05: Issue 26, Ding ding ("When Hà Nội had trams")
+
+- Data: issue 25, 74% first try, Just right, Good, Interesting; â plus n still typed as anh (cân, cần, gần as canh, ganh); the learner asked for words tied to the story (now a rule, review of today).
+- What changes and why:
+  - Words from the story, the first issue under the new rule: xe (xe điện), vé (the 1902 fares), dừng (the line stopped at the Đơ bridge), xuống (the trolleybus doors for getting on and off); each beat names its word. Load four (ladder keep: 80%, 74%).
+  - Headline format Read the board (last in issue 22): a fare board, two tickets worked out, the bus fare read aloud; then a xe ôm chain (Dừng đâu? Gần chợ. Dừng đây!).
+  - Review in context: cần (Cần vé không?), gần (Gần chợ., Gần đây.), to (Xe to quá!).
+- Extras: lên, máy, buýt.
+- Story (source: vi Tàu điện Hà Nội (1901–1991)): built from 1900, opened 1901, second after Saigon; five lines, 30.4 km; the three lines planned in 1899 from the square by Hoàn Kiếm; the 1902 fares; first and second class in French times; the 1915 Hà Đông extension stopping at the Đơ bridge; the 1984–85 trolleybus; all stopped by the early 1990s.
+- Pictures: new cover and stamp `tram`; icons vehicle, ticket, stop, getOff.
+- Reviews: the fact-check corrected the 1899 plan against what opened, the 1915 extension and the bus fare (8.000₫ now); the Vietnamese reviewer fixed xe điện (today an electric vehicle), Có vé rồi! and added Đỗ đây! and Cho xuống đây!; the design review brought in the fare board, cut the extras to three, replaced a trick option and chose xuồng as a one-mark contrast.
+
 - 2026-12-05: progress review (learner/REVIEW.md): new words belong to the story; remember cues for cân, cần, gần (â plus n against anh) and thích.
 
 ## 2026-12-05: Issue 25, Right or wrong? ("Fight or make peace? Ask the elders")
