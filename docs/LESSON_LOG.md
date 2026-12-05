@@ -2,6 +2,8 @@
 
 Why each lesson was planned the way it was, newest first. Written by the `/next-lesson` skill.
 
+- 2026-12-05: progress review (learner/REVIEW.md): new words belong to the story; remember cues for cân, cần, gần (â plus n against anh) and thích.
+
 ## 2026-12-05: Issue 25, Right or wrong? ("Fight or make peace? Ask the elders")
 
 - Data: issue 24, 80% first try with 22 words (12 of them due words brought in), 12.8 active minutes, no ratings; typed cần and cân as canh, gà as ca, thích as thic, giờ as gi; listening took ngồi for nói, vào for tuổi, cần for này; tone picks 3 of 8.

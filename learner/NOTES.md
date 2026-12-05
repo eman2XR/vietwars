@@ -1,5 +1,7 @@
 Things the learner said in conversation, newest first. Add to this file whenever the learner gives feedback outside the app.
 
+- 2026-12-05 (issue 25 feedback): "Can you make the words be tied to the articles in some way even if loose? For example this article the new words could've been peace and fight or history." docs/PEDAGOGY.md now chooses the story and at least two of its words together. Issue 25: 74%, Just right, Good, Interesting. In a talk asked what Học tiếng Việt à? meant.
+
 - 2026-12-04: "From now on can you make the word reviews be part of the lessons. I don't like that I have to do a lesson and review words separately." Due words (up to 12, weakest first) now come back inside each issue in a Words coming back part; the home page and the reminders no longer ask for a separate review while an issue is waiting (docs/PEDAGOGY.md).
 
 - 2026-12-04 (issue 23 note and Ask a question, on the tone rush): "The rush hour part didn't seem to show me the right answers - was different than the voice"; in a talk, "I think these are all incorrect." The engine marked the right tones, but the choices were tone names with a sample letter (huyền à, sắc á), not the word heard; they now show the word written with each tone (chơ, chợ, chở, chỡ). Issue 23: 80%, fun Good, story Interesting, tone rush 0 of 4.
