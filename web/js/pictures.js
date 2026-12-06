@@ -1668,6 +1668,40 @@ const ICONS = {
       <path class="k-tint" stroke-width="2.2" d="M30 46 C30 40 36 38 42 38 H94 C100 38 100 46 94 46 H74 M44 38 C44 30 52 28 60 30 L72 34"/>
       <path stroke-width="2" d="M100 24 L108 16 M104 30 L114 26 M102 18 L104 8"/>`,
   },
+  // sáng: morning: the sun coming up behind the rooftops.
+  morning: {
+    tone: 'warm',
+    seed: 431,
+    ink: `<circle class="k-tint" stroke-width="2.2" cx="60" cy="58" r="20"/>
+      <path class="k-paper" stroke-width="2" d="M8 88 V60 H30 V48 H46 V62 H74 V52 H92 V64 H112 V88 Z"/>
+      <path stroke-width="2" d="M60 22 V12 M34 32 L28 26 M86 32 L92 26 M22 52 H14 M98 52 H106"/>`,
+  },
+  // dậy: to get up: a person sitting up in bed, the alarm clock ringing.
+  getUp: {
+    tone: 'cool',
+    seed: 433,
+    ink: `<path class="k-pale" stroke-width="2" d="M8 80 H112 V66 H8 Z M8 80 V88 M112 80 V88"/>
+      <path class="k-paper" stroke-width="2" d="M60 66 C60 54 66 46 74 46 C82 46 86 54 86 66 Z"/><circle class="k-paper" stroke-width="2" cx="74" cy="34" r="9"/>
+      <path class="k-tint" stroke-width="2" d="M30 66 V60 C30 54 52 54 52 60 V66"/>
+      <circle class="k-paper" stroke-width="2" cx="24" cy="34" r="10"/><path stroke-width="1.8" d="M24 28 V34 L28 37 M14 20 L10 16 M34 20 L38 16"/>`,
+  },
+  // muộn: late: someone running after a bus that is already pulling away.
+  late: {
+    tone: 'earth',
+    seed: 439,
+    ink: `<path class="k-pale" stroke-width="2" d="M64 30 H114 V72 H64 Z"/><circle class="k-paper" stroke-width="2" cx="76" cy="76" r="7"/><circle class="k-paper" stroke-width="2" cx="104" cy="76" r="7"/>
+      <path stroke-width="1.6" d="M120 40 h-4 M120 52 h-6 M120 64 h-4"/>
+      ${person(30, 86, 46, { fill: 'k-tint' }).ink}
+      <path stroke-width="2.2" d="M36 58 L48 50 M24 58 L14 66 M33 70 L44 84 M27 70 L18 84"/>`,
+  },
+  // nghe: to listen, to hear: a hand cupped to an ear, sound coming in.
+  listen: {
+    tone: 'leaf',
+    seed: 443,
+    ink: `<path class="k-paper" stroke-width="2.2" d="M70 22 C88 22 96 36 94 50 C92 62 82 64 80 74 C78 84 66 86 62 78"/><path stroke-width="1.8" d="M76 38 C84 38 86 48 80 52"/>
+      <path class="k-tint" stroke-width="2" d="M96 40 C108 40 110 66 98 70 L94 64 C100 60 100 46 94 46 Z"/>
+      <path stroke-width="1.8" d="M44 44 q-6 8 0 16 M34 38 q-10 14 0 28 M24 32 q-14 20 0 40"/>`,
+  },
 };
 
 function icon(name) {
@@ -2615,7 +2649,22 @@ function dongScene() {
   };
 }
 
-const SCENES = { phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene, trungSisters: trungSistersScene, cave: caveScene, dictionary: dictionaryScene, zodiac: zodiacScene, dienHong: dienHongScene, tram: tramScene, dong: dongScene };
+// Cover for issue 28: a ward loudspeaker on a pole above a Hà Nội street at dawn, sound rolling out over the roofs.
+function loaScene() {
+  return {
+    tone: 'warm',
+    paper: blob(200, 124, 176, 104, 149, 11, 0.06),
+    under: '<ellipse class="k-mid" cx="200" cy="214" rx="160" ry="7"/>',
+    ink: `<circle class="k-tint" stroke-width="2" cx="300" cy="96" r="26"/>
+      <path class="k-pale" stroke-width="2" d="M30 212 V140 H80 V120 H120 V146 H170 V128 H220 V150 H270 V132 H320 V150 H370 V212 Z"/>
+      <path stroke-width="1.5" d="M44 156 h20 v18 h-20 Z M134 160 h20 v18 h-20 Z M234 164 h20 v18 h-20 Z M334 164 h20 v18 h-20 Z"/>
+      <path stroke-width="2.6" d="M196 212 V44"/>
+      <path class="k-shade" stroke-width="2.2" d="M196 56 L156 44 L150 72 L196 66 Z M196 60 L236 50 L240 76 L196 70 Z"/>
+      <path stroke-width="2" d="M140 46 q-8 12 0 24 M128 40 q-12 18 0 36 M250 52 q8 12 0 24 M262 46 q12 18 0 36"/>`,
+  };
+}
+
+const SCENES = { phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene, trungSisters: trungSistersScene, cave: caveScene, dictionary: dictionaryScene, zodiac: zodiacScene, dienHong: dienHongScene, tram: tramScene, dong: dongScene, loa: loaScene };
 
 function scene(name) {
   const make = SCENES[name];

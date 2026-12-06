@@ -1,0 +1,418 @@
+{
+  "id": "lesson-28",
+  "number": 28,
+  "title": "Wake-up call",
+  "vi": "Dậy chưa? Muộn rồi!",
+  "theme": "mornings (sáng, dậy, muộn, nghe), each from the story; overheard: the ward loudspeaker; Hà Nội's loa phường",
+  "intro": "Morning in Hà Nội: sáng (morning), dậy (to get up), muộn (late) and nghe (to hear).",
+  "rush": "tones",
+  "cover": {
+    "picture": {
+      "kind": "scene",
+      "name": "loa"
+    }
+  },
+  "feature": {
+    "kicker": "Hà Nội's mornings",
+    "title": "The loudspeaker on the pole",
+    "dek": "For decades Hà Nội woke up to its ward loudspeakers. Older people valued them, many younger people found them a nuisance, and in 2017 the city asked whether they were still needed.",
+    "intro": "Loa phường, ward loudspeakers, hang on poles above Hà Nội's streets. Each ward broadcasts local news, notices and government messages.",
+    "beats": [
+      {
+        "word": "sáng",
+        "picture": {
+          "kind": "icon",
+          "name": "morning"
+        },
+        "text": "Lưu Đức Hậu ran the broadcasts in Thổ Quan ward, Đống Đa, for twenty years, from 1972 to 1992. His loudspeaker played every morning (sáng) from 5:30 to 7."
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "getUp"
+        },
+        "text": "People told him they did not need an alarm clock: thanks to his loudspeaker they got up (dậy) on time and never overslept (dậy muộn)."
+      },
+      {
+        "picture": {
+          "kind": "scene",
+          "name": "loa"
+        },
+        "text": "In wartime the loudspeakers also sounded the air-raid alarm. By 2017 many people found them far too loud: the newspaper VietNamNet counted dozens of articles, hundreds of comments, even short stories and poems about the noise."
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "listen"
+        },
+        "text": "On 9 January 2017 the city's chairman said the loudspeakers had \"completed their mission\" and asked officials to propose removing them wherever they no longer worked. In the end they were kept for emergencies, and in the COVID-19 epidemic they were used more, so people could hear (nghe) the news for their own ward."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Loa phường",
+        "url": "https://vi.wikipedia.org/wiki/Loa_ph%C6%B0%E1%BB%9Dng"
+      }
+    ]
+  },
+  "words": [
+    {
+      "vi": "sáng",
+      "en": "morning; bright",
+      "picture": {
+        "kind": "icon",
+        "name": "morning"
+      },
+      "hook": "The sun pops up over the rooftops and your voice rises with it: \"sahng!\": sáng, morning.",
+      "tip": "s is a plain s; ang is \"ahng\"; sắc: rising.",
+      "note": "sáng: the sun over the roofs. sáng nay, this morning; sáng mai, tomorrow morning; sáu giờ sáng, 6 am.",
+      "contrast": [
+        {
+          "vi": "sàng",
+          "en": "a sieve"
+        }
+      ]
+    },
+    {
+      "vi": "dậy",
+      "en": "to get up, to wake up",
+      "picture": {
+        "kind": "icon",
+        "name": "getUp"
+      },
+      "hook": "The alarm rings and you sit up with a low, clipped grunt: \"zay!\": dậy, get up.",
+      "tip": "d is a z in Hà Nội; ây is \"uh\" then \"ee\", one short beat; nặng: low and cut short.",
+      "note": "dậy: sitting up in bed. Dậy chưa? Up yet? Dậy đi! Get up!",
+      "contrast": [
+        {
+          "vi": "dạy",
+          "en": "to teach"
+        }
+      ]
+    },
+    {
+      "vi": "muộn",
+      "en": "late",
+      "picture": {
+        "kind": "icon",
+        "name": "late"
+      },
+      "hook": "The bus pulls away without you, and your voice drops heavily: \"mwuhn!\": muộn, late.",
+      "tip": "uô glides oo then a short uh, one beat, then n; nặng: low and cut short. muốn (to want) rises instead.",
+      "note": "muộn: running after the bus. Muộn rồi! It's late! / You're late! Muộn quá! So late!",
+      "contrast": [
+        {
+          "vi": "muốn",
+          "en": "to want"
+        }
+      ]
+    },
+    {
+      "vi": "nghe",
+      "en": "to hear, to listen",
+      "picture": {
+        "kind": "icon",
+        "name": "listen"
+      },
+      "hook": "A hand cupped to your ear, flat and patient: \"ngeh\": nghe, to hear.",
+      "tip": "ngh is the ng of \"sing\", at the start; e is the open \"e\" of \"bed\"; ngang: level.",
+      "note": "nghe: the cupped ear. Nghe không? Can you hear? Không nghe thấy! I can't hear!",
+      "contrast": [
+        {
+          "vi": "nghé",
+          "en": "a buffalo calf"
+        }
+      ]
+    }
+  ],
+  "review": [
+    "giờ",
+    "gần",
+    "đợi"
+  ],
+  "grammar": {
+    "title": "sáng after the time",
+    "text": "Say the hour, then sáng: sáu giờ sáng, 6 in the morning. With nay and mai: sáng nay, this morning; sáng mai, tomorrow morning.",
+    "examples": [
+      {
+        "vi": "Sáu giờ sáng.",
+        "en": "6 am."
+      },
+      {
+        "vi": "Sáng mai.",
+        "en": "Tomorrow morning."
+      }
+    ]
+  },
+  "combos": [
+    {
+      "vi": "Dậy đi!",
+      "en": "Get up!"
+    },
+    {
+      "vi": "Muộn rồi!",
+      "en": "It's late! You're late!"
+    },
+    {
+      "vi": "Nghe không?",
+      "en": "Can you hear?"
+    },
+    {
+      "vi": "Không nghe thấy!",
+      "en": "I can't hear!",
+      "note": "thấy: to see, to perceive; nghe thấy: to hear (catch the sound)."
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "Breakfast with Bà",
+      "setting": "table",
+      "picture": {
+        "kind": "icon",
+        "name": "grandma"
+      },
+      "lines": [
+        {
+          "who": "Bà",
+          "vi": "Ngủ ngon không?",
+          "en": "Did you sleep well?"
+        },
+        {
+          "who": "You",
+          "vi": "Không. Loa to quá!",
+          "en": "No. The loudspeaker's so loud!",
+          "you": true
+        },
+        {
+          "who": "Bà",
+          "vi": "Sáng mai dậy mấy giờ?",
+          "en": "What time are you getting up tomorrow?"
+        }
+      ],
+      "check": {
+        "ask": "You start work early tomorrow. Answer Bà.",
+        "options": [
+          "Sáu giờ.",
+          "Muộn rồi.",
+          "Nghe không?"
+        ],
+        "answer": "Sáu giờ.",
+        "note": "loa: a loudspeaker. mấy giờ: what time.",
+        "replies": {
+          "Sáu giờ.": {
+            "who": "Bà",
+            "vi": "Sớm thế! Loa gọi cháu dậy!",
+            "en": "So early! The loudspeaker will wake you!"
+          },
+          "Muộn rồi.": {
+            "who": "Bà",
+            "vi": "Chưa muộn! Ăn đi!",
+            "en": "It's not late! Eat!"
+          },
+          "Nghe không?": {
+            "who": "Bà",
+            "vi": "Nghe gì?",
+            "en": "Hear what?"
+          }
+        }
+      }
+    }
+  ],
+  "situations": [
+    {
+      "chain": "morning",
+      "who": "Bà, at your door, 5:30",
+      "picture": {
+        "kind": "icon",
+        "name": "getUp"
+      },
+      "vi": "Dậy chưa?",
+      "en": "Up yet?",
+      "ask": "You're still in bed and want to sleep. What do you answer?",
+      "options": [
+        "Chưa!",
+        "Dậy rồi!",
+        "Muộn rồi."
+      ],
+      "answer": "Chưa!",
+      "replies": {
+        "Chưa!": {
+          "who": "Bà",
+          "vi": "Dậy đi! Loa kêu rồi!",
+          "en": "Get up! The loudspeaker's on!"
+        },
+        "Dậy rồi!": {
+          "who": "Bà",
+          "vi": "Thật không?",
+          "en": "Really?"
+        },
+        "Muộn rồi.": {
+          "who": "Bà",
+          "vi": "Ừ, muộn rồi! Dậy đi!",
+          "en": "Yes, it's late! Get up!"
+        }
+      }
+    },
+    {
+      "chain": "morning",
+      "who": "The ward loudspeaker",
+      "picture": {
+        "kind": "scene",
+        "name": "loa"
+      },
+      "vi": "Sáng mai không có nước.",
+      "en": "There will be no water tomorrow morning.",
+      "ask": "What does the loudspeaker say?",
+      "options": [
+        "No water tomorrow morning",
+        "Free water this morning",
+        "The market opens tomorrow"
+      ],
+      "answer": "No water tomorrow morning",
+      "note": "sáng mai: tomorrow morning. không có nước: no water (real notices often say mất nước, water cut)."
+    },
+    {
+      "chain": "morning",
+      "who": "The ward loudspeaker",
+      "picture": {
+        "kind": "scene",
+        "name": "loa"
+      },
+      "vi": "Chín giờ sáng có nước.",
+      "en": "Water at 9 am.",
+      "ask": "When is the water back?",
+      "options": [
+        "9 am",
+        "6 am",
+        "9 pm"
+      ],
+      "answer": "9 am",
+      "note": "giờ: o'clock. Not giá, a price."
+    },
+    {
+      "chain": "morning",
+      "who": "Bà",
+      "picture": {
+        "kind": "icon",
+        "name": "grandma"
+      },
+      "vi": "Nghe không?",
+      "en": "Did you hear?",
+      "ask": "You heard it. What do you answer?",
+      "options": [
+        "Nghe rồi!",
+        "Không nghe thấy!",
+        "Dậy rồi."
+      ],
+      "answer": "Nghe rồi!",
+      "replies": {
+        "Nghe rồi!": {
+          "who": "Bà",
+          "vi": "Loa nói gì?",
+          "en": "What did it say?"
+        },
+        "Không nghe thấy!": {
+          "who": "Bà",
+          "vi": "Loa to thế mà!",
+          "en": "It's so loud!"
+        },
+        "Dậy rồi.": {
+          "who": "Bà",
+          "vi": "Gì cơ?",
+          "en": "What?"
+        }
+      }
+    },
+    {
+      "chain": "morning",
+      "who": "You, to Bà",
+      "picture": {
+        "kind": "scene",
+        "name": "loa"
+      },
+      "say": "Tell Bà: no water tomorrow morning!",
+      "vi": "Sáng mai không có nước!",
+      "accept": [
+        "Sáng mai không có nước!",
+        "Không có nước!",
+        "Sáng mai không có nước.",
+        "Sáng mai mất nước!",
+        "Mai không có nước!",
+        "Sáng mai mất nước.",
+        "Mai mất nước!",
+        "Sáng mai cắt nước!"
+      ],
+      "en": "No water tomorrow morning!",
+      "ask": "Say it out loud.",
+      "reply": {
+        "who": "Bà",
+        "vi": "Ừ! Dậy sớm đi!",
+        "en": "Right! Get up early!"
+      },
+      "replyMissed": {
+        "who": "Bà",
+        "vi": "Không có nước? Ôi!",
+        "en": "No water? Oh no!"
+      }
+    },
+    {
+      "chain": "late",
+      "who": "Friend, on the phone",
+      "picture": {
+        "kind": "icon",
+        "name": "late"
+      },
+      "vi": "Muộn rồi! Đang ở đâu?",
+      "en": "You're late! Where are you?",
+      "ask": "What is your friend saying?",
+      "options": [
+        "You're late! Where are you?",
+        "I'm late! Where are you?",
+        "It's early! Where are you?"
+      ],
+      "answer": "You're late! Where are you?",
+      "note": "muộn (late) drops; muốn (to want) rises."
+    },
+    {
+      "chain": "late",
+      "who": "You, on the phone",
+      "picture": {
+        "kind": "icon",
+        "name": "wait"
+      },
+      "say": "You're nearly there. Tell your friend: nearly there, wait a bit!",
+      "vi": "Gần rồi! Đợi chút!",
+      "accept": [
+        "Gần rồi! Đợi chút!",
+        "Gần rồi!",
+        "Đợi chút!",
+        "Gần rồi, đợi chút!",
+        "Đợi chút, gần rồi!",
+        "Gần rồi, đợi tí!",
+        "Gần rồi! Đợi tí!",
+        "Đợi tí!",
+        "Gần đến rồi!",
+        "Sắp đến rồi!",
+        "Gần rồi. Đợi chút."
+      ],
+      "en": "Nearly there! Wait a moment!",
+      "ask": "Say it out loud.",
+      "reply": {
+        "who": "Friend",
+        "vi": "Nhanh lên!",
+        "en": "Hurry up!"
+      }
+    }
+  ],
+  "challenge": {
+    "title": "Street challenge",
+    "text": "When a friend is late, say: Muộn rồi! Hear a loudspeaker one morning? Catch one word you know."
+  },
+  "stamp": {
+    "label": "Loa phường",
+    "picture": {
+      "kind": "scene",
+      "name": "loa"
+    }
+  }
+}

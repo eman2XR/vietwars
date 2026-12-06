@@ -417,14 +417,14 @@
     {
       "id": "money",
       "title": "Haggling and paying: giá, trả, tờ, thôi",
-      "status": "active",
+      "status": "done",
       "lesson": "lesson-27",
       "notes": "The first issue fitted to five minutes after the learner called issue 26 a chore; the fun is put in a real back-and-forth haggle."
     },
     {
       "id": "time-2",
       "title": "Morning, evening and now",
-      "status": "planned",
+      "status": "active",
       "candidates": [
         "sáng",
         "tối",
@@ -434,7 +434,8 @@
         "trước",
         "sau"
       ],
-      "notes": "Order set 2026-11-29 from the learner's core 100 list (data/core_100.json) and the frequency list. tối was moved here from issue 16; core 100 time words."
+      "notes": "sáng, dậy, muộn, nghe from the ward loudspeakers. Still to teach: trưa, chiều, tối, sớm.",
+      "lesson": "lesson-28"
     },
     {
       "id": "weather",

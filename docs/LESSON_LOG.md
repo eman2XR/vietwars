@@ -2,6 +2,20 @@
 
 Why each lesson was planned the way it was, newest first. Written by the `/next-lesson` skill.
 
+## 2026-12-06: Issue 28, Wake-up call ("The loudspeaker on the pole")
+
+- Data: issue 27, 71% first try in 5.8 minutes (the five-minute fitting works), no ratings; typed trả and tờ as tu, giá as ve; listening took giờ for giá. Found while reading it: results dropped activeSec, savedDong and drill flags, and unasked due words were scored as misses (fixed).
+- What changes and why:
+  - Words from the story: sáng, dậy, muộn (the loudspeaker that woke the ward, "never overslept") and nghe (hearing the news); muộn against muốn as its contrast.
+  - Headline format Overheard (last in issue 18): a morning chain: Bà wakes you, the loudspeaker announces no water tomorrow morning and water back at 9, Bà asks Nghe không?, you tell her yourself. All chained, so the five-minute fitting keeps it whole.
+  - Rush hour in tones, with the written word as each choice (pictures were used in issue 27).
+  - Review in context: giờ (Chín giờ sáng có nước., against giá), gần and đợi (Gần rồi! Đợi chút!).
+  - No plain nghìn price this time, to keep the issue near five minutes; the next issue has one.
+- Extras: loa, thấy, sớm.
+- Story (source: vi Loa phường): Lưu Đức Hậu in Thổ Quan ward, 1972–1992, 5:30 to 7; no alarm clock needed; air-raid alarms; VietNamNet's count of complaints; 9 January 2017 and "completed their mission"; kept for emergencies, used more during COVID-19.
+- Pictures: new cover and stamp `loa`; icons morning, getUp, late, listen.
+- Reviews: the fact-check softened the 2017 debate (a review, not a switch-off) and named the ward; the Vietnamese reviewer fixed Không nghe thấy! (I can't hear) and Chín giờ sáng; the design review built the loudspeaker chain and moved rush hour to tones.
+
 ## 2026-12-06: Issue 27, Haggle! ("Copper, plastic and no coins")
 
 - Data: issue 26, 84% first try, fun Boring ("starting to find them a chore, need something more entertaining"), story Interesting; 11 minutes, drills 278 of 669 s. The learner asked for lessons of about five minutes with the time shown at the end, for their own answer to be spoken before replies, and noticed rush hour repeating words.

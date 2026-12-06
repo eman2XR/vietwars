@@ -81,7 +81,7 @@ Fun was "Good" in issues 3 to 5, 9 (the haggle) and 11 (... quá! reactions), an
 | Order chain | orders in three turns at one stall or café (order, answer a question, pay the total); situations share `"chain"` and play in order | 14 |
 | Phone call | hears a call from Bà (a chain, a phone picture only) and carries what she said through the call | 16 |
 | Read the board | reads a chalked price board (`board` on a situation) and works something out (what costs too much, read a price aloud) | 15, 22, 26 |
-| Overheard | hears two neighbours talk (a chain of their lines) and says what is happening | 18 |
+| Overheard | hears two neighbours talk, or a ward loudspeaker (a chain of lines), and says what is happening | 18, 28 |
 | Map walk | follows spoken directions on a small drawn map and taps where they end up | |
 | Picture rush | rush hour in pictures (`"rush": "pictures"`): hear a word, tap its picture among four, against the clock | 20 |
 | Point and ask | points and asks Cái gì?, hears the answer, says Cái này., hears the price (a chain) | 17 |
