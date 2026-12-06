@@ -2,6 +2,18 @@
 
 Why each lesson was planned the way it was, newest first. Written by the `/next-lesson` skill.
 
+## 2026-12-06: Issue 27, Haggle! ("Copper, plastic and no coins")
+
+- Data: issue 26, 84% first try, fun Boring ("starting to find them a chore, need something more entertaining"), story Interesting; 11 minutes, drills 278 of 669 s. The learner asked for lessons of about five minutes with the time shown at the end, for their own answer to be spoken before replies, and noticed rush hour repeating words.
+- What changes and why (engine, same day): every issue is fitted to about five and a half minutes when it starts (drills trimmed first, scenes and story kept), the results screen shows the active time, answers are spoken before replies, rush hour never repeats a word within two questions, and the home page no longer shows the due total.
+  - Fun: headline format Haggle (fun in issue 9): a real back-and-forth (offer 120, the seller says 180, hold firm at Trăm rưỡi thôi!), a fruit haggle from 120 to 90, a joke offer (Tám nghìn à? Đùa à!), Bà who wins (Một bát nữa!), a running haggled-off total of up to 80.000₫, and rush hour in pictures.
+  - Words from the story: giá, trả, tờ (the đồng story) and thôi; four after 84%.
+  - Review in context: rưỡi, trăm, nhỏ, hơn.
+- Extras: mũ, chục, đùa.
+- Story (source: en Vietnamese đồng): copper; hào and xu (the tram xu were piastre cents); the 1985 revaluation; notes from 5.000₫ in 1987 to 500.000₫ in 2003; polymer from 2003 to 2006; coins in 2003, withdrawn in April 2011.
+- Pictures: new cover and stamp `dong`; icons price, pay, sheet, enough.
+- Reviews: the fact-check fixed the polymer dates and the xu; the Vietnamese reviewer found the lines natural and widened accept; the design review made the haggle a real back-and-forth, replaced made-up distractors, made Bà win and moved rush hour to pictures.
+
 ## 2026-12-05: Issue 26, Ding ding ("When Hà Nội had trams")
 
 - Data: issue 25, 74% first try, Just right, Good, Interesting; â plus n still typed as anh (cân, cần, gần as canh, ganh); the learner asked for words tied to the story (now a rule, review of today).

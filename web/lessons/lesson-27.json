@@ -1,0 +1,469 @@
+{
+  "id": "lesson-27",
+  "number": 27,
+  "title": "Haggle!",
+  "vi": "Trăm rưỡi thôi!",
+  "theme": "haggling and paying (giá, trả, tờ, thôi), each from the story; a market haggle with a running total; the story of the đồng",
+  "intro": "Talk the price down: giá (price), trả (to pay), tờ (a banknote, a sheet) and thôi (that's enough; only).",
+  "cover": {
+    "picture": {
+      "kind": "scene",
+      "name": "dong"
+    }
+  },
+  "feature": {
+    "kicker": "The money in your pocket",
+    "title": "Copper, plastic and no coins",
+    "dek": "Why does a bowl of phở cost about fifty thousand? The story of the đồng is one of copper, a revaluation that went wrong, and coins nobody wanted.",
+    "intro": "Đồng, the word on every price, is the Sino-Vietnamese word for copper. It used to be split into ten hào, and a hào into ten xu. Xu is the same word as the cents on the tram tickets in issue 26, though those were cents of the French piastre.",
+    "beats": [
+      {
+        "word": "giá",
+        "picture": {
+          "kind": "icon",
+          "name": "price"
+        },
+        "text": "Prices (giá) were not always this long. On 14 September 1985 the đồng was revalued, one new đồng for ten old ones. Economists hoped it would make the currency stronger; it did the opposite, and many people's savings were wiped out."
+      },
+      {
+        "picture": {
+          "kind": "scene",
+          "name": "dong"
+        },
+        "text": "Inflation through the 1980s and 1990s is why prices now run in thousands: the biggest note went from 5.000₫ in 1987 to 500.000₫ in 2003."
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "sheet"
+        },
+        "text": "Between 2003 and 2006 the notes (tờ) of 10.000₫ and up were replaced with polymer, a plastic, for durability and security. The biggest, the blue 500.000₫, was one of the first, in 2003."
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "pay"
+        },
+        "text": "Coins came back in 2003, but people would not take them, and in April 2011 the State Bank withdrew them. So you pay (trả) in notes, and the smallest you will see are paper 1.000₫, 2.000₫ and 5.000₫ notes."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vietnamese đồng",
+        "url": "https://en.wikipedia.org/wiki/Vietnamese_%C4%91%E1%BB%93ng"
+      }
+    ]
+  },
+  "words": [
+    {
+      "vi": "giá",
+      "en": "a price",
+      "picture": {
+        "kind": "icon",
+        "name": "price"
+      },
+      "hook": "You flip the price tag over and your eyebrows go up: \"zah?\": giá, the price.",
+      "tip": "gi is a z in Hà Nội; a as in \"father\"; sắc: rising.",
+      "note": "giá: the price tag. Giá bao nhiêu? What's the price? Giá hai trăm: the price is 200,000.",
+      "contrast": [
+        {
+          "vi": "già",
+          "en": "old (of people)"
+        }
+      ]
+    },
+    {
+      "vi": "trả",
+      "en": "to pay; to give back",
+      "picture": {
+        "kind": "icon",
+        "name": "pay"
+      },
+      "hook": "You hand over the notes with a little dip of the voice: \"chah\": trả, to pay.",
+      "tip": "tr sounds like ch in Hà Nội; a as in \"father\"; hỏi: it dips; in this audio it sounds low and falling.",
+      "note": "trả: one hand to the other. Trả bao nhiêu? How much will (or did) you pay? Trả rồi: paid already.",
+      "contrast": [
+        {
+          "vi": "tra",
+          "en": "to look up (a word)"
+        }
+      ]
+    },
+    {
+      "vi": "tờ",
+      "en": "a sheet; the word for counting banknotes and newspapers",
+      "picture": {
+        "kind": "icon",
+        "name": "sheet"
+      },
+      "hook": "You peel one note off the stack, your voice sinking: \"tuh...\": tờ, a sheet.",
+      "tip": "t with no puff of air; ơ is the \"uh\" of \"bird\"; huyền: low and falling.",
+      "note": "tờ: the fanned notes. tờ năm trăm: a 500,000 note; tờ nhỏ: a small note.",
+      "contrast": [
+        {
+          "vi": "tớ",
+          "en": "I, me (between friends)"
+        }
+      ]
+    },
+    {
+      "vi": "thôi",
+      "en": "that's enough, OK then; only (at the end)",
+      "picture": {
+        "kind": "icon",
+        "name": "enough"
+      },
+      "hook": "A hand over the bowl, flat and final: \"toy\": thôi, that's enough.",
+      "tip": "th is a t with a puff of air; ôi is \"oy\" with a closed o; ngang: level.",
+      "note": "thôi: the hand over the bowl. Thôi, no rồi! That's enough, I'm full! Một trăm thôi: just 100,000.",
+      "contrast": [
+        {
+          "vi": "thổi",
+          "en": "to blow"
+        }
+      ]
+    }
+  ],
+  "review": [
+    "rưỡi",
+    "trăm",
+    "nhỏ",
+    "hơn"
+  ],
+  "grammar": {
+    "title": "Thôi: enough, OK then, only",
+    "text": "At the start, thôi says that's enough or OK then: Thôi, no rồi. Thôi được! At the end, it means only: Một trăm thôi. Just 100,000.",
+    "examples": [
+      {
+        "vi": "Thôi được!",
+        "en": "Oh, all right!"
+      },
+      {
+        "vi": "Một trăm thôi.",
+        "en": "Just 100,000."
+      }
+    ]
+  },
+  "combos": [
+    {
+      "vi": "Giá bao nhiêu?",
+      "en": "What's the price?"
+    },
+    {
+      "vi": "Trả bao nhiêu?",
+      "en": "How much will you pay?"
+    },
+    {
+      "vi": "Thôi được!",
+      "en": "Oh, all right!"
+    },
+    {
+      "vi": "Có tờ nhỏ hơn không?",
+      "en": "Got a smaller note?"
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "Nice hat",
+      "setting": "street",
+      "picture": {
+        "kind": "icon",
+        "name": "try"
+      },
+      "lines": [
+        {
+          "who": "Friend",
+          "vi": "Mũ đẹp! Mua ở đâu?",
+          "en": "Nice hat! Where did you buy it?"
+        },
+        {
+          "who": "You",
+          "vi": "Chợ.",
+          "en": "The market.",
+          "you": true
+        },
+        {
+          "who": "Friend",
+          "vi": "Trả bao nhiêu?",
+          "en": "How much did you pay?"
+        }
+      ],
+      "check": {
+        "ask": "You paid 150,000 for it at the market. Say it aloud first, then pick it.",
+        "options": [
+          "Trăm rưỡi.",
+          "Hai trăm.",
+          "Tám mươi nghìn."
+        ],
+        "answer": "Trăm rưỡi.",
+        "note": "trăm rưỡi: a hundred and a half, 150,000. mũ: a hat.",
+        "replies": {
+          "Trăm rưỡi.": {
+            "who": "Friend",
+            "vi": "Đắt thế! Giá một trăm thôi!",
+            "en": "So expensive! It's only 100,000!"
+          },
+          "Hai trăm.": {
+            "who": "Friend",
+            "vi": "Hai trăm à? Đắt thế!",
+            "en": "200? That's a lot!"
+          },
+          "Tám mươi nghìn.": {
+            "who": "Friend",
+            "vi": "Rẻ thế!",
+            "en": "So cheap!"
+          }
+        }
+      }
+    }
+  ],
+  "situations": [
+    {
+      "chain": "haggle",
+      "who": "Hat seller",
+      "picture": {
+        "kind": "icon",
+        "name": "price"
+      },
+      "vi": "Cái này giá hai trăm nghìn.",
+      "en": "This one is 200,000.",
+      "ask": "How much does the seller want?",
+      "options": [
+        "200.000₫",
+        "20.000₫",
+        "2.000.000₫"
+      ],
+      "answer": "200.000₫",
+      "note": "hai trăm nghìn: 200.000.",
+      "board": {
+        "title": "Mũ",
+        "items": [
+          {
+            "vi": "Mũ",
+            "price": "200.000₫"
+          }
+        ]
+      }
+    },
+    {
+      "chain": "haggle",
+      "who": "You, at the hat stall",
+      "picture": {
+        "kind": "icon",
+        "name": "discount"
+      },
+      "say": "120.000₫",
+      "vi": "Trăm hai được không?",
+      "accept": [
+        "Trăm hai được không?",
+        "Một trăm hai được không?",
+        "Trăm hai!",
+        "Trăm hai nhé?",
+        "Một trăm hai mươi được không?",
+        "Một trăm hai mươi nghìn được không?",
+        "Trăm hai nhé.",
+        "Trăm hai đi!",
+        "Trăm hai đi.",
+        "Trăm hai được không ạ?"
+      ],
+      "en": "Can it be 120,000?",
+      "ask": "Too much. Offer 120,000.",
+      "reply": {
+        "who": "Seller",
+        "vi": "Không! Trăm tám!",
+        "en": "No! 180!"
+      },
+      "replyMissed": {
+        "who": "Seller",
+        "vi": "Bao nhiêu cơ?",
+        "en": "How much, did you say?"
+      },
+      "note": "trăm hai: a hundred and two (tens), 120,000. trăm tám: 180,000."
+    },
+    {
+      "chain": "haggle",
+      "who": "You, at the hat stall",
+      "picture": {
+        "kind": "icon",
+        "name": "enough"
+      },
+      "say": "150.000₫, that's it",
+      "vi": "Trăm rưỡi thôi!",
+      "accept": [
+        "Trăm rưỡi thôi!",
+        "Một trăm rưỡi thôi!",
+        "Trăm rưỡi thôi.",
+        "Trăm rưỡi!",
+        "Trăm rưỡi được không?",
+        "Trăm rưỡi nhé?",
+        "Trăm rưỡi đi!",
+        "Trăm rưỡi được không ạ?",
+        "Không, trăm rưỡi thôi!",
+        "Thôi, trăm rưỡi!",
+        "Trăm rưỡi thôi ạ.",
+        "Trăm rưỡi thôi nhé."
+      ],
+      "en": "150,000, that's it!",
+      "ask": "She says trăm tám (180,000). Hold firm at 150,000.",
+      "saves": 50000,
+      "reply": {
+        "who": "Seller",
+        "vi": "Thôi được!",
+        "en": "Oh, all right!"
+      },
+      "replyMissed": {
+        "who": "Seller",
+        "vi": "Trăm tám!",
+        "en": "180!"
+      }
+    },
+    {
+      "chain": "fruit",
+      "who": "Fruit seller",
+      "picture": {
+        "kind": "icon",
+        "name": "stall"
+      },
+      "vi": "Trả bao nhiêu?",
+      "en": "How much will you pay?",
+      "ask": "She wants 120,000 for a bag of oranges. You'd pay 80,000. Pick your answer.",
+      "options": [
+        "Tám mươi nghìn.",
+        "Tám nghìn.",
+        "Một trăm hai."
+      ],
+      "answer": "Tám mươi nghìn.",
+      "note": "tám mươi: eighty (in the market often tám chục); tám nghìn would be 8,000, a joke offer.",
+      "replies": {
+        "Tám mươi nghìn.": {
+          "who": "Seller",
+          "vi": "Thôi, chín mươi!",
+          "en": "Come on, ninety!"
+        },
+        "Tám nghìn.": {
+          "who": "Seller",
+          "vi": "Tám nghìn à? Đùa à!",
+          "en": "Eight thousand? Are you joking!"
+        },
+        "Một trăm hai.": {
+          "who": "Seller",
+          "vi": "Ừ, một trăm hai!",
+          "en": "Yes, a hundred and twenty!"
+        }
+      }
+    },
+    {
+      "chain": "fruit",
+      "who": "You, at the fruit stall",
+      "picture": {
+        "kind": "icon",
+        "name": "discount"
+      },
+      "say": "90.000₫ is fine",
+      "vi": "Thôi được, chín mươi.",
+      "accept": [
+        "Thôi được, chín mươi.",
+        "Thôi được.",
+        "Chín mươi.",
+        "Thôi, chín mươi.",
+        "Được, chín mươi.",
+        "Thôi được, chín mươi nghìn.",
+        "Chín mươi nghìn.",
+        "Chín chục.",
+        "Thôi được, chín chục.",
+        "Thôi, chín chục.",
+        "Ừ, chín mươi.",
+        "Chín mươi nhé.",
+        "Thôi được, chín mươi nhé.",
+        "Được rồi."
+      ],
+      "en": "OK then, ninety.",
+      "ask": "She says chín mươi (90,000). Accept.",
+      "saves": 30000,
+      "reply": {
+        "who": "Seller",
+        "vi": "Cam đây!",
+        "en": "Your oranges!"
+      },
+      "replyMissed": {
+        "who": "Seller",
+        "vi": "Chín mươi cơ!",
+        "en": "Ninety, I said!"
+      }
+    },
+    {
+      "who": "Seller",
+      "picture": {
+        "kind": "icon",
+        "name": "sheet"
+      },
+      "vi": "Có tờ nhỏ hơn không?",
+      "en": "Got a smaller note?",
+      "ask": "You only have a 500.000₫ note. What do you answer?",
+      "options": [
+        "Không có.",
+        "Có, tờ năm trăm.",
+        "Giá bao nhiêu?"
+      ],
+      "answer": "Không có.",
+      "replies": {
+        "Không có.": {
+          "who": "Seller",
+          "vi": "Thôi được, đợi chút!",
+          "en": "OK then, wait a moment!"
+        },
+        "Có, tờ năm trăm.": {
+          "who": "Seller",
+          "vi": "Năm trăm à? Nhỏ hơn cơ!",
+          "en": "500? I said smaller!"
+        },
+        "Giá bao nhiêu?": {
+          "who": "Seller",
+          "vi": "Chín mươi!",
+          "en": "Ninety!"
+        }
+      }
+    },
+    {
+      "who": "You, at Bà's table",
+      "picture": {
+        "kind": "icon",
+        "name": "enough"
+      },
+      "say": "Bà wants to give you a third bowl. Tell her that's enough, you're full.",
+      "vi": "Thôi, no rồi.",
+      "accept": [
+        "Thôi, no rồi.",
+        "Thôi ạ, no rồi.",
+        "Thôi, cháu no rồi.",
+        "Thôi, cháu no rồi ạ.",
+        "No rồi.",
+        "Thôi ạ.",
+        "Thôi!",
+        "Cháu no rồi.",
+        "Cháu no rồi ạ.",
+        "No rồi ạ.",
+        "Thôi, no rồi ạ."
+      ],
+      "en": "That's enough, I'm full.",
+      "ask": "Say it out loud.",
+      "reply": {
+        "who": "Bà",
+        "vi": "Một bát nữa!",
+        "en": "One more bowl!"
+      }
+    }
+  ],
+  "challenge": {
+    "title": "Street challenge",
+    "text": "At a market stall, ask Giá bao nhiêu?, offer a bit less, and when they meet you halfway, say Thôi được!"
+  },
+  "stamp": {
+    "label": "Đồng",
+    "picture": {
+      "kind": "scene",
+      "name": "dong"
+    }
+  },
+  "rush": "pictures"
+}

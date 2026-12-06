@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "reviewedAt": "2026-12-05",
   "goal": "Basic conversation at a dinner table (a meal with a Hà Nội family or friends) and understanding basic street talk (sellers, waiters, drivers, neighbours) in Northern Vietnamese. Vocabulary keeps growing, and from issue 6 every issue also teaches one sentence frame and one short dialogue built from known words, alternating between the table and the street (the learner set this goal on 2026-11-22; see docs/PEDAGOGY.md, Conversation).",
   "phases": [
@@ -404,7 +404,7 @@
     {
       "id": "transport",
       "title": "Getting around town",
-      "status": "active",
+      "status": "done",
       "candidates": [
         "xe máy",
         "ô tô",
@@ -413,6 +413,13 @@
       ],
       "notes": "xe, vé, dừng, xuống from the story of Hà Nội's trams. Still: lên taught as a word, đi bộ, xe buýt numbers.",
       "lesson": "lesson-26"
+    },
+    {
+      "id": "money",
+      "title": "Haggling and paying: giá, trả, tờ, thôi",
+      "status": "active",
+      "lesson": "lesson-27",
+      "notes": "The first issue fitted to five minutes after the learner called issue 26 a chore; the fun is put in a real back-and-forth haggle."
     },
     {
       "id": "time-2",

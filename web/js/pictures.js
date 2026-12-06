@@ -1637,6 +1637,37 @@ const ICONS = {
       ${person(40, 88, 44, { fill: 'k-tint' }).ink}
       <path stroke-width="2.4" d="M56 50 C50 56 50 62 54 66 M52 62 L56 68"/>`,
   },
+  // giá: a price: a paper price tag on a string, a question mark where the number should be.
+  price: {
+    tone: 'warm',
+    seed: 401,
+    ink: `<path class="k-paper" stroke-width="2.2" d="M30 30 H96 V74 H30 L14 52 Z"/><circle class="k-pale" stroke-width="1.6" cx="28" cy="52" r="4"/>
+      <path stroke-width="1.6" d="M24 50 C14 34 20 18 34 14"/>`,
+    crisp: '<text class="k-text" x="64" y="62" font-size="24" text-anchor="middle">₫?</text>',
+  },
+  // trả: to pay: one hand passing banknotes to another.
+  pay: {
+    tone: 'leaf',
+    seed: 409,
+    ink: `<path class="k-tint" stroke-width="2" d="M40 30 L84 22 L90 52 L46 60 Z"/><path class="k-pale" stroke-width="2" d="M34 36 L78 28 L84 58 L40 66 Z"/>
+      <path class="k-paper" stroke-width="2.2" d="M8 72 C20 66 34 64 46 62 C52 62 52 70 46 72 L34 74 M8 84 C24 84 40 82 52 76"/>
+      <path class="k-paper" stroke-width="2.2" d="M112 46 C100 48 92 50 84 52 C78 54 80 60 86 60 L96 58 M112 36 C98 36 88 40 82 44"/>`,
+  },
+  // tờ: a sheet; the word for counting banknotes: three notes fanned out, one on top.
+  sheet: {
+    tone: 'cool',
+    seed: 419,
+    ink: `<path class="k-pale" stroke-width="2" d="M18 34 L86 22 L94 62 L26 74 Z"/><path class="k-tint" stroke-width="2" d="M22 42 L92 36 L94 76 L24 82 Z"/>
+      <path class="k-paper" stroke-width="2.2" d="M26 48 H98 V86 H26 Z"/><circle stroke-width="1.6" cx="62" cy="67" r="9"/>`,
+  },
+  // thôi: that's all, enough: a flat hand held over a bowl, waving off one more helping.
+  enough: {
+    tone: 'earth',
+    seed: 421,
+    ink: `<path class="k-paper" stroke-width="2.2" d="M20 62 H76 C76 80 66 88 48 88 C30 88 20 80 20 62 Z"/>
+      <path class="k-tint" stroke-width="2.2" d="M30 46 C30 40 36 38 42 38 H94 C100 38 100 46 94 46 H74 M44 38 C44 30 52 28 60 30 L72 34"/>
+      <path stroke-width="2" d="M100 24 L108 16 M104 30 L114 26 M102 18 L104 8"/>`,
+  },
 };
 
 function icon(name) {
@@ -2570,7 +2601,21 @@ function tramScene() {
   };
 }
 
-const SCENES = { phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene, trungSisters: trungSistersScene, cave: caveScene, dictionary: dictionaryScene, zodiac: zodiacScene, dienHong: dienHongScene, tram: tramScene };
+// Cover for issue 27: the money in a Hà Nội pocket: polymer notes fanned out, the big dark 500.000 on top, and a few
+// old coins nobody wanted.
+function dongScene() {
+  return {
+    tone: 'cool',
+    paper: blob(200, 124, 176, 104, 139, 11, 0.06),
+    under: '<ellipse class="k-mid" cx="200" cy="208" rx="150" ry="7"/>',
+    ink: `<path class="k-pale" stroke-width="2.2" d="M90 120 L230 70 L254 140 L114 190 Z"/><path class="k-tint" stroke-width="2.2" d="M110 110 L260 84 L272 158 L122 184 Z"/>
+      <path class="k-shade" stroke-width="2.4" d="M130 100 H290 V180 H130 Z"/><circle class="k-paper" stroke-width="2" cx="250" cy="140" r="22"/><path stroke-width="1.6" d="M146 116 H206 M146 128 H190"/>
+      <circle class="k-paper" stroke-width="2" cx="314" cy="186" r="14"/><circle class="k-paper" stroke-width="2" cx="334" cy="196" r="11"/><circle class="k-paper" stroke-width="2" cx="80" cy="190" r="12"/>`,
+    crisp: '<text class="k-text" x="210" y="172" font-size="20" text-anchor="middle">500.000</text>',
+  };
+}
+
+const SCENES = { phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene, trungSisters: trungSistersScene, cave: caveScene, dictionary: dictionaryScene, zodiac: zodiacScene, dienHong: dienHongScene, tram: tramScene, dong: dongScene };
 
 function scene(name) {
   const make = SCENES[name];

@@ -75,7 +75,7 @@ Fun was "Good" in issues 3 to 5, 9 (the haggle) and 11 (... quá! reactions), an
 
 | Format | What the learner does | Used |
 | --- | --- | --- |
-| Haggle | says counter-offers; the seller answers back; a tally of đồng saved | 9 |
+| Haggle | says counter-offers; the seller answers back; a tally of đồng saved | 9, 27 |
 | Reactions | says short exclamations in scenes (So hot! How beautiful!) | 11, 12 |
 | Ask the way | asks, hears the answer, then picks the way | 13 |
 | Order chain | orders in three turns at one stall or café (order, answer a question, pay the total); situations share `"chain"` and play in order | 14 |
