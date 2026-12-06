@@ -1,0 +1,1442 @@
+{
+ "schema": 3,
+ "resultId": "ed7f8216-ba7d-454c-8d37-9e0315ddb4d5",
+ "kind": "lesson",
+ "lessonId": "lesson-26",
+ "lessonTitle": "Ding ding",
+ "appVersion": "5",
+ "style": "paper",
+ "device": "iPhone",
+ "startedAt": "2026-12-06T00:28:33.714Z",
+ "finishedAt": "2026-12-06T00:39:42.515Z",
+ "durationSec": 669,
+ "summary": {
+  "firstTryAccuracy": 0.84,
+  "exercises": 51,
+  "bestStreak": 16,
+  "grade": "merit",
+  "speedScore": 120,
+  "speedAnswered": 10,
+  "speedCorrect": 7,
+  "bestCombo": 3
+ },
+ "article": {
+  "readSec": 13,
+  "factsShown": 0
+ },
+ "quiz": null,
+ "situations": {
+  "correct": 7,
+  "total": 8
+ },
+ "dialogues": {
+  "correct": 1,
+  "total": 1
+ },
+ "timing": {
+  "words": 25,
+  "drills": 278,
+  "conversation": 22,
+  "reallife": 85,
+  "rush": 28,
+  "article": 13,
+  "pauses": 0,
+  "longestPauseSec": 34
+ },
+ "toneMarks": "relaxed",
+ "words": [
+  {
+   "vi": "xe",
+   "en": "a vehicle (motorbike, car, bus)",
+   "failures": 2,
+   "timeSec": 9,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 3,
+   "share": 0.75,
+   "meaning": 1,
+   "form": 0.5,
+   "stars": 2,
+   "firstTry": {
+    "listen": true,
+    "spell": false,
+    "type": "perfect"
+   },
+   "attempts": 5,
+   "msMedian": 1793,
+   "known": false
+  },
+  {
+   "vi": "vé",
+   "en": "a ticket",
+   "failures": 0,
+   "timeSec": 10,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 2,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "spell": true,
+    "type": "tone"
+   },
+   "attempts": 4,
+   "msMedian": 2642,
+   "known": false
+  },
+  {
+   "vi": "dừng",
+   "en": "to stop",
+   "failures": 4,
+   "timeSec": 21,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 11,
+   "share": 0.25,
+   "meaning": 0.5,
+   "form": 0,
+   "stars": 0,
+   "firstTry": {
+    "listen": true,
+    "spell": false,
+    "type": "wrong"
+   },
+   "attempts": 7,
+   "msMedian": 2184,
+   "known": false
+  },
+  {
+   "vi": "xuống",
+   "en": "to get off, to go down",
+   "failures": 0,
+   "timeSec": 12,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 9,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "reverse": true,
+    "type": "marks"
+   },
+   "attempts": 4,
+   "msMedian": 2756,
+   "known": false
+  },
+  {
+   "vi": "cần",
+   "en": "to need",
+   "failures": 1,
+   "timeSec": 9,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 2,
+   "msMedian": 7297,
+   "known": false
+  },
+  {
+   "vi": "gần",
+   "en": "near, close by",
+   "failures": 0,
+   "timeSec": 3,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 2650,
+   "known": false
+  },
+  {
+   "vi": "to",
+   "en": "big",
+   "failures": 0,
+   "timeSec": 4,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 3951,
+   "known": false
+  },
+  {
+   "vi": "sáu",
+   "en": "six",
+   "failures": 0,
+   "timeSec": 5,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "tone"
+   },
+   "attempts": 2,
+   "msMedian": 3200,
+   "known": false
+  },
+  {
+   "vi": "bạn",
+   "en": "friend; you (to someone your own age)",
+   "failures": 0,
+   "timeSec": 5,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "tone"
+   },
+   "attempts": 2,
+   "msMedian": 2800,
+   "known": false
+  },
+  {
+   "vi": "quả",
+   "en": "fruit; also the counting word for fruit",
+   "failures": 0,
+   "timeSec": 4,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "tone"
+   },
+   "attempts": 2,
+   "msMedian": 2858,
+   "known": false
+  },
+  {
+   "vi": "cam",
+   "en": "orange (the fruit)",
+   "failures": 0,
+   "timeSec": 4,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "perfect"
+   },
+   "attempts": 2,
+   "msMedian": 2241,
+   "known": false
+  },
+  {
+   "vi": "nhăm",
+   "en": "five after the tens, a casual spoken form of lăm (as in 25)",
+   "failures": 1,
+   "timeSec": 11,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0.5,
+   "meaning": 1,
+   "form": 0,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "type": "wrong"
+   },
+   "attempts": 3,
+   "msMedian": 4040,
+   "known": false
+  },
+  {
+   "vi": "lấy",
+   "en": "to take; I'll have (at a stall or at the table)",
+   "failures": 0,
+   "timeSec": 5,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "marks"
+   },
+   "attempts": 2,
+   "msMedian": 2918,
+   "known": false
+  },
+  {
+   "vi": "điện thoại",
+   "en": "phone",
+   "failures": 0,
+   "timeSec": 10,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "marks"
+   },
+   "attempts": 2,
+   "msMedian": 7819,
+   "known": false
+  },
+  {
+   "vi": "món",
+   "en": "a dish (of food)",
+   "failures": 1,
+   "timeSec": 10,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0.5,
+   "meaning": 0,
+   "form": 1,
+   "stars": 1,
+   "firstTry": {
+    "listen": false,
+    "type": "tone"
+   },
+   "attempts": 3,
+   "msMedian": 3117,
+   "known": false
+  },
+  {
+   "vi": "tuổi",
+   "en": "age, years old; the animal of your birth year",
+   "failures": 1,
+   "timeSec": 23,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0.5,
+   "meaning": 1,
+   "form": 0,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "type": "wrong"
+   },
+   "attempts": 3,
+   "msMedian": 7726,
+   "known": false
+  },
+  {
+   "vi": "tám",
+   "en": "eight",
+   "failures": 0,
+   "timeSec": 9,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "tone"
+   },
+   "attempts": 2,
+   "msMedian": 6717,
+   "known": false
+  },
+  {
+   "vi": "hai",
+   "en": "two",
+   "failures": 0,
+   "timeSec": 5,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "perfect"
+   },
+   "attempts": 2,
+   "msMedian": 3011,
+   "known": false
+  },
+  {
+   "vi": "thịt",
+   "en": "meat",
+   "failures": 1,
+   "timeSec": 12,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0.5,
+   "meaning": 1,
+   "form": 0,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "type": "wrong"
+   },
+   "attempts": 3,
+   "msMedian": 3250,
+   "known": false
+  }
+ ],
+ "warmup": [],
+ "toneConfusions": [
+  {
+   "target": "xe",
+   "chose": "xé"
+  },
+  {
+   "target": "dừng",
+   "chose": "dựng"
+  },
+  {
+   "target": "xe",
+   "chose": "xé"
+  },
+  {
+   "target": "dừng",
+   "chose": "dựng"
+  }
+ ],
+ "meaningConfusions": [
+  {
+   "target": "dừng",
+   "chose": "a ticket",
+   "t": "listen"
+  },
+  {
+   "target": "món",
+   "chose": "to need",
+   "t": "listen"
+  },
+  {
+   "target": "cần",
+   "chose": "this (right here)",
+   "t": "listen"
+  },
+  {
+   "target": "Cần vé không?",
+   "chose": "near, close by",
+   "t": "speed"
+  },
+  {
+   "target": "Gần đây.",
+   "chose": "Stop here!",
+   "t": "speed"
+  },
+  {
+   "target": "gần",
+   "chose": "Near here.",
+   "t": "speed"
+  }
+ ],
+ "typed": [
+  {
+   "target": "vé",
+   "answer": "ve",
+   "grade": "tone",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1553
+  },
+  {
+   "target": "xuống",
+   "answer": "xuong",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1577
+  },
+  {
+   "target": "dừng",
+   "answer": "duong",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 3336,
+   "deletes": 1
+  },
+  {
+   "target": "xe",
+   "answer": "xe",
+   "grade": "perfect",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1348
+  },
+  {
+   "target": "dừng",
+   "answer": "dừng",
+   "grade": "perfect",
+   "tiles": true,
+   "retry": true
+  },
+  {
+   "target": "món",
+   "answer": "mon",
+   "grade": "tone",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1800
+  },
+  {
+   "target": "sáu",
+   "answer": "sau",
+   "grade": "tone",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1576,
+   "dictation": true
+  },
+  {
+   "target": "hai",
+   "answer": "hai",
+   "grade": "perfect",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 2451
+  },
+  {
+   "target": "thịt",
+   "answer": "thic",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 2179,
+   "dictation": true
+  },
+  {
+   "target": "tám",
+   "answer": "tam",
+   "grade": "tone",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1986
+  },
+  {
+   "target": "tuổi",
+   "answer": "tuli",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 4641,
+   "dictation": true
+  },
+  {
+   "target": "quả",
+   "answer": "qua",
+   "grade": "tone",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 2266
+  },
+  {
+   "target": "thịt",
+   "answer": "thịt",
+   "grade": "perfect",
+   "tiles": true,
+   "retry": true
+  },
+  {
+   "target": "lấy",
+   "answer": "lay",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1890,
+   "dictation": true
+  },
+  {
+   "target": "tuổi",
+   "answer": "tuổi",
+   "grade": "perfect",
+   "tiles": true,
+   "retry": true
+  },
+  {
+   "target": "cam",
+   "answer": "cam",
+   "grade": "perfect",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1365
+  },
+  {
+   "target": "bạn",
+   "answer": "ban",
+   "grade": "tone",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1565,
+   "dictation": true
+  },
+  {
+   "target": "điện thoại",
+   "answer": "dien thoai",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1368,
+   "deletes": 4
+  },
+  {
+   "target": "nhăm",
+   "answer": "ngham",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1606,
+   "deletes": 1,
+   "dictation": true
+  },
+  {
+   "target": "nhăm",
+   "answer": "nhăm",
+   "grade": "perfect",
+   "tiles": true,
+   "retry": true
+  }
+ ],
+ "feedback": {
+  "difficulty": null,
+  "fun": "Boring",
+  "article": "Interesting",
+  "hardest": [
+   "dừng",
+   "nhăm",
+   "món",
+   "tuổi",
+   "thịt"
+  ],
+  "wantNext": "Can you make the lessons more fun somehow, i’m starting to find them a chore to do, need something more entertaining",
+  "note": null
+ },
+ "events": [
+  {
+   "t": "meet",
+   "w": "xe",
+   "ms": 3351
+  },
+  {
+   "t": "meet",
+   "w": "vé",
+   "ms": 1822
+  },
+  {
+   "t": "listen",
+   "w": "vé",
+   "ok": true,
+   "a": "a ticket",
+   "ms": 1634
+  },
+  {
+   "t": "listen",
+   "w": "xe",
+   "ok": true,
+   "a": "a vehicle (motorbike, car, bus)",
+   "ms": 2250
+  },
+  {
+   "t": "story",
+   "w": "xe",
+   "ms": 11818
+  },
+  {
+   "t": "meet",
+   "w": "dừng",
+   "ms": 10734
+  },
+  {
+   "t": "meet",
+   "w": "xuống",
+   "ms": 9000
+  },
+  {
+   "t": "listen",
+   "w": "dừng",
+   "ok": false,
+   "a": "a ticket",
+   "ms": 2483
+  },
+  {
+   "t": "listen",
+   "w": "xuống",
+   "ok": true,
+   "a": "to get off, to go down",
+   "ms": 1633
+  },
+  {
+   "t": "listen",
+   "w": "dừng",
+   "ok": true,
+   "a": "to stop",
+   "ms": 1933,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "to",
+   "ok": true,
+   "a": "big",
+   "ms": 3951
+  },
+  {
+   "t": "listen",
+   "w": "dừng",
+   "ok": true,
+   "a": "to stop",
+   "ms": 1899
+  },
+  {
+   "t": "listen",
+   "w": "gần",
+   "ok": true,
+   "a": "near, close by",
+   "ms": 2650
+  },
+  {
+   "t": "listen",
+   "w": "vé",
+   "ok": true,
+   "a": "a ticket",
+   "ms": 4801
+  },
+  {
+   "t": "listen",
+   "w": "xe",
+   "ok": true,
+   "a": "a vehicle (motorbike, car, bus)",
+   "ms": 1917
+  },
+  {
+   "t": "listen",
+   "w": "xuống",
+   "ok": true,
+   "a": "to get off, to go down",
+   "ms": 5517
+  },
+  {
+   "t": "listen",
+   "w": "cần",
+   "ok": true,
+   "a": "to need",
+   "ms": 7297
+  },
+  {
+   "t": "spell",
+   "w": "vé",
+   "ok": true,
+   "a": "vé",
+   "ms": 1298
+  },
+  {
+   "t": "spell",
+   "w": "xe",
+   "ok": false,
+   "a": "xé",
+   "ms": 1482
+  },
+  {
+   "t": "spell",
+   "w": "dừng",
+   "ok": false,
+   "a": "dựng",
+   "ms": 2184
+  },
+  {
+   "t": "reverse",
+   "w": "xuống",
+   "ok": true,
+   "a": "xuống",
+   "ms": 1717
+  },
+  {
+   "t": "type",
+   "w": "vé",
+   "ok": true,
+   "g": "tone",
+   "a": "ve",
+   "ms": 2642,
+   "hints": 0,
+   "firstKeyMs": 1553
+  },
+  {
+   "t": "marks",
+   "w": "vé",
+   "ok": false,
+   "a": "vè",
+   "ms": 5945
+  },
+  {
+   "t": "spell",
+   "w": "xe",
+   "ok": false,
+   "a": "xé",
+   "ms": 1416,
+   "retry": true
+  },
+  {
+   "t": "spell",
+   "w": "dừng",
+   "ok": false,
+   "a": "dựng",
+   "ms": 2167,
+   "retry": true
+  },
+  {
+   "t": "type",
+   "w": "xuống",
+   "ok": true,
+   "g": "marks",
+   "a": "xuong",
+   "ms": 2756,
+   "hints": 0,
+   "firstKeyMs": 1577
+  },
+  {
+   "t": "marks",
+   "w": "xuống",
+   "ok": false,
+   "a": "xuồng",
+   "ms": 5019
+  },
+  {
+   "t": "type",
+   "w": "dừng",
+   "ok": false,
+   "g": "wrong",
+   "a": "duong",
+   "ms": 6964,
+   "hints": 0,
+   "firstKeyMs": 3336,
+   "deletes": 1
+  },
+  {
+   "t": "type",
+   "w": "xe",
+   "ok": true,
+   "g": "perfect",
+   "a": "xe",
+   "ms": 1793,
+   "hints": 0,
+   "firstKeyMs": 1348
+  },
+  {
+   "t": "type",
+   "w": "dừng",
+   "g": "perfect",
+   "a": "dừng",
+   "ms": 3718,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "listen",
+   "w": "cam",
+   "ok": true,
+   "a": "orange (the fruit)",
+   "ms": 1918
+  },
+  {
+   "t": "listen",
+   "w": "thịt",
+   "ok": true,
+   "a": "meat",
+   "ms": 5472,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "bạn",
+   "ok": true,
+   "a": "friend; you (to someone your own age)",
+   "ms": 2800
+  },
+  {
+   "t": "listen",
+   "w": "lấy",
+   "ok": true,
+   "a": "to take; I'll have (at a stall or at the table)",
+   "ms": 2500
+  },
+  {
+   "t": "listen",
+   "w": "tám",
+   "ok": true,
+   "a": "eight",
+   "ms": 6717
+  },
+  {
+   "t": "listen",
+   "w": "sáu",
+   "ok": true,
+   "a": "six",
+   "ms": 1431
+  },
+  {
+   "t": "listen",
+   "w": "tuổi",
+   "ok": true,
+   "a": "age, years old; the animal of your birth year",
+   "ms": 7726
+  },
+  {
+   "t": "listen",
+   "w": "món",
+   "ok": false,
+   "a": "to need",
+   "ms": 4434
+  },
+  {
+   "t": "listen",
+   "w": "nhăm",
+   "ok": true,
+   "a": "five after the tens, a casual spoken form of lăm (as in 25)",
+   "ms": 1899
+  },
+  {
+   "t": "listen",
+   "w": "hai",
+   "ok": true,
+   "a": "two",
+   "ms": 1668
+  },
+  {
+   "t": "listen",
+   "w": "quả",
+   "ok": true,
+   "a": "fruit; also the counting word for fruit",
+   "ms": 1551
+  },
+  {
+   "t": "listen",
+   "w": "món",
+   "ok": true,
+   "a": "a dish (of food)",
+   "ms": 3117,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "điện thoại",
+   "ok": true,
+   "a": "phone",
+   "ms": 2150
+  },
+  {
+   "t": "type",
+   "w": "món",
+   "ok": true,
+   "g": "tone",
+   "a": "mon",
+   "ms": 2642,
+   "hints": 0,
+   "firstKeyMs": 1800
+  },
+  {
+   "t": "marks",
+   "w": "món",
+   "ok": false,
+   "a": "mòn",
+   "ms": 5692
+  },
+  {
+   "t": "type",
+   "w": "sáu",
+   "ok": true,
+   "g": "tone",
+   "a": "sau",
+   "ms": 3200,
+   "dictation": true,
+   "hints": 0,
+   "firstKeyMs": 1576
+  },
+  {
+   "t": "marks",
+   "w": "sáu",
+   "ok": false,
+   "a": "sau",
+   "ms": 5767
+  },
+  {
+   "t": "type",
+   "w": "hai",
+   "ok": true,
+   "g": "perfect",
+   "a": "hai",
+   "ms": 3011,
+   "hints": 0,
+   "firstKeyMs": 2451
+  },
+  {
+   "t": "type",
+   "w": "thịt",
+   "ok": false,
+   "g": "wrong",
+   "a": "thic",
+   "ms": 3250,
+   "dictation": true,
+   "hints": 0,
+   "firstKeyMs": 2179
+  },
+  {
+   "t": "type",
+   "w": "tám",
+   "ok": true,
+   "g": "tone",
+   "a": "tam",
+   "ms": 2628,
+   "hints": 0,
+   "firstKeyMs": 1986
+  },
+  {
+   "t": "marks",
+   "w": "tám",
+   "ok": false,
+   "a": "tạm",
+   "ms": 4533
+  },
+  {
+   "t": "type",
+   "w": "tuổi",
+   "ok": false,
+   "g": "wrong",
+   "a": "tuli",
+   "ms": 5703,
+   "dictation": true,
+   "plays": 1,
+   "hints": 0,
+   "firstKeyMs": 4641
+  },
+  {
+   "t": "type",
+   "w": "quả",
+   "ok": true,
+   "g": "tone",
+   "a": "qua",
+   "ms": 2858,
+   "hints": 0,
+   "firstKeyMs": 2266
+  },
+  {
+   "t": "marks",
+   "w": "quả",
+   "ok": false,
+   "a": "quà",
+   "ms": 4275
+  },
+  {
+   "t": "type",
+   "w": "thịt",
+   "g": "perfect",
+   "a": "thịt",
+   "ms": 3124,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "type",
+   "w": "lấy",
+   "ok": true,
+   "g": "marks",
+   "a": "lay",
+   "ms": 2918,
+   "dictation": true,
+   "hints": 0,
+   "firstKeyMs": 1890
+  },
+  {
+   "t": "marks",
+   "w": "lấy",
+   "ok": true,
+   "a": "lấy",
+   "ms": 5871
+  },
+  {
+   "t": "type",
+   "w": "tuổi",
+   "g": "perfect",
+   "a": "tuổi",
+   "ms": 9706,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "type",
+   "w": "cam",
+   "ok": true,
+   "g": "perfect",
+   "a": "cam",
+   "ms": 2241,
+   "hints": 0,
+   "firstKeyMs": 1365
+  },
+  {
+   "t": "type",
+   "w": "bạn",
+   "ok": true,
+   "g": "tone",
+   "a": "ban",
+   "ms": 2155,
+   "dictation": true,
+   "hints": 0,
+   "firstKeyMs": 1565
+  },
+  {
+   "t": "marks",
+   "w": "bạn",
+   "ok": true,
+   "a": "bạn",
+   "ms": 3495
+  },
+  {
+   "t": "type",
+   "w": "điện thoại",
+   "ok": true,
+   "g": "marks",
+   "a": "dien thoai",
+   "ms": 7819,
+   "hints": 0,
+   "firstKeyMs": 1368,
+   "deletes": 4
+  },
+  {
+   "t": "marks",
+   "w": "điện thoại",
+   "ok": true,
+   "a": "điện thoại",
+   "ms": 14593
+  },
+  {
+   "t": "type",
+   "w": "nhăm",
+   "ok": false,
+   "g": "wrong",
+   "a": "ngham",
+   "ms": 5508,
+   "dictation": true,
+   "hints": 0,
+   "firstKeyMs": 1606,
+   "deletes": 1
+  },
+  {
+   "t": "type",
+   "w": "nhăm",
+   "g": "perfect",
+   "a": "nhăm",
+   "ms": 4040,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "listen",
+   "w": "hiểu",
+   "ok": true,
+   "a": "to understand",
+   "ms": 2317,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "nói",
+   "ok": true,
+   "a": "to speak, to say",
+   "ms": 1264,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "này",
+   "ok": true,
+   "a": "this (right here)",
+   "ms": 2301,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "cần",
+   "ok": false,
+   "a": "this (right here)",
+   "ms": 1399,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "xe buýt",
+   "ok": true,
+   "a": "a bus",
+   "ms": 5617
+  },
+  {
+   "t": "listen",
+   "w": "Lên xe!",
+   "ok": true,
+   "a": "Get on!",
+   "ms": 7017
+  },
+  {
+   "t": "listen",
+   "w": "xe máy",
+   "ok": true,
+   "a": "a motorbike",
+   "ms": 2087
+  },
+  {
+   "t": "listen",
+   "w": "Xe to quá!",
+   "ok": true,
+   "a": "What a big bus!",
+   "ms": 3847
+  },
+  {
+   "t": "listen",
+   "w": "Hai vé.",
+   "ok": true,
+   "a": "Two tickets.",
+   "ms": 1858
+  },
+  {
+   "t": "listen",
+   "w": "Gần đây.",
+   "ok": true,
+   "a": "Near here.",
+   "ms": 4680
+  },
+  {
+   "t": "listen",
+   "w": "Cần vé không?",
+   "ok": true,
+   "a": "Need a ticket?",
+   "ms": 4045
+  },
+  {
+   "t": "listen",
+   "w": "Dừng đây!",
+   "ok": true,
+   "a": "Stop here!",
+   "ms": 4623
+  },
+  {
+   "t": "dialogue",
+   "w": "At the bus stop",
+   "ok": true,
+   "a": "Vé bao nhiêu?",
+   "ms": 22336
+  },
+  {
+   "t": "say",
+   "w": "You and a friend want to go in. Ask for two tickets.",
+   "ok": true,
+   "g": "tone",
+   "a": "hai ve",
+   "ms": 6561
+  },
+  {
+   "t": "situation",
+   "w": "Dừng đâu?",
+   "ok": true,
+   "a": "Gần chợ.",
+   "ms": 10963
+  },
+  {
+   "t": "say",
+   "w": "There's the market. Tell the driver to stop here.",
+   "ok": true,
+   "g": "tone",
+   "a": "dừng đầy",
+   "ms": 10365,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Đi xe gì?",
+   "ok": true,
+   "a": "Xe ôm.",
+   "ms": 17974
+  },
+  {
+   "t": "situation",
+   "w": "Mấy vé?",
+   "ok": true,
+   "a": "16.000₫",
+   "ms": 14931
+  },
+  {
+   "t": "say",
+   "w": "Your friend asks what the bus costs. Read it off the board.",
+   "ok": true,
+   "g": "tone",
+   "a": "tam nghìn",
+   "ms": 10214,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Xuống không?",
+   "ok": true,
+   "a": "Xuống!",
+   "ms": 4238
+  },
+  {
+   "t": "situation",
+   "w": "Xe đến rồi!",
+   "ok": false,
+   "a": "Stop here!",
+   "ms": 9268
+  },
+  {
+   "t": "speed",
+   "w": "Cần vé không?",
+   "ok": false,
+   "a": "near, close by",
+   "ms": 5679
+  },
+  {
+   "t": "speed",
+   "w": "Xe to quá!",
+   "ok": true,
+   "a": "What a big bus!",
+   "ms": 1947
+  },
+  {
+   "t": "speed",
+   "w": "Dừng đây!",
+   "ok": true,
+   "a": "Stop here!",
+   "ms": 3394
+  },
+  {
+   "t": "speed",
+   "w": "xe buýt",
+   "ok": true,
+   "a": "a bus",
+   "ms": 2524
+  },
+  {
+   "t": "speed",
+   "w": "Gần đây.",
+   "ok": false,
+   "a": "Stop here!",
+   "ms": 3178
+  },
+  {
+   "t": "speed",
+   "w": "Cần vé không?",
+   "ok": true,
+   "a": "Need a ticket?",
+   "ms": 1990
+  },
+  {
+   "t": "speed",
+   "w": "Cần vé không?",
+   "ok": true,
+   "a": "Need a ticket?",
+   "ms": 1953
+  },
+  {
+   "t": "speed",
+   "w": "gần",
+   "ok": false,
+   "a": "Near here.",
+   "ms": 2320
+  },
+  {
+   "t": "speed",
+   "w": "Xe to quá!",
+   "ok": true,
+   "a": "What a big bus!",
+   "ms": 2110
+  },
+  {
+   "t": "speed",
+   "w": "Xe to quá!",
+   "ok": true,
+   "a": "What a big bus!",
+   "ms": 2895
+  }
+ ],
+ "issue": 87
+}

@@ -47,7 +47,7 @@ Put this list in the plan and in the lesson log entry under "What changes and wh
 
 Plan the story and the words together (docs/PEDAGOGY.md, New words belong to the story): at least two new words come from the story or its subject, each with a beat tied to it.
 
-The app adds up to 12 words due for review to every issue when it starts (a Words coming back part, about two answers each; docs/PEDAGOGY.md), so the issue's own part, which `plan.mjs` counts, should stay near 35 answers. List the issue's own `review` words only for words it uses in context.
+The app adds up to 12 words due for review to every issue when it starts (a Words coming back part, about two answers each; docs/PEDAGOGY.md), so the issue's own part, which `plan.mjs` counts, should stay near 30 answers; the app then fits the whole issue to about five and a half minutes (docs/PEDAGOGY.md, Five minutes), trimming drills first. List the issue's own `review` words only for words it uses in context.
 
 Write a short plan before any content and show it in your final message:
 

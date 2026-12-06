@@ -8,7 +8,7 @@ import { dueWords, nextDue, INTERVAL_DAYS, ROUND, reviewRound } from './srs.js';
 // How many words due for review an issue takes in; the rest come in the next issue, or on the review desk when no issue is waiting.
 const DUE_IN_ISSUE = 12;
 import { deckFromResult } from './deck.js';
-import { lessonSteps, reviewSteps, runSession, stampHTML } from './lesson.js';
+import { lessonSteps, reviewSteps, runSession, stampHTML, fitToTime } from './lesson.js';
 import { queue, flush, testToken, pullResults, queueFeedback, REPO } from './sync.js';
 import { picture } from './pictures.js';
 import { pushSupport, currentSubscription, enablePush, disablePush, loadPushKeys } from './push.js';
@@ -315,7 +315,8 @@ function startSession(kind, lesson, opts = {}) {
     }
     // A sound clinic: taught words, each with the word the learner turns it into (lesson.spell).
     const spell = (lesson.spell || []).map((x) => ({ w: WORDS.get(nfc(x.vi)), contrast: x.contrast })).filter((x) => x.w && !KNOWN.has(nfc(x.w.vi))).map((x) => ({ ...x.w, contrast: x.contrast }));
-    steps = lessonSteps(lesson, { review, warmup, mixups, due, spell });
+    // Fitted to about five minutes (the learner's request, 2026-12-06): drills are trimmed first.
+    steps = fitToTime(lessonSteps(lesson, { review, warmup, mixups, due, spell }));
     extraAudio = [...mixups.flatMap((m) => [m.a.vi, m.b.vi]), ...spell.flatMap((w) => [w.vi, ...w.contrast.map((c) => c.vi)])];
     const counted = new Set([...lesson.words, ...review, ...due].map((w) => nfc(w.vi)));
     words = [...lesson.words, ...review, ...due, ...spell.filter((w) => !counted.has(nfc(w.vi)))];
@@ -458,7 +459,7 @@ function home() {
 
   let reviewHTML;
   const waiting = current && states[currentIdx] === 'open';
-  if (due.length && waiting) reviewHTML = `<div class="review-text"><div class="label">Review desk</div><p><b>${due.length} word${due.length === 1 ? '' : 's'}</b> due: ${due.length > DUE_IN_ISSUE ? `${DUE_IN_ISSUE} of them come` : due.length === 1 ? 'it comes' : 'they come'} back inside issue ${current.number}, so there is nothing to review separately.</p></div>`;
+  if (due.length && waiting) reviewHTML = `<div class="review-text"><div class="label">Review desk</div><p>Nothing to review separately: words from earlier issues come back inside issue ${current.number}, the weakest first, a few each time.</p></div>`;
   else if (due.length > ROUND) reviewHTML = `<div class="review-text"><div class="label">Review desk</div><p><b>${due.length} words</b> due today. Reviews go in rounds of ${ROUND}, weakest first: do one now, the next one later.</p></div><a class="btn primary small" href="#/review">Review ${ROUND}</a>`;
   else if (due.length) reviewHTML = `<div class="review-text"><div class="label">Review desk</div><p><b>${due.length} word${due.length === 1 ? '' : 's'}</b> due today, before they fade.</p></div><a class="btn primary small" href="#/review">Review</a>`;
   else if (nd) reviewHTML = `<div class="review-text"><div class="label">Review desk</div><p>All caught up. Next review ${esc(relative(nd))}.</p></div>`;

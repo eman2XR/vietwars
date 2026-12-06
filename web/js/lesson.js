@@ -1,7 +1,7 @@
 // Runs a lesson (an issue of the magazine) or a review: builds the sequence, renders each step and records every answer.
 
 import { colorize, contourSVG, tonesOf, syllableTone, TONES, grade, escapeHTML as esc, nfc, applyKey, withTone, tokens, stripAll } from './vi.js';
-import { play, playAll, stop } from './audio.js';
+import { play, playAll, stop, hasClip } from './audio.js';
 import { picture } from './pictures.js';
 
 const SPEAKER =
@@ -121,6 +121,53 @@ export function sayTiles(vi) {
   return shuffle([...words, ...extra]);
 }
 
+// How long a session took, as the results screen shows it: "5 min 12 s".
+export function minutesText(ms) {
+  const sec = Math.round(ms / 1000);
+  const m = Math.floor(sec / 60);
+  return m ? `${m} min ${String(sec % 60).padStart(2, '0')} s` : `${sec} s`;
+}
+
+// Seconds each screen takes, from the learner's own sessions (issues 22 to 26: about 7 s a question including feedback;
+// these run about a tenth over the measured time, so the target of 360 is about five and a half real minutes).
+const STEP_SECONDS = { feature: 15, stage: 3, story: 12, meet: 10, listen: 6, reverse: 6, spell: 6, type: 11, mixup: 6, grammar: 12, dialogue: 35, situation: 15, say: 20, speedIntro: 5, speed: SPEED_SECONDS + 5, results: 10, feedback: 10 };
+export function estimateSeconds(steps) {
+  return steps.reduce((t, st) => t + (STEP_SECONDS[st.type] ?? 6) + (st.type === 'stage' && st.beat ? STEP_SECONDS.story : 0), 0);
+}
+
+// Fits an issue to about five minutes (the learner asked for 5 minutes, give or take one or two, on 2026-12-06): drills
+// are trimmed first, in this order, and the story, conversation and real-life scenes stay.
+export const TARGET_SECONDS = 360;
+export function fitToTime(steps, { target = TARGET_SECONDS, minDue = 3 } = {}) {
+  let out = [...steps];
+  const over = () => estimateSeconds(out) > target;
+  const dropWhere = (test, keep = 0) => {
+    let kept = 0;
+    for (let i = out.length - 1; i >= 0 && over(); i--) {
+      if (!test(out[i])) continue;
+      if (kept < keep) { kept += 1; continue; }
+      out.splice(i, 1);
+    }
+  };
+  // Due words beyond the first few, then their typing; keep at least minDue of them, heard.
+  const dueWords = [...new Set(out.filter((st) => st.due).map((st) => st.word.vi))];
+  dropWhere((st) => st.due && st.type === 'type');
+  for (const vi of dueWords.slice(minDue).reverse()) if (over()) out = out.filter((st) => !(st.due && st.word.vi === vi));
+  dropWhere((st) => st.combo, 1);
+  dropWhere((st) => st.practice);
+  dropWhere((st) => st.type === 'reverse');
+  dropWhere((st) => st.review, 2);
+  dropWhere((st) => st.type === 'spell' && !st.clinic);
+  // Real life: at most six moments, dropping lone questions first, then lone lines to say; chains stay whole.
+  const realLife = () => out.filter((st) => (st.type === 'situation' || st.type === 'say') && st.sit !== false).length;
+  for (const test of [(st) => st.type === 'situation' && !st.word?.chain, (st) => st.type === 'say' && !st.word?.chain]) {
+    for (let i = out.length - 1; i >= 0 && over() && realLife() > 6; i--) if (test(out[i])) out.splice(i, 1);
+  }
+  // A stage left with nothing after it before the next stage (and no story beat) goes too.
+  out = out.filter((st, i) => !(st.type === 'stage' && !st.beat && (!out[i + 1] || out[i + 1].type === 'stage')));
+  return out;
+}
+
 // Four tones to choose from in a tone rush: the right one and three others, never hỏi together with huyền (the
 // audio voice's hỏi falls like huyền, so that pair cannot be told apart by ear here).
 export function toneChoices(tone) {
@@ -238,7 +285,8 @@ export function lessonSteps(lesson, { review = [], warmup = [], mixups = [], due
     offset += part.length;
     steps.push({ type: 'stage', beat: looseBeat(), title: parts.length > 1 ? `Practise part ${pi + 1}` : 'Practise', text: 'Listen and pick the meaning, pick the spelling you hear, then type from memory.' });
     steps.push(...storySteps());
-    shuffle(practise).forEach((w) => steps.push({ type: 'listen', word: w, pool }));
+    const reviewSet = new Set(review.map((w) => w.vi));
+    shuffle(practise).forEach((w) => steps.push({ type: 'listen', word: w, pool, ...(reviewSet.has(w.vi) ? { review: true } : { practice: true }) }));
     const spellers = new Set(shuffle(part.filter((w) => w.contrast?.length)).slice(0, MAX_SPELL).map((w) => w.vi));
     shuffle(part).forEach((w) => steps.push(spellers.has(w.vi) ? { type: 'spell', word: w } : { type: 'reverse', word: w, pool: part.length >= 4 ? part : pool }));
     // Review words are only heard here; typing them from memory belongs to the spaced reviews.
@@ -250,16 +298,16 @@ export function lessonSteps(lesson, { review = [], warmup = [], mixups = [], due
     const duePool = [...due, ...words, ...review];
     steps.push({ type: 'stage', beat: looseBeat(), title: 'Words coming back', text: `${due.length} word${due.length === 1 ? '' : 's'} from earlier issues, due today. Pick the meaning, then type ${due.length === 1 ? 'it' : 'each one'}.` });
     steps.push(...storySteps());
-    shuffle(due).forEach((w) => steps.push({ type: 'listen', word: w, pool: duePool }));
-    shuffle(due).forEach((w, i) => steps.push({ type: 'type', word: w, dictation: i % 2 === 1 }));
+    shuffle(due).forEach((w) => steps.push({ type: 'listen', word: w, pool: duePool, due: true }));
+    shuffle(due).forEach((w, i) => steps.push({ type: 'type', word: w, dictation: i % 2 === 1, due: true }));
   }
   // A sound clinic (lesson.spell): words the learner keeps misspelling, each heard against the word they turn into.
   if (spell.length) {
     steps.push({ type: 'stage', beat: looseBeat(), title: 'Sound clinic', text: 'Listen: which one is it? Then type it.' });
     steps.push(...storySteps());
-    shuffle(spell).forEach((w) => steps.push({ type: 'spell', word: w }));
+    shuffle(spell).forEach((w) => steps.push({ type: 'spell', word: w, clinic: true }));
     // The slips happen when typing from memory, so each word is then typed from its meaning.
-    shuffle(spell).forEach((w) => steps.push({ type: 'type', word: w }));
+    shuffle(spell).forEach((w) => steps.push({ type: 'type', word: w, clinic: true }));
   }
   // A clinic's mix-ups: pairs the learner has taken for each other, side by side and then told apart by ear.
   if (mixups.length) {
@@ -431,6 +479,8 @@ export function runSession(root, session, onDone, onQuit) {
     i: 0,
     events: [],
     started: Date.now(),
+    activeMs: 0,
+    lastTick: Date.now(),
     known: new Set(),
     streak: 0,
     bestStreak: 0,
@@ -464,6 +514,7 @@ export function runSession(root, session, onDone, onQuit) {
       known: [...S.known],
       met: [...S.met],
       started: S.started,
+      activeMs: S.activeMs,
       streak: S.streak,
       bestStreak: S.bestStreak,
       quiz: S.quiz,
@@ -512,6 +563,8 @@ export function runSession(root, session, onDone, onQuit) {
     S.known = new Set(data.known || []);
     S.met = new Set(data.met || []);
     S.started = data.started || Date.now();
+    S.activeMs = data.activeMs || 0;
+    S.lastTick = Date.now();
     S.streak = data.streak || 0;
     S.bestStreak = data.bestStreak || 0;
     S.quiz = data.quiz || { correct: 0, total: 0 };
@@ -529,6 +582,7 @@ export function runSession(root, session, onDone, onQuit) {
       startedAt: new Date(S.started).toISOString(),
       finishedAt: new Date().toISOString(),
       durationSec: Math.round((Date.now() - S.started) / 1000),
+      activeSec: Math.round(S.activeMs / 1000),
       known: [...S.known],
       speed: S.speed,
       summary: sum,
@@ -666,8 +720,16 @@ export function runSession(root, session, onDone, onQuit) {
     onDone(payload(feedback));
   }
 
+  // Active time: the time on each screen, each counted up to 90 seconds, so a break does not count.
+  function tick() {
+    const now = Date.now();
+    S.activeMs += Math.min(now - S.lastTick, 90000);
+    S.lastTick = now;
+  }
+
   function render() {
     const step = S.steps[S.i];
+    tick();
     // Closing the keyboard before the next screen: on iOS a sticky Continue bar otherwise stays pinned to the
     // keyboard-shortened viewport, in the middle of the screen over the answer.
     if (document.activeElement && document.activeElement !== document.body) document.activeElement.blur?.();
@@ -712,7 +774,9 @@ export function runSession(root, session, onDone, onQuit) {
     const r = replies && replies[chosen];
     if (!r) return false;
     stage.querySelector('.feedback-slot').insertAdjacentHTML('afterbegin', `<div class="say-reply"><span class="who">${esc(r.who || '')}</span> <span class="vi">${colorize(r.vi)}</span> ${sayButton(r.vi, 'Play')}<span class="en">${esc(r.en || '')}</span></div>`);
-    play(r.vi);
+    // The learner's own answer is spoken first, then the reply (asked for on 2026-12-06).
+    if (VIET.test(chosen) || hasClip(chosen)) playAll([chosen, r.vi]);
+    else play(r.vi);
     return true;
   }
 
@@ -1396,6 +1460,7 @@ export function runSession(root, session, onDone, onQuit) {
         stop();
         next();
       };
+      const recent = [];
       const ask = () => {
         // Picture rush (lesson.rush === 'pictures'): tap the picture for the word heard, among words that have one.
         const pictures = lesson?.rush === 'pictures';
@@ -1404,7 +1469,12 @@ export function runSession(root, session, onDone, onQuit) {
         const single = step.pool.filter((w) => tokens(w.vi).length === 1);
         const useTones = toneRush && single.length >= 3;
         const pool = useTones ? single : pictures ? step.pool.filter((w) => w.picture) : step.pool;
-        const target = pick(pool.length >= 3 ? pool : step.pool);
+        // Never the same word twice in a row, nor one of the last two asked (the learner noticed repeats, 2026-12-06).
+        const from = pool.length >= 3 ? pool : step.pool;
+        const fresh = from.filter((w) => !recent.includes(w.vi));
+        const target = pick(fresh.length ? fresh : from);
+        recent.push(target.vi);
+        if (recent.length > Math.min(2, from.length - 1)) recent.shift();
         const usePics = pictures && pool.length >= 3;
         const opts = useTones ? toneChoices(tonesOf(target.vi)[0]) : choices(target, usePics ? pool : step.pool, 'en');
         const answer = useTones ? tonesOf(target.vi)[0] : target.en;
@@ -1482,6 +1552,7 @@ export function runSession(root, session, onDone, onQuit) {
           </div>
         </div>
         <div class="stats">
+          <div><b>${minutesText(S.activeMs)}</b><span>time</span></div>
           <div><b>${pct}%</b><span>first try</span></div>
           <div><b>${S.bestStreak}</b><span>best streak</span></div>
           ${S.quiz.total ? `<div><b>${S.quiz.correct}/${S.quiz.total}</b><span>quiz</span></div>` : ''}

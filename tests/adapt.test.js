@@ -200,3 +200,28 @@ test('a sound clinic hears each listed word against the word it turns into', asy
     assert.ok(steps.some((s) => s.type === 'type' && s.word === w && !s.dictation), `${w.vi} typed from meaning`);
   }
 });
+
+test('an issue is fitted to about five minutes: drills go first, scenes and the story stay', async () => {
+  const { lessonSteps, fitToTime, estimateSeconds, TARGET_SECONDS } = await import('../web/js/lesson.js');
+  const { readFileSync } = await import('node:fs');
+  const lesson = JSON.parse(readFileSync(new URL('../web/lessons/lesson-26.json', import.meta.url)));
+  const due = Array.from({ length: 12 }, (_, i) => ({ vi: `d${i}`, en: `due ${i}` }));
+  const all = lessonSteps(lesson, { due });
+  const fitted = fitToTime(all);
+  assert.ok(estimateSeconds(fitted) < estimateSeconds(all));
+  assert.ok(estimateSeconds(fitted) <= TARGET_SECONDS + 120, `${estimateSeconds(fitted)} s`);
+  for (const t of ['feature', 'dialogue', 'speed', 'results', 'feedback']) assert.ok(fitted.some((s) => s.type === t), t);
+  for (const w of lesson.words) {
+    assert.ok(fitted.some((s) => s.type === 'meet' && s.word === w), `meets ${w.vi}`);
+    assert.ok(fitted.some((s) => s.type === 'type' && s.word === w), `types ${w.vi}`);
+  }
+  assert.ok(new Set(fitted.filter((s) => s.due).map((s) => s.word.vi)).size >= 3, 'keeps a few due words');
+  const beats = (st) => st.filter((s) => s.type === 'story' || s.beat).length;
+  assert.equal(beats(fitted), beats(all), 'every story beat stays');
+});
+
+test('the time a session took reads as minutes and seconds', async () => {
+  const { minutesText } = await import('../web/js/lesson.js');
+  assert.equal(minutesText(312000), '5 min 12 s');
+  assert.equal(minutesText(45000), '45 s');
+});
