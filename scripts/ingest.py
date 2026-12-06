@@ -188,7 +188,7 @@ def build_profile(results):
             prog = r.get("progress") or {}
             sessions.append({
                 "finishedAt": r["finishedAt"], "kind": "unfinished", "lesson": r["lessonId"],
-                "accuracy": r["summary"]["firstTryAccuracy"], "minutes": round(r["durationSec"] / 60, 1),
+                "accuracy": r["summary"]["firstTryAccuracy"], "minutes": round((r.get("activeSec") or r["durationSec"]) / 60, 1),
                 "device": r.get("device"), "style": r.get("style"), "speed": f"stopped at step {prog.get('step', 0) + 1} of {prog.get('steps', '?')}",
                 "battle": None, "grade": None, "bestStreak": None, "quiz": None, "articleSec": None, "articleRating": None, "warmupMissed": [],
             })
@@ -204,7 +204,7 @@ def build_profile(results):
             "kind": r["kind"],
             "lesson": r["lessonId"],
             "accuracy": acc,
-            "minutes": round(r["durationSec"] / 60, 1),
+            "minutes": round((r.get("activeSec") or r["durationSec"]) / 60, 1),
             "device": r.get("device"),
             "style": r.get("style"),
             "speed": f"{r['summary'].get('speedCorrect', 0)}/{r['summary'].get('speedAnswered', 0)}",

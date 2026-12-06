@@ -1,0 +1,883 @@
+{
+ "schema": 3,
+ "resultId": "cd7a57d9-a7a1-4f79-b354-bff1df9e4b1f",
+ "kind": "lesson",
+ "lessonId": "lesson-27",
+ "lessonTitle": "Haggle!",
+ "appVersion": "5",
+ "style": "paper",
+ "device": "iPhone",
+ "startedAt": "2026-12-06T20:19:29.103Z",
+ "finishedAt": "2026-12-06T20:25:16.160Z",
+ "durationSec": 347,
+ "summary": {
+  "firstTryAccuracy": 0.71,
+  "exercises": 14,
+  "bestStreak": 7,
+  "grade": "merit",
+  "speedScore": 160,
+  "speedAnswered": 10,
+  "speedCorrect": 7,
+  "bestCombo": 4
+ },
+ "article": {
+  "readSec": 14,
+  "factsShown": 0
+ },
+ "quiz": null,
+ "situations": {
+  "correct": 4,
+  "total": 6
+ },
+ "dialogues": {
+  "correct": 1,
+  "total": 1
+ },
+ "timing": {
+  "words": 15,
+  "drills": 85,
+  "conversation": 17,
+  "reallife": 65,
+  "rush": 37,
+  "article": 14,
+  "pauses": 0,
+  "longestPauseSec": 24
+ },
+ "toneMarks": "relaxed",
+ "words": [
+  {
+   "vi": "giá",
+   "en": "a price",
+   "failures": 1,
+   "timeSec": 9,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 3,
+   "share": 0.5,
+   "meaning": 1,
+   "form": 0,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "type": "wrong"
+   },
+   "attempts": 3,
+   "msMedian": 3300,
+   "known": false
+  },
+  {
+   "vi": "trả",
+   "en": "to pay; to give back",
+   "failures": 2,
+   "timeSec": 13,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 3,
+   "share": 0.5,
+   "meaning": 1,
+   "form": 0,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "type": "wrong"
+   },
+   "attempts": 3,
+   "msMedian": 4185,
+   "known": false
+  },
+  {
+   "vi": "tờ",
+   "en": "a sheet; the word for counting banknotes and newspapers",
+   "failures": 2,
+   "timeSec": 10,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 6,
+   "share": 0.5,
+   "meaning": 1,
+   "form": 0,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "type": "wrong"
+   },
+   "attempts": 3,
+   "msMedian": 3089,
+   "known": false
+  },
+  {
+   "vi": "thôi",
+   "en": "that's enough, OK then; only (at the end)",
+   "failures": 0,
+   "timeSec": 5,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 2,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "marks"
+   },
+   "attempts": 2,
+   "msMedian": 2954,
+   "known": false
+  },
+  {
+   "vi": "rưỡi",
+   "en": "and a half (after a unit)",
+   "failures": 0,
+   "timeSec": 11,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 10650,
+   "known": false
+  },
+  {
+   "vi": "trăm",
+   "en": "hundred",
+   "failures": 0,
+   "timeSec": 5,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 4800,
+   "known": false
+  },
+  {
+   "vi": "nhỏ",
+   "en": "small",
+   "failures": 0,
+   "timeSec": 0,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": null,
+   "form": null,
+   "stars": 0,
+   "firstTry": {},
+   "attempts": 0,
+   "msMedian": null,
+   "known": false
+  },
+  {
+   "vi": "hơn",
+   "en": "-er; more (after the describing word: cheap + more = cheaper)",
+   "failures": 0,
+   "timeSec": 0,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": null,
+   "form": null,
+   "stars": 0,
+   "firstTry": {},
+   "attempts": 0,
+   "msMedian": null,
+   "known": false
+  },
+  {
+   "vi": "cân",
+   "en": "a kilo; also: scale, to weigh",
+   "failures": 0,
+   "timeSec": 0,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": null,
+   "form": null,
+   "stars": 0,
+   "firstTry": {},
+   "attempts": 0,
+   "msMedian": null,
+   "known": false
+  },
+  {
+   "vi": "canh",
+   "en": "soup (a clear broth eaten with rice)",
+   "failures": 0,
+   "timeSec": 0,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": null,
+   "form": null,
+   "stars": 0,
+   "firstTry": {},
+   "attempts": 0,
+   "msMedian": null,
+   "known": false
+  },
+  {
+   "vi": "nấu",
+   "en": "to cook",
+   "failures": 0,
+   "timeSec": 0,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": null,
+   "form": null,
+   "stars": 0,
+   "firstTry": {},
+   "attempts": 0,
+   "msMedian": null,
+   "known": false
+  },
+  {
+   "vi": "thích",
+   "en": "to like",
+   "failures": 0,
+   "timeSec": 3,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 3485,
+   "known": false
+  },
+  {
+   "vi": "nào",
+   "en": "which",
+   "failures": 0,
+   "timeSec": 2,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 2286,
+   "known": false
+  },
+  {
+   "vi": "thịt",
+   "en": "meat",
+   "failures": 0,
+   "timeSec": 0,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": null,
+   "form": null,
+   "stars": 0,
+   "firstTry": {},
+   "attempts": 0,
+   "msMedian": null,
+   "known": false
+  },
+  {
+   "vi": "nhăm",
+   "en": "five after the tens, a casual spoken form of lăm (as in 25)",
+   "failures": 0,
+   "timeSec": 0,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": null,
+   "form": null,
+   "stars": 0,
+   "firstTry": {},
+   "attempts": 0,
+   "msMedian": null,
+   "known": false
+  },
+  {
+   "vi": "món",
+   "en": "a dish (of food)",
+   "failures": 0,
+   "timeSec": 0,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": null,
+   "form": null,
+   "stars": 0,
+   "firstTry": {},
+   "attempts": 0,
+   "msMedian": null,
+   "known": false
+  },
+  {
+   "vi": "tuổi",
+   "en": "age, years old; the animal of your birth year",
+   "failures": 0,
+   "timeSec": 0,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": null,
+   "form": null,
+   "stars": 0,
+   "firstTry": {},
+   "attempts": 0,
+   "msMedian": null,
+   "known": false
+  },
+  {
+   "vi": "dừng",
+   "en": "to stop",
+   "failures": 0,
+   "timeSec": 0,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": null,
+   "form": null,
+   "stars": 0,
+   "firstTry": {},
+   "attempts": 0,
+   "msMedian": null,
+   "known": false
+  },
+  {
+   "vi": "gà",
+   "en": "chicken",
+   "failures": 0,
+   "timeSec": 0,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": null,
+   "form": null,
+   "stars": 0,
+   "firstTry": {},
+   "attempts": 0,
+   "msMedian": null,
+   "known": false
+  },
+  {
+   "vi": "giờ",
+   "en": "o'clock; hour",
+   "failures": 1,
+   "timeSec": 9,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "listen": false
+   },
+   "attempts": 2,
+   "msMedian": 7500,
+   "known": false
+  }
+ ],
+ "warmup": [],
+ "toneConfusions": [],
+ "meaningConfusions": [
+  {
+   "target": "giờ",
+   "chose": "a price",
+   "t": "listen"
+  },
+  {
+   "target": "tờ",
+   "chose": "to pay; to give back",
+   "t": "speed"
+  },
+  {
+   "target": "thôi",
+   "chose": "small",
+   "t": "speed"
+  },
+  {
+   "target": "tờ",
+   "chose": "that's enough, OK then; only (at the end)",
+   "t": "speed"
+  }
+ ],
+ "typed": [
+  {
+   "target": "trả",
+   "answer": "tu",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 2405,
+   "deletes": 1
+  },
+  {
+   "target": "tờ",
+   "answer": "tu",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1810
+  },
+  {
+   "target": "giá",
+   "answer": "ve",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 2155
+  },
+  {
+   "target": "thôi",
+   "answer": "thoi",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1559
+  },
+  {
+   "target": "trả",
+   "answer": "tra",
+   "grade": "tone",
+   "tiles": true,
+   "retry": true
+  },
+  {
+   "target": "tờ",
+   "answer": "tơ",
+   "grade": "tone",
+   "tiles": true,
+   "retry": true
+  },
+  {
+   "target": "giá",
+   "answer": "giá",
+   "grade": "perfect",
+   "tiles": true,
+   "retry": true
+  }
+ ],
+ "feedback": {
+  "difficulty": null,
+  "fun": null,
+  "article": null,
+  "hardest": [
+   "giá",
+   "trả",
+   "tờ",
+   "nhỏ",
+   "hơn",
+   "cân",
+   "canh",
+   "nấu",
+   "thịt",
+   "nhăm",
+   "món",
+   "tuổi",
+   "dừng",
+   "gà",
+   "giờ"
+  ],
+  "wantNext": null,
+  "note": null
+ },
+ "events": [
+  {
+   "t": "meet",
+   "w": "giá",
+   "ms": 3162
+  },
+  {
+   "t": "meet",
+   "w": "trả",
+   "ms": 3485
+  },
+  {
+   "t": "listen",
+   "w": "trả",
+   "ok": true,
+   "a": "to pay; to give back",
+   "ms": 1719
+  },
+  {
+   "t": "listen",
+   "w": "giá",
+   "ok": true,
+   "a": "a price",
+   "ms": 1833
+  },
+  {
+   "t": "story",
+   "w": "giá",
+   "ms": 1533
+  },
+  {
+   "t": "meet",
+   "w": "tờ",
+   "ms": 6150
+  },
+  {
+   "t": "meet",
+   "w": "thôi",
+   "ms": 2084
+  },
+  {
+   "t": "listen",
+   "w": "thôi",
+   "ok": true,
+   "a": "that's enough, OK then; only (at the end)",
+   "ms": 1670
+  },
+  {
+   "t": "listen",
+   "w": "tờ",
+   "ok": true,
+   "a": "a sheet; the word for counting banknotes and newspapers",
+   "ms": 2748
+  },
+  {
+   "t": "listen",
+   "w": "rưỡi",
+   "ok": true,
+   "a": "and a half (after a unit)",
+   "ms": 10650,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "trăm",
+   "ok": true,
+   "a": "hundred",
+   "ms": 4800
+  },
+  {
+   "t": "type",
+   "w": "trả",
+   "ok": false,
+   "g": "wrong",
+   "a": "tu",
+   "ms": 7486,
+   "hints": 0,
+   "firstKeyMs": 2405,
+   "deletes": 1
+  },
+  {
+   "t": "type",
+   "w": "tờ",
+   "ok": false,
+   "g": "wrong",
+   "a": "tu",
+   "ms": 3089,
+   "hints": 0,
+   "firstKeyMs": 1810
+  },
+  {
+   "t": "type",
+   "w": "giá",
+   "ok": false,
+   "g": "wrong",
+   "a": "ve",
+   "ms": 3300,
+   "hints": 0,
+   "firstKeyMs": 2155
+  },
+  {
+   "t": "type",
+   "w": "thôi",
+   "ok": true,
+   "g": "marks",
+   "a": "thoi",
+   "ms": 2954,
+   "hints": 0,
+   "firstKeyMs": 1559
+  },
+  {
+   "t": "marks",
+   "w": "thôi",
+   "ok": true,
+   "a": "thôi",
+   "ms": 4687
+  },
+  {
+   "t": "type",
+   "w": "trả",
+   "g": "tone",
+   "a": "tra",
+   "ms": 4185,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "type",
+   "w": "tờ",
+   "g": "tone",
+   "a": "tơ",
+   "ms": 4350,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "type",
+   "w": "giá",
+   "g": "perfect",
+   "a": "giá",
+   "ms": 4201,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "listen",
+   "w": "thích",
+   "ok": true,
+   "a": "to like",
+   "ms": 3485,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "nào",
+   "ok": true,
+   "a": "which",
+   "ms": 2286
+  },
+  {
+   "t": "listen",
+   "w": "giờ",
+   "ok": false,
+   "a": "a price",
+   "ms": 7500,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "giờ",
+   "ok": true,
+   "a": "o'clock; hour",
+   "ms": 1287,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "nói",
+   "ok": true,
+   "a": "to speak, to say",
+   "ms": 1448,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "hiểu",
+   "ok": true,
+   "a": "to understand",
+   "ms": 866,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "này",
+   "ok": true,
+   "a": "this (right here)",
+   "ms": 2467,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "cần",
+   "ok": true,
+   "a": "to need",
+   "ms": 1516,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "Trả bao nhiêu?",
+   "ok": true,
+   "a": "How much will you pay?",
+   "ms": 4717
+  },
+  {
+   "t": "dialogue",
+   "w": "Nice hat",
+   "ok": true,
+   "a": "Trăm rưỡi.",
+   "ms": 17357
+  },
+  {
+   "t": "situation",
+   "w": "Trả bao nhiêu?",
+   "ok": false,
+   "a": "Tám nghìn.",
+   "ms": 9271
+  },
+  {
+   "t": "say",
+   "w": "90.000₫ is fine",
+   "ok": false,
+   "g": "wrong",
+   "a": "thôi",
+   "ms": 8365,
+   "tiles": true
+  },
+  {
+   "t": "say",
+   "w": "Bà wants to give you a third bowl. Tell her that's enough, you're full.",
+   "ok": true,
+   "g": "perfect",
+   "a": "thôi",
+   "ms": 6733,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Cái này giá hai trăm nghìn.",
+   "ok": true,
+   "a": "200.000₫",
+   "ms": 11615,
+   "plays": 1
+  },
+  {
+   "t": "say",
+   "w": "120.000₫",
+   "ok": true,
+   "g": "perfect",
+   "a": "trăm hai",
+   "ms": 15989,
+   "tiles": true
+  },
+  {
+   "t": "say",
+   "w": "150.000₫, that's it",
+   "ok": true,
+   "g": "perfect",
+   "a": "trăm rưỡi",
+   "ms": 13135,
+   "tiles": true
+  },
+  {
+   "t": "speed",
+   "w": "hơn",
+   "ok": true,
+   "a": "-er; more (after the describing word: cheap + more = cheaper)",
+   "ms": 3931
+  },
+  {
+   "t": "speed",
+   "w": "giá",
+   "ok": true,
+   "a": "a price",
+   "ms": 6528
+  },
+  {
+   "t": "speed",
+   "w": "thôi",
+   "ok": true,
+   "a": "that's enough, OK then; only (at the end)",
+   "ms": 4236
+  },
+  {
+   "t": "speed",
+   "w": "hơn",
+   "ok": true,
+   "a": "-er; more (after the describing word: cheap + more = cheaper)",
+   "ms": 1764
+  },
+  {
+   "t": "speed",
+   "w": "tờ",
+   "ok": false,
+   "a": "to pay; to give back",
+   "ms": 2798
+  },
+  {
+   "t": "speed",
+   "w": "nhỏ",
+   "ok": true,
+   "a": "small",
+   "ms": 3115
+  },
+  {
+   "t": "speed",
+   "w": "rưỡi",
+   "ok": true,
+   "a": "and a half (after a unit)",
+   "ms": 5932
+  },
+  {
+   "t": "speed",
+   "w": "trả",
+   "ok": true,
+   "a": "to pay; to give back",
+   "ms": 2897
+  },
+  {
+   "t": "speed",
+   "w": "thôi",
+   "ok": false,
+   "a": "small",
+   "ms": 5498
+  },
+  {
+   "t": "speed",
+   "w": "tờ",
+   "ok": false,
+   "a": "that's enough, OK then; only (at the end)",
+   "ms": 161
+  }
+ ],
+ "issue": 88
+}

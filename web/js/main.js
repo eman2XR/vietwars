@@ -147,6 +147,8 @@ function buildResult(kind, lesson, out, partial = false) {
     startedAt: out.startedAt,
     finishedAt: out.finishedAt,
     durationSec: out.durationSec,
+    activeSec: out.activeSec,
+    savedDong: out.savedDong || undefined,
     summary: {
       firstTryAccuracy: out.summary.firstTryAccuracy,
       exercises: out.summary.exercises,
@@ -169,7 +171,7 @@ function buildResult(kind, lesson, out, partial = false) {
     meaningConfusions: ev.filter((e) => (e.t === 'listen' || e.t === 'speed') && !e.ok && !e.warmup).map((e) => ({ target: e.w, chose: e.a, t: e.t })),
     typed: ev.filter((e) => e.t === 'type').map((e) => ({ target: e.w, answer: e.a, grade: e.g, accepted: e.ok, hints: e.hints, keys: e.keys, firstKeyMs: e.firstKeyMs, deletes: e.deletes, revealed: e.revealed, tiles: e.tiles, dictation: e.dictation, retry: e.retry })),
     feedback: out.feedback,
-    events: ev.map(({ t, w, ok, g, a, ms, retry, warmup, dictation, plays, hints, firstKeyMs, deletes, revealed, tiles }) => ({ t, w, ok, g, a, ms, retry, warmup, dictation, plays, hints, firstKeyMs, deletes, revealed, tiles })),
+    events: ev.map(({ t, w, ok, g, a, ms, retry, warmup, dictation, plays, hints, firstKeyMs, deletes, revealed, tiles, mixup, combo, tone, ambush }) => ({ t, w, ok, g, a, ms, retry, warmup, dictation, plays, hints, firstKeyMs, deletes, revealed, tiles, mixup, combo, tone, ambush })),
   };
 }
 

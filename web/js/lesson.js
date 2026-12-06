@@ -497,7 +497,10 @@ export function runSession(root, session, onDone, onQuit) {
     timer: null,
   };
   const words = session.words;
-  const scoredWords = session.scoredWords || words;
+  // Only words the (fitted) issue actually asks about are scored, listed and offered as hardest: a due word trimmed for
+  // time is not a miss.
+  const asked = new Set(session.steps.flatMap((st) => [st.word?.vi, ...(st.pair || []).map((w) => w.vi)]).filter(Boolean));
+  const scoredWords = (session.scoredWords || words).filter((w) => asked.has(w.vi));
   const saveKey = session.saveKey ? `vw-resume-${session.saveKey}` : null;
 
   // Saves the session as plain data (words by their spelling), so it can be resumed later on this device.
