@@ -2,6 +2,21 @@
 
 Why each lesson was planned the way it was, newest first. Written by the `/next-lesson` skill.
 
+## 2026-12-07: Issue 29, Map walk ("The hotel that lost its bunker")
+
+- Data: issue 28, 71% first try (issue 27 also 71%), rated Too hard, Boring, story OK (read 3 s); 6.0 minutes. Note: "Think how to make the lessons more fun and they can be a little longer. Add games or interactive elements or anything that can help make it more varied." Misses: both say lines, each two clauses (sáng mai không nước, đợi gần); an ask that needed an inference (still in bed, picked Dậy rồi!); muộn heard as sáng, Muộn rồi! as Get up!; dậy typed doi; dừng heard as gần.
+- What changes and why:
+  - Fun, Boring twice (26, 28) and the request for games: headline format Map walk (new, `map` on a situation in the engine): a drawn street map, the learner hears directions and taps the place where they end up, then the route draws itself. Three rounds of rising difficulty (one turn; straight on past a turn, then left; left then right, which needs turning in your head), each wrong place with its own reply. To beat: fun Good or better, and map rounds 2 of 3 or more.
+  - Too hard: three new words (ladder -1), both say lines one clause (Khách sạn., Đang tìm quán!), asks stated plainly. To beat: difficulty Just right, say 2 of 2.
+  - "A little longer": the time target goes from 360 to 420 estimated seconds (about six and a half minutes), and real life keeps up to seven moments.
+  - Words from the story: khách sạn (the hotel), đến (Chaplin came) and tìm (workers found the shelter); đến and tìm are frequency ranks 51 and 100. Contrasts đèn and tím.
+  - Review in context: rẽ, phải (spelling 0.25) and trái on the maps, muộn (meaning 0.00) in the dialogue and the late chain. New remember cues for dậy, muộn and dừng.
+  - Engine fix found while building: a situation with replies played the right answer straight after the learner's answer and reply, cutting the reply off; it now plays only the answer and the reply, as the dialogue check already did.
+- Extras: thẳng (đi thẳng), tìm thấy, nhanh lên.
+- Story (sources: en Sofitel Legend Metropole Hanoi, vi Khách sạn Sofitel Metropole, en Operation Linebacker II, en Where Are You Now, My Son?): opened August 1901, the largest hotel in French Indochina, the oldest in Hà Nội; arc lamps in 1902; Maugham in 1923; Chaplin and Goddard in 1936; the 1964 shelter; Baez caught in a raid in December 1972, during bombing that killed more than 1,300 civilians in Hà Nội; the 1970s fact; reopened in 1992; the shelter found under the Bamboo Bar in 2011.
+- Pictures: new cover and stamp `metropole` (with the dome removed in 1962); icons hotel, arrive, lookFor.
+- Reviews: the fact-check removed "first films in Indochina" (Hà Nội's first film show was in 1899), fixed the order of the Chaplin trip and the honeymoon, and gave the 1972 bombing its cost; the Vietnamese reviewer fixed the dừng cue (ư, and dựng means to set upright), the tìm hook, an accept form that meant "until", and gave Đi thẳng rồi rẽ trái.; the design review made map 2 test đi thẳng, took the solution out of map 3's ask and removed the không phải / rẽ phải pun.
+
 ## 2026-12-06: Issue 28, Wake-up call ("The loudspeaker on the pole")
 
 - Data: issue 27, 71% first try in 5.8 minutes (the five-minute fitting works), no ratings; typed trả and tờ as tu, giá as ve; listening took giờ for giá. Found while reading it: results dropped activeSec, savedDong and drill flags, and unasked due words were scored as misses (fixed).

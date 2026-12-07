@@ -87,6 +87,36 @@ class Report:
         self.warnings.append(f"{where}: {msg}")
 
 
+def check_map(r, where, m, opts, answer):
+    """A map walk: streets as polylines, one place per option, and a route from the start to the answer along streets."""
+    def point(p):
+        return isinstance(p, list) and len(p) == 2 and all(isinstance(v, (int, float)) for v in p) and 0 <= p[0] <= 100 and 0 <= p[1] <= 80
+    streets = m.get("streets") or []
+    if not streets or not all(isinstance(s, list) and len(s) >= 2 and all(point(p) for p in s) for s in streets):
+        r.error(f"{where}.map", "streets are lines of [x, y] points (x 0 to 100, y 0 to 80)")
+    places = m.get("places") or []
+    names = [p.get("vi") for p in places]
+    if sorted(names) != sorted(opts):
+        r.error(f"{where}.map", "one place for each option, with the option as its vi")
+    for i, p in enumerate(places):
+        if not point(p.get("at")):
+            r.error(f"{where}.map.places[{i}]", "at is [x, y] on the map")
+        if p.get("picture"):
+            check_picture(r, f"{where}.map.places[{i}]", p["picture"])
+    route = m.get("route") or []
+    if len(route) < 2 or not all(point(p) for p in route):
+        r.error(f"{where}.map", "route is at least two [x, y] points, from where the learner starts")
+        return
+    if route[0][1] < 60:
+        r.warn(f"{where}.map", "start the route at the bottom, so the learner faces up the map and left is left")
+    goal = next((p for p in places if p.get("vi") == answer), None)
+    if goal and point(goal.get("at")) and abs(goal["at"][0] - route[-1][0]) + abs(goal["at"][1] - route[-1][1]) > 14:
+        r.error(f"{where}.map", "the route must end at the answer's place")
+    for a, b in zip(route, route[1:]):
+        if a[0] != b[0] and a[1] != b[1]:
+            r.error(f"{where}.map", f"route step {a} to {b} is not along a straight street")
+
+
 def check_text(r, where, s, field="vi"):
     if not isinstance(s, str) or not s.strip():
         r.error(where, f"{field} is missing or empty")
@@ -187,6 +217,8 @@ def check_feature(r, lid, lesson, newest=False):
             if sit.get("saves") is not None and not (isinstance(sit["saves"], int) and sit["saves"] > 0):
                 r.error(where, "saves is the đồng haggled off, a whole number")
         elif opts:
+            if sit.get("map") is not None:
+                check_map(r, where, sit["map"], opts, sit.get("answer"))
             if sit.get("answer") not in opts:
                 r.error(where, "answer must be one of the options")
             if len(set(opts)) != len(opts) or not 2 <= len(opts) <= 4:

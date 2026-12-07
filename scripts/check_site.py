@@ -220,7 +220,14 @@ class Run:
                     self.first(page, f"{label}-situation-answered")
                     page.click("[data-act=check]")
                 else:
+                    walk = page.locator(".map-wrap").count() > 0
+                    if walk:
+                        self.seen_types.add("map")
+                        self.first(page, f"{label}-map")
                     page.locator(".opt").first.click()
+                    if walk:
+                        page.wait_for_timeout(2000)
+                        self.first(page, f"{label}-map-answered")
                     self.first(page, f"{label}-situation-answered")
                     page.click("[data-act=next]")
             elif step == "say":
@@ -391,7 +398,7 @@ class Run:
             state = page.get_attribute(".send-status", "data-state")
             if state != "sent":
                 self.errors.append(f"results were not sent (state {state})")
-        expect = ["feature", "meet", "listen", "type", "speed", "results"] + (["warmup"] if self.lesson.get("warmup") else []) + (["story"] if any(b.get("word") for b in (self.lesson.get("feature") or {}).get("beats", [])) else []) + (["situation"] if any(not x.get("say") for x in self.lesson.get("situations", [])) else []) + (["say"] if any(x.get("say") for x in self.lesson.get("situations", [])) else []) + (["dialogue"] if self.lesson.get("dialogues") else [])
+        expect = ["feature", "meet", "listen", "type", "speed", "results"] + (["warmup"] if self.lesson.get("warmup") else []) + (["story"] if any(b.get("word") for b in (self.lesson.get("feature") or {}).get("beats", [])) else []) + (["situation"] if any(not x.get("say") for x in self.lesson.get("situations", [])) else []) + (["say"] if any(x.get("say") for x in self.lesson.get("situations", [])) else []) + (["dialogue"] if self.lesson.get("dialogues") else []) + (["map"] if any(x.get("map") for x in self.lesson.get("situations", [])) else [])
         for kind in expect:
             if kind not in self.seen_types:
                 self.errors.append(f"lesson never showed a {kind} step")

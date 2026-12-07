@@ -1702,6 +1702,35 @@ const ICONS = {
       <path class="k-tint" stroke-width="2" d="M96 40 C108 40 110 66 98 70 L94 64 C100 60 100 46 94 46 Z"/>
       <path stroke-width="1.8" d="M44 44 q-6 8 0 16 M34 38 q-10 14 0 28 M24 32 q-14 20 0 40"/>`,
   },
+  // khách sạn: a hotel: a tall white front with rows of shuttered windows, an awning over the door and a sign.
+  hotel: {
+    tone: 'cool',
+    seed: 451,
+    ink: `<path class="k-paper" stroke-width="2.1" d="M30 84 V24 H90 V84"/>
+      <path class="k-shade" stroke-width="1.9" d="M26 24 H94 L88 14 H32 Z"/>
+      ${[32, 48].map((y) => [38, 54, 70].map((x) => `<path class="k-tint" stroke-width="1.4" d="M${x} ${y} h12 v10 h-12 Z M${x + 6} ${y} v10"/>`).join('')).join('')}
+      <path class="k-tint" stroke-width="1.8" d="M44 64 H76 L80 70 H40 Z"/><path class="k-shade" stroke-width="1.8" d="M52 84 V70 H68 V84"/>
+      <path d="M10 84 H110"/>`,
+  },
+  // đến: to arrive: a walker at the end of a dotted path, at a door with a flag over it.
+  arrive: {
+    tone: 'leaf',
+    seed: 453,
+    ink: `<path class="k-paper" stroke-width="2" d="M78 84 V34 H106 V84"/><path class="k-shade" stroke-width="1.8" d="M86 84 V56 H98 V84"/>
+      <path stroke-width="1.8" d="M92 34 V16"/><path class="k-tint" stroke-width="1.6" d="M92 16 L106 21 L92 26 Z"/>
+      ${person(66, 84, 40, { fill: 'k-tint' }).ink}
+      <path d="M10 84 H112"/>`,
+    crisp: '<g class="k-dot">' + [14, 24, 34, 44].map((x) => `<circle cx="${x}" cy="78" r="1.8"/>`).join('') + '</g>',
+  },
+  // tìm: to look for: a magnifying glass held over a small map, searching.
+  lookFor: {
+    tone: 'earth',
+    seed: 457,
+    ink: `<path class="k-paper" stroke-width="2" d="M14 30 L44 22 L74 30 L104 22 V74 L74 82 L44 74 L14 82 Z"/><path stroke-width="1.4" d="M44 22 V74 M74 30 V82"/>
+      <path class="k-pale" stroke-width="1.4" d="M22 48 C34 40 52 60 66 50 S92 44 98 56"/>
+      <circle class="k-paper" stroke-width="2.4" cx="70" cy="46" r="15"/><path stroke-width="4" d="M81 57 L96 72"/>
+      <path stroke-width="1.4" d="M64 40 q4 -3 9 -1"/>`,
+  },
 };
 
 function icon(name) {
@@ -2664,7 +2693,33 @@ function loaScene() {
   };
 }
 
-const SCENES = { phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene, trungSisters: trungSistersScene, cave: caveScene, dictionary: dictionaryScene, zodiac: zodiacScene, dienHong: dienHongScene, tram: tramScene, dong: dongScene, loa: loaScene };
+// Cover for issue 29: the Métropole in 1936: a long white front with green shutters and a mansard roof, arc lamps by
+// the door, and a crowd in front waiting for the famous guests.
+function metropoleScene() {
+  const shutters = [];
+  for (const y of [92, 130]) for (let x = 84; x <= 300; x += 36) shutters.push(`<path class="k-tint" stroke-width="1.6" d="M${x} ${y} h18 v24 h-18 Z M${x + 9} ${y} v24"/>`);
+  const crowd = [[70, 40, 'k-shade'], [96, 44, 'k-pale'], [122, 38, 'k-shade'], [278, 40, 'k-pale'], [304, 44, 'k-shade'], [330, 38, 'k-pale']]
+    .map(([x, h, cls]) => person(x, 214, h, { fill: cls }).ink)
+    .join('');
+  return {
+    tone: 'cool',
+    paper: blob(200, 124, 176, 104, 151, 11, 0.06),
+    under: '<ellipse class="k-mid" cx="200" cy="216" rx="164" ry="7"/>',
+    ink: `<path class="k-tint" stroke-width="2.2" d="M176 52 C176 30 224 30 224 52 Z"/><path stroke-width="1.8" d="M200 34 V20"/><circle class="k-paper" stroke-width="1.6" cx="200" cy="18" r="3"/>
+      <path class="k-shade" stroke-width="2.2" d="M64 78 L80 52 H320 L336 78 Z"/>
+      <path stroke-width="1.4" d="M118 66 h16 M190 66 h20 M266 66 h16"/>
+      <path class="k-paper" stroke-width="2.4" d="M70 78 H330 V196 H70 Z"/>
+      <path stroke-width="1.6" d="M70 124 H330 M70 166 H330"/>
+      ${shutters.join('')}
+      <path class="k-tint" stroke-width="2" d="M170 168 H230 L240 178 H160 Z"/><path class="k-shade" stroke-width="2" d="M180 196 V178 H220 V196"/>
+      <path stroke-width="2.2" d="M150 210 V150 M250 210 V150"/>
+      <circle class="k-paper" stroke-width="2" cx="150" cy="144" r="7"/><circle class="k-paper" stroke-width="2" cx="250" cy="144" r="7"/>
+      ${crowd}
+      <path stroke-width="2.4" d="M34 214 H366"/>`,
+  };
+}
+
+const SCENES = { metropole: metropoleScene, phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene, trungSisters: trungSistersScene, cave: caveScene, dictionary: dictionaryScene, zodiac: zodiacScene, dienHong: dienHongScene, tram: tramScene, dong: dongScene, loa: loaScene };
 
 function scene(name) {
   const make = SCENES[name];

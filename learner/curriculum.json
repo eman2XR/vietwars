@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "reviewedAt": "2026-12-05",
   "goal": "Basic conversation at a dinner table (a meal with a Hà Nội family or friends) and understanding basic street talk (sellers, waiters, drivers, neighbours) in Northern Vietnamese. Vocabulary keeps growing, and from issue 6 every issue also teaches one sentence frame and one short dialogue built from known words, alternating between the table and the street (the learner set this goal on 2026-11-22; see docs/PEDAGOGY.md, Conversation).",
   "phases": [
@@ -391,7 +391,7 @@
     {
       "id": "places-2",
       "title": "Places around town",
-      "status": "planned",
+      "status": "active",
       "candidates": [
         "cửa hàng",
         "nhà hàng",
@@ -399,7 +399,8 @@
         "bệnh viện",
         "trường"
       ],
-      "notes": "Order set 2026-11-29 from the learner's core 100 list (data/core_100.json) and the frequency list. Core 100 nouns; with ... ở đâu? from issue 13."
+      "notes": "Order set 2026-11-29 from the learner's core 100 list (data/core_100.json) and the frequency list. Core 100 nouns; with ... ở đâu? from issue 13. Issue 29 taught khách sạn, đến and tìm with the Métropole story and the first map walk. Still to teach: cửa hàng, nhà hàng, bệnh viện, trường; more map walks can use them.",
+      "lesson": "lesson-29"
     },
     {
       "id": "transport",
@@ -424,7 +425,7 @@
     {
       "id": "time-2",
       "title": "Morning, evening and now",
-      "status": "active",
+      "status": "done",
       "candidates": [
         "sáng",
         "tối",

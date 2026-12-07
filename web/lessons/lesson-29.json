@@ -1,0 +1,635 @@
+{
+  "id": "lesson-29",
+  "number": 29,
+  "title": "Map walk",
+  "vi": "Rẽ trái, rẽ phải. Đến rồi!",
+  "theme": "places and directions (khách sạn, đến, tìm), from the story of the Métropole hotel; map walk: hear the way, tap where you end up",
+  "intro": "Finding your way in Hà Nội: khách sạn (hotel), đến (to arrive) and tìm (to look for), and a map to walk.",
+  "cover": {
+    "picture": {
+      "kind": "scene",
+      "name": "metropole"
+    }
+  },
+  "feature": {
+    "kicker": "Places in Hà Nội",
+    "title": "The hotel that lost its bunker",
+    "dek": "Hà Nội's oldest hotel welcomed Charlie Chaplin, sheltered its guests from bombs, and then forgot its own shelter.",
+    "intro": "In August 1901 the Grand Métropole opened in Hà Nội, the largest and most modern hotel in French Indochina. It still stands on Ngô Quyền street, the oldest hotel in the city.",
+    "beats": [
+      {
+        "word": "khách sạn",
+        "picture": {
+          "kind": "icon",
+          "name": "hotel"
+        },
+        "text": "In 1902 arc lamps went up in front of the hotel (khách sạn) to light up the night. In 1923 the writer Somerset Maugham stayed there on his journey from Rangoon to Haiphong."
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "arrive"
+        },
+        "text": "In 1936 Charlie Chaplin and Paulette Goddard came (đến) on their long trip through Asia, which Chaplin later called their honeymoon. Crowds gathered in front of the hotel to welcome them."
+      },
+      {
+        "picture": {
+          "kind": "scene",
+          "name": "metropole"
+        },
+        "text": "In 1964, with American air raids expected, the managers built a concrete shelter in the courtyard for 30 to 40 guests. In December 1972, during the B-52 raids that killed more than 1,300 civilians in Hà Nội, the singer Joan Baez was caught at the hotel in an air raid; her recordings from those nights, with the explosions on them, became one side of her album Where Are You Now, My Son?"
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "lookFor"
+        },
+        "text": "Rebuilt, it reopened as the Metropole in 1992. In 2011, during building work at the Bamboo Bar, workers found (tìm thấy) the forgotten shelter beneath it: its light bulbs and yellowed walls had survived decades of groundwater. Guests can now tour it."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sofitel Legend Metropole Hanoi",
+        "url": "https://en.wikipedia.org/wiki/Sofitel_Legend_Metropole_Hanoi"
+      },
+      {
+        "title": "Khách sạn Sofitel Metropole",
+        "url": "https://vi.wikipedia.org/wiki/Kh%C3%A1ch_s%E1%BA%A1n_Sofitel_Metropole"
+      },
+      {
+        "title": "Operation Linebacker II",
+        "url": "https://en.wikipedia.org/wiki/Operation_Linebacker_II"
+      },
+      {
+        "title": "Where Are You Now, My Son?",
+        "url": "https://en.wikipedia.org/wiki/Where_Are_You_Now,_My_Son%3F"
+      }
+    ]
+  },
+  "words": [
+    {
+      "vi": "khách sạn",
+      "en": "a hotel",
+      "picture": {
+        "kind": "icon",
+        "name": "hotel"
+      },
+      "hook": "A guest (khách) drags a suitcase to the front desk: \"khaik... sạn!\", the second word short and heavy as the bag drops: khách sạn, hotel.",
+      "tip": "kh is a soft throat sound, as in Scottish loch. Hà Nội says ách like \"aik\" (sắc, rising, cut short). sạn: s plus an, heavy and short (nặng).",
+      "fact": "In the hard war and post-war years of the 1970s, dinner at this hotel could take two hours and power cuts meant candles; a Norwegian journalist called a chapter about his stay \"The Kingdom of Rats\".",
+      "note": "khách: a guest (a seller calls her customers khách too). Khách sạn ở đâu? Where's the hotel?"
+    },
+    {
+      "vi": "đến",
+      "en": "to arrive, to come; to (a place)",
+      "picture": {
+        "kind": "icon",
+        "name": "arrive"
+      },
+      "hook": "You reach the door at last and your voice jumps up in triumph: \"dayn!\": đến, you've arrived.",
+      "tip": "đ is a plain English d; ên is a closed e, like \"ay\" in say without the glide, then n; sắc: rising.",
+      "note": "Đến rồi! We're here! Đến khách sạn: to the hotel.",
+      "contrast": [
+        {
+          "vi": "đèn",
+          "en": "a lamp, a light"
+        }
+      ]
+    },
+    {
+      "vi": "tìm",
+      "en": "to look for, to search",
+      "picture": {
+        "kind": "icon",
+        "name": "lookFor"
+      },
+      "hook": "Tim has lost his keys and searches lower and lower, his voice sinking with him: \"teem...\": tìm, to look for.",
+      "tip": "t is unaspirated, like the t in stop; im is \"eem\"; huyền: low and falling.",
+      "note": "Tìm gì? Looking for what? tìm thấy (look and see): to find.",
+      "contrast": [
+        {
+          "vi": "tím",
+          "en": "purple"
+        }
+      ]
+    }
+  ],
+  "review": [
+    "rẽ",
+    "phải",
+    "muộn"
+  ],
+  "grammar": {
+    "title": "đến: arrive, and go to",
+    "text": "đến on its own: to arrive. Before a place: to that place. Đến rồi! means we're here, or it's here.",
+    "examples": [
+      {
+        "vi": "Đến rồi!",
+        "en": "We're here!"
+      },
+      {
+        "vi": "Đến khách sạn.",
+        "en": "To the hotel."
+      }
+    ]
+  },
+  "combos": [
+    {
+      "vi": "Đến rồi!",
+      "en": "We're here! It's here!"
+    },
+    {
+      "vi": "Tìm gì?",
+      "en": "Looking for what?"
+    },
+    {
+      "vi": "Khách sạn ở đâu?",
+      "en": "Where's the hotel?"
+    },
+    {
+      "vi": "Đi thẳng.",
+      "en": "Go straight on.",
+      "note": "thẳng: straight. Đi thẳng: go straight on."
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "Leaving the hotel",
+      "setting": "street",
+      "picture": {
+        "kind": "icon",
+        "name": "lookFor"
+      },
+      "lines": [
+        {
+          "who": "Friend",
+          "vi": "Tìm gì đấy?",
+          "en": "What are you looking for?"
+        },
+        {
+          "who": "You",
+          "vi": "Điện thoại! Muộn rồi!",
+          "en": "My phone! I'm late!",
+          "you": true
+        },
+        {
+          "who": "Friend",
+          "vi": "Đây này!",
+          "en": "It's right here!"
+        }
+      ],
+      "check": {
+        "ask": "What were you looking for?",
+        "options": [
+          "Your phone",
+          "The hotel",
+          "A ticket"
+        ],
+        "answer": "Your phone",
+        "note": "Tìm gì đấy? What are you looking for? đấy makes the question friendly."
+      }
+    }
+  ],
+  "situations": [
+    {
+      "chain": "ride",
+      "who": "You, to a xe ôm driver at the station",
+      "picture": {
+        "kind": "icon",
+        "name": "xeOm"
+      },
+      "say": "Tell the driver where you're going: the hotel.",
+      "vi": "Khách sạn.",
+      "accept": [
+        "Khách sạn.",
+        "Khách sạn!",
+        "Đến khách sạn.",
+        "Đi khách sạn.",
+        "Về khách sạn.",
+        "Cho em đến khách sạn.",
+        "Về khách sạn!"
+      ],
+      "en": "The hotel.",
+      "ask": "Say it out loud.",
+      "reply": {
+        "who": "Driver",
+        "vi": "Khách sạn nào?",
+        "en": "Which hotel?"
+      }
+    },
+    {
+      "chain": "ride",
+      "who": "Xe ôm driver",
+      "picture": {
+        "kind": "icon",
+        "name": "arrive"
+      },
+      "vi": "Đến rồi! Ba mươi nghìn.",
+      "en": "We're here! 30,000.",
+      "ask": "Type the fare in digits.",
+      "digits": "30000"
+    },
+    {
+      "chain": "walk",
+      "who": "The receptionist",
+      "vi": "Rẽ phải.",
+      "en": "Turn right.",
+      "ask": "Follow her directions: where do you end up?",
+      "options": [
+        "quán",
+        "hồ",
+        "chợ"
+      ],
+      "answer": "chợ",
+      "note": "rẽ phải: turn right. rẽ trái: turn left.",
+      "map": {
+        "streets": [
+          [
+            [
+              50,
+              76
+            ],
+            [
+              50,
+              12
+            ]
+          ],
+          [
+            [
+              14,
+              44
+            ],
+            [
+              86,
+              44
+            ]
+          ]
+        ],
+        "places": [
+          {
+            "vi": "quán",
+            "at": [
+              14,
+              44
+            ],
+            "picture": {
+              "kind": "icon",
+              "name": "eatery"
+            }
+          },
+          {
+            "vi": "hồ",
+            "at": [
+              50,
+              12
+            ],
+            "picture": {
+              "kind": "icon",
+              "name": "lake"
+            }
+          },
+          {
+            "vi": "chợ",
+            "at": [
+              86,
+              44
+            ],
+            "picture": {
+              "kind": "icon",
+              "name": "stall"
+            }
+          }
+        ],
+        "route": [
+          [
+            50,
+            76
+          ],
+          [
+            50,
+            44
+          ],
+          [
+            86,
+            44
+          ]
+        ]
+      }
+    },
+    {
+      "chain": "walk",
+      "who": "A woman at the market",
+      "vi": "Đi thẳng rồi rẽ trái.",
+      "en": "Go straight on, then turn left.",
+      "ask": "You ask the way back. Where does she send you?",
+      "options": [
+        "hồ",
+        "khách sạn",
+        "quán"
+      ],
+      "answer": "khách sạn",
+      "note": "đi thẳng: go straight on, past the first corner. rồi: then (here). rẽ trái: turn left.",
+      "map": {
+        "streets": [
+          [
+            [
+              50,
+              76
+            ],
+            [
+              50,
+              20
+            ]
+          ],
+          [
+            [
+              16,
+              20
+            ],
+            [
+              84,
+              20
+            ]
+          ],
+          [
+            [
+              20,
+              54
+            ],
+            [
+              50,
+              54
+            ]
+          ]
+        ],
+        "places": [
+          {
+            "vi": "hồ",
+            "at": [
+              20,
+              54
+            ],
+            "picture": {
+              "kind": "icon",
+              "name": "lake"
+            }
+          },
+          {
+            "vi": "khách sạn",
+            "at": [
+              16,
+              20
+            ],
+            "picture": {
+              "kind": "icon",
+              "name": "hotel"
+            }
+          },
+          {
+            "vi": "quán",
+            "at": [
+              84,
+              20
+            ],
+            "picture": {
+              "kind": "icon",
+              "name": "eatery"
+            }
+          }
+        ],
+        "route": [
+          [
+            50,
+            76
+          ],
+          [
+            50,
+            20
+          ],
+          [
+            16,
+            20
+          ]
+        ]
+      },
+      "replies": {
+        "hồ": {
+          "who": "Woman",
+          "vi": "Không! Đi thẳng!",
+          "en": "No! Straight on!"
+        },
+        "khách sạn": {
+          "who": "Woman",
+          "vi": "Đúng rồi!",
+          "en": "That's right!"
+        },
+        "quán": {
+          "who": "Woman",
+          "vi": "Không! Rẽ trái!",
+          "en": "No! Turn left!"
+        }
+      }
+    },
+    {
+      "chain": "walk",
+      "who": "Your friend, leading the way",
+      "vi": "Rẽ trái, rẽ phải. Đến rồi!",
+      "en": "Turn left, then right. We're here!",
+      "ask": "Your friend leads the way. Turn with her as you walk. Where do you end up?",
+      "options": [
+        "quán",
+        "nhà",
+        "chợ"
+      ],
+      "answer": "quán",
+      "note": "After rẽ trái you face left on the map, so rẽ phải takes you up.",
+      "replies": {
+        "quán": {
+          "who": "Friend",
+          "vi": "Đúng rồi! Ngồi đi!",
+          "en": "That's right! Sit down!"
+        },
+        "nhà": {
+          "who": "Friend",
+          "vi": "Không! Rẽ phải!",
+          "en": "No! Turn right!"
+        },
+        "chợ": {
+          "who": "Friend",
+          "vi": "Không! Rẽ trái!",
+          "en": "No! Turn left!"
+        }
+      },
+      "map": {
+        "streets": [
+          [
+            [
+              50,
+              76
+            ],
+            [
+              50,
+              50
+            ]
+          ],
+          [
+            [
+              26,
+              50
+            ],
+            [
+              74,
+              50
+            ]
+          ],
+          [
+            [
+              26,
+              70
+            ],
+            [
+              26,
+              12
+            ]
+          ],
+          [
+            [
+              74,
+              50
+            ],
+            [
+              74,
+              12
+            ]
+          ]
+        ],
+        "places": [
+          {
+            "vi": "quán",
+            "at": [
+              26,
+              12
+            ],
+            "picture": {
+              "kind": "icon",
+              "name": "eatery"
+            }
+          },
+          {
+            "vi": "nhà",
+            "at": [
+              26,
+              70
+            ],
+            "picture": {
+              "kind": "icon",
+              "name": "house"
+            }
+          },
+          {
+            "vi": "chợ",
+            "at": [
+              74,
+              12
+            ],
+            "picture": {
+              "kind": "icon",
+              "name": "stall"
+            }
+          }
+        ],
+        "route": [
+          [
+            50,
+            76
+          ],
+          [
+            50,
+            50
+          ],
+          [
+            26,
+            50
+          ],
+          [
+            26,
+            12
+          ]
+        ]
+      }
+    },
+    {
+      "chain": "late",
+      "who": "Friend, on the phone",
+      "picture": {
+        "kind": "icon",
+        "name": "late"
+      },
+      "vi": "Muộn rồi! Đến chưa?",
+      "en": "You're late! Are you here yet?",
+      "ask": "You're still on the way. What do you answer?",
+      "options": [
+        "Chưa! Đợi chút!",
+        "Đến rồi!",
+        "Ngủ rồi."
+      ],
+      "answer": "Chưa! Đợi chút!",
+      "note": "muộn (late) drops heavily; muốn (to want) rises.",
+      "replies": {
+        "Chưa! Đợi chút!": {
+          "who": "Friend",
+          "vi": "Nhanh lên!",
+          "en": "Hurry up!"
+        },
+        "Đến rồi!": {
+          "who": "Friend",
+          "vi": "Đâu? Không thấy!",
+          "en": "Where? I can't see you!"
+        },
+        "Ngủ rồi.": {
+          "who": "Friend",
+          "vi": "Ngủ à? Dậy đi!",
+          "en": "Asleep? Get up!"
+        }
+      }
+    },
+    {
+      "chain": "late",
+      "who": "You, on the phone",
+      "picture": {
+        "kind": "icon",
+        "name": "lookFor"
+      },
+      "say": "You can't find the café. Tell your friend: I'm looking for the café!",
+      "vi": "Đang tìm quán!",
+      "accept": [
+        "Đang tìm quán!",
+        "Đang tìm quán.",
+        "Tìm quán!",
+        "Mình đang tìm quán!",
+        "Mình tìm quán.",
+        "Tôi đang tìm quán.",
+        "Đang tìm!",
+        "Đang tìm quán đây!"
+      ],
+      "en": "I'm looking for the café!",
+      "ask": "Say it out loud.",
+      "reply": {
+        "who": "Friend",
+        "vi": "Quán ở gần hồ!",
+        "en": "The café's by the lake!"
+      }
+    }
+  ],
+  "challenge": {
+    "title": "Street challenge",
+    "text": "Ask someone the way to a hotel by name: Khách sạn Metropole ở đâu? (Where's the Metropole?) Listen for rẽ trái, rẽ phải or đi thẳng, and point the way they say."
+  },
+  "stamp": {
+    "label": "Khách sạn",
+    "picture": {
+      "kind": "scene",
+      "name": "metropole"
+    }
+  }
+}

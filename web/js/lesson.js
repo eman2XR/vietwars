@@ -129,15 +129,16 @@ export function minutesText(ms) {
 }
 
 // Seconds each screen takes, from the learner's own sessions (issues 22 to 26: about 7 s a question including feedback;
-// these run about a tenth over the measured time, so the target of 360 is about five and a half real minutes).
+// these run about a tenth over the measured time, so the target of 420 is about six and a half real minutes).
 const STEP_SECONDS = { feature: 15, stage: 3, story: 12, meet: 10, listen: 6, reverse: 6, spell: 6, type: 11, mixup: 6, grammar: 12, dialogue: 35, situation: 15, say: 20, speedIntro: 5, speed: SPEED_SECONDS + 5, results: 10, feedback: 10 };
 export function estimateSeconds(steps) {
   return steps.reduce((t, st) => t + (STEP_SECONDS[st.type] ?? 6) + (st.type === 'stage' && st.beat ? STEP_SECONDS.story : 0), 0);
 }
 
-// Fits an issue to about five minutes (the learner asked for 5 minutes, give or take one or two, on 2026-12-06): drills
-// are trimmed first, in this order, and the story, conversation and real-life scenes stay.
-export const TARGET_SECONDS = 360;
+// Fits an issue to about six and a half minutes (the learner asked for 5 minutes, give or take one or two, on 2026-12-06,
+// and on 2026-12-07 said issues can be a little longer if they are more varied): drills are trimmed first, in this
+// order, and the story, conversation and real-life scenes stay.
+export const TARGET_SECONDS = 420;
 export function fitToTime(steps, { target = TARGET_SECONDS, minDue = 3 } = {}) {
   let out = [...steps];
   const over = () => estimateSeconds(out) > target;
@@ -158,10 +159,10 @@ export function fitToTime(steps, { target = TARGET_SECONDS, minDue = 3 } = {}) {
   dropWhere((st) => st.type === 'reverse');
   dropWhere((st) => st.review, 2);
   dropWhere((st) => st.type === 'spell' && !st.clinic);
-  // Real life: at most six moments, dropping lone questions first, then lone lines to say; chains stay whole.
+  // Real life: at most seven moments, dropping lone questions first, then lone lines to say; chains stay whole.
   const realLife = () => out.filter((st) => (st.type === 'situation' || st.type === 'say') && st.sit !== false).length;
   for (const test of [(st) => st.type === 'situation' && !st.word?.chain, (st) => st.type === 'say' && !st.word?.chain]) {
-    for (let i = out.length - 1; i >= 0 && over() && realLife() > 6; i--) if (test(out[i])) out.splice(i, 1);
+    for (let i = out.length - 1; i >= 0 && over() && realLife() > 7; i--) if (test(out[i])) out.splice(i, 1);
   }
   // A stage left with nothing after it before the next stage (and no story beat) goes too.
   out = out.filter((st, i) => !(st.type === 'stage' && !st.beat && (!out[i + 1] || out[i + 1].type === 'stage')));
@@ -207,6 +208,64 @@ function boardHTML(board) {
     ${board.title ? `<div class="board-title vi">${colorize(board.title)}</div>` : ''}
     ${(board.items || []).map((it) => `<div class="board-row" role="row"><span class="vi board-item">${colorize(it.vi)}</span><span class="board-price">${esc(it.price)}</span></div>`).join('')}
   </div>`;
+}
+
+// Map walk: a small street map in the inked style. The learner stands at the dot at the bottom, facing up the street,
+// hears directions and taps the place where they would end up; then the route draws itself to the right place.
+const MAP_W = 100;
+const MAP_H = 80;
+function mapHTML(map, opts) {
+  const pts = (line) => line.map(([x, y]) => `${x},${y}`).join(' ');
+  const route = map.route || [];
+  const [sx, sy] = route[0] || [MAP_W / 2, MAP_H - 4];
+  const path = route.map(([x, y], i) => `${i ? 'L' : 'M'}${x} ${y}`).join(' ');
+  const streets = (map.streets || []).map((line) => pts(line));
+  const pins = opts
+    .map((o, i) => {
+      const place = (map.places || []).find((p) => p.vi === o) || {};
+      const art = place.picture ? picture(place.picture) : '';
+      return `<button type="button" class="opt map-pin" data-i="${i}" data-key="${esc(o)}" data-x="${place.at?.[0] ?? 50}" data-y="${place.at?.[1] ?? 40}" aria-label="${esc(o)}">${art ? `<span class="map-pin-art">${art}</span>` : ''}<span class="map-pin-label vi">${colorize(o)}</span></button>`;
+    })
+    .join('');
+  return `<div class="map-wrap">
+    <svg class="map-svg" viewBox="0 0 ${MAP_W} ${MAP_H}" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+      <rect class="map-ground" x="0.5" y="0.5" width="${MAP_W - 1}" height="${MAP_H - 1}" rx="4"/>
+      ${streets.map((p) => `<polyline class="map-street-edge" points="${p}"/>`).join('')}
+      ${streets.map((p) => `<polyline class="map-street" points="${p}"/>`).join('')}
+      <path class="map-route" d="${path}" pathLength="100"/>
+      <g class="map-you"><circle cx="${sx}" cy="${sy}" r="3.4"/><path d="M${sx} ${sy - 9} l-3 4 h6 Z"/></g>
+      <circle class="map-walker" r="2.6" cx="0" cy="0"><animateMotion dur="1.8s" begin="indefinite" fill="freeze" path="${path}"/></circle>
+    </svg>
+    <span class="map-you-label">You</span>
+    ${pins}
+  </div>`;
+}
+
+// Puts the place buttons on the map at their coordinates (percentages, so the map scales with the screen).
+function placeMapPins(root) {
+  root.querySelectorAll('.map-pin').forEach((b) => {
+    b.style.left = `${(Number(b.dataset.x) / MAP_W) * 100}%`;
+    b.style.top = `${(Number(b.dataset.y) / MAP_H) * 100}%`;
+  });
+  const you = root.querySelector('.map-you-label');
+  const dot = root.querySelector('.map-you circle');
+  if (you && dot) {
+    you.style.left = `${(Number(dot.getAttribute('cx')) / MAP_W) * 100}%`;
+    you.style.top = `${(Number(dot.getAttribute('cy')) / MAP_H) * 100}%`;
+  }
+}
+
+// Draws the route and walks the dot along it (no movement when the learner asks for reduced motion).
+function walkMap(root) {
+  const wrap = root.querySelector('.map-wrap');
+  if (!wrap) return;
+  wrap.classList.add('walked');
+  const still = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const motion = wrap.querySelector('animateMotion');
+  if (!still && motion && typeof motion.beginElement === 'function') {
+    wrap.classList.add('walking');
+    motion.beginElement();
+  }
 }
 
 export { maskWord };
@@ -1155,17 +1214,21 @@ export function runSession(root, session, onDone, onQuit) {
       const sit = step.word;
       const digits = !sit.options && sit.digits;
       // Options are shuffled each time, so the answer's position gives nothing away.
-      const opts = sit.options ? shuffle(sit.options) : [];
+      const map = Boolean(sit.map && sit.options);
+      const opts = sit.options ? (map ? [...sit.options] : shuffle(sit.options)) : [];
       stage.innerHTML = `
-        <div class="kicker">Real life${sit.who ? ` · ${esc(sit.who)}` : ''}</div>
-        ${sit.board ? boardHTML(sit.board) : pic(sit, 'medium')}
+        <div class="kicker">${map ? 'Map walk' : 'Real life'}${sit.who ? ` · ${esc(sit.who)}` : ''}</div>
+        ${map ? mapHTML(sit.map, opts) : sit.board ? boardHTML(sit.board) : pic(sit, 'medium')}
         ${listenTop(sit.vi)}
         <h2 class="quiz-q">${esc(sit.ask)}</h2>
         ${
           digits
             ? `<form class="digits-form" autocomplete="off" novalidate><input class="type-input digits-input" type="text" inputmode="numeric" placeholder="Type the number" aria-label="Your answer"><div class="row center helper-row"><button type="button" class="btn ghost small sit-hint">Hint</button></div><div class="hint-slot"></div><div class="feedback-slot"></div>${footer('<button type="submit" class="btn primary" data-act="check">Check</button>')}</form>`
-            : `<div class="options">${opts.map((o, i) => `<button type="button" class="opt" data-i="${i}" data-key="${esc(o)}"><span class="opt-n">${i + 1}</span><span class="opt-label">${esc(o)}</span></button>`).join('')}</div><div class="feedback-slot"></div>${footer('')}`
+            : map
+              ? `<p class="hint map-hint">Tap the place where you end up.</p><div class="feedback-slot"></div>${footer('')}`
+              : `<div class="options">${opts.map((o, i) => `<button type="button" class="opt" data-i="${i}" data-key="${esc(o)}"><span class="opt-n">${i + 1}</span><span class="opt-label">${esc(o)}</span></button>`).join('')}</div><div class="feedback-slot"></div>${footer('')}`
         }`;
+      if (map) placeMapPins(stage);
       play(sit.vi);
       const price = sit.answer || `${String(sit.digits).replace(/[^0-9]/g, '').replace(/\B(?=(\d{3})+(?!\d))/g, '.')}₫`;
       // Only a Vietnamese answer is played aloud: English answers ("They have run out of ice") are not read in the Vietnamese voice.
@@ -1224,7 +1287,9 @@ export function runSession(root, session, onDone, onQuit) {
             const chosen = opts[Number(b.dataset.i)];
             markOptions(chosen, sit.answer);
             reveal(chosen === sit.answer, chosen);
-            if (spoken) play(price);
+            if (map) walkMap(stage);
+            // With a reply, the learner's answer and the reply are already playing; the right answer would cut them off.
+            if (spoken && !(sit.replies && sit.replies[chosen])) play(price);
             showNext();
           }),
         );

@@ -1,0 +1,717 @@
+{
+ "schema": 3,
+ "resultId": "94fff044-6a84-4a46-a63a-8dd3b7d60228",
+ "kind": "lesson",
+ "lessonId": "lesson-28",
+ "lessonTitle": "Wake-up call",
+ "appVersion": "5",
+ "style": "paper",
+ "device": "iPhone",
+ "startedAt": "2026-12-07T02:45:14.568Z",
+ "finishedAt": "2026-12-07T02:52:13.610Z",
+ "durationSec": 419,
+ "activeSec": 362,
+ "summary": {
+  "firstTryAccuracy": 0.71,
+  "exercises": 14,
+  "bestStreak": 6,
+  "grade": "merit",
+  "speedScore": 140,
+  "speedAnswered": 10,
+  "speedCorrect": 7,
+  "bestCombo": 4
+ },
+ "article": {
+  "readSec": 3,
+  "factsShown": 0
+ },
+ "quiz": null,
+ "situations": {
+  "correct": 3,
+  "total": 7
+ },
+ "dialogues": {
+  "correct": 1,
+  "total": 1
+ },
+ "timing": {
+  "words": 19,
+  "drills": 92,
+  "conversation": 22,
+  "reallife": 90,
+  "rush": 35,
+  "article": 3,
+  "pauses": 0,
+  "longestPauseSec": 24
+ },
+ "toneMarks": "relaxed",
+ "words": [
+  {
+   "vi": "sáng",
+   "en": "morning; bright",
+   "failures": 0,
+   "timeSec": 7,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 6,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "tone"
+   },
+   "attempts": 2,
+   "msMedian": 4252,
+   "known": false
+  },
+  {
+   "vi": "dậy",
+   "en": "to get up, to wake up",
+   "failures": 1,
+   "timeSec": 12,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 6,
+   "share": 0.5,
+   "meaning": 1,
+   "form": 0,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "type": "wrong"
+   },
+   "attempts": 3,
+   "msMedian": 2979,
+   "known": false
+  },
+  {
+   "vi": "muộn",
+   "en": "late",
+   "failures": 1,
+   "timeSec": 7,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 2,
+   "share": 0.5,
+   "meaning": 0,
+   "form": 1,
+   "stars": 1,
+   "firstTry": {
+    "listen": false,
+    "type": "marks"
+   },
+   "attempts": 3,
+   "msMedian": 1781,
+   "known": false
+  },
+  {
+   "vi": "nghe",
+   "en": "to hear, to listen",
+   "failures": 0,
+   "timeSec": 10,
+   "replays": 0,
+   "hints": 1,
+   "revealed": false,
+   "studySec": 5,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "perfect"
+   },
+   "attempts": 2,
+   "msMedian": 7814,
+   "known": false
+  },
+  {
+   "vi": "giờ",
+   "en": "o'clock; hour",
+   "failures": 0,
+   "timeSec": 4,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 4251,
+   "known": false
+  },
+  {
+   "vi": "đợi",
+   "en": "to wait",
+   "failures": 0,
+   "timeSec": 7,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 7452,
+   "known": false
+  },
+  {
+   "vi": "nhăm",
+   "en": "five after the tens, a casual spoken form of lăm (as in 25)",
+   "failures": 0,
+   "timeSec": 3,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 2534,
+   "known": false
+  },
+  {
+   "vi": "dừng",
+   "en": "to stop",
+   "failures": 1,
+   "timeSec": 7,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "listen": false
+   },
+   "attempts": 2,
+   "msMedian": 4385,
+   "known": false
+  },
+  {
+   "vi": "này",
+   "en": "this (right here)",
+   "failures": 0,
+   "timeSec": 6,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 2,
+   "msMedian": 4033,
+   "known": false
+  },
+  {
+   "vi": "cần",
+   "en": "to need",
+   "failures": 1,
+   "timeSec": 1,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": null,
+   "form": null,
+   "stars": 0,
+   "firstTry": {},
+   "attempts": 1,
+   "msMedian": 1316,
+   "known": false
+  }
+ ],
+ "warmup": [],
+ "toneConfusions": [],
+ "meaningConfusions": [
+  {
+   "target": "muộn",
+   "chose": "morning; bright",
+   "t": "listen"
+  },
+  {
+   "target": "dừng",
+   "chose": "near, close by",
+   "t": "listen"
+  },
+  {
+   "target": "cần",
+   "chose": "this (right here)",
+   "t": "listen"
+  },
+  {
+   "target": "Muộn rồi!",
+   "chose": "Get up!",
+   "t": "listen"
+  },
+  {
+   "target": "nghe",
+   "chose": "hoi",
+   "t": "speed"
+  },
+  {
+   "target": "giờ",
+   "chose": "ngang",
+   "t": "speed"
+  },
+  {
+   "target": "nghe",
+   "chose": "huyen",
+   "t": "speed"
+  }
+ ],
+ "typed": [
+  {
+   "target": "sáng",
+   "answer": "sang",
+   "grade": "tone",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 2499
+  },
+  {
+   "target": "muộn",
+   "answer": "muon",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1965
+  },
+  {
+   "target": "nghe",
+   "answer": "nghe",
+   "grade": "perfect",
+   "accepted": true,
+   "hints": 1,
+   "keys": 0,
+   "firstKeyMs": 5724
+  },
+  {
+   "target": "dậy",
+   "answer": "doi",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1739
+  },
+  {
+   "target": "dậy",
+   "answer": "dậy",
+   "grade": "perfect",
+   "tiles": true,
+   "retry": true
+  }
+ ],
+ "feedback": {
+  "difficulty": "Too hard",
+  "fun": "Boring",
+  "article": "OK",
+  "hardest": [
+   "dậy",
+   "muộn",
+   "dừng",
+   "cần"
+  ],
+  "wantNext": null,
+  "note": "Think how to make the lessons more fun and they can be a little longer. Add games or itneractive elements or anything that can help make it more varied"
+ },
+ "events": [
+  {
+   "t": "meet",
+   "w": "sáng",
+   "ms": 5704
+  },
+  {
+   "t": "meet",
+   "w": "dậy",
+   "ms": 5972
+  },
+  {
+   "t": "listen",
+   "w": "dậy",
+   "ok": true,
+   "a": "to get up, to wake up",
+   "ms": 2367
+  },
+  {
+   "t": "listen",
+   "w": "sáng",
+   "ok": true,
+   "a": "morning; bright",
+   "ms": 2834
+  },
+  {
+   "t": "story",
+   "w": "sáng",
+   "ms": 3800
+  },
+  {
+   "t": "meet",
+   "w": "muộn",
+   "ms": 2150
+  },
+  {
+   "t": "meet",
+   "w": "nghe",
+   "ms": 4734
+  },
+  {
+   "t": "listen",
+   "w": "nghe",
+   "ok": true,
+   "a": "to hear, to listen",
+   "ms": 1833
+  },
+  {
+   "t": "listen",
+   "w": "muộn",
+   "ok": false,
+   "a": "morning; bright",
+   "ms": 1781
+  },
+  {
+   "t": "listen",
+   "w": "muộn",
+   "ok": true,
+   "a": "late",
+   "ms": 1468,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "giờ",
+   "ok": true,
+   "a": "o'clock; hour",
+   "ms": 4251
+  },
+  {
+   "t": "listen",
+   "w": "đợi",
+   "ok": true,
+   "a": "to wait",
+   "ms": 7452
+  },
+  {
+   "t": "type",
+   "w": "sáng",
+   "ok": true,
+   "g": "tone",
+   "a": "sang",
+   "ms": 4252,
+   "hints": 0,
+   "firstKeyMs": 2499
+  },
+  {
+   "t": "marks",
+   "w": "sáng",
+   "ok": true,
+   "a": "sáng",
+   "ms": 6200
+  },
+  {
+   "t": "type",
+   "w": "muộn",
+   "ok": true,
+   "g": "marks",
+   "a": "muon",
+   "ms": 3341,
+   "hints": 0,
+   "firstKeyMs": 1965
+  },
+  {
+   "t": "marks",
+   "w": "muộn",
+   "ok": false,
+   "a": "muọn",
+   "ms": 5578
+  },
+  {
+   "t": "type",
+   "w": "nghe",
+   "ok": true,
+   "g": "perfect",
+   "a": "nghe",
+   "ms": 7814,
+   "hints": 1,
+   "firstKeyMs": 5724
+  },
+  {
+   "t": "type",
+   "w": "dậy",
+   "ok": false,
+   "g": "wrong",
+   "a": "doi",
+   "ms": 2979,
+   "hints": 0,
+   "firstKeyMs": 1739
+  },
+  {
+   "t": "type",
+   "w": "dậy",
+   "g": "perfect",
+   "a": "dậy",
+   "ms": 6683,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "listen",
+   "w": "nhăm",
+   "ok": true,
+   "a": "five after the tens, a casual spoken form of lăm (as in 25)",
+   "ms": 2534
+  },
+  {
+   "t": "listen",
+   "w": "này",
+   "ok": true,
+   "a": "this (right here)",
+   "ms": 4033
+  },
+  {
+   "t": "listen",
+   "w": "dừng",
+   "ok": false,
+   "a": "near, close by",
+   "ms": 2517
+  },
+  {
+   "t": "listen",
+   "w": "dừng",
+   "ok": true,
+   "a": "to stop",
+   "ms": 4385,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "hiểu",
+   "ok": true,
+   "a": "to understand",
+   "ms": 1717,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "nói",
+   "ok": true,
+   "a": "to speak, to say",
+   "ms": 1050,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "này",
+   "ok": true,
+   "a": "this (right here)",
+   "ms": 1568,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "cần",
+   "ok": false,
+   "a": "this (right here)",
+   "ms": 1316,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "Muộn rồi!",
+   "ok": false,
+   "a": "Get up!",
+   "ms": 7353,
+   "combo": true
+  },
+  {
+   "t": "listen",
+   "w": "Muộn rồi!",
+   "ok": true,
+   "a": "It's late! You're late!",
+   "ms": 2451,
+   "retry": true,
+   "combo": true
+  },
+  {
+   "t": "dialogue",
+   "w": "Breakfast with Bà",
+   "ok": true,
+   "a": "Sáu giờ.",
+   "ms": 22215
+  },
+  {
+   "t": "situation",
+   "w": "Dậy chưa?",
+   "ok": false,
+   "a": "Dậy rồi!",
+   "ms": 16335,
+   "plays": 1
+  },
+  {
+   "t": "situation",
+   "w": "Sáng mai không có nước.",
+   "ok": true,
+   "a": "No water tomorrow morning",
+   "ms": 17452,
+   "plays": 2
+  },
+  {
+   "t": "situation",
+   "w": "Chín giờ sáng có nước.",
+   "ok": true,
+   "a": "9 am",
+   "ms": 13060,
+   "plays": 2
+  },
+  {
+   "t": "situation",
+   "w": "Nghe không?",
+   "ok": false,
+   "a": "Không nghe thấy!",
+   "ms": 11448,
+   "plays": 3
+  },
+  {
+   "t": "say",
+   "w": "Tell Bà: no water tomorrow morning!",
+   "ok": false,
+   "g": "wrong",
+   "a": "sáng mai không nước",
+   "ms": 8598,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Muộn rồi! Đang ở đâu?",
+   "ok": true,
+   "a": "You're late! Where are you?",
+   "ms": 8208,
+   "plays": 1
+  },
+  {
+   "t": "say",
+   "w": "You're nearly there. Tell your friend: nearly there, wait a bit!",
+   "ok": false,
+   "g": "wrong",
+   "a": "đợi gần",
+   "ms": 14914,
+   "tiles": true
+  },
+  {
+   "t": "speed",
+   "w": "sáng",
+   "ok": true,
+   "a": "sac",
+   "ms": 4638,
+   "tone": true
+  },
+  {
+   "t": "speed",
+   "w": "nghe",
+   "ok": false,
+   "a": "hoi",
+   "ms": 3694,
+   "tone": true
+  },
+  {
+   "t": "speed",
+   "w": "muộn",
+   "ok": true,
+   "a": "nang",
+   "ms": 2282,
+   "tone": true
+  },
+  {
+   "t": "speed",
+   "w": "sáng",
+   "ok": true,
+   "a": "sac",
+   "ms": 2623,
+   "tone": true
+  },
+  {
+   "t": "speed",
+   "w": "dậy",
+   "ok": true,
+   "a": "nang",
+   "ms": 6361,
+   "tone": true
+  },
+  {
+   "t": "speed",
+   "w": "muộn",
+   "ok": true,
+   "a": "nang",
+   "ms": 3010,
+   "tone": true
+  },
+  {
+   "t": "speed",
+   "w": "giờ",
+   "ok": false,
+   "a": "ngang",
+   "ms": 2642,
+   "tone": true
+  },
+  {
+   "t": "speed",
+   "w": "sáng",
+   "ok": true,
+   "a": "sac",
+   "ms": 3606,
+   "tone": true
+  },
+  {
+   "t": "speed",
+   "w": "đợi",
+   "ok": true,
+   "a": "nang",
+   "ms": 2545,
+   "tone": true
+  },
+  {
+   "t": "speed",
+   "w": "nghe",
+   "ok": false,
+   "a": "huyen",
+   "ms": 3159,
+   "tone": true
+  }
+ ],
+ "issue": 89
+}
