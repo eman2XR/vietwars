@@ -282,7 +282,7 @@ def check_lesson(r, entry, lesson, earlier_words, audio, known_words, warmed=fro
 
     words = lesson.get("words", [])
     # A clinic teaches few new words and brings back mix-ups instead; otherwise the load ladder in docs/PEDAGOGY.md starts at 3.
-    low = 2 if lesson.get("mixups") else 3
+    low = 2 if lesson.get("mixups") or lesson.get("match") else 3
     if not low <= len(words) <= 16:
         r.error(lid, f"has {len(words)} words; use {low} to 16")
     seen = set()
@@ -378,6 +378,22 @@ def check_lesson(r, entry, lesson, earlier_words, audio, known_words, warmed=fro
             check_text(r, f"{where}.contrast", c.get("vi", ""))
             if not c.get("en"):
                 r.error(where, f"contrast {c.get('vi')!r} needs an en gloss")
+
+    # Pairs (match): earlier words matched to their meanings in rounds of four; meanings must not look alike.
+    match = lesson.get("match", [])
+    if match:
+        if not 4 <= len(match) <= 16:
+            r.error(f"{lid}.match", f"has {len(match)} words; use 4 to 16 (rounds of four)")
+        for vi in match:
+            key = nfc(vi).lower()
+            if key not in earlier_words:
+                r.error(f"{lid}.match", f"{vi!r} was not taught in an earlier lesson")
+            if key in known_words:
+                r.error(f"{lid}.match", f"{vi!r} is a known word (web/lessons/known.json); known words are never reviewed")
+            if key in {nfc(x).lower() for x in lesson.get("review", [])} | {nfc(w.get("vi", "")).lower() for w in words}:
+                r.error(f"{lid}.match", f"{vi!r} is also a new or review word in this issue")
+        if len({nfc(v).lower() for v in match}) != len(match):
+            r.error(f"{lid}.match", "has a word twice")
 
     if audio is not None:
         texts = [w["vi"] for w in words if "vi" in w]

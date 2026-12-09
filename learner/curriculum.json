@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-09",
   "reviewedAt": "2026-12-05",
   "goal": "Basic conversation at a dinner table (a meal with a Hà Nội family or friends) and understanding basic street talk (sellers, waiters, drivers, neighbours) in Northern Vietnamese. Vocabulary keeps growing, and from issue 6 every issue also teaches one sentence frame and one short dialogue built from known words, alternating between the table and the street (the learner set this goal on 2026-11-22; see docs/PEDAGOGY.md, Conversation).",
   "phases": [
@@ -391,7 +391,7 @@
     {
       "id": "places-2",
       "title": "Places around town",
-      "status": "active",
+      "status": "done",
       "candidates": [
         "cửa hàng",
         "nhà hàng",
@@ -501,10 +501,17 @@
       ],
       "notes": "ốm is Northern for ill (the South says bệnh).",
       "storyIdea": "Lãn Ông, Hà Nội's traditional medicine street, named after an 18th-century physician."
+    },
+    {
+      "id": "clinic-4",
+      "title": "Clinic: Pairs of older words, and người, mấy, chỉ",
+      "status": "active",
+      "lesson": "lesson-30",
+      "notes": "Pairs (timed matching) for the weakest older words: nấu, cần, điện thoại, đẹp, muộn, dừng, nào and more; mix-up hiểu/nói. Tap any word for its meaning (from the learner's request)."
     }
   ],
   "notes": "",
-  "clinics": "Every fifth issue is a clinic built from leeches and mix-ups (docs/PEDAGOGY.md, Variety): issues 15, 20 and 25 were clinics; issue 30 is next.",
+  "clinics": "Every fifth issue is a clinic built from leeches and mix-ups (docs/PEDAGOGY.md, Variety): issues 15, 20, 25 and 30 were clinics; issue 35 is next.",
   "functionalFirst": "2026-11-28: the learner asked for the shortest functional sentences for now (Một cà phê sữa đá, not Cho anh một ...). Polite frames (cho + pronoun, cháu ... ạ) become their own unit in phase 2.",
   "frequency": "2026-11-29: python3 scripts/frequency.py: 47 of the top 300 spoken syllables taught or known (26% of their uses). Next units favour the top of the list.",
   "core100": "2026-11-29: the learner shared a list of 100 core words (data/core_100.json); 49 learned. The next units come from it, in this order."

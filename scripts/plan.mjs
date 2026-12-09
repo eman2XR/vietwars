@@ -23,13 +23,18 @@ const ANSWERS = new Set(['listen', 'spell', 'reverse', 'type', 'situation', 'say
 
 function plan(lesson) {
   const review = (lesson.review || []).map((v) => words.get(v.normalize('NFC'))).filter((w) => w && !known.has(w.vi.normalize('NFC')));
-  const steps = lessonSteps(lesson, { review, warmup: lesson.warmup || [] });
+  const get = (v) => words.get(v.normalize('NFC'));
+  const ok = (w) => w && !known.has(w.vi.normalize('NFC'));
+  const mixups = (lesson.mixups || []).map(([a, b]) => ({ a: get(a), b: get(b) })).filter((p) => ok(p.a) && ok(p.b));
+  const spell = (lesson.spell || []).map((x) => get(x.vi) && { ...get(x.vi), contrast: x.contrast }).filter(ok);
+  const match = (lesson.match || []).map(get).filter(ok);
+  const steps = lessonSteps(lesson, { review, warmup: lesson.warmup || [], mixups, spell, match });
   const beats = lesson.feature?.beats || [];
   const placed = beats.map((b, i) => {
     const at = steps.findIndex((s) => s.beat === b || (s.beats || []).includes(b));
     const s = steps[at];
     const where = !s ? 'dropped' : s.type === 'story' ? `after meeting ${s.word.vi}` : s.type === 'stage' ? `on "${s.title}"` : 'on the results page';
-    const answered = steps.slice(0, Math.max(at, 0)).filter((x) => ANSWERS.has(x.type)).length;
+    const answered = steps.slice(0, Math.max(at, 0)).reduce((n, x) => n + (ANSWERS.has(x.type) ? 1 : x.type === 'match' ? x.pool.length : 0), 0);
     return { beat: i, word: b.word || null, where, step: at + 1, answersBefore: answered };
   });
   const order = placed.map((p) => p.step);
@@ -37,7 +42,7 @@ function plan(lesson) {
     id: lesson.id,
     newWords: lesson.words.length,
     reviewWords: review.length,
-    answers: steps.filter((s) => ANSWERS.has(s.type)).length,
+    answers: steps.reduce((n, s) => n + (ANSWERS.has(s.type) ? 1 : s.type === 'match' ? s.pool.length : 0), 0),
     steps: steps.length,
     beats: placed,
     inOrder: order.every((v, i) => i === 0 || v >= order[i - 1]),

@@ -88,6 +88,13 @@ async function loadLessons() {
   refreshKnown();
 }
 
+// Every taught word by its lower-case spelling, for tapping a word in a line to see its meaning.
+let lexicon = null;
+function lexiconMap() {
+  if (!lexicon) lexicon = new Map([...WORDS].filter(([, w]) => w.en).map(([k, w]) => [k.toLowerCase(), w]));
+  return lexicon;
+}
+
 function refreshKnown() {
   KNOWN = new Set([...SITE_KNOWN, ...(store.progress().known || []).map(nfc)]);
 }
@@ -303,8 +310,10 @@ function startSession(kind, lesson, opts = {}) {
     warmup = lesson.warmup || [];
     const mixups = (lesson.mixups || []).map(([a, b]) => ({ a: WORDS.get(nfc(a)), b: WORDS.get(nfc(b)) })).filter((p) => p.a && p.b && !KNOWN.has(nfc(p.a.vi)) && !KNOWN.has(nfc(p.b.vi)));
     // Words due for review come back inside the issue, at most DUE_IN_ISSUE, weakest first.
+    // Pairs (lesson.match): earlier words matched to their meanings, in rounds of four.
+    const match = (lesson.match || []).map((vi) => WORDS.get(nfc(vi))).filter((w) => w && !KNOWN.has(nfc(w.vi)));
     const deck = store.deck();
-    const own = new Set([...lesson.words, ...review].map((w) => nfc(w.vi)));
+    const own = new Set([...lesson.words, ...review, ...match].map((w) => nfc(w.vi)));
     const dueAll = dueWords(deck, Date.now() + 12 * 3600000).filter((vi) => !KNOWN.has(vi) && WORDS.has(vi) && !own.has(nfc(vi)));
     const due = reviewRound(deck, dueAll, DUE_IN_ISSUE).map((vi) => WORDS.get(vi));
     const seen = new Set(mixups.map((m) => [nfc(m.a.vi), nfc(m.b.vi)].sort().join('|')));
@@ -318,10 +327,10 @@ function startSession(kind, lesson, opts = {}) {
     // A sound clinic: taught words, each with the word the learner turns it into (lesson.spell).
     const spell = (lesson.spell || []).map((x) => ({ w: WORDS.get(nfc(x.vi)), contrast: x.contrast })).filter((x) => x.w && !KNOWN.has(nfc(x.w.vi))).map((x) => ({ ...x.w, contrast: x.contrast }));
     // Fitted to about five minutes (the learner's request, 2026-12-06): drills are trimmed first.
-    steps = fitToTime(lessonSteps(lesson, { review, warmup, mixups, due, spell }));
-    extraAudio = [...mixups.flatMap((m) => [m.a.vi, m.b.vi]), ...spell.flatMap((w) => [w.vi, ...w.contrast.map((c) => c.vi)])];
-    const counted = new Set([...lesson.words, ...review, ...due].map((w) => nfc(w.vi)));
-    words = [...lesson.words, ...review, ...due, ...spell.filter((w) => !counted.has(nfc(w.vi)))];
+    steps = fitToTime(lessonSteps(lesson, { review, warmup, mixups, due, spell, match }));
+    extraAudio = [...match.map((w) => w.vi), ...mixups.flatMap((m) => [m.a.vi, m.b.vi]), ...spell.flatMap((w) => [w.vi, ...w.contrast.map((c) => c.vi)])];
+    const counted = new Set([...lesson.words, ...review, ...due, ...match].map((w) => nfc(w.vi)));
+    words = [...lesson.words, ...review, ...due, ...match, ...spell.filter((w) => !counted.has(nfc(w.vi)))];
   } else {
     // A review also takes words that fall due in the next 12 hours, so finishing one clears the desk for the rest of the day.
     // A round is at most ROUND words, weakest first; the rest wait for the next round.
@@ -358,6 +367,7 @@ function startSession(kind, lesson, opts = {}) {
       steps,
       words,
       lesson,
+      lexicon: lexiconMap(),
       testMode,
       saveKey: kind === 'lesson' ? lesson.id : null,
       relaxed: !store.settings().strictTones,

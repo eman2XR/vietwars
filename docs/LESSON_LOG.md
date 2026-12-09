@@ -2,6 +2,18 @@
 
 Why each lesson was planned the way it was, newest first. Written by the `/next-lesson` skill.
 
+## 2026-12-09: Issue 30, Pairs ("The restaurant with one dish")
+
+- Data: issue 29, 83% first try, Just right, fun Fun, story Loved it: "I like the new game, keep adding new ones like that... add more older words to rehearse in the lesson, I feel like I am starting to forget. Check the ones I've been struggling with." In a talk asked for a tap on any word to show its English.
+- What changes and why:
+  - Engine (begun 2026-12-08, finished today): Pairs (`match`): older words matched to their meanings in timed rounds of four; every word the learner has met is tappable in dialogue lines, transcripts and replies, showing its meaning (event `gloss`, not scored).
+  - Clinic (every fifth issue): Pairs with the weakest older words by meaning from SUMMARY.md (nấu, cần, điện thoại, đẹp, muộn, dừng, nào, khỏe, cháu, chục, đắt, món); the mix-up hiểu/nói (taken for each other five times).
+  - Words from the story: người, mấy (the question at the door), chỉ (the one dish); review tìm and đói.
+  - Time: the issue's own part cut (the tea line, the grammar screen, a combo, the stall chain, three review words) so the fitting keeps Pairs, the door chain and the drills of the new words: about 480 estimated seconds with twelve due words.
+- Extras: chả cá, cá lăng, ngồi đây (taught), mua.
+- Story (sources: en and vi Chả cá Lã Vọng): the Đoàn family from 1871; Đề Thám's fighters hidden under French rule, Đoàn Xuân Phúc executed; one dish for more than 150 years; cá lăng, marinated at least two hours, finished at the table; Lã Vọng (Jiang Ziya); Hàng Sơn became phố Chả Cá.
+- Reviews: the fact-check placed the hiding under French rule with Đề Thám's resistance; the Vietnamese reviewer fixed hai tiếng (two hours; hai giờ is two o'clock); the design review cut the issue to fit, put the learner's weakest words into Pairs, chose the mix-up from the data, put mấy into the story and removed design talk from the intro.
+
 ## 2026-12-07: Issue 29, Map walk ("The hotel that lost its bunker")
 
 - Data: issue 28, 71% first try (issue 27 also 71%), rated Too hard, Boring, story OK (read 3 s); 6.0 minutes. Note: "Think how to make the lessons more fun and they can be a little longer. Add games or interactive elements or anything that can help make it more varied." Misses: both say lines, each two clauses (sáng mai không nước, đợi gần); an ask that needed an inference (still in bed, picked Dậy rồi!); muộn heard as sáng, Muộn rồi! as Get up!; dậy typed doi; dừng heard as gần.

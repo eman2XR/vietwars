@@ -82,6 +82,7 @@ Fun was "Good" in issues 3 to 5, 9 (the haggle) and 11 (... quá! reactions), an
 | Phone call | hears a call from Bà (a chain, a phone picture only) and carries what she said through the call | 16 |
 | Read the board | reads a chalked price board (`board` on a situation) and works something out (what costs too much, read a price aloud) | 15, 22, 26 |
 | Overheard | hears two neighbours talk, or a ward loudspeaker (a chain of lines), and says what is happening | 18, 28 |
+| Pairs | matches older words to their meanings in timed rounds of four (`match`), tapping each word to hear it; a clinic's leeches. The learner after issue 29: "keep adding new [games]", "add more older words to rehearse" | 30 |
 | Map walk | hears directions and taps where they end up on a drawn street map (`map` on a situation: streets, places, route); the route then draws itself. Start at the bottom, facing up | 29 |
 | Picture rush | rush hour in pictures (`"rush": "pictures"`): hear a word, tap its picture among four, against the clock | 20 |
 | Point and ask | points and asks Cái gì?, hears the answer, says Cái này., hears the price (a chain) | 17 |

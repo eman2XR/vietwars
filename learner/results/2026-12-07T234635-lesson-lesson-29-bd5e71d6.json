@@ -1,0 +1,617 @@
+{
+ "schema": 3,
+ "resultId": "bd5e71d6-2c0f-4a91-a32b-e8d4ae9c88d5",
+ "kind": "lesson",
+ "lessonId": "lesson-29",
+ "lessonTitle": "Map walk",
+ "appVersion": "5",
+ "style": "paper",
+ "device": "iPhone",
+ "startedAt": "2026-12-07T19:10:15.560Z",
+ "finishedAt": "2026-12-07T23:46:35.234Z",
+ "durationSec": 16580,
+ "activeSec": 468,
+ "summary": {
+  "firstTryAccuracy": 0.83,
+  "exercises": 12,
+  "bestStreak": 16,
+  "grade": "merit",
+  "speedScore": 400,
+  "speedAnswered": 11,
+  "speedCorrect": 10,
+  "bestCombo": 10
+ },
+ "article": {
+  "readSec": 6,
+  "factsShown": 0
+ },
+ "quiz": null,
+ "situations": {
+  "correct": 7,
+  "total": 7
+ },
+ "dialogues": {
+  "correct": 1,
+  "total": 1
+ },
+ "timing": {
+  "words": 21,
+  "drills": 81,
+  "conversation": 23,
+  "reallife": 93,
+  "rush": 37,
+  "article": 6,
+  "pauses": 1,
+  "longestPauseSec": 148
+ },
+ "toneMarks": "relaxed",
+ "words": [
+  {
+   "vi": "khách sạn",
+   "en": "a hotel",
+   "failures": 0,
+   "timeSec": 9,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 9,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "tone"
+   },
+   "attempts": 2,
+   "msMedian": 7174,
+   "known": false
+  },
+  {
+   "vi": "đến",
+   "en": "to arrive, to come; to (a place)",
+   "failures": 0,
+   "timeSec": 4,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 2,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "marks"
+   },
+   "attempts": 2,
+   "msMedian": 2970,
+   "known": false
+  },
+  {
+   "vi": "tìm",
+   "en": "to look for, to search",
+   "failures": 1,
+   "timeSec": 19,
+   "replays": 0,
+   "hints": 1,
+   "revealed": false,
+   "studySec": 10,
+   "share": 0.5,
+   "meaning": 1,
+   "form": 0,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "type": "wrong"
+   },
+   "attempts": 3,
+   "msMedian": 8176,
+   "known": false
+  },
+  {
+   "vi": "phải",
+   "en": "right (the side)",
+   "failures": 0,
+   "timeSec": 2,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 2251,
+   "known": false
+  },
+  {
+   "vi": "muộn",
+   "en": "late",
+   "failures": 0,
+   "timeSec": 3,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 3167,
+   "known": false
+  },
+  {
+   "vi": "canh",
+   "en": "soup (a clear broth eaten with rice)",
+   "failures": 0,
+   "timeSec": 2,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 1602,
+   "known": false
+  },
+  {
+   "vi": "nấu",
+   "en": "to cook",
+   "failures": 0,
+   "timeSec": 0,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": null,
+   "form": null,
+   "stars": 0,
+   "firstTry": {},
+   "attempts": 0,
+   "msMedian": null,
+   "known": false
+  },
+  {
+   "vi": "thịt",
+   "en": "meat",
+   "failures": 0,
+   "timeSec": 2,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 1817,
+   "known": false
+  },
+  {
+   "vi": "cần",
+   "en": "to need",
+   "failures": 0,
+   "timeSec": 2,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": null,
+   "form": null,
+   "stars": 0,
+   "firstTry": {},
+   "attempts": 1,
+   "msMedian": 1534,
+   "known": false
+  }
+ ],
+ "warmup": [],
+ "toneConfusions": [],
+ "meaningConfusions": [
+  {
+   "target": "giá",
+   "chose": "to turn (at a corner)",
+   "t": "listen"
+  },
+  {
+   "target": "Tìm gì?",
+   "chose": "to arrive, to come; to (a place)",
+   "t": "speed"
+  }
+ ],
+ "typed": [
+  {
+   "target": "đến",
+   "answer": "den",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1738
+  },
+  {
+   "target": "tìm",
+   "answer": "tinh",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 1,
+   "keys": 0,
+   "firstKeyMs": 6073
+  },
+  {
+   "target": "khách sạn",
+   "answer": "khach san",
+   "grade": "tone",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 2377
+  },
+  {
+   "target": "tìm",
+   "answer": "tìm",
+   "grade": "perfect",
+   "tiles": true,
+   "retry": true
+  }
+ ],
+ "feedback": {
+  "difficulty": "Just right",
+  "fun": "Fun",
+  "article": "Loved it",
+  "hardest": [
+   "tìm",
+   "nấu",
+   "cần"
+  ],
+  "wantNext": null,
+  "note": "I like the new game, keep adding new ones like that to keep it interesting. I think you can also add more older words to rehearse in the lesson, i feel like i am starting to forget. Check the ones i ve been struggling with"
+ },
+ "events": [
+  {
+   "t": "meet",
+   "w": "khách sạn",
+   "ms": 9236,
+   "plays": 2
+  },
+  {
+   "t": "meet",
+   "w": "đến",
+   "ms": 2137
+  },
+  {
+   "t": "listen",
+   "w": "khách sạn",
+   "ok": true,
+   "a": "a hotel",
+   "ms": 2151
+  },
+  {
+   "t": "listen",
+   "w": "đến",
+   "ok": true,
+   "a": "to arrive, to come; to (a place)",
+   "ms": 1433
+  },
+  {
+   "t": "story",
+   "w": "khách sạn",
+   "ms": 4983
+  },
+  {
+   "t": "meet",
+   "w": "tìm",
+   "ms": 10101
+  },
+  {
+   "t": "listen",
+   "w": "tìm",
+   "ok": true,
+   "a": "to look for, to search",
+   "ms": 2567
+  },
+  {
+   "t": "listen",
+   "w": "muộn",
+   "ok": true,
+   "a": "late",
+   "ms": 3167
+  },
+  {
+   "t": "listen",
+   "w": "phải",
+   "ok": true,
+   "a": "right (the side)",
+   "ms": 2251
+  },
+  {
+   "t": "type",
+   "w": "đến",
+   "ok": true,
+   "g": "marks",
+   "a": "den",
+   "ms": 2970,
+   "hints": 0,
+   "firstKeyMs": 1738
+  },
+  {
+   "t": "marks",
+   "w": "đến",
+   "ok": false,
+   "a": "đền",
+   "ms": 5485
+  },
+  {
+   "t": "type",
+   "w": "tìm",
+   "ok": false,
+   "g": "wrong",
+   "a": "tinh",
+   "ms": 8314,
+   "hints": 1,
+   "firstKeyMs": 6073
+  },
+  {
+   "t": "type",
+   "w": "khách sạn",
+   "ok": true,
+   "g": "tone",
+   "a": "khach san",
+   "ms": 7174,
+   "hints": 0,
+   "firstKeyMs": 2377
+  },
+  {
+   "t": "marks",
+   "w": "khách sạn",
+   "ok": true,
+   "a": "khách sạn",
+   "ms": 11045
+  },
+  {
+   "t": "type",
+   "w": "tìm",
+   "g": "perfect",
+   "a": "tìm",
+   "ms": 8176,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "listen",
+   "w": "giá",
+   "ok": false,
+   "a": "to turn (at a corner)",
+   "ms": 5184
+  },
+  {
+   "t": "listen",
+   "w": "canh",
+   "ok": true,
+   "a": "soup (a clear broth eaten with rice)",
+   "ms": 1602
+  },
+  {
+   "t": "listen",
+   "w": "thịt",
+   "ok": true,
+   "a": "meat",
+   "ms": 1817
+  },
+  {
+   "t": "listen",
+   "w": "giá",
+   "ok": true,
+   "a": "a price",
+   "ms": 3883,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "nói",
+   "ok": true,
+   "a": "to speak, to say",
+   "ms": 1621,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "hiểu",
+   "ok": true,
+   "a": "to understand",
+   "ms": 900,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "cần",
+   "ok": true,
+   "a": "to need",
+   "ms": 1534,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "này",
+   "ok": true,
+   "a": "this (right here)",
+   "ms": 1567,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "Khách sạn ở đâu?",
+   "ok": true,
+   "a": "Where's the hotel?",
+   "ms": 2747,
+   "combo": true
+  },
+  {
+   "t": "dialogue",
+   "w": "Leaving the hotel",
+   "ok": true,
+   "a": "Your phone",
+   "ms": 23453
+  },
+  {
+   "t": "situation",
+   "w": "Muộn rồi! Đến chưa?",
+   "ok": true,
+   "a": "Chưa! Đợi chút!",
+   "ms": 13568,
+   "plays": 2
+  },
+  {
+   "t": "say",
+   "w": "You can't find the café. Tell your friend: I'm looking for the café!",
+   "ok": true,
+   "g": "perfect",
+   "a": "tìm quán",
+   "ms": 18574,
+   "tiles": true
+  },
+  {
+   "t": "say",
+   "w": "Tell the driver where you're going: the hotel.",
+   "ok": true,
+   "g": "perfect",
+   "a": "khách sạn",
+   "ms": 9190,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Đến rồi! Ba mươi nghìn.",
+   "ok": true,
+   "a": "30000",
+   "ms": 12072
+  },
+  {
+   "t": "situation",
+   "w": "Rẽ phải.",
+   "ok": true,
+   "a": "chợ",
+   "ms": 8126,
+   "plays": 1
+  },
+  {
+   "t": "situation",
+   "w": "Đi thẳng rồi rẽ trái.",
+   "ok": true,
+   "a": "khách sạn",
+   "ms": 16877,
+   "plays": 3
+  },
+  {
+   "t": "situation",
+   "w": "Rẽ trái, rẽ phải. Đến rồi!",
+   "ok": true,
+   "a": "quán",
+   "ms": 15064,
+   "plays": 2
+  },
+  {
+   "t": "speed",
+   "w": "Tìm gì?",
+   "ok": true,
+   "a": "Looking for what?",
+   "ms": 2504
+  },
+  {
+   "t": "speed",
+   "w": "Đến rồi!",
+   "ok": true,
+   "a": "We're here! It's here!",
+   "ms": 6139
+  },
+  {
+   "t": "speed",
+   "w": "đến",
+   "ok": true,
+   "a": "to arrive, to come; to (a place)",
+   "ms": 3048
+  },
+  {
+   "t": "speed",
+   "w": "Khách sạn ở đâu?",
+   "ok": true,
+   "a": "Where's the hotel?",
+   "ms": 5631
+  },
+  {
+   "t": "speed",
+   "w": "Đi thẳng.",
+   "ok": true,
+   "a": "Go straight on.",
+   "ms": 3557
+  },
+  {
+   "t": "speed",
+   "w": "đến",
+   "ok": true,
+   "a": "to arrive, to come; to (a place)",
+   "ms": 3372
+  },
+  {
+   "t": "speed",
+   "w": "Tìm gì?",
+   "ok": true,
+   "a": "Looking for what?",
+   "ms": 2694
+  },
+  {
+   "t": "speed",
+   "w": "tìm",
+   "ok": true,
+   "a": "to look for, to search",
+   "ms": 1606
+  },
+  {
+   "t": "speed",
+   "w": "Khách sạn ở đâu?",
+   "ok": true,
+   "a": "Where's the hotel?",
+   "ms": 3616
+  },
+  {
+   "t": "speed",
+   "w": "muộn",
+   "ok": true,
+   "a": "late",
+   "ms": 2543
+  },
+  {
+   "t": "speed",
+   "w": "Tìm gì?",
+   "ok": false,
+   "a": "to arrive, to come; to (a place)",
+   "ms": 2427
+  }
+ ],
+ "issue": 92
+}

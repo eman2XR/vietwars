@@ -140,6 +140,47 @@ export function colorize(s) {
     .join('');
 }
 
+// A line in tone colours with every word the learner has met wrapped so it can be tapped for its meaning (the learner
+// asked for this on 2026-12-07). Multi-syllable words are matched first (khách sạn before khách), up to three syllables;
+// `lookup` maps a lower-case word to `{ vi, en }`.
+export function glossHTML(s, lookup) {
+  const parts = nfc(s).split(/(\s+)/);
+  const toks = parts.map((part) => {
+    const m = part.trim() && part.match(/^([^\p{L}]*)([\p{L}]+)([^\p{L}]*)$/u);
+    return m ? { part, lead: m[1], core: m[2].toLowerCase(), tail: m[3] } : { part };
+  });
+  const out = [];
+  for (let i = 0; i < toks.length; ) {
+    const t = toks[i];
+    if (!t.core || !lookup) {
+      out.push(t.core ? colorize(t.part) : escapeHTML(t.part));
+      i += 1;
+      continue;
+    }
+    let hit = 0;
+    for (let n = 3; n >= 1 && !hit; n--) {
+      const run = [];
+      for (let k = 0, j = i; k < n && j < toks.length; k++, j += 2) {
+        const x = toks[j];
+        if (!x?.core || (k > 0 && x.lead) || (k < n - 1 && x.tail)) break;
+        run.push(x.core);
+      }
+      if (run.length === n && lookup.has(run.join(' '))) hit = n;
+    }
+    if (!hit) {
+      out.push(colorize(t.part));
+      i += 1;
+      continue;
+    }
+    const end = i + (hit - 1) * 2;
+    const key = toks.slice(i, end + 1).filter((x) => x.core).map((x) => x.core).join(' ');
+    const text = toks.slice(i, end + 1).map((x) => x.part).join('');
+    out.push(`<span class="gl" role="button" data-gl="${escapeHTML(key)}">${colorize(text)}</span>`);
+    i = end + 1;
+  }
+  return out.join('');
+}
+
 export function contourSVG(tone, { width = 44, height = 26 } = {}) {
   const info = TONES[tone] || TONES.ngang;
   const pad = 3;

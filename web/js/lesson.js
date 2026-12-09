@@ -1,6 +1,6 @@
 // Runs a lesson (an issue of the magazine) or a review: builds the sequence, renders each step and records every answer.
 
-import { colorize, contourSVG, tonesOf, syllableTone, TONES, grade, escapeHTML as esc, nfc, applyKey, withTone, tokens, stripAll } from './vi.js';
+import { colorize, glossHTML, contourSVG, tonesOf, syllableTone, TONES, grade, escapeHTML as esc, nfc, applyKey, withTone, tokens, stripAll } from './vi.js';
 import { play, playAll, stop, hasClip } from './audio.js';
 import { picture } from './pictures.js';
 
@@ -130,7 +130,7 @@ export function minutesText(ms) {
 
 // Seconds each screen takes, from the learner's own sessions (issues 22 to 26: about 7 s a question including feedback;
 // these run about a tenth over the measured time, so the target of 420 is about six and a half real minutes).
-const STEP_SECONDS = { feature: 15, stage: 3, story: 12, meet: 10, listen: 6, reverse: 6, spell: 6, type: 11, mixup: 6, grammar: 12, dialogue: 35, situation: 15, say: 20, speedIntro: 5, speed: SPEED_SECONDS + 5, results: 10, feedback: 10 };
+const STEP_SECONDS = { match: 30, feature: 15, stage: 3, story: 12, meet: 10, listen: 6, reverse: 6, spell: 6, type: 11, mixup: 6, grammar: 12, dialogue: 35, situation: 15, say: 20, speedIntro: 5, speed: SPEED_SECONDS + 5, results: 10, feedback: 10 };
 export function estimateSeconds(steps) {
   return steps.reduce((t, st) => t + (STEP_SECONDS[st.type] ?? 6) + (st.type === 'stage' && st.beat ? STEP_SECONDS.story : 0), 0);
 }
@@ -294,7 +294,7 @@ const PART_SIZE = 8;
 const MAX_SPELL = 3;
 
 // Builds an issue. More than eight new words are split into two parts, each met and practised on its own, before the shared finale.
-export function lessonSteps(lesson, { review = [], warmup = [], mixups = [], due = [], spell = [] } = {}) {
+export function lessonSteps(lesson, { review = [], warmup = [], mixups = [], due = [], spell = [], match = [] } = {}) {
   const words = lesson.words;
   const steps = [{ type: 'feature' }];
   // Beats play in file order. A beat tied to a new word waits until that word has been met; an untied beat waits for the next part, practise or real-life screen.
@@ -376,6 +376,14 @@ export function lessonSteps(lesson, { review = [], warmup = [], mixups = [], due
       steps.push({ type: 'mixup', pair: [a, b] });
       shuffle([a, b]).forEach((w) => steps.push({ type: 'listen', word: w, pool: [a, b], mixup: true }));
     }
+  }
+  // Pairs (lesson.match): earlier words in rounds of four, each matched to its meaning against the clock (issue 30).
+  if (match.length) {
+    const rounds = chunk(shuffle(match), 4);
+    if (rounds.length > 1 && rounds[rounds.length - 1].length < 3) rounds[rounds.length - 2].push(...rounds.pop());
+    steps.push({ type: 'stage', beat: looseBeat(), title: 'Pairs', text: `${match.length} words from earlier issues, in ${rounds.length} round${rounds.length === 1 ? '' : 's'}. Tap a word to hear it, then tap its meaning. Beat the clock.` });
+    steps.push(...storySteps());
+    rounds.forEach((group, i) => steps.push({ type: 'match', pool: group, round: i + 1, of: rounds.length }));
   }
   if (lesson.grammar) steps.push({ type: 'grammar', grammar: lesson.grammar });
   if (lesson.combos?.length) {
@@ -556,9 +564,11 @@ export function runSession(root, session, onDone, onQuit) {
     timer: null,
   };
   const words = session.words;
+  // Lines in tone colours, each met word tappable for its meaning.
+  const gl = (vi) => (session.lexicon ? glossHTML(vi, session.lexicon) : colorize(vi));
   // Only words the (fitted) issue actually asks about are scored, listed and offered as hardest: a due word trimmed for
   // time is not a miss.
-  const asked = new Set(session.steps.flatMap((st) => [st.word?.vi, ...(st.pair || []).map((w) => w.vi)]).filter(Boolean));
+  const asked = new Set(session.steps.flatMap((st) => [st.word?.vi, ...(st.pair || []).map((w) => w.vi), ...(st.type === 'match' ? st.pool.map((w) => w.vi) : [])]).filter(Boolean));
   const scoredWords = (session.scoredWords || words).filter((w) => asked.has(w.vi));
   const saveKey = session.saveKey ? `vw-resume-${session.saveKey}` : null;
 
@@ -707,6 +717,18 @@ export function runSession(root, session, onDone, onQuit) {
   const factEl = root.querySelector('.fact-card');
   let factTimer;
 
+  // A tapped word's meaning, in the card above the footer, for a few seconds; the word is played too.
+  function showGloss(key) {
+    const w = session.lexicon?.get(key);
+    if (!w) return;
+    clearTimeout(factTimer);
+    factEl.innerHTML = `<span class="vi gloss-vi">${colorize(w.vi)}</span> <span class="gloss-en">${esc(w.en)}</span><button type="button" class="fact-close" aria-label="Close">&times;</button>`;
+    factEl.classList.add('show');
+    factTimer = setTimeout(() => factEl.classList.remove('show'), 4000);
+    S.events.push({ t: 'gloss', w: w.vi, at: Date.now() - S.started });
+    play(w.vi);
+  }
+
   function showStreak() {
     streakEl.textContent = S.streak >= 2 ? `${S.streak} in a row` : '';
     streakEl.classList.toggle('hot', S.streak >= HOT_STREAK);
@@ -835,7 +857,7 @@ export function runSession(root, session, onDone, onQuit) {
   function replyTo(replies, chosen) {
     const r = replies && replies[chosen];
     if (!r) return false;
-    stage.querySelector('.feedback-slot').insertAdjacentHTML('afterbegin', `<div class="say-reply"><span class="who">${esc(r.who || '')}</span> <span class="vi">${colorize(r.vi)}</span> ${sayButton(r.vi, 'Play')}<span class="en">${esc(r.en || '')}</span></div>`);
+    stage.querySelector('.feedback-slot').insertAdjacentHTML('afterbegin', `<div class="say-reply"><span class="who">${esc(r.who || '')}</span> <span class="vi">${gl(r.vi)}</span> ${sayButton(r.vi, 'Play')}<span class="en">${esc(r.en || '')}</span></div>`);
     // The learner's own answer is spoken first, then the reply (asked for on 2026-12-06).
     if (VIET.test(chosen) || hasClip(chosen)) playAll([chosen, r.vi]);
     else play(r.vi);
@@ -981,6 +1003,100 @@ export function runSession(root, session, onDone, onQuit) {
         <h2 class="mixup-title">These two get mixed up</h2>
         <div class="mixup-pair">${step.pair.map(card).join('')}</div>
         ${footer('<button class="btn primary" data-act="next">Tell them apart</button>')}`;
+    },
+
+    // Pairs: four earlier words on the left, their meanings shuffled on the right. Tapping a word plays it; a word and a
+    // meaning tapped one after the other are checked. A word's first match counts as its first try (recorded as a
+    // reverse answer with `match`, so it scores meaning); a wrong pair shakes and the word stays.
+    match(step) {
+      const group = step.pool;
+      const meanings = shuffle(group);
+      const short = (en) => String(en).split(/;|\(/)[0].trim();
+      const missed = new Set();
+      const done = new Set();
+      let pickedVi = null;
+      let pickedEn = null;
+      const started = Date.now();
+      stage.innerHTML = `
+        <div class="kicker">Pairs · round ${step.round} of ${step.of}</div>
+        <div class="match-head"><h2 class="mixup-title">Match each word to its meaning</h2><span class="match-clock" aria-live="off">0 s</span></div>
+        <div class="match-board">
+          <div class="match-col">${group.map((w, i) => `<button type="button" class="match-tile match-vi vi" data-i="${i}">${colorize(w.vi)}</button>`).join('')}</div>
+          <div class="match-col">${meanings.map((w) => `<button type="button" class="match-tile match-en" data-i="${group.indexOf(w)}">${pic(w, 'tiny')}<span>${esc(short(w.en))}</span></button>`).join('')}</div>
+        </div>
+        <div class="feedback-slot"></div>
+        ${footer('')}`;
+      const clock = stage.querySelector('.match-clock');
+      S.timer = setInterval(() => (clock.textContent = `${Math.round((Date.now() - started) / 1000)} s`), 500);
+      const tile = (side, i) => stage.querySelector(`.match-${side}[data-i="${i}"]`);
+      const clear = () => stage.querySelectorAll('.match-tile.picked').forEach((b) => b.classList.remove('picked'));
+      const check = () => {
+        if (pickedVi == null || pickedEn == null) return;
+        const w = group[pickedVi];
+        const ok = pickedVi === pickedEn;
+        const a = tile('vi', pickedVi);
+        const b = tile('en', pickedEn);
+        if (ok) {
+          done.add(pickedVi);
+          if (!missed.has(pickedVi)) record({ t: 'reverse', w: w.vi, ok: true, a: w.vi, match: true });
+          [a, b].forEach((x) => {
+            x.classList.remove('picked');
+            x.classList.add('matched');
+            x.disabled = true;
+          });
+          right();
+        } else {
+          // Both words in a wrong pair were missed: the one tapped, and the one whose meaning it was given.
+          for (const i of [pickedVi, pickedEn]) {
+            if (missed.has(i) || done.has(i)) continue;
+            missed.add(i);
+            record({ t: 'reverse', w: group[i].vi, ok: false, a: i === pickedVi ? group[pickedEn].vi : w.vi, match: true });
+          }
+          [a, b].forEach((x) => {
+            x.classList.remove('picked', 'shake');
+            void x.offsetWidth;
+            x.classList.add('shake');
+          });
+          wrong();
+        }
+        pickedVi = null;
+        pickedEn = null;
+        if (done.size === group.length) {
+          clearInterval(S.timer);
+          S.answered = true;
+          const sec = Math.round((Date.now() - started) / 1000);
+          const slips = missed.size;
+          flash(slips === 0);
+          stage.querySelector('.feedback-slot').innerHTML = `<div class="verdict ${slips ? 'no' : 'ok'}">${group.length} pairs in ${sec} s${slips ? `, ${slips} to watch` : ', no slips'}.</div>${[...missed]
+            .map((i) => group[i])
+            .map((x) => `<div class="pair"><span class="vi pair-vi">${colorize(x.vi)}</span><span class="pair-en">${esc(x.en)}</span>${sayButton(x.vi, 'Play', 'mini')}</div>`)
+            .join('')}`;
+          showNext(step.round === step.of ? 'Continue' : 'Next round');
+        }
+      };
+      stage.querySelectorAll('.match-vi').forEach((b) =>
+        b.addEventListener('click', () => {
+          const i = Number(b.dataset.i);
+          if (done.has(i)) return;
+          clear();
+          if (pickedEn != null) tile('en', pickedEn).classList.add('picked');
+          b.classList.add('picked');
+          pickedVi = i;
+          play(group[i].vi);
+          check();
+        }),
+      );
+      stage.querySelectorAll('.match-en').forEach((b) =>
+        b.addEventListener('click', () => {
+          const i = Number(b.dataset.i);
+          if (done.has(i)) return;
+          clear();
+          if (pickedVi != null) tile('vi', pickedVi).classList.add('picked');
+          b.classList.add('picked');
+          pickedEn = i;
+          check();
+        }),
+      );
     },
 
     reviewIntro() {
@@ -1243,7 +1359,7 @@ export function runSession(root, session, onDone, onQuit) {
         else wrong();
         const shown = spoken ? `<span class="vi">${colorize(price)}</span> ${sayButton(price, 'Hear it')}` : `${esc(price)}.`;
         stage.querySelector('.feedback-slot').innerHTML = `<div class="verdict ${ok ? 'ok' : 'no'}">${ok ? `Right: ${shown}` : `${spoken ? 'Better' : 'It was'}: ${shown}`}</div>
-          <div class="answer-box transcript"><div class="label">What was said</div><div class="vi transcript-vi">${colorize(sit.vi)}</div><div class="transcript-en">${esc(sit.en)}</div><div class="row">${sayButton(sit.vi, 'Hear it again')} ${sayButton(sit.vi, 'Slow', 'slow')}</div>${sit.note ? `<p class="note">${esc(sit.note)}</p>` : ''}</div>`;
+          <div class="answer-box transcript"><div class="label">What was said</div><div class="vi transcript-vi">${gl(sit.vi)}</div><div class="transcript-en">${esc(sit.en)}</div><div class="row">${sayButton(sit.vi, 'Hear it again')} ${sayButton(sit.vi, 'Slow', 'slow')}</div>${sit.note ? `<p class="note">${esc(sit.note)}</p>` : ''}</div>`;
         replyTo(sit.replies, chosen);
       };
       if (digits) {
@@ -1377,7 +1493,7 @@ export function runSession(root, session, onDone, onQuit) {
         stage.querySelector('.feedback-slot').innerHTML = `<div class="verdict ${ok ? 'ok' : 'no'}">${ok ? (best === 'perfect' ? 'Right:' : 'Right. With the marks:') : 'Say it like this:'} <span class="vi">${colorize(ok ? match : accept[0])}</span> ${sayButton(sit.vi, 'Hear it')}</div>${others.length ? `<p class="note">Also right: ${others.map((a) => `<span class="vi">${colorize(a)}</span>`).join(' · ')}</p>` : ''}${sit.note ? `<p class="note">${esc(sit.note)}</p>` : ''}`;
         const reply = sit.reply && (ok ? sit.reply : sit.replyMissed || sit.reply);
         if (reply) {
-          stage.querySelector('.feedback-slot').insertAdjacentHTML('beforeend', `<div class="say-reply"><span class="who">${esc(reply.who || 'Seller')}</span> <span class="vi">${colorize(reply.vi)}</span> ${sayButton(reply.vi, 'Play')}<span class="en">${esc(reply.en)}</span>${ok && sit.saves ? `<span class="saved">${esc(sit.saves.toLocaleString('vi-VN'))}₫ off</span>` : ''}</div>`);
+          stage.querySelector('.feedback-slot').insertAdjacentHTML('beforeend', `<div class="say-reply"><span class="who">${esc(reply.who || 'Seller')}</span> <span class="vi">${gl(reply.vi)}</span> ${sayButton(reply.vi, 'Play')}<span class="en">${esc(reply.en)}</span>${ok && sit.saves ? `<span class="saved">${esc(sit.saves.toLocaleString('vi-VN'))}₫ off</span>` : ''}</div>`);
           playAll([sit.vi, reply.vi]);
         } else play(sit.vi);
         stage.querySelector('[data-act=check]').textContent = 'Continue';
@@ -1394,7 +1510,7 @@ export function runSession(root, session, onDone, onQuit) {
         ${pic(d, 'medium')}
         <h2 class="quiz-q">${esc(d.title)}</h2>
         <div class="dialogue">${d.lines
-          .map((l) => `<div class="line${l.you ? ' you' : ''}"><span class="who">${esc(l.who)}</span><button type="button" class="say mini line-say" data-say="${esc(l.vi)}" aria-label="Play this line">${SPEAKER}</button><span class="vi line-vi">${colorize(l.vi)}</span><span class="line-en" hidden>${esc(l.en)}</span></div>`)
+          .map((l) => `<div class="line${l.you ? ' you' : ''}"><span class="who">${esc(l.who)}</span><button type="button" class="say mini line-say" data-say="${esc(l.vi)}" aria-label="Play this line">${SPEAKER}</button><span class="vi line-vi">${gl(l.vi)}</span><span class="line-en" hidden>${esc(l.en)}</span></div>`)
           .join('')}</div>
         <div class="row center helper-row"><button type="button" class="btn ghost small" data-act="play-all">Play all</button><button type="button" class="btn ghost small" data-act="show-en">Show English</button></div>
         <h3 class="check-q">${esc(d.check.ask)}</h3>
@@ -1707,6 +1823,11 @@ export function runSession(root, session, onDone, onQuit) {
   sessionEl.addEventListener('click', (ev) => {
     if (ev.target.closest('.fact-close')) {
       factEl.classList.remove('show');
+      return;
+    }
+    const g = ev.target.closest('[data-gl]');
+    if (g) {
+      showGloss(g.dataset.gl);
       return;
     }
     const say = ev.target.closest('[data-say]');

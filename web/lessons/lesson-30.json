@@ -1,0 +1,318 @@
+{
+  "id": "lesson-30",
+  "number": 30,
+  "title": "Pairs",
+  "vi": "Chỉ một món.",
+  "theme": "a clinic: older words matched against the clock (Pairs), and người, mấy and chỉ from the story of chả cá Lã Vọng",
+  "intro": "Pairs: match words against the clock. And from the chả cá story: người (people), mấy (how many) and chỉ (only).",
+  "cover": {
+    "picture": {
+      "kind": "scene",
+      "name": "chaCa"
+    }
+  },
+  "feature": {
+    "kicker": "Food and history",
+    "title": "One dish, one street",
+    "dek": "A Hà Nội family grilled fish so well that their street was renamed after it, and their restaurant still serves nothing else.",
+    "intro": "In the 19th century the Đoàn family on Hàng Sơn street, in Hà Nội's old quarter, grilled fish for their neighbours. The dish became so popular that in 1871 the neighbours helped them open an eatery.",
+    "beats": [
+      {
+        "word": "người",
+        "picture": {
+          "kind": "icon",
+          "name": "people"
+        },
+        "text": "Not everyone (người) who came was there to eat. Under French rule the eatery was also a meeting place and hideout for fighters of Đề Thám's resistance. The family hid them for about two decades, until the French caught the owner, Đoàn Xuân Phúc, and executed him."
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "onlyOne"
+        },
+        "text": "More than 150 years on, the original restaurant still serves only (chỉ) one dish. The only question at the door is how many (mấy) of you. The recipe is passed down only within the Đoàn family."
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "fish"
+        },
+        "text": "The fish is cá lăng, a catfish with few bones. It is marinated for at least two hours (hai tiếng; hai giờ is two o'clock), grilled over charcoal, then finished at your table in hot fat with dill. Eat it hot (nóng), with bún, herbs, peanuts and mắm tôm."
+      },
+      {
+        "picture": {
+          "kind": "scene",
+          "name": "chaCa"
+        },
+        "text": "Inside stands a statue of Lã Vọng (Jiang Ziya), a Chinese strategist of about 3,000 years ago who, the story goes, sat fishing while he waited patiently for his time to come. Regulars named the dish after him, and Hàng Sơn street took the dish's name: today it is phố Chả Cá, Grilled Fish Street."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Chả cá Lã Vọng",
+        "url": "https://en.wikipedia.org/wiki/Ch%E1%BA%A3_c%C3%A1_L%C3%A3_V%E1%BB%8Dng"
+      },
+      {
+        "title": "Chả cá Lã Vọng (Vietnamese)",
+        "url": "https://vi.wikipedia.org/wiki/Ch%E1%BA%A3_c%C3%A1_L%C3%A3_V%E1%BB%8Dng"
+      }
+    ]
+  },
+  "words": [
+    {
+      "vi": "người",
+      "en": "a person; people",
+      "picture": {
+        "kind": "icon",
+        "name": "people"
+      },
+      "hook": "The crowd of people at the door lets out one long, low sigh as the fish sizzles: \"nguh-uh-ee...\", settling down: người, people.",
+      "tip": "ng is the ng of sing, at the start of the word. ươ is ư (oo with the lips spread, not rounded) gliding into ơ (the uh of sofa), then a light i. huyền: low and falling.",
+      "note": "Mấy người? How many people? Hai người. Two people. người Hà Nội: a person from Hà Nội."
+    },
+    {
+      "vi": "mấy",
+      "en": "how many (a small number); a few",
+      "picture": {
+        "kind": "question",
+        "n": 3
+      },
+      "hook": "The waiter at the door looks at your group and asks, rising, short and clipped: \"may?\": mấy, how many?",
+      "tip": "m, then ây: a short uh gliding to ee, shorter than the ay of day; sắc: rising.",
+      "note": "mấy goes before the thing counted: Mấy người? How many people? Mấy giờ? What time? For prices say bao nhiêu.",
+      "contrast": [
+        {
+          "vi": "mây",
+          "en": "a cloud"
+        }
+      ]
+    },
+    {
+      "vi": "chỉ",
+      "en": "only, just",
+      "picture": {
+        "kind": "icon",
+        "name": "onlyOne"
+      },
+      "hook": "Point one finger (chỉ also means to point) and say \"chee\" with a sharp drop: only one. Chỉ một món: only one dish.",
+      "tip": "ch in Hà Nội: like the ch of church with no puff of air. i: ee. hỏi: starts in the middle and drops sharply.",
+      "note": "chỉ before the thing or the action: Chỉ một món. Only one dish. Chỉ xem thôi. Just looking.",
+      "contrast": [
+        {
+          "vi": "chị",
+          "en": "older sister"
+        }
+      ]
+    }
+  ],
+  "review": [
+    "tìm",
+    "đói"
+  ],
+  "match": [
+    "dừng",
+    "nào",
+    "muộn",
+    "khỏe",
+    "cháu",
+    "chục",
+    "đắt",
+    "món",
+    "nấu",
+    "cần",
+    "điện thoại",
+    "đẹp"
+  ],
+  "mixups": [
+    [
+      "hiểu",
+      "nói"
+    ]
+  ],
+  "combos": [
+    {
+      "vi": "Mấy người?",
+      "en": "How many people?"
+    },
+    {
+      "vi": "Chỉ một món.",
+      "en": "Only one dish."
+    },
+    {
+      "vi": "Nấu cá.",
+      "en": "To cook fish."
+    },
+    {
+      "vi": "Tìm quán chả cá.",
+      "en": "Looking for the chả cá place.",
+      "note": "chả cá: the grilled fish dish. quán: a small eatery."
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "Chả cá night",
+      "setting": "table",
+      "picture": {
+        "kind": "icon",
+        "name": "hungry"
+      },
+      "lines": [
+        {
+          "who": "Friend",
+          "vi": "Đói chưa?",
+          "en": "Hungry yet?"
+        },
+        {
+          "who": "You",
+          "vi": "Đói quá!",
+          "en": "I'm starving!",
+          "you": true
+        },
+        {
+          "who": "Friend",
+          "vi": "Chả cá đây! Nóng đấy!",
+          "en": "Here's the chả cá! It's hot!"
+        }
+      ],
+      "check": {
+        "ask": "The pan is still sizzling, too hot to eat. What do you say?",
+        "options": [
+          "Đợi chút!",
+          "Muộn rồi!",
+          "Chỉ xem thôi."
+        ],
+        "answer": "Đợi chút!",
+        "note": "Đợi chút! Wait a bit! Nóng đấy! It's hot! (đấy makes it a friendly warning.)",
+        "replies": {
+          "Đợi chút!": {
+            "who": "Friend",
+            "vi": "Đúng rồi!",
+            "en": "Right!"
+          },
+          "Muộn rồi!": {
+            "who": "Friend",
+            "vi": "Muộn à? Ăn đi!",
+            "en": "Late? Eat up, then!"
+          },
+          "Chỉ xem thôi.": {
+            "who": "Friend",
+            "vi": "Xem à? Ăn đi!",
+            "en": "Just looking? Eat!"
+          }
+        }
+      }
+    }
+  ],
+  "situations": [
+    {
+      "chain": "door",
+      "who": "The waiter, at the door",
+      "picture": {
+        "kind": "icon",
+        "name": "people"
+      },
+      "vi": "Mấy người?",
+      "en": "How many people?",
+      "ask": "What is the waiter asking?",
+      "options": [
+        "How many people?",
+        "What time is it?",
+        "Which one?"
+      ],
+      "answer": "How many people?",
+      "note": "Mấy người? How many people? Mấy giờ? What time?"
+    },
+    {
+      "chain": "door",
+      "who": "You, at the door",
+      "picture": {
+        "kind": "dots",
+        "n": 2
+      },
+      "say": "There are two of you. Tell the waiter: two people.",
+      "vi": "Hai người.",
+      "accept": [
+        "Hai người.",
+        "Hai người!",
+        "Hai.",
+        "Cho hai người.",
+        "Hai người ạ.",
+        "Hai ạ.",
+        "Hai người thôi."
+      ],
+      "en": "Two people.",
+      "ask": "Say it out loud.",
+      "reply": {
+        "who": "Waiter",
+        "vi": "Ngồi đây!",
+        "en": "Sit here!"
+      }
+    },
+    {
+      "chain": "door",
+      "who": "The waiter",
+      "picture": {
+        "kind": "icon",
+        "name": "onlyOne"
+      },
+      "vi": "Chỉ có chả cá thôi.",
+      "en": "We only have chả cá.",
+      "ask": "What can you eat here?",
+      "options": [
+        "Only chả cá",
+        "Anything but chả cá",
+        "Phở and chả cá"
+      ],
+      "answer": "Only chả cá",
+      "note": "chỉ có ... thôi: there's only ..."
+    },
+    {
+      "chain": "door",
+      "who": "The waiter, with the bill",
+      "picture": {
+        "kind": "icon",
+        "name": "bill"
+      },
+      "vi": "Hết ba trăm sáu mươi nghìn.",
+      "en": "That's 360,000 altogether.",
+      "ask": "Two chả cá. Type the bill in digits.",
+      "digits": "360000"
+    },
+    {
+      "who": "You, at a market stall",
+      "picture": {
+        "kind": "icon",
+        "name": "stall"
+      },
+      "say": "A seller calls out Mua gì không? Say you're only looking.",
+      "vi": "Chỉ xem thôi.",
+      "accept": [
+        "Chỉ xem thôi.",
+        "Xem thôi.",
+        "Chỉ xem thôi ạ.",
+        "Em xem thôi.",
+        "Xem thôi ạ.",
+        "Cháu chỉ xem thôi.",
+        "Mình chỉ xem thôi."
+      ],
+      "en": "Just looking.",
+      "ask": "Say it out loud.",
+      "reply": {
+        "who": "Seller",
+        "vi": "Xem đi!",
+        "en": "Look away!"
+      }
+    }
+  ],
+  "challenge": {
+    "title": "Table challenge",
+    "text": "When a waiter asks Mấy người? (How many people?), answer with your number: Hai người. (Two people.) And at a stall, when you only want to look: Chỉ xem thôi. (Just looking.)"
+  },
+  "stamp": {
+    "label": "Chả cá",
+    "picture": {
+      "kind": "scene",
+      "name": "chaCa"
+    }
+  }
+}

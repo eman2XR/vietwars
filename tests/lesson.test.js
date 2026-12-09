@@ -172,3 +172,15 @@ test('a say question becomes its own step in real life', () => {
   assert.equal(steps.filter((s) => s.type === 'say').length, 1);
   assert.equal(steps.find((s) => s.type === 'say').word, say);
 });
+
+test('match words become Pairs rounds of three to four, after the drills and before the grammar note', () => {
+  const lesson = lessons.find((l) => l.match);
+  const words = new Map(lessons.flatMap((l) => l.words).map((w) => [w.vi, w]));
+  const match = lesson.match.map((v) => words.get(v));
+  const steps = lessonSteps({ ...lesson, grammar: lesson.grammar || { title: 'g', text: 't', examples: [] } }, { match });
+  const rounds = steps.filter((s) => s.type === 'match');
+  assert.equal(rounds.reduce((n, s) => n + s.pool.length, 0), match.length);
+  assert.ok(rounds.every((s) => s.pool.length >= 3 && s.pool.length <= 5));
+  assert.ok(steps.findIndex((s) => s.type === 'match') < steps.findIndex((s) => s.type === 'grammar'));
+  assert.equal(rounds[rounds.length - 1].round, rounds[rounds.length - 1].of);
+});

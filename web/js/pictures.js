@@ -1731,6 +1731,23 @@ const ICONS = {
       <circle class="k-paper" stroke-width="2.4" cx="70" cy="46" r="15"/><path stroke-width="4" d="M81 57 L96 72"/>
       <path stroke-width="1.4" d="M64 40 q4 -3 9 -1"/>`,
   },
+  // người: people: three standing figures of different heights, the middle one tinted.
+  people: {
+    tone: 'warm',
+    seed: 459,
+    ink: `${person(32, 82, 52, { hair: 'long', dress: true }).ink}${person(88, 82, 48).ink}${person(60, 84, 62, { fill: 'k-tint' }).ink}
+      <path d="M17 50 L13 68 M47 50 L51 68 M74 53 L70 70 M102 53 L106 70 M46 46 L41 64 M74 46 L79 64"/>`,
+  },
+  // chỉ: only: a single plate of grilled fish and one finger raised beside it.
+  onlyOne: {
+    tone: 'earth',
+    seed: 461,
+    ink: `<ellipse class="k-paper" stroke-width="2.2" cx="44" cy="64" rx="32" ry="12"/><ellipse class="k-pale" stroke-width="1.4" cx="44" cy="62" rx="22" ry="7"/>
+      <path class="k-tint" stroke-width="1.8" d="M30 60 h10 v-5 h-10 Z M44 61 h11 v-5 h-11 Z M37 54 h9 v-5 h-9 Z"/>
+      <path stroke-width="1.3" d="M28 52 q4 -6 8 -2 M50 50 q4 -6 8 -1"/>
+      <path class="k-paper" stroke-width="2.2" d="M84 84 V60 C84 54 88 52 92 54 V20 C92 15 100 15 100 20 V50 C104 48 108 50 108 54 C111 53 114 55 114 59 V70 C114 78 108 84 102 84 Z"/>
+      <path stroke-width="1.3" d="M100 54 V60 M107 56 V62"/>`,
+  },
 };
 
 function icon(name) {
@@ -2719,7 +2736,44 @@ function metropoleScene() {
   };
 }
 
-const SCENES = { metropole: metropoleScene, phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene, trungSisters: trungSistersScene, cave: caveScene, dictionary: dictionaryScene, zodiac: zodiacScene, dienHong: dienHongScene, tram: tramScene, dong: dongScene, loa: loaScene };
+// Cover for issue 30: chả cá at the table: a pan of turmeric fish and dill sizzling on a clay charcoal burner, bún and
+// peanuts beside it, and on the shelf behind, the little statue of Lã Vọng fishing, after whom the dish is named.
+function chaCaScene() {
+  const dill = [[150, 112], [176, 104], [214, 104], [244, 110]]
+    .map(([x, y]) => `M${x} ${y} l6 -14 M${x + 2} ${y - 5} l-6 -4 M${x + 4} ${y - 9} l6 -4 M${x + 3} ${y - 7} l7 0`)
+    .join(' ');
+  const fish = [[158, 118, 22], [186, 114, 24], [216, 117, 22], [196, 126, 20], [168, 128, 18], [228, 128, 16]]
+    .map(([x, y, w]) => `<path class="k-tint" stroke-width="1.6" d="M${x} ${y} h${w} c2 0 2 6 0 6 h-${w} c-2 0 -2 -6 0 -6 Z"/>`)
+    .join('');
+  const coals = [[166, 170], [184, 176], [202, 168], [220, 175], [236, 169], [192, 182], [176, 184], [214, 184]]
+    .map(([x, y]) => `<circle class="k-dot" cx="${x}" cy="${y}" r="2.4"/>`)
+    .join('');
+  const bun = [0, 1, 2, 3, 4].map((i) => `M${78 + i * 4} ${150 - (i % 2) * 2} c6 -8 12 8 18 0`).join(' ');
+  return {
+    tone: 'warm',
+    paper: blob(200, 128, 176, 102, 153, 11, 0.06),
+    back: `<path class="k-pale" d="M276 40 H352 V76 H276 Z"/>`,
+    under: '<ellipse class="k-mid" cx="200" cy="216" rx="162" ry="7"/>',
+    ink: `<path stroke-width="1.8" d="M270 76 H358"/>
+      <path class="k-shade" stroke-width="1.8" d="M296 76 C296 62 306 58 312 60 C318 56 326 62 324 76 Z"/><circle class="k-paper" stroke-width="1.6" cx="311" cy="52" r="6"/>
+      <path stroke-width="1.4" d="M306 46 L320 46 M322 66 L352 34 M352 34 V58"/>
+      <path class="k-paper" stroke-width="2.4" d="M150 150 H250 L240 204 H160 Z"/>
+      ${hatch(160, 160, 240, 160, 9, -4, 36, 1.1)}
+      <path class="k-tint" stroke-width="1.6" d="M164 164 H236 L232 190 H168 Z"/>${coals}
+      <path class="k-paper" stroke-width="2.4" d="M132 122 C136 152 264 152 268 122"/>
+      <ellipse class="k-pale" stroke-width="2.2" cx="200" cy="122" rx="68" ry="13"/>
+      <path stroke-width="3" d="M266 126 L330 112"/>
+      ${fish}
+      <path stroke-width="1.4" d="${dill}"/>
+      ${steam([170, 200, 230], 98, 1.6)}
+      <path class="k-paper" stroke-width="2.2" d="M64 152 C66 176 120 176 122 152 Z"/><path stroke-width="1.3" d="${bun}"/>
+      <path class="k-paper" stroke-width="2.2" d="M282 168 C284 186 322 186 324 168 Z"/>
+      <path stroke-width="1.2" d="M290 166 q3 -4 6 0 M300 164 q3 -4 6 0 M310 166 q3 -4 6 0"/>
+      <path stroke-width="2.4" d="M34 206 H366"/>`,
+  };
+}
+
+const SCENES = { chaCa: chaCaScene, metropole: metropoleScene, phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene, trungSisters: trungSistersScene, cave: caveScene, dictionary: dictionaryScene, zodiac: zodiacScene, dienHong: dienHongScene, tram: tramScene, dong: dongScene, loa: loaScene };
 
 function scene(name) {
   const make = SCENES[name];

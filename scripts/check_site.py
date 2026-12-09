@@ -235,7 +235,24 @@ class Run:
                 page.click("[data-act=check]")
                 self.first(page, f"{label}-say-answered")
                 page.click("[data-act=check]")
+            elif step == "match":
+                n = page.locator(".match-vi").count()
+                if n > 1:
+                    # One wrong pair first, so the shake and the slips list are seen too.
+                    page.click(".match-vi[data-i='0']")
+                    page.click(".match-en[data-i='1']")
+                self.first(page, f"{label}-match")
+                for i in range(n):
+                    page.click(f".match-vi[data-i='{i}']")
+                    page.click(f".match-en[data-i='{i}']")
+                self.first(page, f"{label}-match-done")
+                page.click("[data-act=next]")
             elif step == "dialogue":
+                if page.locator(".line-vi .gl").count():
+                    page.locator(".line-vi .gl").first.click()
+                    page.wait_for_selector(".fact-card.show .gloss-en", timeout=3000)
+                    self.seen_types.add("gloss")
+                    self.first(page, f"{label}-gloss")
                 page.locator(".opt").first.click()
                 self.first(page, f"{label}-dialogue-answered")
                 page.click("[data-act=next]")
@@ -398,7 +415,7 @@ class Run:
             state = page.get_attribute(".send-status", "data-state")
             if state != "sent":
                 self.errors.append(f"results were not sent (state {state})")
-        expect = ["feature", "meet", "listen", "type", "speed", "results"] + (["warmup"] if self.lesson.get("warmup") else []) + (["story"] if any(b.get("word") for b in (self.lesson.get("feature") or {}).get("beats", [])) else []) + (["situation"] if any(not x.get("say") for x in self.lesson.get("situations", [])) else []) + (["say"] if any(x.get("say") for x in self.lesson.get("situations", [])) else []) + (["dialogue"] if self.lesson.get("dialogues") else []) + (["map"] if any(x.get("map") for x in self.lesson.get("situations", [])) else [])
+        expect = ["feature", "meet", "listen", "type", "speed", "results"] + (["warmup"] if self.lesson.get("warmup") else []) + (["story"] if any(b.get("word") for b in (self.lesson.get("feature") or {}).get("beats", [])) else []) + (["situation"] if any(not x.get("say") for x in self.lesson.get("situations", [])) else []) + (["say"] if any(x.get("say") for x in self.lesson.get("situations", [])) else []) + (["dialogue"] if self.lesson.get("dialogues") else []) + (["map"] if any(x.get("map") for x in self.lesson.get("situations", [])) else []) + (["match", "gloss"] if self.lesson.get("match") else [])
         for kind in expect:
             if kind not in self.seen_types:
                 self.errors.append(f"lesson never showed a {kind} step")

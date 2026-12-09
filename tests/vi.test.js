@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { grade, syllableTone, tonesOf, telex, colorize, stripAll } from '../web/js/vi.js';
+import { grade, syllableTone, tonesOf, telex, colorize, stripAll, glossHTML } from '../web/js/vi.js';
 import { schedule, outcomeFor, dueWords, INTERVAL_DAYS } from '../web/js/srs.js';
 
 test('detects each tone from its mark', () => {
@@ -99,4 +99,15 @@ test('on-screen keys change the syllable before the cursor', () => {
   assert.equal(applyKey('dong', 4, 'đ').text, 'đong');
   assert.equal(applyKey('', 0, 'ư').text, 'ư');
   assert.equal(applyKey('', 0, 'sac').text, '');
+});
+
+test('glossHTML wraps met words, longest first, and leaves the rest coloured', () => {
+  const lookup = new Map([['khách sạn', {}], ['khách', {}], ['đâu', {}]]);
+  const html = glossHTML('Khách sạn ở đâu?', lookup);
+  assert.match(html, /data-gl="khách sạn"/);
+  assert.doesNotMatch(html, /data-gl="khách"/);
+  assert.match(html, /data-gl="đâu"><span class="t-ngang">đâu<\/span>\?<\/span>/);
+  assert.doesNotMatch(html, /data-gl="ở"/);
+  assert.doesNotMatch(glossHTML('Khách, sạn', new Map([['khách sạn', {}]])), /data-gl/, 'punctuation breaks a word');
+  assert.equal(glossHTML('Đi đi!', null), colorize('Đi đi!'));
 });
