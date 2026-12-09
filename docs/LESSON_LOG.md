@@ -2,7 +2,7 @@
 
 Why each lesson was planned the way it was, newest first. Written by the `/next-lesson` skill.
 
-## 2026-12-09: Issue 30, Pairs ("The restaurant with one dish")
+## 2026-12-09: Issue 30, Pairs ("One dish, one street")
 
 - Data: issue 29, 83% first try, Just right, fun Fun, story Loved it: "I like the new game, keep adding new ones like that... add more older words to rehearse in the lesson, I feel like I am starting to forget. Check the ones I've been struggling with." In a talk asked for a tap on any word to show its English.
 - What changes and why:
