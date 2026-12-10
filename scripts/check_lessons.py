@@ -178,7 +178,7 @@ def check_feature(r, lid, lesson, newest=False):
             r.error(where, f"is {len(b['text'])} characters (limit 600)")
         if b.get("word") and nfc(b["word"]).lower() not in taught:
             r.error(where, f"word {b['word']!r} is not one of this issue's new words")
-    need = 2 if len(lesson.get("words", [])) > 8 else 1
+    need = 0 if lesson.get("reviewOnly") else 2 if len(lesson.get("words", [])) > 8 else 1
     if sum(1 for b in beats if b.get("word")) < need:
         r.warn(f"{lid}.feature", f"tie at least {need} beat{'s' if need > 1 else ''} to words, so the story appears right after them (one part has room for one)")
     words = len(f.get("intro", "").split()) + sum(len(b.get("text", "").split()) for b in beats)
@@ -283,7 +283,11 @@ def check_lesson(r, entry, lesson, earlier_words, audio, known_words, warmed=fro
     words = lesson.get("words", [])
     # A clinic teaches few new words and brings back mix-ups instead; otherwise the load ladder in docs/PEDAGOGY.md starts at 3.
     low = 2 if lesson.get("mixups") or lesson.get("match") else 3
-    if not low <= len(words) <= 16:
+    # A review issue (reviewOnly, the learner's request of 2026-12-09) teaches no new words.
+    if lesson.get("reviewOnly"):
+        if words:
+            r.error(lid, "is reviewOnly but has new words")
+    elif not low <= len(words) <= 16:
         r.error(lid, f"has {len(words)} words; use {low} to 16")
     seen = set()
     for i, w in enumerate(words):

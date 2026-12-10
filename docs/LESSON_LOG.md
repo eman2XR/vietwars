@@ -2,9 +2,19 @@
 
 Why each lesson was planned the way it was, newest first. Written by the `/next-lesson` skill.
 
+## 2026-12-09: Issue 31, review issue ("Tears in the seventh month")
+
+- Data: 88 of 141 words due (node scripts/reviews.mjs). Issue 30: 83% first try, story Interesting; muộn and nấu taken for each other in Pairs. The learner, seeing the due count: "are these still not put into the lessons?", then "can you just make the new lessons just be word reviews for now then? no new words?"
+- What changes and why:
+  - First review issue (`reviewOnly`, engine and checker support added today): no new words; the app brings back 20 due words, weakest first: 8 heard (about 4 typed) and 12 in three Pairs rounds. Mix-up muộn/nấu. Review issues continue while 20 or more words are due (docs/PEDAGOGY.md, Review issues). To beat: Pairs first-try accuracy and the due count falling issue by issue.
+  - The scenes bring back weak words in context, using only words already met: nóng (a hot, rainy afternoon at a tea stall, Trà đá ba nghìn.), muốn (Muốn uống gì?), hiểu and nói (Không hiểu. Nói lại!), muộn and nấu (Muộn rồi! Về nhà nấu cơm.), cần (Cần xe không?), dừng (Dừng đây!). One plain nghìn price under 10.000₫ against its tens.
+  - Fun: a haggle with three endings (Xe ôm mà!), the seller rattling a price off too fast, and Pairs.
+- Story (sources: vi Ngưu Lang Chức Nữ, vi Mưa ngâu, vi Thất Tịch): mưa ngâu, the on-and-off rain early in the seventh lunar month, as the tears of Ngưu Lang and Chức Nữ; the carpenters turned into crows whose heads make the bridge; Ông Ngâu and Bà Ngâu; weddings avoided that month; a day in heaven is a year on earth. New cover `ngau`, icon `crowBridge`.
+- Reviews: the Vietnamese reviewer and the design review both moved the scenes from cold and hot tea (rét is winter, mưa ngâu falls in August) to a hot day and iced tea, and removed cho from an accept list; the fact-check fixed the dates (usually August), hedged the folk etymology of ngâu, added the month of wandering souls as a reason weddings are avoided, and flagged "Bánh mì không?" (plain bread, 3,000₫), which was cut; the design review renamed the issue (Words coming back is the name of a part), replaced an echo line with Dừng đây! and added the muộn, cần, hiểu and nói scenes. check_site.py now plays the newest ordinary issue and then a review issue.
+
 ## 2026-12-09: Progress review
 
-- See learner/REVIEW.md: 88 of 141 words were due while issues kept three, so due words beyond three now come back in a Pairs round. Resumed issues keep their due words (a resume had scored three unasked words as misses). Remember cues added for 18 repeat misses.
+- See learner/REVIEW.md: 88 of 141 words were due while issues kept three, so due words beyond three now come back in a Pairs round. Resumed issues keep their due words (a resume had scored three unasked words as misses). Remember cues added for 17 repeat misses.
 
 ## 2026-12-09: Issue 30, Pairs ("One dish, one street")
 

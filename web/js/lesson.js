@@ -141,13 +141,17 @@ export function estimateSeconds(steps) {
 export const TARGET_SECONDS = 420;
 
 // What the Words coming back stage says: how many are heard (and typed), and how many come back in Pairs.
-function dueText(heard, typed = true, paired = 0) {
+function dueText(heard, typed = heard, paired = 0) {
   const n = heard + paired;
   const first = `${n} word${n === 1 ? '' : 's'} from earlier issues, due today.`;
-  if (!paired) return `${first} Pick the meaning${typed ? `, then type ${heard === 1 ? 'it' : 'each one'}` : ''}.`;
-  return `${first} Pick the meaning of ${heard}${typed ? ' and type them' : ''}, then match ${paired} more in Pairs.`;
+  const type = !typed ? '' : typed >= heard ? (heard === 1 ? ', then type it' : ', then type each one') : `, then type ${typed} of them`;
+  if (!paired) return `${first} Pick the meaning${type}.`;
+  const both = !typed ? '' : ` and type ${typed >= heard ? 'them' : `${typed} of them`}`;
+  return `${first} Pick the meaning of ${heard}${both}, then match ${paired} more in Pairs.`;
 }
-export function fitToTime(steps, { target = TARGET_SECONDS, minDue = 3 } = {}) {
+// A review issue keeps more of its due words: eight heard (four of them typed) and up to three Pairs rounds.
+export const REVIEW_FIT = { minDue: 8, dueTyped: 4, keepRounds: 3 };
+export function fitToTime(steps, { target = TARGET_SECONDS, minDue = 3, dueTyped = 0, keepRounds = 1 } = {}) {
   let out = [...steps];
   const over = () => estimateSeconds(out) > target;
   const dropWhere = (test, keep = 0) => {
@@ -163,20 +167,21 @@ export function fitToTime(steps, { target = TARGET_SECONDS, minDue = 3 } = {}) {
   // round of four always stays.
   const dueStage = out.find((st) => st.dueOrder);
   const dueWords = dueStage ? dueStage.dueOrder : [];
-  dropWhere((st) => st.due && st.type === 'type');
+  if (!dueTyped) dropWhere((st) => st.due && st.type === 'type');
   const moved = [];
   for (const w of dueWords.slice(minDue).reverse()) {
     if (!over()) break;
     out = out.filter((st) => !(st.due && st.word.vi === w.vi));
     moved.unshift(w);
   }
+  if (dueTyped) dropWhere((st) => st.due && st.type === 'type', dueTyped);
   if (moved.length >= 2) {
     const rounds = chunk(moved, 4);
     if (rounds.length > 1 && rounds[rounds.length - 1].length < 3) rounds[rounds.length - 2].push(...rounds.pop());
     const at = out.findLastIndex((st) => st.due) + 1;
     out.splice(at, 0, ...rounds.map((group, i) => ({ type: 'match', pool: group, round: i + 1, of: rounds.length, dueMatch: true })));
-    // Later rounds go while the issue is too long; the first (the weakest words) stays.
-    for (let r = rounds.length; r > 1 && over(); r--) out = out.filter((st) => !(st.dueMatch && st.round === r));
+    // Later rounds go while the issue is too long; the first keepRounds (the weakest words) stay.
+    for (let r = rounds.length; r > keepRounds && over(); r--) out = out.filter((st) => !(st.dueMatch && st.round === r));
     const left = out.filter((st) => st.dueMatch);
     left.forEach((st) => (st.of = left.length));
   }
@@ -193,7 +198,7 @@ export function fitToTime(steps, { target = TARGET_SECONDS, minDue = 3 } = {}) {
   // The due stage says what is left of it.
   if (dueStage) {
     const heard = out.filter((st) => st.due && st.type === 'listen').length;
-    const typed = out.some((st) => st.due && st.type === 'type');
+    const typed = out.filter((st) => st.due && st.type === 'type').length;
     const paired = out.filter((st) => st.dueMatch).reduce((n, st) => n + st.pool.length, 0);
     const i = out.indexOf(dueStage);
     if (i >= 0) out[i] = { ...dueStage, text: dueText(heard, typed, paired) };
@@ -349,7 +354,8 @@ export function lessonSteps(lesson, { review = [], warmup = [], mixups = [], due
     shuffle(warmup).forEach((w) => steps.push({ type: 'listen', word: w, pool: warmup, warmup: true }));
   }
   const half = Math.ceil(words.length / 2);
-  const parts = words.length > PART_SIZE ? [words.slice(0, half), words.slice(half)] : [words];
+  // A review issue (lesson.reviewOnly, the learner's request of 2026-12-09) teaches nothing new: no parts at all.
+  const parts = !words.length ? [] : words.length > PART_SIZE ? [words.slice(0, half), words.slice(half)] : [words];
   let offset = 0;
   parts.forEach((part, pi) => {
     const last = pi === parts.length - 1;
@@ -385,6 +391,8 @@ export function lessonSteps(lesson, { review = [], warmup = [], mixups = [], due
     // Review words are only heard here; typing them from memory belongs to the spaced reviews.
     shuffle(part).forEach((w) => steps.push({ type: 'type', word: w }));
   });
+  // A review issue's own review words (if it lists any) are heard with the due words.
+  if (!parts.length && review.length) shuffle(review).forEach((w) => steps.push({ type: 'listen', word: w, pool: [...review, ...due], review: true }));
   // Words due for spaced review come back inside the issue (the learner asked on 2026-12-04 not to review separately):
   // the meaning by ear, then typed from meaning or from hearing, as on the review desk.
   if (due.length) {
@@ -447,7 +455,7 @@ export function lessonSteps(lesson, { review = [], warmup = [], mixups = [], due
       .flat()
       .forEach((sit) => steps.push({ type: sit.say ? 'say' : 'situation', word: sit, sit: true }));
   }
-  steps.push({ type: 'speedIntro' }, { type: 'speed', pool: [...words, ...review, ...(lesson.combos || []), ...warmup] });
+  steps.push({ type: 'speedIntro' }, { type: 'speed', pool: [...words, ...review, ...(lesson.combos || []), ...warmup, ...(words.length ? [] : [...due, ...match])] });
   steps.push({ type: 'results', beats: queue.splice(0) }, { type: 'feedback' });
   return steps;
 }
@@ -974,7 +982,7 @@ export function runSession(root, session, onDone, onQuit) {
     feature() {
       const f = lesson.feature || {};
       const { intro, beats } = storyParts(lesson);
-      const meta = [`${lesson.words.length} new words`, lesson.warmup?.length ? `a warm-up of ${lesson.warmup.length}` : '', lesson.situations?.length ? `${lesson.situations.length} real-life moments` : '', 'Rush hour'].filter(Boolean).join(' · ');
+      const meta = [lesson.words.length ? `${lesson.words.length} new words` : 'Words coming back', lesson.warmup?.length ? `a warm-up of ${lesson.warmup.length}` : '', lesson.situations?.length ? `${lesson.situations.length} real-life moments` : '', 'Rush hour'].filter(Boolean).join(' · ');
       stage.innerHTML = `
         <article class="feature">
           ${lesson.cover?.picture ? `<figure class="cover-art">${picture(lesson.cover.picture)}</figure>` : ''}
@@ -982,7 +990,7 @@ export function runSession(root, session, onDone, onQuit) {
           <h1 class="feature-title">${esc(f.title || lesson.title)}</h1>
           ${f.dek ? `<p class="dek">${esc(f.dek)}</p>` : ''}
           <div class="feature-body"><p class="first">${esc(intro)}</p></div>
-          ${beats.length ? `<p class="hint">The story continues as you learn the words.</p>` : ''}
+          ${beats.length ? `<p class="hint">The story continues as you ${lesson.words.length ? 'learn the words' : 'go'}.</p>` : ''}
           <div class="issue-meta"><div class="label">In this issue</div><p><b>${esc(lesson.title)}</b> <span class="vi">${colorize(lesson.vi)}</span><br>${esc(meta)}</p></div>
         </article>
         ${footer('<button class="btn primary" data-act="next">Begin</button>')}`;

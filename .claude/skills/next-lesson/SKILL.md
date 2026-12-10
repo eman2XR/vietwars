@@ -20,6 +20,8 @@ If the newest lesson has not been played yet (`newestPlayed: False`), do not bui
 
 If the learner said something about their knowledge or wishes in the conversation, add it to `learner/NOTES.md` first (newest first, dated). If they said they know certain words, add those to `web/lessons/known.json`.
 
+**Review issue or new words?** Run `node scripts/reviews.mjs`. While 20 or more words are due, build a review issue instead of teaching new words (the learner's request of 2026-12-09; docs/PEDAGOGY.md, Review issues): `"reviewOnly": true`, `"words": []`, no `review` list, a story with untied beats, a dialogue and real-life lines using only words already met, with the weakest words in the scenes, and `mixups` from the latest confusions. Skip the ladder, the frequency and the story-word steps below; everything else (data, reviews, tests, publishing) is the same.
+
 ## 2. Decide what to change (always, before planning)
 
 The learner asked for this on 2026-11-24: before every new issue, look at the data and think through what the next issue should change to improve the outcomes. Run

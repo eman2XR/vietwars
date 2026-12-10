@@ -7,8 +7,10 @@ import { dueWords, nextDue, INTERVAL_DAYS, ROUND, reviewRound } from './srs.js';
 
 // How many words due for review an issue takes in; the rest come in the next issue, or on the review desk when no issue is waiting.
 const DUE_IN_ISSUE = 12;
+// A review issue (no new words; the learner's request of 2026-12-09) brings back more.
+const DUE_IN_REVIEW_ISSUE = 20;
 import { deckFromResult } from './deck.js';
-import { lessonSteps, reviewSteps, runSession, stampHTML, fitToTime } from './lesson.js';
+import { lessonSteps, reviewSteps, runSession, stampHTML, fitToTime, REVIEW_FIT } from './lesson.js';
 import { queue, flush, testToken, pullResults, queueFeedback, REPO } from './sync.js';
 import { picture } from './pictures.js';
 import { pushSupport, currentSubscription, enablePush, disablePush, loadPushKeys } from './push.js';
@@ -317,7 +319,7 @@ function startSession(kind, lesson, opts = {}) {
     const dueAll = dueWords(deck, Date.now() + 12 * 3600000).filter((vi) => !KNOWN.has(vi) && WORDS.has(vi) && !own.has(nfc(vi)));
     // A resumed issue keeps the due words it started with: the deck has moved on since, and the saved steps ask those.
     const savedDue = opts.resume?.words?.map(nfc).filter((vi) => WORDS.has(vi) && !KNOWN.has(vi) && !own.has(vi));
-    const due = (savedDue || reviewRound(deck, dueAll, DUE_IN_ISSUE)).map((vi) => WORDS.get(vi));
+    const due = (savedDue || reviewRound(deck, dueAll, lesson.reviewOnly ? DUE_IN_REVIEW_ISSUE : DUE_IN_ISSUE)).map((vi) => WORDS.get(vi));
     const seen = new Set(mixups.map((m) => [nfc(m.a.vi), nfc(m.b.vi)].sort().join('|')));
     for (const m of mixupsFor(store.history(), WORDS, due, { known: KNOWN, max: 2 })) {
       const k = [nfc(m.a.vi), nfc(m.b.vi)].sort().join('|');
@@ -329,7 +331,7 @@ function startSession(kind, lesson, opts = {}) {
     // A sound clinic: taught words, each with the word the learner turns it into (lesson.spell).
     const spell = (lesson.spell || []).map((x) => ({ w: WORDS.get(nfc(x.vi)), contrast: x.contrast })).filter((x) => x.w && !KNOWN.has(nfc(x.w.vi))).map((x) => ({ ...x.w, contrast: x.contrast }));
     // Fitted to about five minutes (the learner's request, 2026-12-06): drills are trimmed first.
-    steps = fitToTime(lessonSteps(lesson, { review, warmup, mixups, due, spell, match }));
+    steps = fitToTime(lessonSteps(lesson, { review, warmup, mixups, due, spell, match }), lesson.reviewOnly ? REVIEW_FIT : {});
     extraAudio = [...match.map((w) => w.vi), ...mixups.flatMap((m) => [m.a.vi, m.b.vi]), ...spell.flatMap((w) => [w.vi, ...w.contrast.map((c) => c.vi)])];
     const counted = new Set([...lesson.words, ...review, ...due, ...match].map((w) => nfc(w.vi)));
     words = [...lesson.words, ...review, ...due, ...match, ...spell.filter((w) => !counted.has(nfc(w.vi)))];
@@ -466,7 +468,7 @@ function home() {
   const current = LESSONS[currentIdx];
   const done = states.filter((s) => s === 'done').length;
   const f = current?.feature || {};
-  const meta = current ? [`${current.words.length} new words`, current.quiz?.length ? `${current.quiz.length}-question quiz` : '', 'Rush hour'].filter(Boolean).join(' · ') : '';
+  const meta = current ? [current.words.length ? `${current.words.length} new words` : 'Review issue', current.quiz?.length ? `${current.quiz.length}-question quiz` : '', 'Rush hour'].filter(Boolean).join(' · ') : '';
   const place = savedPlace(current);
   const notice = store.settings().notice;
   if (notice) store.saveSettings({ ...store.settings(), notice: null });

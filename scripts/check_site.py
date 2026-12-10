@@ -93,9 +93,12 @@ def serve(route):
 
 
 class Run:
-    def __init__(self, name, scheme, shots, lesson):
+    def __init__(self, name, scheme, shots, lesson, review_issue=None):
         self.name = name
         self.lesson = lesson
+        # A review issue (reviewOnly) has no words of its own: it is played after the lesson and the review, with every
+        # deck word made due, and must bring them back heard and in Pairs.
+        self.review_issue = review_issue
         self.slug = re.sub(r"\W+", "-", name.lower()).strip("-")
         self.scheme = scheme
         self.shots = shots
@@ -483,6 +486,26 @@ class Run:
         if len([x for x in self.posts if MARKER.search(x["body"]) and '"partial": true' not in x["body"]]) != 2:
             self.errors.append(f"expected 2 finished results after the review, found {len(self.posts)} posts")
 
+        if self.review_issue:
+            page.evaluate("""() => {
+                const d = JSON.parse(localStorage.getItem('vw-deck') || '{}');
+                for (const k of Object.keys(d)) d[k].due = Date.now() - 1000;
+                localStorage.setItem('vw-deck', JSON.stringify(d));
+            }""")
+            before = self.seen_types
+            self.seen_types = set()
+            page.evaluate(f"location.hash = '#/lesson/{self.review_issue['id']}'")
+            if self.play_session(page, "review-issue"):
+                page.wait_for_selector(".send-status:not([data-state=sending])")
+            for kind in ("feature", "listen", "match", "dialogue", "situation", "say", "speed", "results"):
+                if kind not in self.seen_types:
+                    self.errors.append(f"review issue never showed a {kind} step")
+            if "meet" in self.seen_types:
+                self.errors.append("review issue introduced a new word")
+            self.seen_types |= before
+            if len([x for x in self.posts if MARKER.search(x["body"]) and '"partial": true' not in x["body"]]) != 3:
+                self.errors.append(f"expected 3 finished results after the review issue, found {len(self.posts)} posts")
+
         posted = [json.loads(m.group(1)) for m in (MARKER.search(x["body"]) for x in self.posts) if m]
         OUT.mkdir(exist_ok=True)
         (OUT / f"{self.slug}-posted.json").write_text(json.dumps(posted, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -522,14 +545,21 @@ def main():
     if not entry:
         print(f"no lesson {args.lesson!r}")
         return 1
-    lesson = json.loads((WEB / "lessons" / entry["file"]).read_text(encoding="utf-8"))
-    print(f"playing {lesson['id']}: {lesson['title']}")
+    load = lambda e: json.loads((WEB / "lessons" / e["file"]).read_text(encoding="utf-8"))
+    lesson = load(entry)
+    review_issue = None
+    if lesson.get("reviewOnly"):
+        review_issue = lesson
+        lesson = next(load(e) for e in reversed(index) if not load(e).get("reviewOnly"))
+        print(f"playing {lesson['id']}: {lesson['title']}, then the review issue {review_issue['id']}: {review_issue['title']}")
+    else:
+        print(f"playing {lesson['id']}: {lesson['title']}")
     failed = False
     with sync_playwright() as p:
         for name, scheme, shots in DEVICES:
             if args.device and name not in args.device:
                 continue
-            run = Run(name, scheme, shots and not args.no_shots, lesson)
+            run = Run(name, scheme, shots and not args.no_shots, lesson, review_issue)
             run.run(p)
             status = "ok" if not run.errors else "FAILED"
             print(f"{name} ({scheme}): {status}, {len(run.posts)} issues posted")

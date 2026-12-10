@@ -240,3 +240,18 @@ test('due words the fitting cannot hear come back in a Pairs round, the weakest 
   const stage = fitted.find((s) => s.dueOrder);
   assert.match(stage.text, new RegExp(`match ${rounds.reduce((n, r) => n + r.pool.length, 0)} more in Pairs`));
 });
+
+test('a review issue teaches no new words and brings back twenty: eight heard, four typed, three Pairs rounds', async () => {
+  const { lessonSteps, fitToTime, REVIEW_FIT } = await import('../web/js/lesson.js');
+  const { readFileSync } = await import('node:fs');
+  const base = JSON.parse(readFileSync(new URL('../web/lessons/lesson-29.json', import.meta.url)));
+  const lesson = { ...base, words: [], review: [], reviewOnly: true };
+  const due = Array.from({ length: 20 }, (_, i) => ({ vi: `d${i}`, en: `due ${i}` }));
+  const fitted = fitToTime(lessonSteps(lesson, { due }), REVIEW_FIT);
+  assert.ok(!fitted.some((s) => s.type === 'meet'), 'nothing new to meet');
+  assert.equal(fitted.filter((s) => s.due && s.type === 'listen').length, 8);
+  assert.equal(fitted.filter((s) => s.due && s.type === 'type').length, 4);
+  assert.equal(fitted.filter((s) => s.dueMatch).length, 3);
+  for (const t of ['feature', 'dialogue', 'speed', 'results', 'feedback']) assert.ok(fitted.some((s) => s.type === t), t);
+  assert.ok(fitted.find((s) => s.type === 'speed').pool.length >= 20, 'rush hour draws on the due words');
+});

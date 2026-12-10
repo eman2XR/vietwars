@@ -25,7 +25,7 @@
 
 - **Due words beyond three now come back in Pairs** (web/js/lesson.js `fitToTime`, docs/PEDAGOGY.md). Due words are still trimmed first, but instead of being dropped they go into Pairs rounds of four. The first round, with the weakest words, always stays (about 30 s more). Each issue now carries seven due words instead of three, inside the game the learner asked for. The Words coming back screen says how many are heard and how many are matched. Unit test added.
 - **Resumed issues keep their due words** (web/js/main.js, lesson.js): the saved place now stores the issue's word list. Scoring and the hardest-word chips read the steps actually played, and only words that were answered are preselected. ingest.py, like the deck, skips words with no answers, so ngồi, to and xe lost their false misses.
-- **New `remember` cues for 18 words missed in two or more sessions**, each aimed at the learner's own slip: cam, nhăm, bao nhiêu, bạn, phải, lấy, ông, hơn, canh, đồng, đũa, tư, to, sáu, năm, mươi, lạnh, hết. The cues for muộn and nấu now also tell them apart from each other. A Vietnamese reviewer checked them and fixed one (phải).
+- **New `remember` cues for 17 words missed in two or more sessions**, each aimed at the learner's own slip: cam, nhăm, bao nhiêu, bạn, phải, lấy, ông, hơn, canh, đũa, tư, to, sáu, năm, mươi, lạnh, hết. The cues for muộn and nấu now also tell them apart from each other. A Vietnamese reviewer checked them and fixed one (phải).
 - Curriculum: clinic 4 marked done. Next is the weather unit, as planned. The load ladder, Functional first and a clinic every fifth issue are unchanged.
 
 ## Suggestions for the learner

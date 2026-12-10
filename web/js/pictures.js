@@ -263,6 +263,15 @@ function roadSign(mirror) {
 }
 
 const ICONS = {
+  // Story, issue 31: the bridge of crows across the River of Heaven, on which the Cowherd and the Weaver meet.
+  crowBridge: {
+    tone: 'cool',
+    seed: 401,
+    ink: `<path class="k-pale" d="M8 70 C40 63 80 63 112 70 V84 H8 Z"/>
+      <path stroke-width="1.2" d="M20 76 h14 M52 79 h16 M86 76 h14"/>
+      ${[[22, 62], [34, 51], [47, 44], [60, 41], [73, 44], [86, 51], [98, 62]].map(([x, y]) => `<path class="k-dot" stroke-width="1.3" d="M${x - 7} ${y} q4 -6 7 -1 q3 -5 7 1 q-3 4 -7 3 q-4 1 -7 -3 Z"/>`).join('')}`,
+    crisp: '<circle class="k-dot" cx="18" cy="20" r="1.5"/><circle class="k-dot" cx="100" cy="16" r="1.5"/><circle class="k-dot" cx="60" cy="18" r="1.3"/><circle class="k-dot" cx="80" cy="26" r="1"/><circle class="k-dot" cx="38" cy="28" r="1"/>',
+  },
   bowl: {
     tone: 'warm',
     seed: 3,
@@ -2773,7 +2782,38 @@ function chaCaScene() {
   };
 }
 
-const SCENES = { chaCa: chaCaScene, metropole: metropoleScene, phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene, trungSisters: trungSistersScene, cave: caveScene, dictionary: dictionaryScene, zodiac: zodiacScene, dienHong: dienHongScene, tram: tramScene, dong: dongScene, loa: loaScene };
+// Cover for issue 31: mưa ngâu: the Cowherd and the Weaver meet on a bridge of crows across the River of Heaven, and
+// their tears fall as rain on the rooftops of Hà Nội below.
+function ngauScene() {
+  const arc = (t) => [112 + 176 * t, 124 - 58 * Math.sin(Math.PI * t)];
+  const crows = [];
+  for (let i = 1; i < 12; i++) {
+    const [x, y] = arc(i / 12);
+    crows.push(`<path class="k-dot" stroke-width="1.3" d="M${n1(x - 8)} ${n1(y)} q4 -6 8 -1 q4 -5 8 1 q-4 4 -8 3 q-4 1 -8 -3 Z"/>`);
+  }
+  const he = person(104, 128, 42, { fill: 'k-tint' });
+  const she = person(296, 128, 42, { fill: 'k-tint', hair: 'long', dress: true });
+  const rain = [];
+  for (let x = 46; x <= 356; x += 20) rain.push(`M${x} ${146 + ((x / 20) % 3) * 7} l-4 12`);
+  const stars = [[52, 40], [78, 22], [150, 34], [246, 24], [334, 44], [356, 26], [312, 70], [88, 74], [200, 46], [270, 52]];
+  return {
+    tone: 'cool',
+    paper: blob(200, 124, 176, 104, 157, 11, 0.06),
+    under: '<ellipse class="k-mid" cx="200" cy="216" rx="162" ry="7"/>',
+    ink: `<path class="k-pale" stroke-width="1.4" d="M30 88 C100 54 170 42 240 44 C300 46 350 36 372 26 V52 C350 62 300 72 240 70 C170 68 100 80 30 112 Z"/>
+      ${crows.join('')}
+      ${he.ink}${she.ink}
+      <path d="M${n1(104 + he.ws)} ${n1(he.sy + 2)} L130 ${n1(he.sy - 6)} M${n1(296 - she.ws)} ${n1(she.sy + 2)} L270 ${n1(she.sy - 6)}"/>
+      <path d="M${n1(104 - he.ws)} ${n1(he.sy + 2)} L${n1(104 - he.ws - 3)} ${n1(he.hip + 3)} M${n1(296 + she.ws)} ${n1(she.sy + 2)} L${n1(296 + she.ws + 3)} ${n1(she.hip + 3)}"/>
+      <path stroke-width="1.6" d="${rain.join(' ')}"/>
+      <path class="k-shade" stroke-width="2" d="M36 210 V188 L52 178 L68 188 V210 Z M84 210 V182 H122 V210 Z M140 210 V190 L160 178 L180 190 V210 Z M222 210 V184 H262 V210 Z M280 210 V188 L298 176 L316 188 V210 Z M332 210 V186 H366 V210 Z"/>
+      <path stroke-width="1.4" d="M96 192 h12 v10 h-12 Z M234 194 h14 v10 h-14 Z M340 196 h12 v8 h-12 Z"/>
+      <path stroke-width="2.4" d="M28 210 H372"/>`,
+    crisp: stars.map(([x, y], i) => `<circle class="k-dot" cx="${x}" cy="${y}" r="${i % 3 ? 1.3 : 1.8}"/>`).join(''),
+  };
+}
+
+const SCENES = { ngau: ngauScene, chaCa: chaCaScene, metropole: metropoleScene, phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene, trungSisters: trungSistersScene, cave: caveScene, dictionary: dictionaryScene, zodiac: zodiacScene, dienHong: dienHongScene, tram: tramScene, dong: dongScene, loa: loaScene };
 
 function scene(name) {
   const make = SCENES[name];

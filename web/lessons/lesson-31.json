@@ -1,0 +1,306 @@
+{
+  "id": "lesson-31",
+  "number": 31,
+  "title": "Old words, new rain",
+  "vi": "Nóng quá! Trà đá không?",
+  "theme": "review issue: no new words, only words already met, with the legend of mưa ngâu, the rain of the seventh lunar month",
+  "intro": "Old words only this time: the ones slipping away come back in Pairs, then a hot, rainy afternoon at a tea stall and a ride home.",
+  "reviewOnly": true,
+  "cover": {
+    "picture": {
+      "kind": "scene",
+      "name": "ngau"
+    }
+  },
+  "feature": {
+    "kicker": "Weather and legends",
+    "title": "Tears in the seventh month",
+    "dek": "Every year a rain falls on the North that stops and starts for days. Folk tradition knows whose tears they are.",
+    "intro": "Early in the seventh month of the lunar calendar, usually in August, the North gets a rain that comes and goes for days. People call it mưa ngâu, and they tell a story to explain it.",
+    "beats": [
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "cow"
+        },
+        "text": "In the Vietnamese telling, Ngưu Lang herded the Jade Emperor's buffalo in heaven, and Chức Nữ wove cloth. They fell in love and let their work go: his buffalo wandered into the palace, and her loom stood still."
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "crowBridge"
+        },
+        "text": "The angry emperor sent them to opposite ends of the River of Heaven, the Milky Way. Later he took pity and let them meet once a year, on the seventh day of the seventh month. Heaven had no bridge, so carpenters from earth were called up to build one. Legend says they argued so much that it was never finished, and the emperor turned them into crows, whose heads became the bridge. Folk say that is why crows look bald in the seventh month."
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "meet"
+        },
+        "text": "When the couple meet and part, they weep, and their tears fall as rain. They stop to talk, then cry again, which is why the rain stops and starts. Folk say ngâu is Ngưu said loosely, and the couple are known as Ông Ngâu and Bà Ngâu: the ông and bà you know, old Mr and Mrs Ngâu."
+      },
+      {
+        "picture": {
+          "kind": "scene",
+          "name": "ngau"
+        },
+        "text": "Many families still avoid weddings in the seventh lunar month. It is also the month of wandering souls, and folk say a new couple might be parted like the Ngâus. The legend has one comfort, though: a day in heaven is a year on earth, so up there, the two meet every day."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ngưu Lang Chức Nữ (Vietnamese)",
+        "url": "https://vi.wikipedia.org/wiki/Ng%C6%B0u_Lang_Ch%E1%BB%A9c_N%E1%BB%AF"
+      },
+      {
+        "title": "Mưa ngâu (Vietnamese)",
+        "url": "https://vi.wikipedia.org/wiki/M%C6%B0a_ng%C3%A2u"
+      },
+      {
+        "title": "Thất Tịch (Vietnamese)",
+        "url": "https://vi.wikipedia.org/wiki/Th%E1%BA%A5t_T%E1%BB%8Bch"
+      }
+    ]
+  },
+  "words": [],
+  "mixups": [
+    [
+      "muộn",
+      "nấu"
+    ]
+  ],
+  "combos": [
+    {
+      "vi": "Nóng quá!",
+      "en": "So hot!",
+      "note": "quá after a word: so, very (Nóng quá! So hot! Đắt quá! Too expensive!)."
+    },
+    {
+      "vi": "Trà đá.",
+      "en": "Iced tea."
+    },
+    {
+      "vi": "Ngồi đây.",
+      "en": "Sit here."
+    },
+    {
+      "vi": "Về nhà.",
+      "en": "Home. (Going home.)"
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "Under the awning",
+      "setting": "street",
+      "picture": {
+        "kind": "icon",
+        "name": "tea"
+      },
+      "lines": [
+        {
+          "who": "Friend",
+          "vi": "Nóng quá!",
+          "en": "It's so hot!"
+        },
+        {
+          "who": "You",
+          "vi": "Trà đá không?",
+          "en": "Iced tea?",
+          "you": true
+        },
+        {
+          "who": "Friend",
+          "vi": "Được! Hai trà đá.",
+          "en": "Yes! Two iced teas."
+        }
+      ],
+      "check": {
+        "ask": "It's hot, and your friend wants iced tea. The seller asks what you'd like. What do you order?",
+        "options": [
+          "Hai trà đá.",
+          "Hai trà nóng.",
+          "Hai bia."
+        ],
+        "answer": "Hai trà đá.",
+        "note": "nóng: hot. đá: ice. Trà đá is iced tea.",
+        "replies": {
+          "Hai trà đá.": {
+            "who": "Seller",
+            "vi": "Trà đá đây!",
+            "en": "Here's your iced tea!"
+          },
+          "Hai trà nóng.": {
+            "who": "Friend",
+            "vi": "Trà nóng à? Nóng quá!",
+            "en": "Hot tea? It's so hot!"
+          },
+          "Hai bia.": {
+            "who": "Friend",
+            "vi": "Bia à? Trà đá thôi!",
+            "en": "Beer? Just iced tea!"
+          }
+        }
+      }
+    }
+  ],
+  "situations": [
+    {
+      "chain": "stall",
+      "who": "The tea seller, as you duck in out of the rain",
+      "picture": {
+        "kind": "icon",
+        "name": "sit"
+      },
+      "vi": "Ngồi đây! Muốn uống gì?",
+      "en": "Sit here! What would you like to drink?",
+      "ask": "What does she ask you?",
+      "options": [
+        "What you'd like to drink",
+        "How many of you there are",
+        "Where you're going"
+      ],
+      "answer": "What you'd like to drink",
+      "note": "Muốn uống gì? Want to drink what? muốn (to want) rises; muộn (late) drops heavily."
+    },
+    {
+      "chain": "stall",
+      "who": "The tea seller, very fast",
+      "picture": {
+        "kind": "icon",
+        "name": "tea"
+      },
+      "vi": "Trà đá ba nghìn.",
+      "en": "Iced tea is 3,000.",
+      "ask": "How much is an iced tea?",
+      "options": [
+        "3.000₫",
+        "30.000₫",
+        "13.000₫"
+      ],
+      "answer": "3.000₫",
+      "note": "A single number before nghìn is that many thousand: ba nghìn is 3.000₫. Ba mươi nghìn would be 30.000₫."
+    },
+    {
+      "chain": "stall",
+      "who": "You, to the tea seller",
+      "picture": {
+        "kind": "icon",
+        "name": "speak"
+      },
+      "say": "She said it too fast. Say you don't understand, and ask her to say it again.",
+      "vi": "Không hiểu. Nói lại!",
+      "accept": [
+        "Không hiểu. Nói lại!",
+        "Nói lại!",
+        "Không hiểu.",
+        "Không hiểu, nói lại!"
+      ],
+      "en": "I don't understand. Say it again!",
+      "ask": "Say it out loud.",
+      "reply": {
+        "who": "Seller",
+        "vi": "Ba nghìn!",
+        "en": "Three thousand!"
+      }
+    },
+    {
+      "chain": "stall",
+      "who": "The tea seller, when the rain stops for a moment",
+      "picture": {
+        "kind": "icon",
+        "name": "bill"
+      },
+      "vi": "Hết sáu nghìn.",
+      "en": "6,000 altogether.",
+      "ask": "Two iced teas. Type the total in digits.",
+      "digits": "6000"
+    },
+    {
+      "chain": "ride",
+      "who": "Your friend, at the corner",
+      "picture": {
+        "kind": "icon",
+        "name": "goHome"
+      },
+      "vi": "Muộn rồi! Về nhà nấu cơm.",
+      "en": "It's late! Home to cook dinner.",
+      "ask": "What does your friend want to do?",
+      "options": [
+        "Go home and cook",
+        "Go home and sleep",
+        "Stay and eat here"
+      ],
+      "answer": "Go home and cook",
+      "note": "muộn: late (drops heavily). nấu: to cook (jumps like a pot lid)."
+    },
+    {
+      "chain": "ride",
+      "who": "A xe ôm driver",
+      "picture": {
+        "kind": "icon",
+        "name": "xeOm"
+      },
+      "vi": "Cần xe không? Năm mươi nghìn.",
+      "en": "Need a ride? 50,000.",
+      "ask": "It's a short ride. What do you say?",
+      "options": [
+        "Đắt quá!",
+        "Rẻ quá!",
+        "Ngon quá!"
+      ],
+      "answer": "Đắt quá!",
+      "note": "Cần xe không? Need a ride? cần: to need.",
+      "replies": {
+        "Đắt quá!": {
+          "who": "Driver",
+          "vi": "Muộn rồi mà! Bốn mươi nghìn thôi.",
+          "en": "It's late, you know! Just 40,000, then."
+        },
+        "Rẻ quá!": {
+          "who": "Driver",
+          "vi": "Rẻ à? Đi thôi!",
+          "en": "Cheap, is it? Let's go, then!"
+        },
+        "Ngon quá!": {
+          "who": "Driver",
+          "vi": "Ngon? Xe ôm mà!",
+          "en": "Tasty? It's a motorbike taxi!"
+        }
+      }
+    },
+    {
+      "chain": "ride",
+      "who": "You, at your gate",
+      "picture": {
+        "kind": "icon",
+        "name": "stop"
+      },
+      "say": "You're at your gate. Tell the driver to stop here.",
+      "vi": "Dừng đây!",
+      "accept": [
+        "Dừng đây!",
+        "Dừng đây.",
+        "Dừng ở đây!",
+        "Dừng!"
+      ],
+      "en": "Stop here!",
+      "ask": "Say it out loud.",
+      "reply": {
+        "who": "Driver",
+        "vi": "Được!",
+        "en": "OK!"
+      }
+    }
+  ],
+  "challenge": {
+    "title": "Street challenge",
+    "text": "On a hot day, sit at a pavement tea stall and order: Hai trà đá. (Two iced teas.) If someone says Nóng quá! (So hot!), offer: Trà đá không? (Iced tea?) And on a xe ôm, at your door: Dừng đây! (Stop here!)"
+  },
+  "stamp": {
+    "label": "Mưa ngâu",
+    "picture": {
+      "kind": "icon",
+      "name": "crowBridge"
+    }
+  }
+}
