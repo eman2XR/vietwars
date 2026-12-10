@@ -139,6 +139,14 @@ export function estimateSeconds(steps) {
 // and on 2026-12-07 said issues can be a little longer if they are more varied): drills are trimmed first, in this
 // order, and the story, conversation and real-life scenes stay.
 export const TARGET_SECONDS = 420;
+
+// What the Words coming back stage says: how many are heard (and typed), and how many come back in Pairs.
+function dueText(heard, typed = true, paired = 0) {
+  const n = heard + paired;
+  const first = `${n} word${n === 1 ? '' : 's'} from earlier issues, due today.`;
+  if (!paired) return `${first} Pick the meaning${typed ? `, then type ${heard === 1 ? 'it' : 'each one'}` : ''}.`;
+  return `${first} Pick the meaning of ${heard}${typed ? ' and type them' : ''}, then match ${paired} more in Pairs.`;
+}
 export function fitToTime(steps, { target = TARGET_SECONDS, minDue = 3 } = {}) {
   let out = [...steps];
   const over = () => estimateSeconds(out) > target;
@@ -150,10 +158,28 @@ export function fitToTime(steps, { target = TARGET_SECONDS, minDue = 3 } = {}) {
       out.splice(i, 1);
     }
   };
-  // Due words beyond the first few, then their typing; keep at least minDue of them, heard.
-  const dueWords = [...new Set(out.filter((st) => st.due).map((st) => st.word.vi))];
+  // Due words: their typing first, then the words beyond the first few (weakest first are kept, heard). Those go into
+  // Pairs rounds instead of being dropped (review of 2026-12-09: 88 words were due while issues kept three), and one
+  // round of four always stays.
+  const dueStage = out.find((st) => st.dueOrder);
+  const dueWords = dueStage ? dueStage.dueOrder : [];
   dropWhere((st) => st.due && st.type === 'type');
-  for (const vi of dueWords.slice(minDue).reverse()) if (over()) out = out.filter((st) => !(st.due && st.word.vi === vi));
+  const moved = [];
+  for (const w of dueWords.slice(minDue).reverse()) {
+    if (!over()) break;
+    out = out.filter((st) => !(st.due && st.word.vi === w.vi));
+    moved.unshift(w);
+  }
+  if (moved.length >= 2) {
+    const rounds = chunk(moved, 4);
+    if (rounds.length > 1 && rounds[rounds.length - 1].length < 3) rounds[rounds.length - 2].push(...rounds.pop());
+    const at = out.findLastIndex((st) => st.due) + 1;
+    out.splice(at, 0, ...rounds.map((group, i) => ({ type: 'match', pool: group, round: i + 1, of: rounds.length, dueMatch: true })));
+    // Later rounds go while the issue is too long; the first (the weakest words) stays.
+    for (let r = rounds.length; r > 1 && over(); r--) out = out.filter((st) => !(st.dueMatch && st.round === r));
+    const left = out.filter((st) => st.dueMatch);
+    left.forEach((st) => (st.of = left.length));
+  }
   dropWhere((st) => st.combo, 1);
   dropWhere((st) => st.practice);
   dropWhere((st) => st.type === 'reverse');
@@ -163,6 +189,14 @@ export function fitToTime(steps, { target = TARGET_SECONDS, minDue = 3 } = {}) {
   const realLife = () => out.filter((st) => (st.type === 'situation' || st.type === 'say') && st.sit !== false).length;
   for (const test of [(st) => st.type === 'situation' && !st.word?.chain, (st) => st.type === 'say' && !st.word?.chain]) {
     for (let i = out.length - 1; i >= 0 && over() && realLife() > 7; i--) if (test(out[i])) out.splice(i, 1);
+  }
+  // The due stage says what is left of it.
+  if (dueStage) {
+    const heard = out.filter((st) => st.due && st.type === 'listen').length;
+    const typed = out.some((st) => st.due && st.type === 'type');
+    const paired = out.filter((st) => st.dueMatch).reduce((n, st) => n + st.pool.length, 0);
+    const i = out.indexOf(dueStage);
+    if (i >= 0) out[i] = { ...dueStage, text: dueText(heard, typed, paired) };
   }
   // A stage left with nothing after it before the next stage (and no story beat) goes too.
   out = out.filter((st, i) => !(st.type === 'stage' && !st.beat && (!out[i + 1] || out[i + 1].type === 'stage')));
@@ -355,7 +389,7 @@ export function lessonSteps(lesson, { review = [], warmup = [], mixups = [], due
   // the meaning by ear, then typed from meaning or from hearing, as on the review desk.
   if (due.length) {
     const duePool = [...due, ...words, ...review];
-    steps.push({ type: 'stage', beat: looseBeat(), title: 'Words coming back', text: `${due.length} word${due.length === 1 ? '' : 's'} from earlier issues, due today. Pick the meaning, then type ${due.length === 1 ? 'it' : 'each one'}.` });
+    steps.push({ type: 'stage', beat: looseBeat(), title: 'Words coming back', text: dueText(due.length), dueOrder: due });
     steps.push(...storySteps());
     shuffle(due).forEach((w) => steps.push({ type: 'listen', word: w, pool: duePool, due: true }));
     shuffle(due).forEach((w, i) => steps.push({ type: 'type', word: w, dictation: i % 2 === 1, due: true }));
@@ -568,8 +602,11 @@ export function runSession(root, session, onDone, onQuit) {
   const gl = (vi) => (session.lexicon ? glossHTML(vi, session.lexicon) : colorize(vi));
   // Only words the (fitted) issue actually asks about are scored, listed and offered as hardest: a due word trimmed for
   // time is not a miss.
-  const asked = new Set(session.steps.flatMap((st) => [st.word?.vi, ...(st.pair || []).map((w) => w.vi), ...(st.type === 'match' ? st.pool.map((w) => w.vi) : [])]).filter(Boolean));
-  const scoredWords = (session.scoredWords || words).filter((w) => asked.has(w.vi));
+  // Read from the steps actually played (after a resume they are the saved ones), so a word with no step is never scored.
+  const scored = () => {
+    const asked = new Set(S.steps.flatMap((st) => [st.word?.vi, ...(st.pair || []).map((w) => w.vi), ...(st.type === 'match' ? st.pool.map((w) => w.vi) : [])]).filter(Boolean));
+    return (session.scoredWords || words).filter((w) => asked.has(w.vi));
+  };
   const saveKey = session.saveKey ? `vw-resume-${session.saveKey}` : null;
 
   // Saves the session as plain data (words by their spelling), so it can be resumed later on this device.
@@ -579,6 +616,7 @@ export function runSession(root, session, onDone, onQuit) {
     const data = {
       v: 1,
       savedAt: Date.now(),
+      words: words.map((w) => w.vi),
       i: S.returnTo ?? S.i,
       total: S.steps.length,
       steps: S.steps.map((st) => ({ ...st, word: ref(st.word), pool: st.pool ? st.pool.map(ref) : undefined, q: st.q ? st.q.q : undefined, grammar: st.grammar ? 1 : undefined })),
@@ -648,7 +686,7 @@ export function runSession(root, session, onDone, onQuit) {
   }
 
   function payload(feedback) {
-    const sum = summarise(S.events, scoredWords);
+    const sum = summarise(S.events, scored());
     return {
       events: S.events,
       startedAt: new Date(S.started).toISOString(),
@@ -1719,7 +1757,7 @@ export function runSession(root, session, onDone, onQuit) {
     },
 
     results(step) {
-      const sum = summarise(S.events, scoredWords);
+      const sum = summarise(S.events, scored());
       const pct = Math.round(sum.firstTryAccuracy * 100);
       const g = gradeFor(sum.firstTryAccuracy);
       const label = { distinction: 'With distinction', merit: 'With merit', complete: 'Complete' }[g];
@@ -1756,8 +1794,8 @@ export function runSession(root, session, onDone, onQuit) {
     },
 
     feedback() {
-      const sum = summarise(S.events, scoredWords);
-      const hard = new Set(sum.perWord.filter((w) => w.stars < 2 && !S.known.has(w.vi)).map((w) => w.vi));
+      const sum = summarise(S.events, scored());
+      const hard = new Set(sum.perWord.filter((w) => w.attempts && w.stars < 2 && !S.known.has(w.vi)).map((w) => w.vi));
       const seg = (name, values) =>
         `<div class="seg" data-name="${name}">${values.map((v) => `<button type="button" class="seg-btn" data-v="${esc(v)}">${esc(v)}</button>`).join('')}</div>`;
       stage.innerHTML = `
@@ -1770,7 +1808,7 @@ export function runSession(root, session, onDone, onQuit) {
           ${seg('fun', ['Boring', 'OK', 'Good', 'Fun', 'Loved it'])}
           ${lesson ? `<label class="field-label">The article</label>${seg('article', ['Skipped it', 'OK', 'Interesting', 'Loved it'])}` : ''}
           <label class="field-label">Hardest words</label>
-          <div class="chips">${scoredWords
+          <div class="chips">${scored()
             .map((w) => `<button type="button" class="chip ${hard.has(w.vi) ? 'on' : ''}" data-vi="${esc(w.vi)}"><span class="vi">${colorize(w.vi)}</span></button>`)
             .join('')}</div>
           <label class="field-label" for="want-next">What would you like next: words, history, culture?</label>

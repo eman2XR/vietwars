@@ -1,0 +1,922 @@
+{
+ "schema": 3,
+ "resultId": "80856823-834b-43c4-b5be-bf6429582270",
+ "kind": "lesson",
+ "lessonId": "lesson-30",
+ "lessonTitle": "Pairs",
+ "appVersion": "5",
+ "style": "paper",
+ "device": "iPhone",
+ "startedAt": "2026-12-09T19:57:40.365Z",
+ "finishedAt": "2026-12-09T23:46:43.766Z",
+ "durationSec": 13743,
+ "activeSec": 494,
+ "summary": {
+  "firstTryAccuracy": 0.83,
+  "exercises": 24,
+  "bestStreak": 11,
+  "grade": "merit",
+  "speedScore": 110,
+  "speedAnswered": 10,
+  "speedCorrect": 7,
+  "bestCombo": 3
+ },
+ "article": {
+  "readSec": 7,
+  "factsShown": 0
+ },
+ "quiz": null,
+ "situations": {
+  "correct": 3,
+  "total": 5
+ },
+ "dialogues": {
+  "correct": 0,
+  "total": 1
+ },
+ "timing": {
+  "words": 27,
+  "drills": 536,
+  "conversation": 19,
+  "reallife": 42,
+  "rush": 36,
+  "article": 7,
+  "pauses": 2,
+  "longestPauseSec": 4958
+ },
+ "toneMarks": "relaxed",
+ "words": [
+  {
+   "vi": "người",
+   "en": "a person; people",
+   "failures": 2,
+   "timeSec": 303,
+   "replays": 0,
+   "hints": 1,
+   "revealed": false,
+   "studySec": 6,
+   "share": 0.5,
+   "meaning": 1,
+   "form": 0,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "type": "wrong"
+   },
+   "attempts": 3,
+   "msMedian": 10451,
+   "known": false
+  },
+  {
+   "vi": "mấy",
+   "en": "how many (a small number); a few",
+   "failures": 0,
+   "timeSec": 8,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 6,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "marks"
+   },
+   "attempts": 2,
+   "msMedian": 6069,
+   "known": false
+  },
+  {
+   "vi": "chỉ",
+   "en": "only, just",
+   "failures": 0,
+   "timeSec": 13,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 15,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "tone"
+   },
+   "attempts": 2,
+   "msMedian": 10068,
+   "known": false
+  },
+  {
+   "vi": "tìm",
+   "en": "to look for, to search",
+   "failures": 0,
+   "timeSec": 13,
+   "replays": 2,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 13074,
+   "known": false
+  },
+  {
+   "vi": "đói",
+   "en": "hungry",
+   "failures": 0,
+   "timeSec": 9,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 8651,
+   "known": false
+  },
+  {
+   "vi": "ngồi",
+   "en": "to sit",
+   "failures": 0,
+   "timeSec": 0,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": null,
+   "form": null,
+   "stars": 0,
+   "firstTry": {},
+   "attempts": 0,
+   "msMedian": null,
+   "known": false
+  },
+  {
+   "vi": "to",
+   "en": "big",
+   "failures": 0,
+   "timeSec": 0,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": null,
+   "form": null,
+   "stars": 0,
+   "firstTry": {},
+   "attempts": 0,
+   "msMedian": null,
+   "known": false
+  },
+  {
+   "vi": "xe",
+   "en": "a vehicle (motorbike, car, bus)",
+   "failures": 0,
+   "timeSec": 0,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": null,
+   "form": null,
+   "stars": 0,
+   "firstTry": {},
+   "attempts": 0,
+   "msMedian": null,
+   "known": false
+  },
+  {
+   "vi": "dừng",
+   "en": "to stop",
+   "failures": 0,
+   "timeSec": 13,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 12998,
+   "known": false
+  },
+  {
+   "vi": "nào",
+   "en": "which",
+   "failures": 0,
+   "timeSec": 13,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 13049,
+   "known": false
+  },
+  {
+   "vi": "muộn",
+   "en": "late",
+   "failures": 1,
+   "timeSec": 12,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "reverse": false
+   },
+   "attempts": 1,
+   "msMedian": 11765,
+   "known": false
+  },
+  {
+   "vi": "khỏe",
+   "en": "well, healthy; strong",
+   "failures": 0,
+   "timeSec": 12,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 12118,
+   "known": false
+  },
+  {
+   "vi": "cháu",
+   "en": "grandchild, niece or nephew; I (to your parents' or grandparents' generation)",
+   "failures": 0,
+   "timeSec": 6,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 5984,
+   "known": false
+  },
+  {
+   "vi": "chục",
+   "en": "a set of ten things, as sellers count (ten eggs)",
+   "failures": 0,
+   "timeSec": 11,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 11118,
+   "known": false
+  },
+  {
+   "vi": "đắt",
+   "en": "expensive",
+   "failures": 0,
+   "timeSec": 8,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 8049,
+   "known": false
+  },
+  {
+   "vi": "món",
+   "en": "a dish (of food)",
+   "failures": 0,
+   "timeSec": 14,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 14084,
+   "known": false
+  },
+  {
+   "vi": "nấu",
+   "en": "to cook",
+   "failures": 1,
+   "timeSec": 12,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "reverse": false
+   },
+   "attempts": 1,
+   "msMedian": 11765,
+   "known": false
+  },
+  {
+   "vi": "cần",
+   "en": "to need",
+   "failures": 1,
+   "timeSec": 8,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 2,
+   "msMedian": 6418,
+   "known": false
+  },
+  {
+   "vi": "điện thoại",
+   "en": "phone",
+   "failures": 0,
+   "timeSec": 4,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 4000,
+   "known": false
+  },
+  {
+   "vi": "đẹp",
+   "en": "beautiful, pretty; good-looking",
+   "failures": 0,
+   "timeSec": 12,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 12301,
+   "known": false
+  }
+ ],
+ "warmup": [],
+ "toneConfusions": [],
+ "meaningConfusions": [
+  {
+   "target": "dậy",
+   "chose": "a price",
+   "t": "listen"
+  },
+  {
+   "target": "hiểu",
+   "chose": "to speak, to say",
+   "t": "listen"
+  },
+  {
+   "target": "cần",
+   "chose": "this (right here)",
+   "t": "listen"
+  },
+  {
+   "target": "mấy",
+   "chose": "only, just",
+   "t": "speed"
+  },
+  {
+   "target": "Nấu cá.",
+   "chose": "Only one dish.",
+   "t": "speed"
+  },
+  {
+   "target": "Chỉ một món.",
+   "chose": "how many (a small number); a few",
+   "t": "speed"
+  }
+ ],
+ "typed": [
+  {
+   "target": "mấy",
+   "answer": "may",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 4193
+  },
+  {
+   "target": "người",
+   "answer": "nguoy",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 1,
+   "keys": 0,
+   "firstKeyMs": 8040
+  },
+  {
+   "target": "chỉ",
+   "answer": "chi",
+   "grade": "tone",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 5418,
+   "deletes": 2
+  },
+  {
+   "target": "người",
+   "answer": "ngưởi",
+   "grade": "tone",
+   "tiles": true,
+   "retry": true
+  }
+ ],
+ "feedback": {
+  "difficulty": null,
+  "fun": null,
+  "article": "Interesting",
+  "hardest": [
+   "người",
+   "chỉ",
+   "tìm",
+   "ngồi",
+   "to",
+   "xe",
+   "muộn",
+   "nấu"
+  ],
+  "wantNext": null,
+  "note": null
+ },
+ "events": [
+  {
+   "t": "meet",
+   "w": "người",
+   "ms": 5888
+  },
+  {
+   "t": "meet",
+   "w": "mấy",
+   "ms": 5500
+  },
+  {
+   "t": "listen",
+   "w": "người",
+   "ok": true,
+   "a": "a person; people",
+   "ms": 2668
+  },
+  {
+   "t": "listen",
+   "w": "mấy",
+   "ok": true,
+   "a": "how many (a small number); a few",
+   "ms": 1917
+  },
+  {
+   "t": "story",
+   "w": "người",
+   "ms": 10350
+  },
+  {
+   "t": "meet",
+   "w": "chỉ",
+   "ms": 15155
+  },
+  {
+   "t": "listen",
+   "w": "chỉ",
+   "ok": true,
+   "a": "only, just",
+   "ms": 2983
+  },
+  {
+   "t": "listen",
+   "w": "đói",
+   "ok": true,
+   "a": "hungry",
+   "ms": 8651
+  },
+  {
+   "t": "listen",
+   "w": "tìm",
+   "ok": true,
+   "a": "to look for, to search",
+   "ms": 13074,
+   "plays": 2
+  },
+  {
+   "t": "type",
+   "w": "mấy",
+   "ok": true,
+   "g": "marks",
+   "a": "may",
+   "ms": 6069,
+   "hints": 0,
+   "firstKeyMs": 4193
+  },
+  {
+   "t": "marks",
+   "w": "mấy",
+   "ok": false,
+   "a": "máy",
+   "ms": 8780
+  },
+  {
+   "t": "type",
+   "w": "người",
+   "ok": false,
+   "g": "wrong",
+   "a": "nguoy",
+   "ms": 10451,
+   "hints": 1,
+   "firstKeyMs": 8040
+  },
+  {
+   "t": "type",
+   "w": "chỉ",
+   "ok": true,
+   "g": "tone",
+   "a": "chi",
+   "ms": 10068,
+   "hints": 0,
+   "firstKeyMs": 5418,
+   "deletes": 2
+  },
+  {
+   "t": "marks",
+   "w": "chỉ",
+   "ok": true,
+   "a": "chỉ",
+   "ms": 13690
+  },
+  {
+   "t": "type",
+   "w": "người",
+   "g": "tone",
+   "a": "ngưởi",
+   "ms": 290090,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "listen",
+   "w": "cân",
+   "ok": true,
+   "a": "a kilo; also: scale, to weigh",
+   "ms": 4710
+  },
+  {
+   "t": "listen",
+   "w": "dậy",
+   "ok": false,
+   "a": "a price",
+   "ms": 8400
+  },
+  {
+   "t": "listen",
+   "w": "giá",
+   "ok": true,
+   "a": "a price",
+   "ms": 3464
+  },
+  {
+   "t": "listen",
+   "w": "dậy",
+   "ok": true,
+   "a": "to get up, to wake up",
+   "ms": 1933,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "hiểu",
+   "ok": false,
+   "a": "to speak, to say",
+   "ms": 1866,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "nói",
+   "ok": true,
+   "a": "to speak, to say",
+   "ms": 1333,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "cần",
+   "ok": false,
+   "a": "this (right here)",
+   "ms": 2067,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "này",
+   "ok": true,
+   "a": "this (right here)",
+   "ms": 2917,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "reverse",
+   "w": "cháu",
+   "ok": true,
+   "a": "cháu",
+   "ms": 5984
+  },
+  {
+   "t": "reverse",
+   "w": "muộn",
+   "ok": false,
+   "a": "nấu",
+   "ms": 11765
+  },
+  {
+   "t": "reverse",
+   "w": "nấu",
+   "ok": false,
+   "a": "muộn",
+   "ms": 11765
+  },
+  {
+   "t": "reverse",
+   "w": "món",
+   "ok": true,
+   "a": "món",
+   "ms": 14084
+  },
+  {
+   "t": "reverse",
+   "w": "cần",
+   "ok": true,
+   "a": "cần",
+   "ms": 6418
+  },
+  {
+   "t": "reverse",
+   "w": "chục",
+   "ok": true,
+   "a": "chục",
+   "ms": 11118
+  },
+  {
+   "t": "reverse",
+   "w": "đẹp",
+   "ok": true,
+   "a": "đẹp",
+   "ms": 12301
+  },
+  {
+   "t": "reverse",
+   "w": "nào",
+   "ok": true,
+   "a": "nào",
+   "ms": 13049
+  },
+  {
+   "t": "reverse",
+   "w": "điện thoại",
+   "ok": true,
+   "a": "điện thoại",
+   "ms": 4000
+  },
+  {
+   "t": "reverse",
+   "w": "đắt",
+   "ok": true,
+   "a": "đắt",
+   "ms": 8049
+  },
+  {
+   "t": "reverse",
+   "w": "khỏe",
+   "ok": true,
+   "a": "khỏe",
+   "ms": 12118
+  },
+  {
+   "t": "reverse",
+   "w": "dừng",
+   "ok": true,
+   "a": "dừng",
+   "ms": 12998
+  },
+  {
+   "t": "listen",
+   "w": "Mấy người?",
+   "ok": true,
+   "a": "How many people?",
+   "ms": 6390,
+   "plays": 1,
+   "combo": true
+  },
+  {
+   "t": "dialogue",
+   "w": "Chả cá night",
+   "ok": false,
+   "a": "Chỉ xem thôi.",
+   "ms": 18740
+  },
+  {
+   "t": "say",
+   "w": "A seller calls out Mua gì không? Say you're only looking.",
+   "ok": false,
+   "g": "wrong",
+   "a": "xem chỉ",
+   "ms": 10127,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Mấy người?",
+   "ok": true,
+   "a": "How many people?",
+   "ms": 3056
+  },
+  {
+   "t": "say",
+   "w": "There are two of you. Tell the waiter: two people.",
+   "ok": true,
+   "g": "tone",
+   "a": "hai ngưởi",
+   "ms": 8206,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Chỉ có chả cá thôi.",
+   "ok": true,
+   "a": "Only chả cá",
+   "ms": 9317
+  },
+  {
+   "t": "situation",
+   "w": "Hết ba trăm sáu mươi nghìn.",
+   "ok": false,
+   "a": "150",
+   "ms": 10985
+  },
+  {
+   "t": "speed",
+   "w": "Mấy người?",
+   "ok": true,
+   "a": "How many people?",
+   "ms": 2174
+  },
+  {
+   "t": "speed",
+   "w": "mấy",
+   "ok": false,
+   "a": "only, just",
+   "ms": 2064
+  },
+  {
+   "t": "speed",
+   "w": "tìm",
+   "ok": true,
+   "a": "to look for, to search",
+   "ms": 4660
+  },
+  {
+   "t": "speed",
+   "w": "chỉ",
+   "ok": true,
+   "a": "only, just",
+   "ms": 2854
+  },
+  {
+   "t": "speed",
+   "w": "Nấu cá.",
+   "ok": false,
+   "a": "Only one dish.",
+   "ms": 6743
+  },
+  {
+   "t": "speed",
+   "w": "Tìm quán chả cá.",
+   "ok": true,
+   "a": "Looking for the chả cá place.",
+   "ms": 3761
+  },
+  {
+   "t": "speed",
+   "w": "chỉ",
+   "ok": true,
+   "a": "only, just",
+   "ms": 4053
+  },
+  {
+   "t": "speed",
+   "w": "Mấy người?",
+   "ok": true,
+   "a": "How many people?",
+   "ms": 2463
+  },
+  {
+   "t": "speed",
+   "w": "Chỉ một món.",
+   "ok": false,
+   "a": "how many (a small number); a few",
+   "ms": 5318
+  },
+  {
+   "t": "speed",
+   "w": "tìm",
+   "ok": true,
+   "a": "to look for, to search",
+   "ms": 1999
+  }
+ ],
+ "issue": 93
+}

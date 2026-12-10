@@ -1,5 +1,7 @@
 Things the learner said in conversation, newest first. Add to this file whenever the learner gives feedback outside the app.
 
+- 2026-12-09 (issue 30 feedback): story Interesting, no other ratings or note. Hardest: người, chỉ, tìm, muộn, nấu; also ngồi, to and xe, which the app preselected without asking them (a resume bug, fixed in the review of 2026-12-09). The issue was paused for about 80 minutes and resumed.
+
 - 2026-12-08 (issue 29 feedback and Ask a question): rated Just right, Fun, story Loved it. "I like the new game, keep adding new ones like that to keep it interesting. I think you can also add more older words to rehearse in the lesson, i feel like i am starting to forget. Check the ones i ve been struggling with." Hardest: tìm, nấu, cần. In a talk asked whether quán is just café (the editor said a small eatery or café), then: "send the feedback to make it so that when I tap on a word it shows me the English translation." Every met word in dialogue lines, transcripts and replies can now be tapped for its meaning; issue 30 is a clinic with a new game, Pairs (twelve older struggling words matched against the clock), and new remember cues for tìm, nấu and món.
 
 - 2026-12-07 (issue 28 feedback): rated Too hard, Boring, story OK. "Think how to make the lessons more fun and they can be a little longer. Add games or interactive elements or anything that can help make it more varied." Issue 29 brings the first game, Map walk (tap where the directions take you), three new words instead of four, and a time target of about six and a half minutes.

@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-09",
-  "reviewedAt": "2026-12-05",
+  "reviewedAt": "2026-12-09",
   "goal": "Basic conversation at a dinner table (a meal with a Hà Nội family or friends) and understanding basic street talk (sellers, waiters, drivers, neighbours) in Northern Vietnamese. Vocabulary keeps growing, and from issue 6 every issue also teaches one sentence frame and one short dialogue built from known words, alternating between the table and the street (the learner set this goal on 2026-11-22; see docs/PEDAGOGY.md, Conversation).",
   "phases": [
     {
@@ -505,9 +505,9 @@
     {
       "id": "clinic-4",
       "title": "Clinic: Pairs of older words, and người, mấy, chỉ",
-      "status": "active",
+      "status": "done",
       "lesson": "lesson-30",
-      "notes": "Pairs (timed matching) for the weakest older words: nấu, cần, điện thoại, đẹp, muộn, dừng, nào and more; mix-up hiểu/nói. Tap any word for its meaning (from the learner's request)."
+      "notes": "Pairs (timed matching) for the weakest older words: nấu, cần, điện thoại, đẹp, muộn, dừng, nào and more; mix-up hiểu/nói. Tap any word for its meaning (from the learner's request). Played 2026-12-09: 83% first try, story Interesting; Pairs 10 of 12 (muộn and nấu taken for each other)."
     }
   ],
   "notes": "",

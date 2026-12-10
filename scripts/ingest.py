@@ -241,6 +241,9 @@ def build_profile(results):
             if e["t"] in ("listen", "spell", "reverse", "type") and not (e.get("retry") or e.get("warmup") or e.get("ambush")):
                 firsts[e["w"]].append(e)
         for w in r.get("words", []):
+            # A word never answered in the session (a resumed issue can drop one) is not a miss.
+            if w.get("attempts") == 0:
+                continue
             entry = words.setdefault(w["vi"], {
                 "en": w["en"], "firstLesson": r["lessonId"], "sessions": 0, "shares": [],
                 "byExercise": defaultdict(list), "meaning": [], "form": [], "typedErrors": Counter(), "known": False, "msMedian": None,

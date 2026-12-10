@@ -225,3 +225,18 @@ test('the time a session took reads as minutes and seconds', async () => {
   assert.equal(minutesText(312000), '5 min 12 s');
   assert.equal(minutesText(45000), '45 s');
 });
+
+test('due words the fitting cannot hear come back in a Pairs round, the weakest first', async () => {
+  const { lessonSteps, fitToTime } = await import('../web/js/lesson.js');
+  const { readFileSync } = await import('node:fs');
+  const lesson = JSON.parse(readFileSync(new URL('../web/lessons/lesson-26.json', import.meta.url)));
+  const due = Array.from({ length: 12 }, (_, i) => ({ vi: `d${i}`, en: `due ${i}` }));
+  const fitted = fitToTime(lessonSteps(lesson, { due }));
+  const heard = fitted.filter((s) => s.due && s.type === 'listen').map((s) => s.word.vi);
+  const rounds = fitted.filter((s) => s.dueMatch);
+  assert.ok(rounds.length >= 1, 'one round stays');
+  assert.deepEqual(rounds[0].pool.map((w) => w.vi), due.slice(heard.length, heard.length + rounds[0].pool.length).map((w) => w.vi));
+  assert.ok(rounds.every((r) => r.of === rounds.length));
+  const stage = fitted.find((s) => s.dueOrder);
+  assert.match(stage.text, new RegExp(`match ${rounds.reduce((n, r) => n + r.pool.length, 0)} more in Pairs`));
+});

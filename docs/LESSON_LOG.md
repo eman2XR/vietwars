@@ -2,6 +2,10 @@
 
 Why each lesson was planned the way it was, newest first. Written by the `/next-lesson` skill.
 
+## 2026-12-09: Progress review
+
+- See learner/REVIEW.md: 88 of 141 words were due while issues kept three, so due words beyond three now come back in a Pairs round. Resumed issues keep their due words (a resume had scored three unasked words as misses). Remember cues added for 18 repeat misses.
+
 ## 2026-12-09: Issue 30, Pairs ("One dish, one street")
 
 - Data: issue 29, 83% first try, Just right, fun Fun, story Loved it: "I like the new game, keep adding new ones like that... add more older words to rehearse in the lesson, I feel like I am starting to forget. Check the ones I've been struggling with." In a talk asked for a tap on any word to show its English.

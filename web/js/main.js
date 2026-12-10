@@ -315,7 +315,9 @@ function startSession(kind, lesson, opts = {}) {
     const deck = store.deck();
     const own = new Set([...lesson.words, ...review, ...match].map((w) => nfc(w.vi)));
     const dueAll = dueWords(deck, Date.now() + 12 * 3600000).filter((vi) => !KNOWN.has(vi) && WORDS.has(vi) && !own.has(nfc(vi)));
-    const due = reviewRound(deck, dueAll, DUE_IN_ISSUE).map((vi) => WORDS.get(vi));
+    // A resumed issue keeps the due words it started with: the deck has moved on since, and the saved steps ask those.
+    const savedDue = opts.resume?.words?.map(nfc).filter((vi) => WORDS.has(vi) && !KNOWN.has(vi) && !own.has(vi));
+    const due = (savedDue || reviewRound(deck, dueAll, DUE_IN_ISSUE)).map((vi) => WORDS.get(vi));
     const seen = new Set(mixups.map((m) => [nfc(m.a.vi), nfc(m.b.vi)].sort().join('|')));
     for (const m of mixupsFor(store.history(), WORDS, due, { known: KNOWN, max: 2 })) {
       const k = [nfc(m.a.vi), nfc(m.b.vi)].sort().join('|');
