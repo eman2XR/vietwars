@@ -263,6 +263,18 @@ function roadSign(mirror) {
 }
 
 const ICONS = {
+  // Story, issue 33: Ô Quan Chưởng, the old city gate: a main arch and two side arches, and the watchtower on top.
+  gate: {
+    tone: 'earth',
+    seed: 405,
+    ink: `<path class="k-paper" stroke-width="2.2" d="M14 82 V40 H106 V82 Z"/>
+      <path class="k-shade" stroke-width="2" d="M48 82 V60 C48 50 72 50 72 60 V82 Z"/>
+      <path class="k-shade" stroke-width="1.8" d="M22 82 V68 C22 62 36 62 36 68 V82 Z M84 82 V68 C84 62 98 62 98 68 V82 Z"/>
+      <path class="k-tint" stroke-width="2" d="M36 40 V28 H84 V40"/>
+      <path class="k-tint" stroke-width="2.2" d="M30 28 C42 22 78 22 90 28 C86 20 78 14 60 12 C42 14 34 20 30 28 Z"/>
+      <path stroke-width="1.3" d="M46 34 h8 M66 34 h8 M14 50 H106"/>
+      <path stroke-width="2.2" d="M8 82 H112"/>`,
+  },
   // Story, issue 32: the basin of water at the entrance to the market of the living and the dead: real money sinks,
   // the money of the dead floats.
   basin: {

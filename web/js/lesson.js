@@ -919,8 +919,10 @@ export function runSession(root, session, onDone, onQuit) {
       ${listenTop(sit.vi)}
       <h2 class="quiz-q">${esc(sit.ask)}</h2>
       <div class="tray">
-        <div class="tray-items">${items.map((it, i) => `<button type="button" class="tray-item" data-i="${i}" aria-label="${esc(it.label || it.vi)}">${pic(it, 'tiny')}<span class="tray-label${it.label ? '' : ' vi'}">${it.label ? esc(it.label) : colorize(it.vi)}</span><span class="tray-count"></span></button>`).join('')}</div>
-        <div class="tray-sum" aria-live="polite">${tray.sum ? 'Tap the notes to give.' : 'Tap to put it on the tray.'}</div>
+        <div class="tray-items">${items
+          .map((it, i) => `<div class="tray-item" data-i="${i}"><button type="button" class="tray-hear" aria-label="Hear ${esc(it.label || it.vi)}">${pic(it, 'tiny')}<span class="tray-label${it.label ? '' : ' vi'}">${it.label ? esc(it.label) : colorize(it.vi)}</span></button><span class="tray-count"></span><button type="button" class="tray-step tray-minus" aria-label="Take one off" disabled>−</button><button type="button" class="tray-step tray-plus" aria-label="Add one">+</button></div>`)
+          .join('')}</div>
+        <div class="tray-sum" aria-live="polite">${tray.sum ? 'Tap + to give a note. Tap a note to hear it.' : 'Tap + to add, − to take off. Tap a word to hear it.'}</div>
         <div class="row center"><button type="button" class="btn ghost small tray-clear">Start again</button></div>
       </div>
       <div class="feedback-slot"></div>
@@ -932,22 +934,30 @@ export function runSession(root, session, onDone, onQuit) {
         const it = items[i];
         b.classList.toggle('on', counts[i] > 0);
         b.querySelector('.tray-count').textContent = counts[i] ? (it.label ? `× ${counts[i]}` : `${counts[i]} ${it.unit || '×'}`) : '';
+        b.querySelector('.tray-minus').disabled = !counts[i] || S.answered;
       });
       const chosen = picked();
       stage.querySelector('.tray-sum').innerHTML = chosen.length
         ? `<span class="vi">${chosen.map((x) => colorize(x)).join(' · ')}</span>${tray.sum ? ` <b>= ${esc(money(total()))}</b>` : ''}`
-        : tray.sum ? 'Tap the notes to give.' : 'Tap to put it on the tray.';
+        : tray.sum ? 'Tap + to give a note. Tap a note to hear it.' : 'Tap + to add, − to take off. Tap a word to hear it.';
       serve.disabled = !chosen.length;
     };
-    stage.querySelectorAll('.tray-item').forEach((b) =>
-      b.addEventListener('click', () => {
+    // Hearing an item and adding it are separate buttons (issue 32: tapping to listen filled the tray by mistake).
+    stage.querySelectorAll('.tray-item').forEach((b) => {
+      const i = Number(b.dataset.i);
+      b.querySelector('.tray-hear').addEventListener('click', () => play(items[i].vi));
+      b.querySelector('.tray-plus').addEventListener('click', () => {
         if (S.answered) return;
-        const i = Number(b.dataset.i);
         counts[i] = Math.min(9, counts[i] + 1);
         play(items[i].vi);
         show();
-      }),
-    );
+      });
+      b.querySelector('.tray-minus').addEventListener('click', () => {
+        if (S.answered || !counts[i]) return;
+        counts[i] -= 1;
+        show();
+      });
+    });
     stage.querySelector('.tray-clear').addEventListener('click', () => {
       if (S.answered) return;
       counts.fill(0);
@@ -965,7 +975,7 @@ export function runSession(root, session, onDone, onQuit) {
       flash(ok);
       if (ok) right();
       else wrong();
-      stage.querySelectorAll('.tray-item, .tray-clear').forEach((b) => (b.disabled = true));
+      stage.querySelectorAll('.tray-step, .tray-clear').forEach((b) => (b.disabled = true));
       const reply = ok ? sit.reply : sit.replyMissed || null;
       stage.querySelector('.feedback-slot').innerHTML = `<div class="verdict ${ok ? 'ok' : 'no'}">${ok ? 'Right' : tray.sum ? 'It was' : 'The order was'}: <span class="vi">${colorize(want)}</span></div>
         ${reply ? `<div class="say-reply"><span class="who">${esc(reply.who || 'Customer')}</span> <span class="vi">${gl(reply.vi)}</span> ${sayButton(reply.vi, 'Play')}<span class="en">${esc(reply.en || '')}</span>${ok && sit.takes ? `<span class="saved">+${esc(money(sit.takes))} taken</span>` : ''}</div>` : ''}
@@ -1457,7 +1467,7 @@ export function runSession(root, session, onDone, onQuit) {
       const map = Boolean(sit.map && sit.options);
       const opts = sit.options ? (map ? [...sit.options] : shuffle(sit.options)) : [];
       stage.innerHTML = `
-        <div class="kicker">${map ? 'Map walk' : 'Real life'}${sit.who ? ` · ${esc(sit.who)}` : ''}</div>
+        <div class="kicker">${map ? 'Map walk' : sit.optionPictures ? 'Who said it?' : 'Real life'}${sit.who ? ` · ${esc(sit.who)}` : ''}</div>
         ${map ? mapHTML(sit.map, opts) : sit.board ? boardHTML(sit.board) : pic(sit, 'medium')}
         ${listenTop(sit.vi)}
         <h2 class="quiz-q">${esc(sit.ask)}</h2>
@@ -1466,7 +1476,7 @@ export function runSession(root, session, onDone, onQuit) {
             ? `<form class="digits-form" autocomplete="off" novalidate><input class="type-input digits-input" type="text" inputmode="numeric" placeholder="Type the number" aria-label="Your answer"><div class="row center helper-row"><button type="button" class="btn ghost small sit-hint">Hint</button></div><div class="hint-slot"></div><div class="feedback-slot"></div>${footer('<button type="submit" class="btn primary" data-act="check">Check</button>')}</form>`
             : map
               ? `<p class="hint map-hint">Tap the place where you end up.</p><div class="feedback-slot"></div>${footer('')}`
-              : `<div class="options">${opts.map((o, i) => `<button type="button" class="opt" data-i="${i}" data-key="${esc(o)}"><span class="opt-n">${i + 1}</span><span class="opt-label">${esc(o)}</span></button>`).join('')}</div><div class="feedback-slot"></div>${footer('')}`
+              : `<div class="options${sit.optionPictures ? ' pic-options' : ''}">${opts.map((o, i) => `<button type="button" class="opt" data-i="${i}" data-key="${esc(o)}"><span class="opt-n">${i + 1}</span>${sit.optionPictures?.[o] ? pic({ picture: sit.optionPictures[o] }, 'tiny') : ''}<span class="opt-label">${esc(o)}</span></button>`).join('')}</div><div class="feedback-slot"></div>${footer('')}`
         }`;
       if (map) placeMapPins(stage);
       play(sit.vi);

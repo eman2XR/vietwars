@@ -220,14 +220,20 @@ class Run:
                 if page.locator(".tray").count():
                     # Mind the stall: two taps on the first item, Start again, one tap on each of the first two, then serve.
                     self.seen_types.add("tray")
-                    items = page.locator(".tray-item")
-                    items.first.click()
-                    items.first.click()
+                    plus = page.locator(".tray-plus")
+                    plus.first.click()
+                    plus.first.click()
                     if "2" not in page.inner_text(".tray-item >> nth=0"):
                         self.errors.append("a tray item does not count its taps")
+                    page.locator(".tray-minus").first.click()
+                    if "2" in page.inner_text(".tray-item >> nth=0"):
+                        self.errors.append("the tray's minus button does not take one off")
+                    page.locator(".tray-hear").nth(1).click()
+                    if "1" in page.inner_text(".tray-item >> nth=1"):
+                        self.errors.append("hearing a tray item added it to the tray")
                     page.click(".tray-clear")
-                    items.first.click()
-                    items.nth(1).click()
+                    plus.first.click()
+                    plus.nth(1).click()
                     self.first(page, f"{label}-tray")
                     page.click("[data-act=serve]")
                     self.first(page, f"{label}-tray-answered")
@@ -238,6 +244,8 @@ class Run:
                     self.first(page, f"{label}-situation-answered")
                     page.click("[data-act=check]")
                 else:
+                    if page.locator(".pic-options").count():
+                        self.seen_types.add("who")
                     walk = page.locator(".map-wrap").count() > 0
                     if walk:
                         self.seen_types.add("map")
@@ -512,7 +520,7 @@ class Run:
             page.evaluate(f"location.hash = '#/lesson/{self.review_issue['id']}'")
             if self.play_session(page, "review-issue"):
                 page.wait_for_selector(".send-status:not([data-state=sending])")
-            for kind in ["feature", "listen", "match", "dialogue", "situation", "say", "speed", "results"] + (["tray"] if any(x.get("tray") for x in self.review_issue.get("situations", [])) else []):
+            for kind in ["feature", "listen", "match", "dialogue", "situation", "say", "speed", "results"] + (["tray"] if any(x.get("tray") for x in self.review_issue.get("situations", [])) else []) + (["who"] if any(x.get("optionPictures") for x in self.review_issue.get("situations", [])) else []):
                 if kind not in self.seen_types:
                     self.errors.append(f"review issue never showed a {kind} step")
             if "meet" in self.seen_types:

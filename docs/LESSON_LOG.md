@@ -2,6 +2,17 @@
 
 Why each lesson was planned the way it was, newest first. Written by the `/next-lesson` skill.
 
+## 2026-12-12: Issue 33, review issue with a new interaction, Who said it? ("The gate that still stands")
+
+- Data: issue 32, 84% first try, fun Fun, story Interesting, 7.4 active minutes; note: "I like the different interactions, keep adding more." All three tray screens failed: a tap both played and added an item, so listening filled the tray. Misses: người heard as tìm, cần typed canh, nào typed nau, the combo Không bớt! heard as How old?. 87 words due: another review issue. The owner asked for a new lesson.
+- What changes and why:
+  - Tray fixed: + and − on each item, a tap on the word only plays it (check_site tests both).
+  - New interaction, Who said it? (`optionPictures` on situations): at the old city gate, hear a line and tap who would say it among four speakers with pictures (Bà, the xe ôm driver, the fruit seller, the waiter, a customer). It needs the whole line understood, which is the goal (street talk). To beat: who-said-it rounds 4 of 5, tray right.
+  - Not guessable: neutral pictures and asks, speakers repeated or left unused so elimination fails, seller against customer (Không bớt! against Bớt đi!).
+  - Dừng đây! again as a say line, with "the verb first, then the place" (built as "đây dừng" in issue 31). Mixups cần/canh and người/tìm from issue 32.
+- Story (source: vi Ô Quan Chưởng): the one gate of old Thăng Long still standing, built 1749 and rebuilt in the early 1800s; Hoàng Diệu's 1881 stone forbidding the guards to harass passers-by; the unconfirmed 1873 account of a chưởng cơ holding the gate. Three short beats. New icon `gate`; cover `oldQuarter`.
+- Reviews: the Vietnamese reviewer made Bà's line hers alone (Về ăn cơm đi cháu!), removed Bà as a plausible haggler, and fixed the driver's reply (Rồi!); the fact-check confirmed it is the only surviving gate and placed the stone left of the arch; the design review removed give-aways (pictures, asks, a phone) and the elimination pattern.
+
 ## 2026-12-11: Issue 32, review issue with a new game, Mind the stall ("The market of the living and the dead")
 
 - Data: issue 31 (review issue), 72% first try, fun OK, story Skipped it, 5.5 active minutes; Pairs 12 of 12; listening 5 of 9 (tờ, trả and giờ taken for tuổi, cân for canh, ngồi for gần, giá for trả); real life 3 of 7 (Trà đá ba nghìn picked as 13.000₫, Dừng đây! built as "đây dừng"). Hardest: cân, tuổi, giá, trả, tờ, dậy, ngồi, nghe, uống, hàng. 85 words due, so another review issue. The owner: "come up with something new and fun for the next lesson".

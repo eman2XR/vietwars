@@ -1,0 +1,419 @@
+{
+  "id": "lesson-33",
+  "number": 33,
+  "title": "Who said it?",
+  "vi": "Ai nói đấy?",
+  "theme": "review issue: no new words; at the old city gate, hear a line and tap who said it; the tray at a phở stall",
+  "intro": "Old words only: the ones slipping away come back in Pairs. Then an afternoon at the old city gate: hear each line and tap who said it.",
+  "reviewOnly": true,
+  "cover": {
+    "picture": {
+      "kind": "scene",
+      "name": "oldQuarter"
+    }
+  },
+  "feature": {
+    "kicker": "Places in Hà Nội",
+    "title": "The gate that still stands",
+    "dek": "Old Hà Nội was walled in, with a gate on every road out. One gate still stands, with a stone telling its guards to behave.",
+    "intro": "Old Thăng Long was ringed by an earthen wall, and every road out passed through a gate, an ô. Near the Red River, one of them still stands.",
+    "beats": [
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "gate"
+        },
+        "text": "Ô Quan Chưởng was built in 1749 and rebuilt in the early 1800s: a main arch, two side arches and a watchtower on top. In the old days the road from its arches ran some eighty metres to the river, and outside it lay the countryside."
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "plaque"
+        },
+        "text": "Guards checked everyone who passed. In 1881 the governor, Hoàng Diệu, had a stone set into the wall to the left of the main arch, forbidding the guards to harass the people going through. It is still there."
+      },
+      {
+        "picture": {
+          "kind": "scene",
+          "name": "oldQuarter"
+        },
+        "text": "Its name is said to come from 1873, when French forces under Francis Garnier attacked Hà Nội: one old account says an officer, a chưởng cơ, held the gate with a hundred men to the last. Historians have not confirmed it."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ô Quan Chưởng (Vietnamese)",
+        "url": "https://vi.wikipedia.org/wiki/%C3%94_Quan_Ch%C6%B0%E1%BB%9Fng"
+      }
+    ]
+  },
+  "words": [],
+  "mixups": [
+    [
+      "cần",
+      "canh"
+    ],
+    [
+      "người",
+      "tìm"
+    ]
+  ],
+  "combos": [
+    {
+      "vi": "Cần xe không?",
+      "en": "Need a ride?"
+    },
+    {
+      "vi": "Mấy người?",
+      "en": "How many people?"
+    },
+    {
+      "vi": "Dừng đây!",
+      "en": "Stop here!"
+    },
+    {
+      "vi": "Không bớt!",
+      "en": "No discount!"
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "At the gate",
+      "setting": "street",
+      "picture": {
+        "kind": "icon",
+        "name": "gate"
+      },
+      "lines": [
+        {
+          "who": "Friend",
+          "vi": "Ô Quan Chưởng đây!",
+          "en": "Here's Ô Quan Chưởng!"
+        },
+        {
+          "who": "You",
+          "vi": "Đẹp quá!",
+          "en": "It's beautiful!",
+          "you": true
+        },
+        {
+          "who": "Friend",
+          "vi": "Đói chưa? Ăn phở không?",
+          "en": "Hungry yet? Phở?"
+        }
+      ],
+      "check": {
+        "ask": "You're starving. What do you say?",
+        "options": [
+          "Đói quá!",
+          "No rồi.",
+          "Muộn rồi."
+        ],
+        "answer": "Đói quá!",
+        "note": "Đói quá! I'm starving! No rồi: I'm full.",
+        "replies": {
+          "Đói quá!": {
+            "who": "Friend",
+            "vi": "Đi thôi!",
+            "en": "Let's go, then!"
+          },
+          "No rồi.": {
+            "who": "Friend",
+            "vi": "No à? Trà đá thôi!",
+            "en": "Full? Just iced tea, then!"
+          },
+          "Muộn rồi.": {
+            "who": "Friend",
+            "vi": "Muộn à? Về thôi!",
+            "en": "Late? Home, then!"
+          }
+        }
+      }
+    }
+  ],
+  "situations": [
+    {
+      "chain": "corner",
+      "who": "A voice by the gate",
+      "vi": "Cần xe không? Đi đâu?",
+      "en": "Need a ride? Where to?",
+      "ask": "You walk out through the gate. Who says this?",
+      "options": [
+        "Bà",
+        "The xe ôm driver",
+        "The fruit seller",
+        "The waiter"
+      ],
+      "answer": "The xe ôm driver",
+      "optionPictures": {
+        "Bà": {
+          "kind": "icon",
+          "name": "grandma"
+        },
+        "The xe ôm driver": {
+          "kind": "icon",
+          "name": "xeOm"
+        },
+        "The fruit seller": {
+          "kind": "icon",
+          "name": "stall"
+        },
+        "The waiter": {
+          "kind": "icon",
+          "name": "serve"
+        }
+      },
+      "note": "Cần xe không? Need a ride? cần: to need.",
+      "picture": {
+        "kind": "icon",
+        "name": "gate"
+      }
+    },
+    {
+      "chain": "corner",
+      "who": "A voice from the pavement",
+      "vi": "Cam ngon! Ba mươi nghìn một cân.",
+      "en": "Lovely oranges! 30,000 a kilo.",
+      "ask": "Who says this?",
+      "options": [
+        "A customer",
+        "The xe ôm driver",
+        "The fruit seller",
+        "The waiter"
+      ],
+      "answer": "The fruit seller",
+      "optionPictures": {
+        "A customer": {
+          "kind": "icon",
+          "name": "discount"
+        },
+        "The xe ôm driver": {
+          "kind": "icon",
+          "name": "xeOm"
+        },
+        "The fruit seller": {
+          "kind": "icon",
+          "name": "stall"
+        },
+        "The waiter": {
+          "kind": "icon",
+          "name": "serve"
+        }
+      },
+      "note": "một cân: a kilo. Ba mươi nghìn một cân: 30,000 a kilo.",
+      "picture": {
+        "kind": "scene",
+        "name": "oldQuarter"
+      }
+    },
+    {
+      "chain": "corner",
+      "who": "A voice nearby",
+      "vi": "Mấy người? Ngồi đây!",
+      "en": "How many of you? Sit here!",
+      "ask": "Who says this?",
+      "options": [
+        "Bà",
+        "The xe ôm driver",
+        "The fruit seller",
+        "The waiter"
+      ],
+      "answer": "The waiter",
+      "optionPictures": {
+        "Bà": {
+          "kind": "icon",
+          "name": "grandma"
+        },
+        "The xe ôm driver": {
+          "kind": "icon",
+          "name": "xeOm"
+        },
+        "The fruit seller": {
+          "kind": "icon",
+          "name": "stall"
+        },
+        "The waiter": {
+          "kind": "icon",
+          "name": "serve"
+        }
+      },
+      "note": "Mấy người? How many people? Ngồi đây: sit here.",
+      "picture": {
+        "kind": "icon",
+        "name": "gate"
+      }
+    },
+    {
+      "chain": "corner",
+      "who": "A table at the phở stall",
+      "picture": {
+        "kind": "icon",
+        "name": "bowl"
+      },
+      "vi": "Hai phở bò, một trà đá.",
+      "en": "Two beef phở and an iced tea.",
+      "ask": "The waiter needs help. Fill the next table's tray, then serve.",
+      "tray": {
+        "action": "Serve",
+        "items": [
+          {
+            "vi": "phở bò",
+            "en": "beef phở",
+            "picture": {
+              "kind": "icon",
+              "name": "bowl"
+            }
+          },
+          {
+            "vi": "phở gà",
+            "en": "chicken phở",
+            "picture": {
+              "kind": "icon",
+              "name": "chicken"
+            }
+          },
+          {
+            "vi": "trà đá",
+            "en": "iced tea",
+            "picture": {
+              "kind": "icon",
+              "name": "coldDrink"
+            }
+          },
+          {
+            "vi": "bia",
+            "en": "beer",
+            "picture": {
+              "kind": "icon",
+              "name": "beer"
+            }
+          }
+        ],
+        "answer": {
+          "phở bò": 2,
+          "trà đá": 1
+        }
+      },
+      "reply": {
+        "who": "Customer",
+        "vi": "Đúng rồi!",
+        "en": "That's right!"
+      },
+      "replyMissed": {
+        "who": "Customer",
+        "vi": "Không phải! Hai phở bò, một trà đá!",
+        "en": "Not that! Two beef phở and an iced tea!"
+      }
+    },
+    {
+      "chain": "corner",
+      "who": "A voice behind you",
+      "vi": "Muộn rồi! Về ăn cơm đi cháu!",
+      "en": "It's late! Come home and eat, dear!",
+      "ask": "Who says this?",
+      "options": [
+        "Bà",
+        "A customer",
+        "The fruit seller",
+        "The waiter"
+      ],
+      "answer": "Bà",
+      "optionPictures": {
+        "Bà": {
+          "kind": "icon",
+          "name": "grandma"
+        },
+        "A customer": {
+          "kind": "icon",
+          "name": "discount"
+        },
+        "The fruit seller": {
+          "kind": "icon",
+          "name": "stall"
+        },
+        "The waiter": {
+          "kind": "icon",
+          "name": "serve"
+        }
+      },
+      "note": "muộn: late (it drops heavily). Cháu at the end: Bà calling you.",
+      "picture": {
+        "kind": "scene",
+        "name": "oldQuarter"
+      }
+    },
+    {
+      "chain": "corner",
+      "who": "A voice at the fruit stall",
+      "vi": "Không bớt! Ba mươi nghìn.",
+      "en": "No discount! 30,000.",
+      "ask": "Who says this?",
+      "options": [
+        "A customer",
+        "The fruit seller",
+        "The waiter",
+        "The xe ôm driver"
+      ],
+      "answer": "The fruit seller",
+      "optionPictures": {
+        "A customer": {
+          "kind": "icon",
+          "name": "discount"
+        },
+        "The fruit seller": {
+          "kind": "icon",
+          "name": "stall"
+        },
+        "The waiter": {
+          "kind": "icon",
+          "name": "serve"
+        },
+        "The xe ôm driver": {
+          "kind": "icon",
+          "name": "xeOm"
+        }
+      },
+      "note": "Không bớt! No discount. The seller says it; the customer says Bớt đi!",
+      "picture": {
+        "kind": "icon",
+        "name": "stall"
+      }
+    },
+    {
+      "chain": "corner",
+      "who": "You, on a xe ôm back to the gate",
+      "picture": {
+        "kind": "icon",
+        "name": "stop"
+      },
+      "say": "You're at the gate. Tell the driver to stop here.",
+      "vi": "Dừng đây!",
+      "accept": [
+        "Dừng đây!",
+        "Dừng đây.",
+        "Dừng ở đây!",
+        "Dừng!",
+        "Dừng ở đây.",
+        "Cho xuống đây!"
+      ],
+      "en": "Stop here!",
+      "ask": "Say it out loud: the verb first, then the place.",
+      "reply": {
+        "who": "Driver",
+        "vi": "Rồi! Hai mươi nghìn.",
+        "en": "Right! 20,000."
+      }
+    }
+  ],
+  "challenge": {
+    "title": "Street challenge",
+    "text": "Visit Ô Quan Chưởng at the end of Hàng Chiếu street and find the stone to the left of the main arch. On the way, when a driver calls Cần xe không? (Need a ride?), you'll know who it is. And on a xe ôm: Dừng đây! (Stop here!)"
+  },
+  "stamp": {
+    "label": "Ô Quan Chưởng",
+    "picture": {
+      "kind": "icon",
+      "name": "gate"
+    }
+  }
+}

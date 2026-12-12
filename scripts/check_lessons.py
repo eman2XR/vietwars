@@ -274,6 +274,10 @@ def check_feature(r, lid, lesson, newest=False):
                 check_map(r, where, sit["map"], opts, sit.get("answer"))
             if sit.get("answer") not in opts:
                 r.error(where, "answer must be one of the options")
+            for key, spec in (sit.get("optionPictures") or {}).items():
+                if key not in opts:
+                    r.error(f"{where}.optionPictures", f"{key!r} is not one of the options")
+                check_picture(r, f"{where}.optionPictures", spec)
             if len(set(opts)) != len(opts) or not 2 <= len(opts) <= 4:
                 r.error(where, "use 2 to 4 different options")
         elif not str(sit.get("digits", "")).replace(".", "").isdigit():

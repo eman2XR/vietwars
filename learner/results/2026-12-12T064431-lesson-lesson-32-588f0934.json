@@ -1,0 +1,1001 @@
+{
+ "schema": 3,
+ "resultId": "588f0934-ea1b-4f43-87ea-73a4a722d987",
+ "kind": "lesson",
+ "lessonId": "lesson-32",
+ "lessonTitle": "Mind the stall",
+ "appVersion": "5",
+ "style": "paper",
+ "device": "iPhone",
+ "startedAt": "2026-12-12T06:36:12.567Z",
+ "finishedAt": "2026-12-12T06:44:31.407Z",
+ "durationSec": 499,
+ "activeSec": 474,
+ "summary": {
+  "firstTryAccuracy": 0.84,
+  "exercises": 25,
+  "bestStreak": 13,
+  "grade": "merit",
+  "speedScore": 310,
+  "speedAnswered": 11,
+  "speedCorrect": 10,
+  "bestCombo": 7
+ },
+ "article": {
+  "readSec": 12,
+  "factsShown": 0
+ },
+ "quiz": null,
+ "situations": {
+  "correct": 4,
+  "total": 7
+ },
+ "dialogues": {
+  "correct": 1,
+  "total": 1
+ },
+ "timing": {
+  "drills": 231,
+  "conversation": 19,
+  "reallife": 145,
+  "rush": 36,
+  "article": 12,
+  "pauses": 0,
+  "longestPauseSec": 47
+ },
+ "toneMarks": "relaxed",
+ "words": [
+  {
+   "vi": "nấu",
+   "en": "to cook",
+   "failures": 0,
+   "timeSec": 4,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 4067,
+   "known": false
+  },
+  {
+   "vi": "muộn",
+   "en": "late",
+   "failures": 0,
+   "timeSec": 10,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "marks"
+   },
+   "attempts": 2,
+   "msMedian": 6737,
+   "known": false
+  },
+  {
+   "vi": "người",
+   "en": "a person; people",
+   "failures": 1,
+   "timeSec": 12,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "listen": false
+   },
+   "attempts": 2,
+   "msMedian": 6266,
+   "known": false
+  },
+  {
+   "vi": "cần",
+   "en": "to need",
+   "failures": 2,
+   "timeSec": 15,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0.5,
+   "meaning": 1,
+   "form": 0,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "type": "wrong"
+   },
+   "attempts": 4,
+   "msMedian": 4602,
+   "known": false
+  },
+  {
+   "vi": "nào",
+   "en": "which",
+   "failures": 1,
+   "timeSec": 10,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0.5,
+   "meaning": 1,
+   "form": 0,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "type": "wrong"
+   },
+   "attempts": 3,
+   "msMedian": 3253,
+   "known": false
+  },
+  {
+   "vi": "món",
+   "en": "a dish (of food)",
+   "failures": 0,
+   "timeSec": 4,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 3866,
+   "known": false
+  },
+  {
+   "vi": "dừng",
+   "en": "to stop",
+   "failures": 0,
+   "timeSec": 7,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "marks"
+   },
+   "attempts": 2,
+   "msMedian": 4867,
+   "known": false
+  },
+  {
+   "vi": "tìm",
+   "en": "to look for, to search",
+   "failures": 0,
+   "timeSec": 9,
+   "replays": 2,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 8657,
+   "known": false
+  },
+  {
+   "vi": "chỉ",
+   "en": "only, just",
+   "failures": 0,
+   "timeSec": 11,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 11437,
+   "known": false
+  },
+  {
+   "vi": "bò",
+   "en": "beef; cow",
+   "failures": 0,
+   "timeSec": 10,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 10387,
+   "known": false
+  },
+  {
+   "vi": "triệu",
+   "en": "million",
+   "failures": 0,
+   "timeSec": 6,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 5970,
+   "known": false
+  },
+  {
+   "vi": "ông",
+   "en": "grandfather; you (to an old man)",
+   "failures": 0,
+   "timeSec": 9,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 8637,
+   "known": false
+  },
+  {
+   "vi": "mua",
+   "en": "to buy",
+   "failures": 0,
+   "timeSec": 14,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 13569,
+   "known": false
+  },
+  {
+   "vi": "tư",
+   "en": "four at the end of 24, 34 ... 94 (14 stays mười bốn)",
+   "failures": 0,
+   "timeSec": 9,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 9217,
+   "known": false
+  },
+  {
+   "vi": "xin lỗi",
+   "en": "sorry; excuse me",
+   "failures": 0,
+   "timeSec": 15,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 15285,
+   "known": false
+  },
+  {
+   "vi": "ngủ",
+   "en": "to sleep",
+   "failures": 0,
+   "timeSec": 16,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 16134,
+   "known": false
+  },
+  {
+   "vi": "quán",
+   "en": "a small eatery, café or bar",
+   "failures": 0,
+   "timeSec": 7,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 7283,
+   "known": false
+  },
+  {
+   "vi": "lạnh",
+   "en": "cold (of drinks and food; also of the weather)",
+   "failures": 0,
+   "timeSec": 10,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 9533,
+   "known": false
+  },
+  {
+   "vi": "đây",
+   "en": "here; this (pointing)",
+   "failures": 0,
+   "timeSec": 12,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 11617,
+   "known": false
+  },
+  {
+   "vi": "hiểu",
+   "en": "to understand",
+   "failures": 0,
+   "timeSec": 14,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 2,
+   "msMedian": 12550,
+   "known": false
+  }
+ ],
+ "warmup": [],
+ "toneConfusions": [],
+ "meaningConfusions": [
+  {
+   "target": "người",
+   "chose": "to look for, to search",
+   "t": "listen"
+  },
+  {
+   "target": "giá",
+   "chose": "to pay; to give back",
+   "t": "listen"
+  },
+  {
+   "target": "nói",
+   "chose": "to understand",
+   "t": "listen"
+  },
+  {
+   "target": "Không bớt!",
+   "chose": "How old?",
+   "t": "listen"
+  },
+  {
+   "target": "muộn",
+   "chose": "four at the end of 24, 34 ... 94 (14 stays mười bốn)",
+   "t": "speed"
+  }
+ ],
+ "typed": [
+  {
+   "target": "cần",
+   "answer": "canh",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1901,
+   "dictation": true
+  },
+  {
+   "target": "muộn",
+   "answer": "muon",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1762,
+   "dictation": true
+  },
+  {
+   "target": "dừng",
+   "answer": "dung",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1812
+  },
+  {
+   "target": "nào",
+   "answer": "nau",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1982
+  },
+  {
+   "target": "cần",
+   "answer": "cân",
+   "grade": "tone",
+   "tiles": true,
+   "retry": true
+  },
+  {
+   "target": "nào",
+   "answer": "nào",
+   "grade": "perfect",
+   "tiles": true,
+   "retry": true
+  }
+ ],
+ "feedback": {
+  "difficulty": null,
+  "fun": "Fun",
+  "article": "Interesting",
+  "hardest": [
+   "người",
+   "cần",
+   "nào"
+  ],
+  "wantNext": null,
+  "note": "I like the differnet interactions, keep adding more"
+ },
+ "events": [
+  {
+   "t": "listen",
+   "w": "tìm",
+   "ok": true,
+   "a": "to look for, to search",
+   "ms": 8657,
+   "plays": 2
+  },
+  {
+   "t": "listen",
+   "w": "cần",
+   "ok": true,
+   "a": "to need",
+   "ms": 4826
+  },
+  {
+   "t": "listen",
+   "w": "món",
+   "ok": true,
+   "a": "a dish (of food)",
+   "ms": 3866
+  },
+  {
+   "t": "listen",
+   "w": "dừng",
+   "ok": true,
+   "a": "to stop",
+   "ms": 4867
+  },
+  {
+   "t": "listen",
+   "w": "người",
+   "ok": false,
+   "a": "to look for, to search",
+   "ms": 6266
+  },
+  {
+   "t": "listen",
+   "w": "muộn",
+   "ok": true,
+   "a": "late",
+   "ms": 6737,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "nấu",
+   "ok": true,
+   "a": "to cook",
+   "ms": 4067
+  },
+  {
+   "t": "listen",
+   "w": "nào",
+   "ok": true,
+   "a": "which",
+   "ms": 3834
+  },
+  {
+   "t": "listen",
+   "w": "người",
+   "ok": true,
+   "a": "a person; people",
+   "ms": 5867,
+   "retry": true
+  },
+  {
+   "t": "type",
+   "w": "cần",
+   "ok": false,
+   "g": "wrong",
+   "a": "canh",
+   "ms": 4602,
+   "dictation": true,
+   "hints": 0,
+   "firstKeyMs": 1901
+  },
+  {
+   "t": "type",
+   "w": "muộn",
+   "ok": true,
+   "g": "marks",
+   "a": "muon",
+   "ms": 2857,
+   "dictation": true,
+   "hints": 0,
+   "firstKeyMs": 1762
+  },
+  {
+   "t": "marks",
+   "w": "muộn",
+   "ok": false,
+   "a": "muọn",
+   "ms": 4991
+  },
+  {
+   "t": "type",
+   "w": "dừng",
+   "ok": true,
+   "g": "marks",
+   "a": "dung",
+   "ms": 2476,
+   "hints": 0,
+   "firstKeyMs": 1812
+  },
+  {
+   "t": "marks",
+   "w": "dừng",
+   "ok": false,
+   "a": "dùng",
+   "ms": 4063
+  },
+  {
+   "t": "type",
+   "w": "nào",
+   "ok": false,
+   "g": "wrong",
+   "a": "nau",
+   "ms": 2558,
+   "hints": 0,
+   "firstKeyMs": 1982
+  },
+  {
+   "t": "type",
+   "w": "cần",
+   "g": "tone",
+   "a": "cân",
+   "ms": 2988,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "reverse",
+   "w": "triệu",
+   "ok": true,
+   "a": "triệu",
+   "ms": 5970
+  },
+  {
+   "t": "reverse",
+   "w": "ông",
+   "ok": true,
+   "a": "ông",
+   "ms": 8637
+  },
+  {
+   "t": "reverse",
+   "w": "bò",
+   "ok": true,
+   "a": "bò",
+   "ms": 10387
+  },
+  {
+   "t": "reverse",
+   "w": "chỉ",
+   "ok": true,
+   "a": "chỉ",
+   "ms": 11437
+  },
+  {
+   "t": "reverse",
+   "w": "tư",
+   "ok": true,
+   "a": "tư",
+   "ms": 9217
+  },
+  {
+   "t": "reverse",
+   "w": "mua",
+   "ok": true,
+   "a": "mua",
+   "ms": 13569
+  },
+  {
+   "t": "reverse",
+   "w": "xin lỗi",
+   "ok": true,
+   "a": "xin lỗi",
+   "ms": 15285
+  },
+  {
+   "t": "reverse",
+   "w": "ngủ",
+   "ok": true,
+   "a": "ngủ",
+   "ms": 16134
+  },
+  {
+   "t": "type",
+   "w": "nào",
+   "g": "perfect",
+   "a": "nào",
+   "ms": 3253,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "reverse",
+   "w": "quán",
+   "ok": true,
+   "a": "quán",
+   "ms": 7283
+  },
+  {
+   "t": "reverse",
+   "w": "lạnh",
+   "ok": true,
+   "a": "lạnh",
+   "ms": 9533
+  },
+  {
+   "t": "reverse",
+   "w": "đây",
+   "ok": true,
+   "a": "đây",
+   "ms": 11617
+  },
+  {
+   "t": "reverse",
+   "w": "hiểu",
+   "ok": true,
+   "a": "hiểu",
+   "ms": 12550
+  },
+  {
+   "t": "listen",
+   "w": "giá",
+   "ok": false,
+   "a": "to pay; to give back",
+   "ms": 4183,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "trả",
+   "ok": true,
+   "a": "to pay; to give back",
+   "ms": 933,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "canh",
+   "ok": true,
+   "a": "soup (a clear broth eaten with rice)",
+   "ms": 3952,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "cân",
+   "ok": true,
+   "a": "a kilo; also: scale, to weigh",
+   "ms": 967,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "hiểu",
+   "ok": true,
+   "a": "to understand",
+   "ms": 1166,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "nói",
+   "ok": false,
+   "a": "to understand",
+   "ms": 699,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "này",
+   "ok": true,
+   "a": "this (right here)",
+   "ms": 2650,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "cần",
+   "ok": true,
+   "a": "to need",
+   "ms": 2850,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "Không bớt!",
+   "ok": false,
+   "a": "How old?",
+   "ms": 3317,
+   "combo": true
+  },
+  {
+   "t": "listen",
+   "w": "Không bớt!",
+   "ok": true,
+   "a": "No discount!",
+   "ms": 2183,
+   "retry": true,
+   "combo": true
+  },
+  {
+   "t": "dialogue",
+   "w": "Dinner after the stall",
+   "ok": true,
+   "a": "No rồi.",
+   "ms": 19120
+  },
+  {
+   "t": "situation",
+   "w": "Bà đi ăn cơm đây. Chuối không bớt!",
+   "ok": true,
+   "a": "No discounts on them",
+   "ms": 6605
+  },
+  {
+   "t": "say",
+   "w": "Cam giá bao nhiêu?",
+   "ok": true,
+   "g": "perfect",
+   "a": "ba mươi nghìn",
+   "ms": 28450,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Lấy hai cân cam.",
+   "ok": false,
+   "a": "1 cân cam · 1 cân chuối · 2 chục trứng",
+   "ms": 40290
+  },
+  {
+   "t": "situation",
+   "w": "Đây, tờ một trăm nghìn.",
+   "ok": false,
+   "a": "1 × 10.000₫ = 10.000₫",
+   "ms": 36578,
+   "plays": 3
+  },
+  {
+   "t": "situation",
+   "w": "Chuối đắt quá! Bớt đi!",
+   "ok": true,
+   "a": "Không bớt!",
+   "ms": 6151
+  },
+  {
+   "t": "situation",
+   "w": "Một cân chuối, một chục trứng.",
+   "ok": false,
+   "a": "1 cân cam · 1 chục trứng",
+   "ms": 21023,
+   "plays": 3
+  },
+  {
+   "t": "situation",
+   "w": "Cháu bà à? Mấy tuổi rồi?",
+   "ok": true,
+   "a": "Your age",
+   "ms": 5970
+  },
+  {
+   "t": "speed",
+   "w": "Hai cân cam.",
+   "ok": true,
+   "a": "Two kilos of oranges.",
+   "ms": 11281
+  },
+  {
+   "t": "speed",
+   "w": "nào",
+   "ok": true,
+   "a": "which",
+   "ms": 1726
+  },
+  {
+   "t": "speed",
+   "w": "Một chục trứng.",
+   "ok": true,
+   "a": "Ten eggs.",
+   "ms": 1981
+  },
+  {
+   "t": "speed",
+   "w": "muộn",
+   "ok": false,
+   "a": "four at the end of 24, 34 ... 94 (14 stays mười bốn)",
+   "ms": 4857
+  },
+  {
+   "t": "speed",
+   "w": "cần",
+   "ok": true,
+   "a": "to need",
+   "ms": 2060
+  },
+  {
+   "t": "speed",
+   "w": "Không bớt!",
+   "ok": true,
+   "a": "No discount!",
+   "ms": 1936
+  },
+  {
+   "t": "speed",
+   "w": "bò",
+   "ok": true,
+   "a": "beef; cow",
+   "ms": 1861
+  },
+  {
+   "t": "speed",
+   "w": "món",
+   "ok": true,
+   "a": "a dish (of food)",
+   "ms": 4999
+  },
+  {
+   "t": "speed",
+   "w": "ông",
+   "ok": true,
+   "a": "grandfather; you (to an old man)",
+   "ms": 1830
+  },
+  {
+   "t": "speed",
+   "w": "Không bớt!",
+   "ok": true,
+   "a": "No discount!",
+   "ms": 1958
+  },
+  {
+   "t": "speed",
+   "w": "tư",
+   "ok": true,
+   "a": "four at the end of 24, 34 ... 94 (14 stays mười bốn)",
+   "ms": 1965
+  }
+ ],
+ "issue": 95
+}
