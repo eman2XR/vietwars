@@ -149,6 +149,57 @@ def check_picture(r, where, spec):
         r.error(where, f"scene name must be one of {sorted(SCENE_NAMES)} (or add a scene to web/js/pictures.js)")
 
 
+def check_tray(r, where, sit):
+    """Mind the stall: items tapped onto a tray, checked against exact counts (answer) or a total (sum)."""
+    tray = sit["tray"]
+    items = tray.get("items") or []
+    if opts := sit.get("options") or sit.get("digits"):
+        r.error(where, "a tray question has no options or digits")
+    if not 2 <= len(items) <= 6:
+        r.error(f"{where}.tray", f"has {len(items)} items; use 2 to 6")
+    names = []
+    for j, it in enumerate(items):
+        w = f"{where}.tray.items[{j}]"
+        if not it.get("vi") or not (it.get("en") or it.get("label")):
+            r.error(w, "needs vi (spoken when tapped) and en or label")
+            continue
+        check_text(r, w, it["vi"])
+        names.append(nfc(it["vi"]))
+        if it.get("picture"):
+            check_picture(r, w, it["picture"])
+    if len(set(names)) != len(names):
+        r.error(f"{where}.tray", "items must differ")
+    answer, total = tray.get("answer"), tray.get("sum")
+    if (answer is None) == (total is None):
+        r.error(f"{where}.tray", "needs answer (exact counts) or sum (a total), not both")
+    elif answer is not None:
+        if not answer or any(nfc(k) not in names or not isinstance(v, int) or not 1 <= v <= 9 for k, v in answer.items()):
+            r.error(f"{where}.tray.answer", "counts (1 to 9) for items on the tray")
+    else:
+        values = [it.get("value") for it in items]
+        if not all(isinstance(v, int) and v > 0 for v in values):
+            r.error(f"{where}.tray", "with sum, every item needs a value in đồng")
+        elif not isinstance(total, int) or total <= 0:
+            r.error(f"{where}.tray.sum", "is a whole number of đồng")
+        else:
+            reach = {0}
+            for _ in range(9):
+                reach |= {x + v for x in reach for v in values if x + v <= total}
+            if total not in reach:
+                r.error(f"{where}.tray.sum", "cannot be made from the items")
+    if len(str(tray.get("action", ""))) > 20:
+        r.error(f"{where}.tray.action", "keep the button label under 20 characters")
+    for key in ("reply", "replyMissed"):
+        if sit.get(key) is not None:
+            rep = sit[key]
+            if not rep.get("vi") or not rep.get("en"):
+                r.error(f"{where}.{key}", "needs vi and en")
+            else:
+                check_text(r, f"{where}.{key}", rep["vi"])
+    if sit.get("takes") is not None and not (isinstance(sit["takes"], int) and sit["takes"] > 0):
+        r.error(where, "takes is the đồng taken at the stall, a whole number")
+
+
 def check_line(r, where, line):
     if not isinstance(line, dict) or not line.get("vi") or not line.get("en"):
         r.error(where, "needs vi and en")
@@ -216,6 +267,8 @@ def check_feature(r, lid, lesson, newest=False):
                         check_text(r, f"{where}.{key}", rep["vi"])
             if sit.get("saves") is not None and not (isinstance(sit["saves"], int) and sit["saves"] > 0):
                 r.error(where, "saves is the đồng haggled off, a whole number")
+        elif sit.get("tray") is not None:
+            check_tray(r, where, sit)
         elif opts:
             if sit.get("map") is not None:
                 check_map(r, where, sit["map"], opts, sit.get("answer"))
@@ -407,6 +460,7 @@ def check_lesson(r, entry, lesson, earlier_words, audio, known_words, warmed=fro
         texts += [x["vi"] for x in (g or {}).get("examples", [])]
         texts += [w["vi"] for w in lesson.get("warmup", [])]
         texts += [x["vi"] for x in lesson.get("situations", [])]
+        texts += [it["vi"] for x in lesson.get("situations", []) for it in (x.get("tray") or {}).get("items", []) if it.get("vi")]
         texts += [r["vi"] for x in lesson.get("situations", []) for r in (x.get("reply"), x.get("replyMissed")) if r and r.get("vi")]
         texts += [r["vi"] for x in lesson.get("situations", []) + [d.get("check", {}) for d in lesson.get("dialogues", [])] for r in (x.get("replies") or {}).values() if r.get("vi")]
         texts += [line["vi"] for d in lesson.get("dialogues", []) for line in d.get("lines", [])]

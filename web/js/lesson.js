@@ -641,6 +641,7 @@ export function runSession(root, session, onDone, onQuit) {
       situations: S.situations,
       dialogues: S.dialogues,
       saved: S.saved || 0,
+      taken: S.taken || 0,
     };
     try {
       localStorage.setItem(saveKey, JSON.stringify(data));
@@ -691,6 +692,7 @@ export function runSession(root, session, onDone, onQuit) {
     S.situations = data.situations || { correct: 0, total: 0 };
     S.dialogues = data.dialogues || { correct: 0, total: 0 };
     S.saved = data.saved || 0;
+    S.taken = data.taken || 0;
   }
 
   function payload(feedback) {
@@ -712,6 +714,7 @@ export function runSession(root, session, onDone, onQuit) {
       situations: S.situations,
       dialogues: S.dialogues,
       ...(S.saved ? { savedDong: S.saved } : {}),
+      ...(S.taken ? { takenDong: S.taken } : {}),
       timing: timing(),
       relaxed: Boolean(session.relaxed),
       feedback,
@@ -896,6 +899,80 @@ export function runSession(root, session, onDone, onQuit) {
     const cue = w.remember || w.hook;
     const mixed = chosen && chosen.vi && nfc(chosen.vi) !== nfc(w.vi) ? `<p class="note mixed">You picked <span class="vi">${colorize(chosen.vi)}</span>: ${esc(chosen.en || '')}.</p>` : '';
     return `${mixed}${cue ? `<div class="hook cue"><div class="label">${w.remember ? 'Another way to remember it' : 'Memory hook'}</div>${esc(cue)}</div>` : ''}`;
+  }
+
+  // Mind the stall (issue 32): the learner serves what a customer asks for, tapping items onto the tray (`tray.answer`:
+  // exact counts, such as 2 cân of oranges), or gives change from the till (`tray.sum`: notes that add up to the amount).
+  // Each tap plays the item; the tray is then checked as one real-life answer, and `takes` adds to the day's takings.
+  function trayExercise(sit) {
+    const tray = sit.tray;
+    const items = tray.items || [];
+    const counts = items.map(() => 0);
+    const money = (n) => `${n.toLocaleString('vi-VN')}₫`;
+    const total = () => counts.reduce((t, n, i) => t + n * (items[i].value || 0), 0);
+    const line = (n, it) => (it.label ? `${n} × ${it.label}` : `${n} ${it.unit || '×'} ${it.vi}`);
+    const picked = () => counts.map((n, i) => (n ? line(n, items[i]) : '')).filter(Boolean);
+    const want = tray.answer ? items.filter((it) => tray.answer[it.vi]).map((it) => line(tray.answer[it.vi], it)).join(' · ') : money(tray.sum);
+    stage.innerHTML = `
+      <div class="kicker">Mind the stall${sit.who ? ` · ${esc(sit.who)}` : ''}</div>
+      ${sit.board ? boardHTML(sit.board) : pic(sit, 'medium')}
+      ${listenTop(sit.vi)}
+      <h2 class="quiz-q">${esc(sit.ask)}</h2>
+      <div class="tray">
+        <div class="tray-items">${items.map((it, i) => `<button type="button" class="tray-item" data-i="${i}" aria-label="${esc(it.label || it.vi)}">${pic(it, 'tiny')}<span class="tray-label${it.label ? '' : ' vi'}">${it.label ? esc(it.label) : colorize(it.vi)}</span><span class="tray-count"></span></button>`).join('')}</div>
+        <div class="tray-sum" aria-live="polite">${tray.sum ? 'Tap the notes to give.' : 'Tap to put it on the tray.'}</div>
+        <div class="row center"><button type="button" class="btn ghost small tray-clear">Start again</button></div>
+      </div>
+      <div class="feedback-slot"></div>
+      ${footer(`<button type="button" class="btn primary" data-act="serve" disabled>${esc(tray.action || 'Done')}</button>`)}`;
+    play(sit.vi);
+    const serve = stage.querySelector('[data-act=serve]');
+    const show = () => {
+      stage.querySelectorAll('.tray-item').forEach((b, i) => {
+        const it = items[i];
+        b.classList.toggle('on', counts[i] > 0);
+        b.querySelector('.tray-count').textContent = counts[i] ? (it.label ? `× ${counts[i]}` : `${counts[i]} ${it.unit || '×'}`) : '';
+      });
+      const chosen = picked();
+      stage.querySelector('.tray-sum').innerHTML = chosen.length
+        ? `<span class="vi">${chosen.map((x) => colorize(x)).join(' · ')}</span>${tray.sum ? ` <b>= ${esc(money(total()))}</b>` : ''}`
+        : tray.sum ? 'Tap the notes to give.' : 'Tap to put it on the tray.';
+      serve.disabled = !chosen.length;
+    };
+    stage.querySelectorAll('.tray-item').forEach((b) =>
+      b.addEventListener('click', () => {
+        if (S.answered) return;
+        const i = Number(b.dataset.i);
+        counts[i] = Math.min(9, counts[i] + 1);
+        play(items[i].vi);
+        show();
+      }),
+    );
+    stage.querySelector('.tray-clear').addEventListener('click', () => {
+      if (S.answered) return;
+      counts.fill(0);
+      show();
+    });
+    serve.addEventListener('click', () => {
+      if (S.answered) return;
+      S.answered = true;
+      const ok = tray.answer ? items.every((it, i) => counts[i] === (tray.answer[it.vi] || 0)) : total() === tray.sum;
+      const chosen = picked().join(' · ') + (tray.sum ? ` = ${money(total())}` : '');
+      S.situations.total += 1;
+      if (ok) S.situations.correct += 1;
+      if (ok && sit.takes) S.taken = (S.taken || 0) + sit.takes;
+      record({ t: 'situation', w: sit.vi, ok, a: chosen, tray: true });
+      flash(ok);
+      if (ok) right();
+      else wrong();
+      stage.querySelectorAll('.tray-item, .tray-clear').forEach((b) => (b.disabled = true));
+      const reply = ok ? sit.reply : sit.replyMissed || null;
+      stage.querySelector('.feedback-slot').innerHTML = `<div class="verdict ${ok ? 'ok' : 'no'}">${ok ? 'Right' : tray.sum ? 'It was' : 'The order was'}: <span class="vi">${colorize(want)}</span></div>
+        ${reply ? `<div class="say-reply"><span class="who">${esc(reply.who || 'Customer')}</span> <span class="vi">${gl(reply.vi)}</span> ${sayButton(reply.vi, 'Play')}<span class="en">${esc(reply.en || '')}</span>${ok && sit.takes ? `<span class="saved">+${esc(money(sit.takes))} taken</span>` : ''}</div>` : ''}
+        <div class="answer-box transcript"><div class="label">What was said</div><div class="vi transcript-vi">${gl(sit.vi)}</div><div class="transcript-en">${esc(sit.en)}</div><div class="row">${sayButton(sit.vi, 'Hear it again')} ${sayButton(sit.vi, 'Slow', 'slow')}</div>${sit.note ? `<p class="note">${esc(sit.note)}</p>` : ''}</div>`;
+      if (reply) play(reply.vi);
+      showNext();
+    });
   }
 
   // Two endings: an option can carry its own reply (`replies`, keyed by the option's text), shown and played after the
@@ -1374,6 +1451,7 @@ export function runSession(root, session, onDone, onQuit) {
 
     situation(step) {
       const sit = step.word;
+      if (sit.tray) return trayExercise(sit);
       const digits = !sit.options && sit.digits;
       // Options are shuffled each time, so the answer's position gives nothing away.
       const map = Boolean(sit.map && sit.options);
@@ -1790,6 +1868,7 @@ export function runSession(root, session, onDone, onQuit) {
           ${S.dialogues.total ? `<div><b>${S.dialogues.correct}/${S.dialogues.total}</b><span>talk</span></div>` : ''}
           ${S.speed.answered ? `<div><b>${S.speed.score}</b><span>rush hour</span></div>` : ''}
           ${S.saved ? `<div><b>${esc(S.saved.toLocaleString('vi-VN'))}₫</b><span>haggled off</span></div>` : ''}
+          ${S.taken ? `<div><b>${esc(S.taken.toLocaleString('vi-VN'))}₫</b><span>taken at the stall</span></div>` : ''}
         </div>
         ${missedWarmup.length ? `<div class="note">Added to your reviews from the warm-up: <span class="vi">${missedWarmup.map((v) => colorize(v)).join(', ')}</span></div>` : ''}
         <div class="word-results">${sum.perWord

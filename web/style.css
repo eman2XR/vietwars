@@ -811,6 +811,22 @@ textarea { width: 100%; padding: 12px; border-radius: var(--radius); border: 1px
 .match-tile.shake { animation: shake 0.3s ease; border-color: var(--bad, var(--accent)); }
 @media (max-width: 360px) { .match-tile { min-height: 56px; padding: 6px 8px; } .match-vi { font-size: 1.2rem; } .match-en .pic-wrap { display: none; } }
 
+/* Mind the stall: items or banknotes tapped onto the tray, each tap adding one. */
+.tray { margin: 4px 0 12px; }
+.tray-items { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; }
+.tray-item {
+  position: relative; min-height: 64px; padding: 8px 10px; border: 1px solid var(--rule); border-radius: var(--radius);
+  background: var(--card); color: var(--ink); font: inherit; font-size: 1.1rem; cursor: pointer;
+  display: flex; align-items: center; gap: 8px; text-align: left; transition: border-color 0.2s ease, background 0.2s ease;
+}
+.tray-item .tray-label { flex: 1; font-weight: 600; }
+.tray-item.on { border-color: var(--accent); box-shadow: inset 0 0 0 2px var(--accent); }
+.tray-count { font-family: var(--display); color: var(--accent); font-size: 1.05rem; white-space: nowrap; }
+.tray-item:disabled { cursor: default; }
+.tray-sum { min-height: 1.6em; margin: 10px 0 4px; text-align: center; color: var(--muted, var(--ink)); }
+.tray-sum b { color: var(--ink); }
+@media (max-width: 360px) { .tray-items { grid-template-columns: 1fr 1fr; } .tray-item { min-height: 56px; padding: 6px 8px; font-size: 1rem; } .tray-item .pic-wrap { display: none; } }
+
 /* A word tapped in a line shows its meaning. */
 .gl { cursor: pointer; border-bottom: 1px dotted var(--muted); padding: 6px 0; }
 .gl:active { background: var(--rule); }

@@ -1,0 +1,444 @@
+{
+  "id": "lesson-32",
+  "number": 32,
+  "title": "Mind the stall",
+  "vi": "Không bớt!",
+  "theme": "review issue: no new words; you mind Bà's fruit stall (weigh, give change, turn down a haggler), with the night markets of the first lunar month",
+  "intro": "Old words only: the ones slipping away come back in Pairs. Then Bà leaves you in charge of her fruit stall.",
+  "reviewOnly": true,
+  "cover": {
+    "picture": {
+      "kind": "scene",
+      "name": "nightMarket"
+    }
+  },
+  "feature": {
+    "kicker": "Markets and beliefs",
+    "title": "The market of the living and the dead",
+    "dek": "One night a year, a market in the dark where no one haggles, and the money is tested in water.",
+    "intro": "At most markets in the North, people haggle all day. But early in the lunar new year, a few markets open for a single night, with rules of their own.",
+    "beats": [
+      {
+        "picture": {
+          "kind": "scene",
+          "name": "nightMarket"
+        },
+        "text": "In Ó village in Bắc Ninh, legend says the ground was once a battlefield. Once a year, on the night of the 4th to the 5th of the first lunar month, the living and the dead are said to meet at its market, chợ Âm Dương. There are no stalls and no lamps, only shapes and whispers in the dark."
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "basin"
+        },
+        "text": "No one haggles, and sellers don't count the money. A basin of water stands at the head of the market: real money sinks, and the money of the dead floats. Some say they found their purse full of mussel shells and dong leaves the next morning."
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "stall"
+        },
+        "text": "Another night market, chợ Viềng, in the old province of Nam Định (now part of Ninh Bình), opens on the 7th night of the new year. People come to buy luck, so no one haggles. To haggle is trả giá: your trả and giá, together. Bà would approve: Không bớt!"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Chợ Âm Dương (Vietnamese)",
+        "url": "https://vi.wikipedia.org/wiki/Ch%E1%BB%A3_%C3%82m_D%C6%B0%C6%A1ng"
+      },
+      {
+        "title": "Chợ Viềng (Vietnamese)",
+        "url": "https://vi.wikipedia.org/wiki/Ch%E1%BB%A3_Vi%E1%BB%81ng"
+      }
+    ]
+  },
+  "words": [],
+  "mixups": [
+    [
+      "giá",
+      "trả"
+    ],
+    [
+      "cân",
+      "canh"
+    ]
+  ],
+  "combos": [
+    {
+      "vi": "Không bớt!",
+      "en": "No discount!"
+    },
+    {
+      "vi": "Hai cân cam.",
+      "en": "Two kilos of oranges."
+    },
+    {
+      "vi": "Một chục trứng.",
+      "en": "Ten eggs."
+    },
+    {
+      "vi": "Mấy tuổi?",
+      "en": "How old?"
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "Dinner after the stall",
+      "setting": "table",
+      "picture": {
+        "kind": "icon",
+        "name": "ricebowl"
+      },
+      "lines": [
+        {
+          "who": "Bà",
+          "vi": "Cháu có bớt chuối không?",
+          "en": "Did you knock anything off the bananas?"
+        },
+        {
+          "who": "You",
+          "vi": "Không bớt!",
+          "en": "No discounts!",
+          "you": true
+        },
+        {
+          "who": "Bà",
+          "vi": "Đúng rồi! Ăn cơm đi.",
+          "en": "That's right! Now eat."
+        }
+      ],
+      "check": {
+        "ask": "Bà fills your bowl again, but you're full. What do you say?",
+        "options": [
+          "No rồi.",
+          "Đói quá!",
+          "Không bớt!"
+        ],
+        "answer": "No rồi.",
+        "note": "no: full (after eating). No rồi: I'm full.",
+        "replies": {
+          "No rồi.": {
+            "who": "Bà",
+            "vi": "No à? Ăn cam đi!",
+            "en": "Full? Have an orange, then!"
+          },
+          "Đói quá!": {
+            "who": "Bà",
+            "vi": "Đói à? Cơm đây!",
+            "en": "Hungry? Here's more rice!"
+          },
+          "Không bớt!": {
+            "who": "Bà",
+            "vi": "Bớt gì? Ăn đi!",
+            "en": "Knock what off? Eat!"
+          }
+        }
+      }
+    }
+  ],
+  "situations": [
+    {
+      "chain": "stall",
+      "who": "Bà, leaving for lunch",
+      "picture": {
+        "kind": "icon",
+        "name": "grandma"
+      },
+      "vi": "Bà đi ăn cơm đây. Chuối không bớt!",
+      "en": "I'm off to eat. No discounts on the bananas!",
+      "ask": "Bà leaves you minding her stall. What does she say about the bananas?",
+      "options": [
+        "No discounts on them",
+        "They're sold out",
+        "They're cheap today"
+      ],
+      "answer": "No discounts on them",
+      "note": "bớt: to take some off a price. Không bớt: no discount."
+    },
+    {
+      "chain": "stall",
+      "who": "A woman at the oranges",
+      "board": {
+        "title": "Hàng bà",
+        "items": [
+          {
+            "vi": "Cam, một cân",
+            "price": "30.000₫"
+          },
+          {
+            "vi": "Chuối, một cân",
+            "price": "20.000₫"
+          },
+          {
+            "vi": "Trứng, một chục",
+            "price": "35.000₫"
+          }
+        ]
+      },
+      "say": "Cam giá bao nhiêu?",
+      "vi": "Ba mươi nghìn.",
+      "accept": [
+        "Ba mươi nghìn.",
+        "Ba mươi.",
+        "Ba mươi nghìn một cân.",
+        "Ba chục nghìn.",
+        "Ba chục."
+      ],
+      "en": "30,000.",
+      "ask": "She asks a price. Read Bà's board and tell her.",
+      "note": "giá: price. Cam giá bao nhiêu? How much are the oranges?",
+      "reply": {
+        "who": "Woman",
+        "vi": "Rẻ quá!",
+        "en": "So cheap!"
+      },
+      "replyMissed": {
+        "who": "Woman",
+        "vi": "Ba mươi nghìn à?",
+        "en": "30,000?"
+      }
+    },
+    {
+      "chain": "stall",
+      "who": "The same woman",
+      "picture": {
+        "kind": "icon",
+        "name": "scale"
+      },
+      "vi": "Lấy hai cân cam.",
+      "en": "I'll take two kilos of oranges.",
+      "ask": "Weigh out her order: tap the fruit onto the scale, then serve.",
+      "tray": {
+        "action": "Serve",
+        "items": [
+          {
+            "vi": "cam",
+            "en": "oranges",
+            "unit": "cân",
+            "picture": {
+              "kind": "icon",
+              "name": "orange"
+            }
+          },
+          {
+            "vi": "chuối",
+            "en": "bananas",
+            "unit": "cân",
+            "picture": {
+              "kind": "icon",
+              "name": "bananas"
+            }
+          },
+          {
+            "vi": "trứng",
+            "en": "eggs",
+            "unit": "chục",
+            "picture": {
+              "kind": "icon",
+              "name": "eggs"
+            }
+          }
+        ],
+        "answer": {
+          "cam": 2
+        }
+      },
+      "reply": {
+        "who": "Woman",
+        "vi": "Đúng rồi! Hết bao nhiêu?",
+        "en": "That's it! How much altogether?"
+      },
+      "replyMissed": {
+        "who": "Woman",
+        "vi": "Không phải! Hai cân cam!",
+        "en": "Not that! Two kilos of oranges!"
+      }
+    },
+    {
+      "chain": "stall",
+      "who": "The woman, paying",
+      "picture": {
+        "kind": "icon",
+        "name": "pay"
+      },
+      "vi": "Đây, tờ một trăm nghìn.",
+      "en": "Here, a 100,000 note.",
+      "ask": "She pays with one note. Give her the change from the till.",
+      "tray": {
+        "action": "Give change",
+        "items": [
+          {
+            "vi": "năm nghìn",
+            "label": "5.000₫",
+            "value": 5000,
+            "picture": {
+              "kind": "note",
+              "label": "5.000"
+            }
+          },
+          {
+            "vi": "mười nghìn",
+            "label": "10.000₫",
+            "value": 10000,
+            "picture": {
+              "kind": "note",
+              "label": "10.000"
+            }
+          },
+          {
+            "vi": "hai mươi nghìn",
+            "label": "20.000₫",
+            "value": 20000,
+            "picture": {
+              "kind": "note",
+              "label": "20.000"
+            }
+          },
+          {
+            "vi": "năm mươi nghìn",
+            "label": "50.000₫",
+            "value": 50000,
+            "picture": {
+              "kind": "note",
+              "label": "50.000"
+            }
+          }
+        ],
+        "sum": 40000
+      },
+      "takes": 60000,
+      "note": "tờ: the word before a banknote. trả: to pay; trả lại: to give back, as change.",
+      "reply": {
+        "who": "Woman",
+        "vi": "Đúng rồi!",
+        "en": "That's right!"
+      },
+      "replyMissed": {
+        "who": "Woman",
+        "vi": "Không phải! Bốn mươi nghìn!",
+        "en": "Not that! 40,000!"
+      }
+    },
+    {
+      "chain": "stall",
+      "who": "A man at the bananas",
+      "picture": {
+        "kind": "icon",
+        "name": "discount"
+      },
+      "vi": "Chuối đắt quá! Bớt đi!",
+      "en": "The bananas are too dear! Knock some off!",
+      "ask": "Remember what Bà said about the bananas. What do you say?",
+      "options": [
+        "Không bớt!",
+        "Bớt năm nghìn.",
+        "Rẻ quá!"
+      ],
+      "answer": "Không bớt!",
+      "replies": {
+        "Không bớt!": {
+          "who": "Man",
+          "vi": "Thôi được.",
+          "en": "Oh, all right."
+        },
+        "Bớt năm nghìn.": {
+          "who": "Bà, back from lunch",
+          "vi": "Không bớt!",
+          "en": "No discounts!"
+        },
+        "Rẻ quá!": {
+          "who": "Man",
+          "vi": "Rẻ à? Đắt mà!",
+          "en": "Cheap? They're dear!"
+        }
+      }
+    },
+    {
+      "chain": "stall",
+      "who": "The same man",
+      "picture": {
+        "kind": "icon",
+        "name": "stall"
+      },
+      "vi": "Một cân chuối, một chục trứng.",
+      "en": "A kilo of bananas and ten eggs.",
+      "ask": "Pack his order, then serve.",
+      "tray": {
+        "action": "Serve",
+        "items": [
+          {
+            "vi": "cam",
+            "en": "oranges",
+            "unit": "cân",
+            "picture": {
+              "kind": "icon",
+              "name": "orange"
+            }
+          },
+          {
+            "vi": "chuối",
+            "en": "bananas",
+            "unit": "cân",
+            "picture": {
+              "kind": "icon",
+              "name": "bananas"
+            }
+          },
+          {
+            "vi": "trứng",
+            "en": "eggs",
+            "unit": "chục",
+            "picture": {
+              "kind": "icon",
+              "name": "eggs"
+            }
+          }
+        ],
+        "answer": {
+          "chuối": 1,
+          "trứng": 1
+        }
+      },
+      "takes": 55000,
+      "note": "chục: ten, the way sellers count eggs. Một chục trứng: ten eggs.",
+      "reply": {
+        "who": "Man",
+        "vi": "Đây, năm mươi lăm nghìn.",
+        "en": "Here, 55,000."
+      },
+      "replyMissed": {
+        "who": "Man",
+        "vi": "Không! Một cân chuối, một chục trứng!",
+        "en": "No! A kilo of bananas and ten eggs!"
+      }
+    },
+    {
+      "chain": "stall",
+      "who": "An old woman passing by",
+      "picture": {
+        "kind": "icon",
+        "name": "age"
+      },
+      "vi": "Cháu bà à? Mấy tuổi rồi?",
+      "en": "Are you Bà's grandchild? How old are you now?",
+      "ask": "What does she want to know?",
+      "options": [
+        "Your age",
+        "The price of eggs",
+        "Where Bà has gone"
+      ],
+      "answer": "Your age",
+      "note": "Mấy tuổi? How old? tuổi: age, years old. cháu: grandchild."
+    }
+  ],
+  "challenge": {
+    "title": "Market challenge",
+    "text": "At a market, buy something the way they do at chợ Viềng, without haggling, for luck. Ask the price first: ... giá bao nhiêu? (How much is ...?) And if you ever sell something, you know the line: Không bớt! (No discount!)"
+  },
+  "stamp": {
+    "label": "Không bớt!",
+    "picture": {
+      "kind": "icon",
+      "name": "basin"
+    }
+  }
+}

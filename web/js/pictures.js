@@ -263,6 +263,19 @@ function roadSign(mirror) {
 }
 
 const ICONS = {
+  // Story, issue 32: the basin of water at the entrance to the market of the living and the dead: real money sinks,
+  // the money of the dead floats.
+  basin: {
+    tone: 'cool',
+    seed: 403,
+    ink: `<path class="k-paper" stroke-width="2.2" d="M18 40 C20 70 40 80 60 80 C80 80 100 70 102 40 Z"/>
+      <path class="k-pale" stroke-width="1.6" d="M22 46 C26 68 42 75 60 75 C78 75 94 68 98 46 Z"/>
+      <ellipse class="k-paper" stroke-width="2.2" cx="60" cy="40" rx="42" ry="8"/>
+      <path stroke-width="1.2" d="M34 40 q6 -3 12 0 M70 41 q6 -3 12 0"/>
+      <ellipse class="k-tint" stroke-width="1.6" cx="52" cy="39" rx="7" ry="2.6"/>
+      <circle class="k-dot" cx="66" cy="68" r="4"/>
+      <path stroke-width="1.2" d="M66 62 v-6 M63 56 l3 -4 l3 4"/>`,
+  },
   // Story, issue 31: the bridge of crows across the River of Heaven, on which the Cowherd and the Weaver meet.
   crowBridge: {
     tone: 'cool',
@@ -1819,6 +1832,16 @@ function notes() {
   return card(note(12, 36, -15, 'k-shade', false) + note(24, 28, -4, 'k-tint', false) + note(38, 22, 7, 'k-paper', true), { tone: 'cool', seed: 61, crisp: front });
 }
 
+// One banknote with its value, for the till in Mind the stall (issue 32): a flat note, a portrait window and the amount.
+function note(label) {
+  const text = label || '10.000';
+  return card('<path class="k-paper" stroke-width="2" d="M12 22 H108 V68 H12 Z"/><path stroke-width="1.3" d="M18 28 H102 V62 H18 Z"/><path class="k-tint" stroke-width="1.3" d="M18 28 H40 V62 H18 Z"/><circle class="k-paper" stroke-width="1.5" cx="29" cy="45" r="6.5"/>', {
+    tone: 'cool',
+    paper: false,
+    crisp: textAt(text, 71, 45, fit(text, 56, 17)),
+  });
+}
+
 function coin(label) {
   const text = label || '₫';
   return card('<circle class="k-tint" cx="60" cy="45" r="32"/><circle stroke-width="1.6" cx="60" cy="45" r="25"/>', {
@@ -2813,7 +2836,32 @@ function ngauScene() {
   };
 }
 
-const SCENES = { ngau: ngauScene, chaCa: chaCaScene, metropole: metropoleScene, phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene, trungSisters: trungSistersScene, cave: caveScene, dictionary: dictionaryScene, zodiac: zodiacScene, dienHong: dienHongScene, tram: tramScene, dong: dongScene, loa: loaScene };
+// Cover for issue 32: the market of the living and the dead at Ó village: no stalls and no lamps, dark figures under a
+// thin moon beside the village shrine, and at the entrance the basin of water where real money sinks and ghost money floats.
+function nightMarketScene() {
+  const crowd = [[150, 44, 'k-shade'], [182, 50, 'k-shade', true], [214, 46, 'k-shade'], [250, 52, 'k-shade', true], [286, 44, 'k-shade'], [320, 48, 'k-shade', true]]
+    .map(([x, h, cls, long]) => person(x, 176, h, { fill: cls, hair: long ? 'long' : 'short', dress: Boolean(long) }).ink)
+    .join('');
+  return {
+    tone: 'cool',
+    paper: blob(200, 126, 176, 102, 159, 11, 0.06),
+    under: '<ellipse class="k-mid" cx="200" cy="216" rx="162" ry="7"/>',
+    ink: `<path class="k-pale" stroke-width="2" d="M330 30 C316 30 308 46 316 58 C322 66 338 66 344 58 C332 62 322 52 324 42 C324 36 326 32 330 30 Z"/>
+      <path class="k-shade" stroke-width="2" d="M40 176 V128 H96 V176 Z"/>
+      <path class="k-tint" stroke-width="2.2" d="M30 128 C46 120 90 120 106 128 C100 116 90 108 68 104 C46 108 36 116 30 128 Z"/>
+      <path stroke-width="1.6" d="M60 176 V150 H76 V176 M68 104 V96"/>
+      ${crowd}
+      <path stroke-width="1.3" d="M120 120 q8 -6 16 0 M226 112 q8 -6 16 0 M300 118 q6 -5 12 0"/>
+      <path stroke-width="2.2" d="M24 176 H376"/>
+      <path class="k-paper" stroke-width="2.4" d="M118 186 C120 206 140 214 160 214 C180 214 200 206 202 186 Z"/>
+      <ellipse class="k-pale" stroke-width="2.2" cx="160" cy="186" rx="42" ry="8"/>
+      <ellipse class="k-tint" stroke-width="1.6" cx="150" cy="185" rx="7" ry="2.6"/>
+      <circle class="k-dot" cx="170" cy="204" r="3.6"/>`,
+    crisp: [[60, 40], [104, 26], [170, 34], [232, 22], [274, 44], [372, 40]].map(([x, y], i) => `<circle class="k-dot" cx="${x}" cy="${y}" r="${i % 2 ? 1.3 : 1.7}"/>`).join(''),
+  };
+}
+
+const SCENES = { nightMarket: nightMarketScene, ngau: ngauScene, chaCa: chaCaScene, metropole: metropoleScene, phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene, trungSisters: trungSistersScene, cave: caveScene, dictionary: dictionaryScene, zodiac: zodiacScene, dienHong: dienHongScene, tram: tramScene, dong: dongScene, loa: loaScene };
 
 function scene(name) {
   const make = SCENES[name];
@@ -2839,6 +2887,8 @@ export function picture(spec) {
       return notes();
     case 'coin':
       return coin(spec.label);
+    case 'note':
+      return note(spec.label);
     case 'tag':
       return tag(spec.label || '?', spec.mood);
     case 'question':
@@ -2860,6 +2910,6 @@ export function picture(spec) {
   }
 }
 
-export const PICTURE_KINDS = ['icon', 'dots', 'blocks', 'big', 'notes', 'coin', 'tag', 'question', 'digits', 'halves', 'plus', 'half', 'compare', 'scene'];
+export const PICTURE_KINDS = ['icon', 'dots', 'blocks', 'big', 'notes', 'note', 'coin', 'tag', 'question', 'digits', 'halves', 'plus', 'half', 'compare', 'scene'];
 export const SCENE_NAMES = Object.keys(SCENES);
 export const ICON_NAMES = Object.keys(ICONS);

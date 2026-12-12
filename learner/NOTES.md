@@ -1,5 +1,7 @@
 Things the learner said in conversation, newest first. Add to this file whenever the learner gives feedback outside the app.
 
+- 2026-12-11 (in conversation): "come up with something new and fun for the next lesson". Issue 32 brings a new game, Mind the stall: the learner runs Bà's fruit stall (weighs orders, gives change, turns down a haggler). Issue 31 (review issue), played the same day: 72% first try, fun OK, story Skipped it, Pairs 12 of 12; tờ, trả and giờ heard as tuổi, cân as canh, giá as trả; Trà đá ba nghìn picked as 13.000₫; Dừng đây! built as "đây dừng". Hardest: cân, tuổi, giá, trả, tờ, dậy, ngồi, nghe, uống, hàng.
+
 - 2026-12-09 (in conversation, seeing 88 words due on the home page): "are these still not put into the lessons?" and then "can you just make the new lessons just be word reviews for now then? no new words?" New issues are now review issues (`reviewOnly`, no new words): each brings back 20 due words, 8 heard (4 of them typed) and 12 in Pairs, with a story, a dialogue and real life made only of words already met. New words return when fewer than 20 are due (`node scripts/reviews.mjs`), or sooner if the learner asks.
 
 - 2026-12-09 (issue 30 feedback): story Interesting, no other ratings or note. Hardest: người, chỉ, tìm, muộn, nấu; also ngồi, to and xe, which the app preselected without asking them (a resume bug, fixed in the review of 2026-12-09). The issue was paused for about 80 minutes and resumed.

@@ -158,6 +158,7 @@ function buildResult(kind, lesson, out, partial = false) {
     durationSec: out.durationSec,
     activeSec: out.activeSec,
     savedDong: out.savedDong || undefined,
+    takenDong: out.takenDong || undefined,
     summary: {
       firstTryAccuracy: out.summary.firstTryAccuracy,
       exercises: out.summary.exercises,

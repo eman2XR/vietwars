@@ -217,7 +217,22 @@ class Run:
             if step in ("feature", "reviewIntro", "stage", "story", "grammar", "speedIntro", "results", "mixup"):
                 page.click("[data-act=next]")
             elif step == "situation":
-                if page.locator(".digits-input").count():
+                if page.locator(".tray").count():
+                    # Mind the stall: two taps on the first item, Start again, one tap on each of the first two, then serve.
+                    self.seen_types.add("tray")
+                    items = page.locator(".tray-item")
+                    items.first.click()
+                    items.first.click()
+                    if "2" not in page.inner_text(".tray-item >> nth=0"):
+                        self.errors.append("a tray item does not count its taps")
+                    page.click(".tray-clear")
+                    items.first.click()
+                    items.nth(1).click()
+                    self.first(page, f"{label}-tray")
+                    page.click("[data-act=serve]")
+                    self.first(page, f"{label}-tray-answered")
+                    page.click("[data-act=next]")
+                elif page.locator(".digits-input").count():
                     page.fill(".digits-input", "50000")
                     page.click("[data-act=check]")
                     self.first(page, f"{label}-situation-answered")
@@ -418,7 +433,7 @@ class Run:
             state = page.get_attribute(".send-status", "data-state")
             if state != "sent":
                 self.errors.append(f"results were not sent (state {state})")
-        expect = ["feature", "meet", "listen", "type", "speed", "results"] + (["warmup"] if self.lesson.get("warmup") else []) + (["story"] if any(b.get("word") for b in (self.lesson.get("feature") or {}).get("beats", [])) else []) + (["situation"] if any(not x.get("say") for x in self.lesson.get("situations", [])) else []) + (["say"] if any(x.get("say") for x in self.lesson.get("situations", [])) else []) + (["dialogue"] if self.lesson.get("dialogues") else []) + (["map"] if any(x.get("map") for x in self.lesson.get("situations", [])) else []) + (["match", "gloss"] if self.lesson.get("match") else [])
+        expect = ["feature", "meet", "listen", "type", "speed", "results"] + (["warmup"] if self.lesson.get("warmup") else []) + (["story"] if any(b.get("word") for b in (self.lesson.get("feature") or {}).get("beats", [])) else []) + (["situation"] if any(not x.get("say") for x in self.lesson.get("situations", [])) else []) + (["say"] if any(x.get("say") for x in self.lesson.get("situations", [])) else []) + (["dialogue"] if self.lesson.get("dialogues") else []) + (["map"] if any(x.get("map") for x in self.lesson.get("situations", [])) else []) + (["match", "gloss"] if self.lesson.get("match") else []) + (["tray"] if any(x.get("tray") for x in self.lesson.get("situations", [])) else [])
         for kind in expect:
             if kind not in self.seen_types:
                 self.errors.append(f"lesson never showed a {kind} step")
@@ -497,7 +512,7 @@ class Run:
             page.evaluate(f"location.hash = '#/lesson/{self.review_issue['id']}'")
             if self.play_session(page, "review-issue"):
                 page.wait_for_selector(".send-status:not([data-state=sending])")
-            for kind in ("feature", "listen", "match", "dialogue", "situation", "say", "speed", "results"):
+            for kind in ["feature", "listen", "match", "dialogue", "situation", "say", "speed", "results"] + (["tray"] if any(x.get("tray") for x in self.review_issue.get("situations", [])) else []):
                 if kind not in self.seen_types:
                     self.errors.append(f"review issue never showed a {kind} step")
             if "meet" in self.seen_types:

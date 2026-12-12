@@ -2,6 +2,16 @@
 
 Why each lesson was planned the way it was, newest first. Written by the `/next-lesson` skill.
 
+## 2026-12-11: Issue 32, review issue with a new game, Mind the stall ("The market of the living and the dead")
+
+- Data: issue 31 (review issue), 72% first try, fun OK, story Skipped it, 5.5 active minutes; Pairs 12 of 12; listening 5 of 9 (tờ, trả and giờ taken for tuổi, cân for canh, ngồi for gần, giá for trả); real life 3 of 7 (Trà đá ba nghìn picked as 13.000₫, Dừng đây! built as "đây dừng"). Hardest: cân, tuổi, giá, trả, tờ, dậy, ngồi, nghe, uống, hàng. 85 words due, so another review issue. The owner: "come up with something new and fun for the next lesson".
+- What changes and why:
+  - New headline format, Mind the stall (engine: `tray` on situations, `takes`, picture kind `note`): Bà leaves the learner minding her fruit stall. The learner reads her board to say a price (giá), weighs orders by tapping fruit onto the scale (cân, chục), hears "tờ một trăm nghìn" and gives change from the till (tờ, trăm, nghìn; each note speaks its amount), and turns down a haggler with Bà's own rule (bớt). Correct sales add up as takings on the results page. The trouble words are the stall's working words, heard in use. To beat: real life 5 of 7 or more, fun Good or better.
+  - Mixups giá/trả and cân/canh, the latest confusions.
+  - Story kept short after Skipped it: three beats, opening with the basin of water, and tied to the game (no one haggles; trả giá is the learner's trả and giá together). To beat: story rated, not skipped.
+- Story (sources: vi Chợ Âm Dương, vi Chợ Viềng): the market at Ó village in Bắc Ninh, once a year on the night of the 4th to the 5th of the first lunar month, said to be where the living and the dead meet: no stalls or lamps, no haggling, sellers don't count the money, a basin where real money sinks and the money of the dead floats, mussel shells and dong leaves in purses; chợ Viềng, where people buy luck. New cover `nightMarket`, icon `basin`.
+- Reviews: the Vietnamese reviewer fixed Bà's dinner question (Cháu có bớt chuối không?), smoothed the note line (Đây, tờ một trăm nghìn.), used Không phải! for "not that" and added Ba chục. to accept; the fact-check fixed the intro (people haggle, not markets) and the dong leaves; the design review removed two give-aways (replies that spelled out the next order, the total in the change step) so the learner has to hear them, and cut the story to three beats.
+
 ## 2026-12-09: Issue 31, review issue ("Tears in the seventh month")
 
 - Data: 88 of 141 words due (node scripts/reviews.mjs). Issue 30: 83% first try, story Interesting; muộn and nấu taken for each other in Pairs. The learner, seeing the due count: "are these still not put into the lessons?", then "can you just make the new lessons just be word reviews for now then? no new words?"

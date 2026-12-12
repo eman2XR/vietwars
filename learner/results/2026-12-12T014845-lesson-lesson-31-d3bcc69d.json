@@ -1,0 +1,1048 @@
+{
+ "schema": 3,
+ "resultId": "d3bcc69d-f0c5-4659-b8f3-4133ef7504f9",
+ "kind": "lesson",
+ "lessonId": "lesson-31",
+ "lessonTitle": "Old words, new rain",
+ "appVersion": "5",
+ "style": "paper",
+ "device": "iPhone",
+ "startedAt": "2026-12-10T07:39:40.062Z",
+ "finishedAt": "2026-12-12T01:48:45.832Z",
+ "durationSec": 151746,
+ "activeSec": 375,
+ "summary": {
+  "firstTryAccuracy": 0.72,
+  "exercises": 25,
+  "bestStreak": 8,
+  "grade": "merit",
+  "speedScore": 150,
+  "speedAnswered": 12,
+  "speedCorrect": 8,
+  "bestCombo": 4
+ },
+ "article": {
+  "readSec": 19,
+  "factsShown": 0
+ },
+ "quiz": null,
+ "situations": {
+  "correct": 3,
+  "total": 7
+ },
+ "dialogues": {
+  "correct": 1,
+  "total": 1
+ },
+ "timing": {
+  "drills": 206,
+  "conversation": 16,
+  "reallife": 57,
+  "rush": 34,
+  "article": 19,
+  "pauses": 1,
+  "longestPauseSec": 151362
+ },
+ "toneMarks": "relaxed",
+ "words": [
+  {
+   "vi": "cân",
+   "en": "a kilo; also: scale, to weigh",
+   "failures": 1,
+   "timeSec": 4,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "listen": false
+   },
+   "attempts": 2,
+   "msMedian": 2070,
+   "known": false
+  },
+  {
+   "vi": "tuổi",
+   "en": "age, years old; the animal of your birth year",
+   "failures": 2,
+   "timeSec": 13,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0.5,
+   "meaning": 1,
+   "form": 0,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "type": "wrong"
+   },
+   "attempts": 3,
+   "msMedian": 4053,
+   "known": false
+  },
+  {
+   "vi": "giá",
+   "en": "a price",
+   "failures": 2,
+   "timeSec": 14,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0.5,
+   "meaning": 1,
+   "form": 0,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "type": "wrong"
+   },
+   "attempts": 3,
+   "msMedian": 4492,
+   "known": false
+  },
+  {
+   "vi": "trả",
+   "en": "to pay; to give back",
+   "failures": 1,
+   "timeSec": 14,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0.5,
+   "meaning": 0,
+   "form": 1,
+   "stars": 1,
+   "firstTry": {
+    "listen": false,
+    "type": "tone"
+   },
+   "attempts": 3,
+   "msMedian": 3105,
+   "known": false
+  },
+  {
+   "vi": "tờ",
+   "en": "a sheet; the word for counting banknotes and newspapers",
+   "failures": 1,
+   "timeSec": 17,
+   "replays": 2,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "listen": false
+   },
+   "attempts": 2,
+   "msMedian": 11202,
+   "known": false
+  },
+  {
+   "vi": "dậy",
+   "en": "to get up, to wake up",
+   "failures": 1,
+   "timeSec": 17,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0.5,
+   "meaning": 1,
+   "form": 0,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "type": "wrong"
+   },
+   "attempts": 3,
+   "msMedian": 6261,
+   "known": false
+  },
+  {
+   "vi": "gà",
+   "en": "chicken",
+   "failures": 0,
+   "timeSec": 2,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 1834,
+   "known": false
+  },
+  {
+   "vi": "ngồi",
+   "en": "to sit",
+   "failures": 1,
+   "timeSec": 6,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "listen": false
+   },
+   "attempts": 2,
+   "msMedian": 2990,
+   "known": false
+  },
+  {
+   "vi": "gần",
+   "en": "near, close by",
+   "failures": 0,
+   "timeSec": 5,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 4934,
+   "known": false
+  },
+  {
+   "vi": "to",
+   "en": "big",
+   "failures": 0,
+   "timeSec": 9,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 8934,
+   "known": false
+  },
+  {
+   "vi": "xe",
+   "en": "a vehicle (motorbike, car, bus)",
+   "failures": 0,
+   "timeSec": 11,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 10717,
+   "known": false
+  },
+  {
+   "vi": "thích",
+   "en": "to like",
+   "failures": 0,
+   "timeSec": 11,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 11347,
+   "known": false
+  },
+  {
+   "vi": "nhăm",
+   "en": "five after the tens, a casual spoken form of lăm (as in 25)",
+   "failures": 0,
+   "timeSec": 10,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 9547,
+   "known": false
+  },
+  {
+   "vi": "giờ",
+   "en": "o'clock; hour",
+   "failures": 0,
+   "timeSec": 6,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 6316,
+   "known": false
+  },
+  {
+   "vi": "nghe",
+   "en": "to hear, to listen",
+   "failures": 0,
+   "timeSec": 10,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 10280,
+   "known": false
+  },
+  {
+   "vi": "thịt",
+   "en": "meat",
+   "failures": 0,
+   "timeSec": 5,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 5016,
+   "known": false
+  },
+  {
+   "vi": "canh",
+   "en": "soup (a clear broth eaten with rice)",
+   "failures": 0,
+   "timeSec": 5,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 4717,
+   "known": false
+  },
+  {
+   "vi": "trái",
+   "en": "left (the side)",
+   "failures": 0,
+   "timeSec": 10,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 10368,
+   "known": false
+  },
+  {
+   "vi": "uống",
+   "en": "to drink",
+   "failures": 0,
+   "timeSec": 7,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 7288,
+   "known": false
+  },
+  {
+   "vi": "hàng",
+   "en": "wares, goods; a shop or stall that sells them",
+   "failures": 0,
+   "timeSec": 11,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 11255,
+   "known": false
+  }
+ ],
+ "warmup": [],
+ "toneConfusions": [],
+ "meaningConfusions": [
+  {
+   "target": "tờ",
+   "chose": "age, years old; the animal of your birth year",
+   "t": "listen"
+  },
+  {
+   "target": "ngồi",
+   "chose": "near, close by",
+   "t": "listen"
+  },
+  {
+   "target": "cân",
+   "chose": "soup (a clear broth eaten with rice)",
+   "t": "listen"
+  },
+  {
+   "target": "trả",
+   "chose": "age, years old; the animal of your birth year",
+   "t": "listen"
+  },
+  {
+   "target": "nói",
+   "chose": "to understand",
+   "t": "listen"
+  },
+  {
+   "target": "trả",
+   "chose": "Iced tea.",
+   "t": "speed"
+  },
+  {
+   "target": "giờ",
+   "chose": "age, years old; the animal of your birth year",
+   "t": "speed"
+  },
+  {
+   "target": "gần",
+   "chose": "a kilo; also: scale, to weigh",
+   "t": "speed"
+  },
+  {
+   "target": "giá",
+   "chose": "to pay; to give back",
+   "t": "speed"
+  }
+ ],
+ "typed": [
+  {
+   "target": "dậy",
+   "answer": "duoy",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 2190,
+   "deletes": 1,
+   "dictation": true
+  },
+  {
+   "target": "trả",
+   "answer": "tra",
+   "grade": "tone",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1861,
+   "dictation": true
+  },
+  {
+   "target": "dậy",
+   "answer": "dậy",
+   "grade": "perfect",
+   "tiles": true,
+   "retry": true
+  },
+  {
+   "target": "giá",
+   "answer": "day",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 2349,
+   "dictation": true
+  },
+  {
+   "target": "tuổi",
+   "answer": "toi",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1994
+  },
+  {
+   "target": "giá",
+   "answer": "giả",
+   "grade": "tone",
+   "tiles": true,
+   "retry": true
+  },
+  {
+   "target": "tuổi",
+   "answer": "tuội",
+   "grade": "tone",
+   "tiles": true,
+   "retry": true
+  }
+ ],
+ "feedback": {
+  "difficulty": null,
+  "fun": "OK",
+  "article": "Skipped it",
+  "hardest": [
+   "cân",
+   "tuổi",
+   "giá",
+   "trả",
+   "tờ",
+   "dậy",
+   "ngồi",
+   "nghe",
+   "uống",
+   "hàng"
+  ],
+  "wantNext": null,
+  "note": null
+ },
+ "events": [
+  {
+   "t": "listen",
+   "w": "tờ",
+   "ok": false,
+   "a": "age, years old; the animal of your birth year",
+   "ms": 11202,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "ngồi",
+   "ok": false,
+   "a": "near, close by",
+   "ms": 2990,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "tuổi",
+   "ok": true,
+   "a": "age, years old; the animal of your birth year",
+   "ms": 4650
+  },
+  {
+   "t": "listen",
+   "w": "gà",
+   "ok": true,
+   "a": "chicken",
+   "ms": 1834
+  },
+  {
+   "t": "listen",
+   "w": "tờ",
+   "ok": true,
+   "a": "a sheet; the word for counting banknotes and newspapers",
+   "ms": 5484,
+   "retry": true,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "ngồi",
+   "ok": true,
+   "a": "to sit",
+   "ms": 2829,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "dậy",
+   "ok": true,
+   "a": "to get up, to wake up",
+   "ms": 7497
+  },
+  {
+   "t": "listen",
+   "w": "giá",
+   "ok": true,
+   "a": "a price",
+   "ms": 5384
+  },
+  {
+   "t": "listen",
+   "w": "cân",
+   "ok": false,
+   "a": "soup (a clear broth eaten with rice)",
+   "ms": 1838
+  },
+  {
+   "t": "listen",
+   "w": "trả",
+   "ok": false,
+   "a": "age, years old; the animal of your birth year",
+   "ms": 7968,
+   "plays": 1
+  },
+  {
+   "t": "type",
+   "w": "dậy",
+   "ok": false,
+   "g": "wrong",
+   "a": "duoy",
+   "ms": 6261,
+   "dictation": true,
+   "hints": 0,
+   "firstKeyMs": 2190,
+   "deletes": 1
+  },
+  {
+   "t": "type",
+   "w": "trả",
+   "ok": true,
+   "g": "tone",
+   "a": "tra",
+   "ms": 3105,
+   "dictation": true,
+   "hints": 0,
+   "firstKeyMs": 1861
+  },
+  {
+   "t": "marks",
+   "w": "trả",
+   "ok": false,
+   "a": "trạ",
+   "ms": 5176
+  },
+  {
+   "t": "listen",
+   "w": "cân",
+   "ok": true,
+   "a": "a kilo; also: scale, to weigh",
+   "ms": 2070,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "trả",
+   "ok": true,
+   "a": "to pay; to give back",
+   "ms": 2566,
+   "retry": true
+  },
+  {
+   "t": "type",
+   "w": "dậy",
+   "g": "perfect",
+   "a": "dậy",
+   "ms": 3704,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "type",
+   "w": "giá",
+   "ok": false,
+   "g": "wrong",
+   "a": "day",
+   "ms": 4492,
+   "dictation": true,
+   "hints": 0,
+   "firstKeyMs": 2349
+  },
+  {
+   "t": "type",
+   "w": "tuổi",
+   "ok": false,
+   "g": "wrong",
+   "a": "toi",
+   "ms": 3943,
+   "hints": 0,
+   "firstKeyMs": 1994
+  },
+  {
+   "t": "reverse",
+   "w": "gần",
+   "ok": true,
+   "a": "gần",
+   "ms": 4934
+  },
+  {
+   "t": "reverse",
+   "w": "to",
+   "ok": true,
+   "a": "to",
+   "ms": 8934
+  },
+  {
+   "t": "reverse",
+   "w": "xe",
+   "ok": true,
+   "a": "xe",
+   "ms": 10717
+  },
+  {
+   "t": "reverse",
+   "w": "thích",
+   "ok": true,
+   "a": "thích",
+   "ms": 11347
+  },
+  {
+   "t": "reverse",
+   "w": "thịt",
+   "ok": true,
+   "a": "thịt",
+   "ms": 5016
+  },
+  {
+   "t": "reverse",
+   "w": "giờ",
+   "ok": true,
+   "a": "giờ",
+   "ms": 6316
+  },
+  {
+   "t": "reverse",
+   "w": "nhăm",
+   "ok": true,
+   "a": "nhăm",
+   "ms": 9547
+  },
+  {
+   "t": "reverse",
+   "w": "nghe",
+   "ok": true,
+   "a": "nghe",
+   "ms": 10280
+  },
+  {
+   "t": "type",
+   "w": "giá",
+   "g": "tone",
+   "a": "giả",
+   "ms": 4401,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "type",
+   "w": "tuổi",
+   "g": "tone",
+   "a": "tuội",
+   "ms": 4053,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "reverse",
+   "w": "canh",
+   "ok": true,
+   "a": "canh",
+   "ms": 4717
+  },
+  {
+   "t": "reverse",
+   "w": "uống",
+   "ok": true,
+   "a": "uống",
+   "ms": 7288
+  },
+  {
+   "t": "reverse",
+   "w": "trái",
+   "ok": true,
+   "a": "trái",
+   "ms": 10368
+  },
+  {
+   "t": "reverse",
+   "w": "hàng",
+   "ok": true,
+   "a": "hàng",
+   "ms": 11255
+  },
+  {
+   "t": "listen",
+   "w": "muộn",
+   "ok": true,
+   "a": "late",
+   "ms": 3517,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "nấu",
+   "ok": true,
+   "a": "to cook",
+   "ms": 950,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "hiểu",
+   "ok": true,
+   "a": "to understand",
+   "ms": 1301,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "nói",
+   "ok": false,
+   "a": "to understand",
+   "ms": 1182,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "này",
+   "ok": true,
+   "a": "this (right here)",
+   "ms": 1566,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "cần",
+   "ok": true,
+   "a": "to need",
+   "ms": 1180,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "Nóng quá!",
+   "ok": true,
+   "a": "So hot!",
+   "ms": 3650,
+   "combo": true
+  },
+  {
+   "t": "dialogue",
+   "w": "Under the awning",
+   "ok": true,
+   "a": "Hai trà đá.",
+   "ms": 15549
+  },
+  {
+   "t": "situation",
+   "w": "Ngồi đây! Muốn uống gì?",
+   "ok": false,
+   "a": "How many of you there are",
+   "ms": 11035,
+   "plays": 1
+  },
+  {
+   "t": "situation",
+   "w": "Trà đá ba nghìn.",
+   "ok": false,
+   "a": "13.000₫",
+   "ms": 4237
+  },
+  {
+   "t": "say",
+   "w": "She said it too fast. Say you don't understand, and ask her to say it again.",
+   "ok": true,
+   "g": "perfect",
+   "a": "không hiểu",
+   "ms": 7058,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Hết sáu nghìn.",
+   "ok": true,
+   "a": "6000",
+   "ms": 10174
+  },
+  {
+   "t": "situation",
+   "w": "Muộn rồi! Về nhà nấu cơm.",
+   "ok": true,
+   "a": "Go home and cook",
+   "ms": 5871
+  },
+  {
+   "t": "situation",
+   "w": "Cần xe không? Năm mươi nghìn.",
+   "ok": false,
+   "a": "Rẻ quá!",
+   "ms": 9414
+  },
+  {
+   "t": "say",
+   "w": "You're at your gate. Tell the driver to stop here.",
+   "ok": false,
+   "g": "wrong",
+   "a": "đây dừng",
+   "ms": 9197,
+   "tiles": true
+  },
+  {
+   "t": "speed",
+   "w": "Trà đá.",
+   "ok": true,
+   "a": "Iced tea.",
+   "ms": 2584
+  },
+  {
+   "t": "speed",
+   "w": "trả",
+   "ok": false,
+   "a": "Iced tea.",
+   "ms": 5597
+  },
+  {
+   "t": "speed",
+   "w": "xe",
+   "ok": true,
+   "a": "a vehicle (motorbike, car, bus)",
+   "ms": 1969
+  },
+  {
+   "t": "speed",
+   "w": "gà",
+   "ok": true,
+   "a": "chicken",
+   "ms": 1173
+  },
+  {
+   "t": "speed",
+   "w": "giờ",
+   "ok": false,
+   "a": "age, years old; the animal of your birth year",
+   "ms": 1723
+  },
+  {
+   "t": "speed",
+   "w": "giá",
+   "ok": true,
+   "a": "a price",
+   "ms": 3209
+  },
+  {
+   "t": "speed",
+   "w": "gần",
+   "ok": false,
+   "a": "a kilo; also: scale, to weigh",
+   "ms": 1998
+  },
+  {
+   "t": "speed",
+   "w": "thích",
+   "ok": true,
+   "a": "to like",
+   "ms": 2310
+  },
+  {
+   "t": "speed",
+   "w": "cân",
+   "ok": true,
+   "a": "a kilo; also: scale, to weigh",
+   "ms": 3045
+  },
+  {
+   "t": "speed",
+   "w": "thịt",
+   "ok": true,
+   "a": "meat",
+   "ms": 6296
+  },
+  {
+   "t": "speed",
+   "w": "giờ",
+   "ok": true,
+   "a": "o'clock; hour",
+   "ms": 1848
+  },
+  {
+   "t": "speed",
+   "w": "giá",
+   "ok": false,
+   "a": "to pay; to give back",
+   "ms": 2518
+  }
+ ],
+ "issue": 94
+}
