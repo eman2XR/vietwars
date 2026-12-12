@@ -344,6 +344,8 @@ What the learner said to the editors out loud. Treat requests and complaints as 
 
 Things the learner said in conversation, newest first. Add to this file whenever the learner gives feedback outside the app.
 
+- 2026-12-12 (issue 32 feedback): fun Fun, story Interesting, 84% first try. "I like the different interactions, keep adding more." All three tray screens failed: a tap both played and added an item, so listening filled the tray; the tray now has + and − buttons and tapping the word only plays it. In conversation the owner asked for a new lesson: issue 33 adds another interaction, Who said it?
+
 - 2026-12-11 (in conversation): "come up with something new and fun for the next lesson". Issue 32 brings a new game, Mind the stall: the learner runs Bà's fruit stall (weighs orders, gives change, turns down a haggler). Issue 31 (review issue), played the same day: 72% first try, fun OK, story Skipped it, Pairs 12 of 12; tờ, trả and giờ heard as tuổi, cân as canh, giá as trả; Trà đá ba nghìn picked as 13.000₫; Dừng đây! built as "đây dừng". Hardest: cân, tuổi, giá, trả, tờ, dậy, ngồi, nghe, uống, hàng.
 
 - 2026-12-09 (in conversation, seeing 88 words due on the home page): "are these still not put into the lessons?" and then "can you just make the new lessons just be word reviews for now then? no new words?" New issues are now review issues (`reviewOnly`, no new words): each brings back 20 due words, 8 heard (4 of them typed) and 12 in Pairs, with a story, a dialogue and real life made only of words already met. New words return when fewer than 20 are due (`node scripts/reviews.mjs`), or sooner if the learner asks.
