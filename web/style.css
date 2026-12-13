@@ -346,6 +346,26 @@ a { color: var(--accent); }
 .issue p { margin: 0; color: var(--muted); font-size: 0.92rem; }
 .issue .kicker { margin-bottom: 2px; }
 .issue.status-locked { opacity: 0.5; }
+/* Compact home lists: one line per issue, and folded sections for older stamps and issues. */
+.issues.compact .issue { grid-template-columns: 2.2em 1fr auto; gap: 10px; min-height: 52px; padding: 8px 0; }
+.issue-num { font-family: var(--display); color: var(--accent); font-size: 1.05rem; text-align: right; }
+.issue-body { display: flex; flex-direction: column; min-width: 0; }
+.issue-title { font-family: var(--display); font-weight: 600; font-size: 1.02rem; line-height: 1.2; }
+.issue-vi { font-size: 0.88rem; color: var(--muted); }
+.issue-status { font-size: 0.85rem; color: var(--muted); white-space: nowrap; }
+.issue.status-open .issue-status { color: var(--accent); font-weight: 600; }
+details.more { margin-top: 6px; }
+details.more > summary { min-height: 44px; display: flex; align-items: center; justify-content: center; cursor: pointer; color: var(--accent); font-weight: 600; font-size: 0.92rem; list-style: none; }
+details.more > summary::-webkit-details-marker { display: none; }
+details.more > summary::after { content: ' +'; white-space: pre; }
+details.more[open] > summary::after { content: ' −'; }
+details.more .passport { margin-top: 8px; }
+.section-title small { font-family: var(--sans); font-size: 0.75rem; font-weight: 500; color: var(--muted); letter-spacing: 0; text-transform: none; margin-left: 6px; }
+.review-line { margin: 0; font-size: 0.95rem; }
+.milestone-news.compact { display: flex; align-items: center; gap: 8px; padding: 6px 6px 6px 14px; border-width: 1px; }
+.milestone-link { flex: 1; min-height: 44px; display: flex; flex-direction: column; justify-content: center; text-decoration: none; color: var(--ink); }
+.milestone-link .label { margin: 0; }
+.milestone-close { width: 44px; height: 44px; flex: none; border: 0; background: none; color: var(--muted); font-size: 1.4rem; cursor: pointer; }
 
 /* Word lists */
 .word-list, .word-results { display: grid; gap: 0; border-top: 1px solid var(--rule); }
@@ -638,7 +658,7 @@ textarea { width: 100%; padding: 12px; border-radius: var(--radius); border: 1px
 .ask-sheet .ask-form { width: min(560px, 100%); background: var(--card); border: 1px solid var(--rule); border-radius: var(--radius); padding: 16px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2); }
 .ask-sheet .row { justify-content: flex-end; gap: 10px; }
 .ask-form textarea { margin: 6px 0 8px; }
-.ask-link { display: flex; align-items: center; gap: 14px; margin: 18px 0; padding: 16px 18px; border-radius: var(--radius); background: var(--accent); color: var(--accent-ink); text-decoration: none; }
+.ask-link { display: flex; align-items: center; gap: 12px; margin: 14px 0; padding: 10px 16px; border-radius: var(--radius); background: var(--accent); color: var(--accent-ink); text-decoration: none; }
 .ask-link .mic { width: 30px; height: 30px; }
 .ask-link b { display: block; font-family: var(--sans); font-size: 1.05rem; letter-spacing: 0.02em; }
 .ask-link-text span { display: block; font-family: var(--body-text); opacity: 0.9; }

@@ -478,11 +478,29 @@ function home() {
 
   let reviewHTML;
   const waiting = current && states[currentIdx] === 'open';
-  if (due.length && waiting) reviewHTML = `<div class="review-text"><div class="label">Review desk</div><p>Nothing to review separately: words from earlier issues come back inside issue ${current.number}, the weakest first, a few each time.</p></div>`;
+  if (due.length && waiting) reviewHTML = `<p class="review-line"><b>${due.length} words due</b> · they come back inside issue ${current.number}</p>`;
   else if (due.length > ROUND) reviewHTML = `<div class="review-text"><div class="label">Review desk</div><p><b>${due.length} words</b> due today. Reviews go in rounds of ${ROUND}, weakest first: do one now, the next one later.</p></div><a class="btn primary small" href="#/review">Review ${ROUND}</a>`;
   else if (due.length) reviewHTML = `<div class="review-text"><div class="label">Review desk</div><p><b>${due.length} word${due.length === 1 ? '' : 's'}</b> due today, before they fade.</p></div><a class="btn primary small" href="#/review">Review</a>`;
-  else if (nd) reviewHTML = `<div class="review-text"><div class="label">Review desk</div><p>All caught up. Next review ${esc(relative(nd))}.</p></div>`;
-  else reviewHTML = '<div class="review-text"><div class="label">Review desk</div><p>Words you learn come back here at growing intervals, just before you would forget them.</p></div>';
+  else if (nd) reviewHTML = `<p class="review-line">Reviews all caught up · next ${esc(relative(nd))}</p>`;
+  else reviewHTML = '';
+
+  // The passport shows the newest stamps and the issues list the newest issues; the rest fold away (the learner,
+  // 2026-12-13: the home page was "getting out of hand" at 34 issues).
+  const stampSlot = (l) => {
+    const lp = p.lessons[l.id];
+    return `<a class="passport-slot" href="#/lesson/${esc(l.id)}" aria-label="${esc(l.title)}">${stampHTML(l, lp?.attempts ? lp.grade || 'complete' : '', lp?.first ? shortDate(lp.first) : '')}</a>`;
+  };
+  const recentStamps = LESSONS.slice(-5);
+  const olderStamps = LESSONS.slice(0, -5);
+  const issueRow = (i) => {
+    const l = LESSONS[i];
+    const st = states[i];
+    const lp = p.lessons[l.id];
+    const status = { done: `${Math.round((lp?.best || 0) * 100)}%`, open: 'New', locked: 'Later' }[st];
+    const inner = `<span class="issue-num">${esc(l.number)}</span><span class="issue-body"><span class="issue-title">${esc(l.feature?.title || l.title)}</span><span class="vi issue-vi">${colorize(l.vi)}</span></span><span class="issue-status">${esc(status)}</span>`;
+    return st === 'locked' ? `<div class="issue status-locked">${inner}</div>` : `<a class="issue status-${st}" href="#/lesson/${esc(l.id)}">${inner}</a>`;
+  };
+  const newestFirst = LESSONS.map((_, i) => i).reverse();
 
   app.innerHTML = `
     <div class="page home">
@@ -494,16 +512,7 @@ function home() {
         <a class="icon-btn" href="#/settings" aria-label="Settings">${GEAR}</a>
       </header>
       ${notice ? `<div class="notice">${esc(notice)}</div>` : ''}
-      ${fresh ? `<section class="milestone-news">${milestoneCard(fresh, { headline: true })}<div class="row"><a class="btn small" href="#/milestones">All milestones</a><button type="button" class="btn primary small" data-act="milestone-seen" data-n="${fresh.words}">Keep going</button></div></section>` : ''}
-      ${
-        store.settings().seen !== APP_VERSION
-          ? `<section class="news">
-          <div class="label">New: ask a question out loud</div>
-          <p>Stuck on a word or a price? Tap Ask a question at the top of any issue and ask out loud: an editor answers straight away, knowing which screen you are on. Notes for the editors go on the Ask page.</p>
-          <div class="row"><a class="btn small" href="#/ask">Ask a question</a><button class="btn ghost small" data-act="seen">Got it</button></div>
-        </section>`
-          : ''
-      }
+      ${fresh ? `<section class="milestone-news compact"><a class="milestone-link" href="#/milestones"><span class="label">Milestone · ${esc(fresh.words)} words</span><span class="rank-name">${fresh.rank ? `<span class="vi">${colorize(fresh.rank.vi)}</span> <small>${esc(fresh.rank.en)}</small>` : 'A new saying'}</span></a><button type="button" class="milestone-close" data-act="milestone-seen" data-n="${fresh.words}" aria-label="Dismiss">×</button></section>` : ''}
       ${
         current
           ? `<a class="cover" href="#/lesson/${esc(current.id)}">
@@ -518,39 +527,24 @@ function home() {
         </a>`
           : ''
       }
-      <a class="ask-link" href="#/ask"><svg class="mic" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg><span class="ask-link-text"><b>Ask a question</b><span>Ask out loud and hear the answer straight away, or send the editors feedback.</span></span></a>
+      <a class="ask-link" href="#/ask"><svg class="mic" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg><span class="ask-link-text"><b>Ask a question</b><span>Out loud, or send the editors feedback</span></span></a>
       <div class="stats home-stats">
         <div><b>${streak(p.days)}</b><span>day streak</span></div>
         <div><b>${learned}</b><span>words</span></div>
         <div><b>${done}</b><span>stamps</span></div>
       </div>
       ${MILESTONES.length ? rankLine(ms) : ''}
-      <section class="review-card ${due.length ? 'is-due' : ''}">${reviewHTML}</section>
+      ${reviewHTML ? `<section class="review-card ${due.length ? 'is-due' : ''}">${reviewHTML}</section>` : ''}
       ${outbox ? `<div class="outbox-note">${outbox} result${outbox === 1 ? '' : 's'} not sent yet. <a href="#/settings">Send</a></div>` : ''}
-      <h2 class="section-title">Passport</h2>
+      <h2 class="section-title">Passport <small>${done} stamp${done === 1 ? '' : 's'}</small></h2>
       <div class="passport">
-        ${LESSONS.map((l) => {
-          const lp = p.lessons[l.id];
-          return `<a class="passport-slot" href="#/lesson/${esc(l.id)}" aria-label="${esc(l.title)}">${stampHTML(l, lp?.attempts ? lp.grade || 'complete' : '', lp?.first ? shortDate(lp.first) : '')}</a>`;
-        }).join('')}
+        ${recentStamps.map(stampSlot).join('')}
         <div class="passport-slot future"><div class="stamp empty"><div class="stamp-inner"><div class="stamp-num">Next</div><div class="stamp-label">Written from your results</div></div></div></div>
       </div>
+      ${olderStamps.length ? `<details class="more"><summary>All ${LESSONS.length} stamps</summary><div class="passport">${olderStamps.map(stampSlot).join('')}</div></details>` : ''}
       <h2 class="section-title">All issues</h2>
-      <div class="issues">
-        ${LESSONS.map((l, i) => {
-          const st = states[i];
-          const lp = p.lessons[l.id];
-          const status = { done: `Read · best ${Math.round((lp?.best || 0) * 100)}%`, open: 'New', locked: `After issue ${i}` }[st];
-          const inner = `
-            <figure class="issue-art">${coverArt(l)}</figure>
-            <div class="issue-body">
-              <div class="kicker">No. ${esc(l.number)} · ${esc(l.feature?.kicker || l.theme || '')}</div>
-              <h3>${esc(l.feature?.title || l.title)}</h3>
-              <p><span class="vi">${colorize(l.vi)}</span> · ${esc(status)}</p>
-            </div>`;
-          return st === 'locked' ? `<div class="issue status-locked">${inner}</div>` : `<a class="issue status-${st}" href="#/lesson/${esc(l.id)}">${inner}</a>`;
-        }).join('')}
-      </div>
+      <div class="issues compact">${newestFirst.slice(0, 5).map(issueRow).join('')}</div>
+      ${newestFirst.length > 5 ? `<details class="more"><summary>Earlier issues (${newestFirst.length - 5})</summary><div class="issues compact">${newestFirst.slice(5).map(issueRow).join('')}</div></details>` : ''}
       <div class="row links"><a class="text-link" href="#/words">Your words</a><a class="text-link" href="#/milestones">Milestones</a><a class="text-link" href="#/settings">Style and settings</a></div>
     </div>`;
   const bar = app.querySelector('.rank-line .fill');
@@ -650,10 +644,6 @@ document.addEventListener('click', (ev) => {
   if (seenMilestone) {
     store.saveSettings({ ...store.settings(), milestoneSeen: Number(seenMilestone.dataset.n) });
     seenMilestone.closest('.milestone-news')?.remove();
-  }
-  if (ev.target.closest('[data-act=seen]')) {
-    store.saveSettings({ ...store.settings(), seen: APP_VERSION });
-    ev.target.closest('.news')?.remove();
   }
 });
 

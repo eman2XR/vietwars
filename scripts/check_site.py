@@ -158,7 +158,7 @@ class Run:
         page.on("pageerror", lambda e: self.errors.append(f"second device page error: {e}"))
         page.goto(f"{BASE}?test=1#/")
         try:
-            page.wait_for_selector(f".issue.status-done[href='#/lesson/{self.lesson['id']}']", timeout=8000)
+            page.wait_for_selector(f".issue.status-done[href='#/lesson/{self.lesson['id']}']", state="attached", timeout=8000)
         except Exception:
             self.errors.append("a second device did not pick up the played lesson from GitHub")
         self.first(page, "second-device-home")
