@@ -344,6 +344,8 @@ What the learner said to the editors out loud. Treat requests and complaints as 
 
 Things the learner said in conversation, newest first. Add to this file whenever the learner gives feedback outside the app.
 
+- 2026-12-13 (issue 33 feedback): Just right, fun Good, story Interesting, 72% first try, who-said-it 5 of 6, the tray right. "I think the mixups always bring the same ones i already know like need and soup. Can you check to bring things up that i dont know." Right: the review desk had picked cần/này in every issue since 12-07, by total count, though the learner told them apart four times running. Mix-ups now retire once told apart after their last confusion, and the newest confusions come first. Missed: trả heard as to need, tờ as why, tuổi typed tuoy, muộn and chỉ taken for each other, tìm for chỉ, sao for tìm.
+
 - 2026-12-12 (issue 32 feedback): fun Fun, story Interesting, 84% first try. "I like the different interactions, keep adding more." All three tray screens failed: a tap both played and added an item, so listening filled the tray; the tray now has + and − buttons and tapping the word only plays it. In conversation the owner asked for a new lesson: issue 33 adds another interaction, Who said it?
 
 - 2026-12-11 (in conversation): "come up with something new and fun for the next lesson". Issue 32 brings a new game, Mind the stall: the learner runs Bà's fruit stall (weighs orders, gives change, turns down a haggler). Issue 31 (review issue), played the same day: 72% first try, fun OK, story Skipped it, Pairs 12 of 12; tờ, trả and giờ heard as tuổi, cân as canh, giá as trả; Trà đá ba nghìn picked as 13.000₫; Dừng đây! built as "đây dừng". Hardest: cân, tuổi, giá, trả, tờ, dậy, ngồi, nghe, uống, hàng.
