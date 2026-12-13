@@ -26,14 +26,36 @@ export function confusions(history, words) {
   return [...pairs.values()].sort((x, y) => y.count - x.count || y.last.localeCompare(x.last));
 }
 
-// Up to `max` mix-ups worth practising in a review: a pair where one of the words is due, or one confused in the
-// last week. Known words are left out.
+// The time of the latest session in which the learner told each word apart in mix-up practice with every mix-up
+// answer for it right. A pair is settled once both its words were told apart after the pair was last confused.
+export function settledAt(history) {
+  const at = new Map();
+  for (const r of history) {
+    const right = new Map();
+    for (const e of r.events || []) {
+      if (!e.mixup || !e.w) continue;
+      const k = nfc(e.w);
+      right.set(k, (right.get(k) ?? true) && e.ok !== false);
+    }
+    const t = String(r.finishedAt || '');
+    for (const [k, ok] of right) if (ok && t > (at.get(k) || '')) at.set(k, t);
+  }
+  return at;
+}
+
+// Up to `max` mix-ups worth practising: a pair where one of the words is due, or one confused in the last week.
+// Settled pairs (told apart in mix-up practice since they were last confused) and known words are left out, and the
+// most recently confused pairs come first, so a pair the learner has learned stops coming back.
 export function mixupsFor(history, words, due, { known = new Set(), max = 3, now = Date.now() } = {}) {
   const dueSet = new Set(due.map((w) => nfc(w.vi)));
   const week = now - 7 * 86400000;
+  const settled = settledAt(history);
+  const isSettled = (p) => (settled.get(nfc(p.a.vi)) || '') > p.last && (settled.get(nfc(p.b.vi)) || '') > p.last;
   return confusions(history, words)
     .filter((p) => !known.has(nfc(p.a.vi)) && !known.has(nfc(p.b.vi)))
+    .filter((p) => !isSettled(p))
     .filter((p) => dueSet.has(nfc(p.a.vi)) || dueSet.has(nfc(p.b.vi)) || Date.parse(p.last) > week)
+    .sort((x, y) => y.last.localeCompare(x.last) || y.count - x.count)
     .slice(0, max);
 }
 

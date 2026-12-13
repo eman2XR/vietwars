@@ -10,7 +10,7 @@ const DUE_IN_ISSUE = 12;
 // A review issue (no new words; the learner's request of 2026-12-09) brings back more.
 const DUE_IN_REVIEW_ISSUE = 20;
 import { deckFromResult } from './deck.js';
-import { lessonSteps, reviewSteps, runSession, stampHTML, fitToTime, REVIEW_FIT } from './lesson.js';
+import { lessonSteps, reviewSteps, runSession, stampHTML, fitToTime, REVIEW_FIT, clockWords } from './lesson.js';
 import { queue, flush, testToken, pullResults, queueFeedback, REPO } from './sync.js';
 import { picture } from './pictures.js';
 import { pushSupport, currentSubscription, enablePush, disablePush, loadPushKeys } from './push.js';
@@ -321,13 +321,14 @@ function startSession(kind, lesson, opts = {}) {
     // A resumed issue keeps the due words it started with: the deck has moved on since, and the saved steps ask those.
     const savedDue = opts.resume?.words?.map(nfc).filter((vi) => WORDS.has(vi) && !KNOWN.has(vi) && !own.has(vi));
     const due = (savedDue || reviewRound(deck, dueAll, lesson.reviewOnly ? DUE_IN_REVIEW_ISSUE : DUE_IN_ISSUE)).map((vi) => WORDS.get(vi));
-    const seen = new Set(mixups.map((m) => [nfc(m.a.vi), nfc(m.b.vi)].sort().join('|')));
-    for (const m of mixupsFor(store.history(), WORDS, due, { known: KNOWN, max: 2 })) {
-      const k = [nfc(m.a.vi), nfc(m.b.vi)].sort().join('|');
-      if (!seen.has(k)) {
-        seen.add(k);
-        mixups.push(m);
-      }
+    // The review desk's own mix-ups join the lesson's, leaving out pairs that share a word with them; a review issue,
+    // already full of due words, takes one.
+    const used = new Set(mixups.flatMap((m) => [nfc(m.a.vi), nfc(m.b.vi)]));
+    for (const m of mixupsFor(store.history(), WORDS, due, { known: KNOWN, max: lesson.reviewOnly ? 1 : 2 })) {
+      if (used.has(nfc(m.a.vi)) || used.has(nfc(m.b.vi))) continue;
+      used.add(nfc(m.a.vi));
+      used.add(nfc(m.b.vi));
+      mixups.push(m);
     }
     // A sound clinic: taught words, each with the word the learner turns it into (lesson.spell).
     const spell = (lesson.spell || []).map((x) => ({ w: WORDS.get(nfc(x.vi)), contrast: x.contrast })).filter((x) => x.w && !KNOWN.has(nfc(x.w.vi))).map((x) => ({ ...x.w, contrast: x.contrast }));
@@ -355,6 +356,7 @@ function startSession(kind, lesson, opts = {}) {
   }
   preload([
     ...(lesson?.situations || []).flatMap((x) => [x.vi, x.reply?.vi, x.replyMissed?.vi].filter(Boolean)),
+    ...((lesson?.situations || []).some((x) => x.clock) ? Array.from({ length: 24 }, (_, i) => clockWords((i >> 1) + 1, i % 2 ? 30 : 0)) : []),
     ...(lesson?.situations || []).flatMap((x) => Object.values(x.replies || {}).map((r) => r.vi)),
     ...(lesson?.dialogues || []).flatMap((d) => Object.values(d.check?.replies || {}).map((r) => r.vi)),
     ...(lesson?.dialogues || []).flatMap((d) => [...d.lines.map((l) => l.vi), d.check.answer]),

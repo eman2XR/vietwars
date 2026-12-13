@@ -811,6 +811,24 @@ textarea { width: 100%; padding: 12px; border-radius: var(--radius); border: 1px
 .match-tile.shake { animation: shake 0.3s ease; border-color: var(--bad, var(--accent)); }
 @media (max-width: 360px) { .match-tile { min-height: 56px; padding: 6px 8px; } .match-vi { font-size: 1.2rem; } .match-en .pic-wrap { display: none; } }
 
+/* Set the clock: an analog clock set with the hour buttons and the :00 or :30 switch; the readout plays the time set. */
+.clock-set { display: flex; flex-direction: column; align-items: center; gap: 10px; margin: 4px 0 12px; padding-bottom: 72px; }
+.clock-face { width: min(44vw, 200px, 24vh); height: auto; color: var(--ink); }
+.clock-rim { fill: var(--paper, var(--card)); stroke: var(--ink); stroke-width: 2.5; }
+.clock-tick { stroke: var(--ink); stroke-width: 1.2; stroke-linecap: round; }
+.clock-tick.major { stroke-width: 2.4; }
+.clock-num { fill: var(--muted, var(--ink)); font-family: var(--display); font-size: 9px; }
+.clock-hour { stroke: var(--ink); stroke-width: 5; stroke-linecap: round; }
+.clock-minute { stroke: var(--accent); stroke-width: 3; stroke-linecap: round; }
+.clock-pin { fill: var(--accent); }
+.clock-controls { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px 20px; }
+.clock-hours { display: flex; align-items: center; gap: 10px; }
+.clock-label { font-size: 0.85rem; color: var(--muted, var(--ink)); }
+.clock-mins { display: flex; gap: 6px; }
+.clock-m.on { border-color: var(--accent); background: var(--accent); color: var(--accent-ink); }
+.clock-read { min-height: 44px; padding: 4px 14px; border: 1px solid var(--rule); border-radius: 22px; background: none; color: inherit; font: inherit; font-size: 1.1rem; cursor: pointer; }
+.clock-digital { font-family: var(--display); color: var(--accent); }
+
 /* Mind the stall: items or banknotes tapped onto the tray, each tap adding one. */
 .tray { margin: 4px 0 12px; }
 .tray-items { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; }

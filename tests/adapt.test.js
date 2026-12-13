@@ -64,6 +64,21 @@ test('mix-ups come from wrong meanings picked in listening and reverse, most fre
   assert.equal(mixupsFor(history, W, due, { now, known: new Set(['đẹp']) }).length, 0, 'known words are left out');
 });
 
+test('a mix-up told apart in practice after its last confusion stops coming back; newest confusions first', () => {
+  const history = [
+    { finishedAt: '2026-12-01T10:00:00Z', events: [{ t: 'listen', w: 'nấu', ok: false, a: 'to want (to)' }, { t: 'listen', w: 'nấu', ok: false, a: 'to want (to)' }] },
+    { finishedAt: '2026-12-02T10:00:00Z', events: [{ t: 'listen', w: 'đói', ok: false, a: 'beautiful' }] },
+  ];
+  const now = Date.parse('2026-12-04T00:00:00Z');
+  assert.deepEqual(mixupsFor(history, W, [], { now }).map((p) => p.a.vi), ['đói', 'nấu'], 'the newest confusion first, not the most frequent');
+  const half = [...history, { finishedAt: '2026-12-03T10:00:00Z', events: [{ t: 'listen', w: 'nấu', ok: true, mixup: true }, { t: 'listen', w: 'muốn', ok: false, mixup: true }] }];
+  assert.equal(mixupsFor(half, W, [], { now }).length, 2, 'one word missed in practice: the pair stays');
+  const both = [...history, { finishedAt: '2026-12-03T10:00:00Z', events: [{ t: 'listen', w: 'nấu', ok: true, mixup: true }, { t: 'listen', w: 'muốn', ok: true, mixup: true }] }];
+  assert.deepEqual(mixupsFor(both, W, [], { now }).map((p) => p.a.vi), ['đói'], 'both told apart: settled');
+  const again = [...both, { finishedAt: '2026-12-03T12:00:00Z', events: [{ t: 'reverse', w: 'muốn', ok: false, a: 'nấu' }] }];
+  assert.equal(mixupsFor(again, W, [], { now }).length, 2, 'confused again after practice: back');
+});
+
 test('real life in a review: lines from played issues, missed ones first, none from the last review', () => {
   const lessons = [
     { id: 'a', situations: [{ vi: 'Ba nghìn.', options: ['3.000₫', '30.000₫'], answer: '3.000₫' }, { vi: 'Chào anh!', options: ['Hello', 'Bye'], answer: 'Hello' }, { vi: 'Hết rồi.', options: ['x', 'y'], answer: 'x' }] },
@@ -254,4 +269,12 @@ test('a review issue teaches no new words and brings back twenty: eight heard, f
   assert.equal(fitted.filter((s) => s.dueMatch).length, 3);
   for (const t of ['feature', 'dialogue', 'speed', 'results', 'feedback']) assert.ok(fitted.some((s) => s.type === t), t);
   assert.ok(fitted.find((s) => s.type === 'speed').pool.length >= 20, 'rush hour draws on the due words');
+});
+
+test('clock times are said with giờ and rưỡi, round the dial', async () => {
+  const { clockWords } = await import('../web/js/lesson.js');
+  assert.equal(clockWords(7, 30), 'bảy giờ rưỡi');
+  assert.equal(clockWords(12, 0), 'mười hai giờ');
+  assert.equal(clockWords(11, 30), 'mười một giờ rưỡi');
+  assert.equal(clockWords(13, 0), 'một giờ');
 });

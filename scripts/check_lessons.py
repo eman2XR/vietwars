@@ -149,6 +149,30 @@ def check_picture(r, where, spec):
         r.error(where, f"scene name must be one of {sorted(SCENE_NAMES)} (or add a scene to web/js/pictures.js)")
 
 
+CLOCK_HOURS = ["một", "hai", "ba", "bốn", "năm", "sáu", "bảy", "tám", "chín", "mười", "mười một", "mười hai"]
+# Every time Set the clock can show (clockWords in web/js/lesson.js): its readout plays them.
+CLOCK_TEXTS = [f"{h} giờ{r}" for h in CLOCK_HOURS for r in ("", " rưỡi")]
+
+
+def check_clock(r, where, sit):
+    """Set the clock: the learner sets an analog clock to the time heard (clock: {h: 1-12, m: 0 or 30})."""
+    clock = sit["clock"]
+    if sit.get("options") or sit.get("digits"):
+        r.error(where, "a clock question has no options or digits")
+    if not isinstance(clock.get("h"), int) or not 1 <= clock["h"] <= 12:
+        r.error(f"{where}.clock.h", "is the hour on the dial, 1 to 12")
+    if clock.get("m", 0) not in (0, 30):
+        r.error(f"{where}.clock.m", "is 0 or 30 (rưỡi)")
+    for key in ("reply", "replyMissed"):
+        if sit.get(key) is not None:
+            if not sit[key].get("vi") or not sit[key].get("en"):
+                r.error(f"{where}.{key}", "needs vi and en")
+            else:
+                check_text(r, f"{where}.{key}", sit[key]["vi"])
+    if len(str(clock.get("action", ""))) > 20:
+        r.error(f"{where}.clock.action", "keep the button label under 20 characters")
+
+
 def check_tray(r, where, sit):
     """Mind the stall: items tapped onto a tray, checked against exact counts (answer) or a total (sum)."""
     tray = sit["tray"]
@@ -269,6 +293,8 @@ def check_feature(r, lid, lesson, newest=False):
                 r.error(where, "saves is the đồng haggled off, a whole number")
         elif sit.get("tray") is not None:
             check_tray(r, where, sit)
+        elif sit.get("clock") is not None:
+            check_clock(r, where, sit)
         elif opts:
             if sit.get("map") is not None:
                 check_map(r, where, sit["map"], opts, sit.get("answer"))
@@ -465,6 +491,7 @@ def check_lesson(r, entry, lesson, earlier_words, audio, known_words, warmed=fro
         texts += [w["vi"] for w in lesson.get("warmup", [])]
         texts += [x["vi"] for x in lesson.get("situations", [])]
         texts += [it["vi"] for x in lesson.get("situations", []) for it in (x.get("tray") or {}).get("items", []) if it.get("vi")]
+        texts += CLOCK_TEXTS if any(x.get("clock") for x in lesson.get("situations", [])) else []
         texts += [r["vi"] for x in lesson.get("situations", []) for r in (x.get("reply"), x.get("replyMissed")) if r and r.get("vi")]
         texts += [r["vi"] for x in lesson.get("situations", []) + [d.get("check", {}) for d in lesson.get("dialogues", [])] for r in (x.get("replies") or {}).values() if r.get("vi")]
         texts += [line["vi"] for d in lesson.get("dialogues", []) for line in d.get("lines", [])]

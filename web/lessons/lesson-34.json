@@ -1,0 +1,268 @@
+{
+  "id": "lesson-34",
+  "number": 34,
+  "title": "Set the clock",
+  "vi": "Mấy giờ rồi?",
+  "theme": "review issue: no new words; a day by the clock, from breakfast at Bà's to dinner; hear a time and set the clock",
+  "intro": "Old words only: the ones slipping away come back in Pairs. Then a day by the clock: hear each time and set the hands.",
+  "reviewOnly": true,
+  "cover": {
+    "picture": {
+      "kind": "scene",
+      "name": "zodiac"
+    }
+  },
+  "feature": {
+    "kicker": "Old Vietnam",
+    "title": "The hour of the rat",
+    "dek": "Before clocks, the Vietnamese day had twelve hours, each as long as two of ours and each linked to an animal.",
+    "intro": "In old Vietnam, ask the time and you might hear giờ Tý or giờ Dậu. The day and night were cut into twelve hours, each two of ours long, named with the twelve earthly branches.",
+    "beats": [
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "clock"
+        },
+        "text": "Giờ Tý, the rat's hour, ran from 11 at night to 1 in the morning. Then came the buffalo, the tiger and the cat, on round the day, until noon fell in giờ Ngọ, the horse's hour, from 11 to 1."
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "chicken"
+        },
+        "text": "An old explanation ties each hour to its animal: giờ Dậu, 5 to 7 in the evening, is when the chickens go into the coop, and giờ Hợi, 9 to 11 at night, is when the pigs sleep most soundly."
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "age"
+        },
+        "text": "The same twelve signs name the years, and the fourth in Vietnam is the cat, Mão, where China has the rabbit. So if you were born in a Mão year, you are tuổi Mão: a cat."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Can Chi (Vietnamese)",
+        "url": "https://vi.wikipedia.org/wiki/Can_Chi"
+      },
+      {
+        "title": "Earthly Branches",
+        "url": "https://en.wikipedia.org/wiki/Earthly_Branches"
+      },
+      {
+        "title": "Vietnamese zodiac",
+        "url": "https://en.wikipedia.org/wiki/Vietnamese_zodiac"
+      }
+    ]
+  },
+  "words": [],
+  "mixups": [
+    [
+      "trả",
+      "tờ"
+    ],
+    [
+      "muộn",
+      "chỉ"
+    ]
+  ],
+  "combos": [],
+  "dialogues": [
+    {
+      "title": "Bedtime at Bà's",
+      "setting": "table",
+      "picture": {
+        "kind": "icon",
+        "name": "sleep"
+      },
+      "lines": [
+        {
+          "who": "Bà",
+          "vi": "Mấy giờ rồi cháu?",
+          "en": "What time is it, dear?"
+        },
+        {
+          "who": "You",
+          "vi": "Chín giờ rưỡi.",
+          "en": "Half past nine.",
+          "you": true
+        },
+        {
+          "who": "Bà",
+          "vi": "Muộn rồi! Sáng mai dậy mấy giờ?",
+          "en": "It's late! What time are you getting up tomorrow?"
+        }
+      ],
+      "check": {
+        "ask": "You get up at half past six. What do you say?",
+        "options": [
+          "Sáu giờ rưỡi.",
+          "Sáu giờ.",
+          "Bảy giờ rưỡi."
+        ],
+        "answer": "Sáu giờ rưỡi.",
+        "note": "Sáu giờ rưỡi: half past six. rưỡi after giờ is half past, as after trăm it is a half: trăm rưỡi, 150.",
+        "replies": {
+          "Sáu giờ rưỡi.": {
+            "who": "Bà",
+            "vi": "Ừ. Ngủ đi cháu!",
+            "en": "All right. Off to sleep, dear!"
+          },
+          "Sáu giờ.": {
+            "who": "Bà",
+            "vi": "Sáu giờ à? Ngủ đi cháu!",
+            "en": "Six? Off to sleep, dear!"
+          },
+          "Bảy giờ rưỡi.": {
+            "who": "Bà",
+            "vi": "Bảy giờ rưỡi à? Muộn quá!",
+            "en": "Half past seven? That's too late!"
+          }
+        }
+      }
+    }
+  ],
+  "situations": [
+    {
+      "chain": "day",
+      "who": "Bà, in the morning",
+      "picture": {
+        "kind": "icon",
+        "name": "getUp"
+      },
+      "say": "7:00",
+      "vi": "Bảy giờ.",
+      "accept": [
+        "Bảy giờ.",
+        "Bảy giờ!",
+        "Bảy giờ rồi.",
+        "Bảy giờ ạ.",
+        "Bảy giờ rồi ạ.",
+        "Bảy giờ rồi!"
+      ],
+      "en": "Seven o'clock.",
+      "ask": "Bà asks Mấy giờ rồi? (What time is it?) Tell her.",
+      "reply": {
+        "who": "Bà",
+        "vi": "Bảy giờ à? Muộn rồi! Dậy đi cháu!",
+        "en": "Seven? It's late! Up you get, dear!"
+      }
+    },
+    {
+      "chain": "day",
+      "who": "Bà",
+      "vi": "Tám giờ rưỡi đi chợ nhé!",
+      "en": "Off to the market at half past eight, all right?",
+      "ask": "When are you going to the market? Set the clock.",
+      "clock": {
+        "h": 8,
+        "m": 30
+      },
+      "note": "rưỡi after giờ: half past. Tám giờ rưỡi: 8:30.",
+      "reply": {
+        "who": "Bà",
+        "vi": "Ừ, tám giờ rưỡi nhé!",
+        "en": "That's it, half past eight!"
+      }
+    },
+    {
+      "chain": "day",
+      "who": "Your friend, on the phone",
+      "vi": "Mười một giờ rưỡi, gặp ở quán phở!",
+      "en": "Half past eleven, see you at the phở place!",
+      "ask": "When are you meeting? Set the clock.",
+      "clock": {
+        "h": 11,
+        "m": 30
+      },
+      "note": "mười một: eleven (mười hai is twelve). rưỡi: half past."
+    },
+    {
+      "chain": "day",
+      "who": "Your friend, at the phở place",
+      "picture": {
+        "kind": "scene",
+        "name": "phoStall"
+      },
+      "vi": "Sao muộn thế?",
+      "en": "How come you're so late?",
+      "ask": "Your friend looks up from her bowl. What does she say?",
+      "options": [
+        "Why are you late?",
+        "Why so early?",
+        "Is it late?",
+        "What time is it?"
+      ],
+      "answer": "Why are you late?",
+      "note": "sao: why, how come; level, not sáu (six), which rises. muộn: late. thế at the end: so."
+    },
+    {
+      "chain": "day",
+      "who": "You",
+      "picture": {
+        "kind": "icon",
+        "name": "late"
+      },
+      "say": "Sorry, I'm late!",
+      "vi": "Xin lỗi, đến muộn!",
+      "accept": [
+        "Xin lỗi, đến muộn!",
+        "Xin lỗi, đến muộn.",
+        "Xin lỗi, mình đến muộn.",
+        "Xin lỗi, mình đến muộn!",
+        "Xin lỗi, muộn rồi!",
+        "Xin lỗi nhé, đến muộn!",
+        "Xin lỗi, đến muộn quá!",
+        "Xin lỗi, muộn quá!"
+      ],
+      "en": "Sorry, I'm late!",
+      "ask": "Say it out loud: sorry first, then arriving late.",
+      "reply": {
+        "who": "Friend",
+        "vi": "Không sao! Ăn đi!",
+        "en": "No problem! Go on, eat!"
+      }
+    },
+    {
+      "chain": "day",
+      "who": "Your friend, when the bill comes",
+      "picture": {
+        "kind": "icon",
+        "name": "pay"
+      },
+      "vi": "Mình trả!",
+      "en": "I'll pay!",
+      "ask": "What does your friend say?",
+      "options": [
+        "I'll pay!",
+        "You pay!",
+        "It's late!"
+      ],
+      "answer": "I'll pay!",
+      "note": "trả: to pay. Mình trả: I'll pay (mình: I, with friends). Often one friend pays the whole bill and the other pays next time."
+    },
+    {
+      "chain": "day",
+      "who": "Bà, on the phone",
+      "vi": "Bảy giờ về ăn cơm nhé!",
+      "en": "Home for dinner at seven, all right?",
+      "ask": "When is dinner? Set the clock.",
+      "clock": {
+        "h": 7,
+        "m": 0
+      },
+      "note": "Bảy giờ: seven. The same words for seven in the morning and seven in the evening."
+    }
+  ],
+  "challenge": {
+    "title": "Street challenge",
+    "text": "Ask a friend the time today: Mấy giờ rồi? (What time is it?) Listen for giờ and, if it comes, rưỡi (half past). And if you are late to meet them: Xin lỗi, đến muộn! (Sorry, I'm late!)"
+  },
+  "stamp": {
+    "label": "Giờ Tý",
+    "picture": {
+      "kind": "icon",
+      "name": "clock"
+    }
+  }
+}

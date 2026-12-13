@@ -333,6 +333,13 @@ const PART_SIZE = 8;
 const MAX_SPELL = 3;
 
 // Builds an issue. More than eight new words are split into two parts, each met and practised on its own, before the shared finale.
+// A clock time as said in Hà Nội: the hour, giờ, and rưỡi for half past (Bảy giờ rưỡi = 7:30). Used by Set the clock
+// and by make_audio.py's list of clock clips (CLOCK_TEXTS there must match).
+const HOURS = ['một', 'hai', 'ba', 'bốn', 'năm', 'sáu', 'bảy', 'tám', 'chín', 'mười', 'mười một', 'mười hai'];
+export function clockWords(h, m) {
+  return `${HOURS[(((h - 1) % 12) + 12) % 12]} giờ${m ? ' rưỡi' : ''}`;
+}
+
 export function lessonSteps(lesson, { review = [], warmup = [], mixups = [], due = [], spell = [], match = [] } = {}) {
   const words = lesson.words;
   const steps = [{ type: 'feature' }];
@@ -985,6 +992,80 @@ export function runSession(root, session, onDone, onQuit) {
     });
   }
 
+  // Set the clock (issue 34): the learner hears a time and sets an analog clock to it with the hour − and + buttons and
+  // the :00 or :30 switch (`clock`: { h: 1-12, m: 0 or 30 }). The readout under the clock says the time set in
+  // Vietnamese and plays it when tapped, so the learner can check it against what they heard. Hours count round the
+  // dial, so a time of day and its evening twin are the same answer. The clock never starts at the answer.
+  function clockExercise(sit) {
+    const want = { h: ((sit.clock.h - 1) % 12) + 1, m: sit.clock.m ? 30 : 0 };
+    const cur = { h: want.h === 3 ? 9 : 3, m: 0 };
+    const said = (t) => clockWords(t.h, t.m);
+    const digital = (t) => `${t.h}:${t.m ? '30' : '00'}`;
+    stage.innerHTML = `
+      <div class="kicker">Set the clock${sit.who ? ` · ${esc(sit.who)}` : ''}</div>
+      ${listenTop(sit.vi)}
+      <h2 class="quiz-q">${esc(sit.ask)}</h2>
+      <div class="clock-set">
+        <svg class="clock-face" viewBox="0 0 100 100" role="img" aria-label="Clock">
+          <circle class="clock-rim" cx="50" cy="50" r="45"></circle>
+          ${Array.from({ length: 12 }, (_, i) => `<line class="clock-tick${i % 3 ? '' : ' major'}" x1="50" y1="${i % 3 ? 9 : 8}" x2="50" y2="${i % 3 ? 13 : 16}" transform="rotate(${i * 30} 50 50)"></line>`).join('')}
+          ${[12, 3, 9].map((n, i) => `<text class="clock-num" x="${[50, 79, 21][i]}" y="${[26, 53.5, 53.5][i]}" text-anchor="middle">${n}</text>`).join('')}
+          <line class="clock-hour" x1="50" y1="50" x2="50" y2="28"></line>
+          <line class="clock-minute" x1="50" y1="50" x2="50" y2="15"></line>
+          <circle class="clock-pin" cx="50" cy="50" r="3"></circle>
+        </svg>
+        <div class="clock-controls">
+          <div class="clock-hours"><button type="button" class="tray-step clock-minus" aria-label="One hour back">−</button><span class="clock-label">hour</span><button type="button" class="tray-step tray-plus clock-plus" aria-label="One hour on">+</button></div>
+          <div class="clock-mins" role="group" aria-label="Minutes"><button type="button" class="btn ghost small clock-m" data-m="0">:00</button><button type="button" class="btn ghost small clock-m" data-m="30">:30 rưỡi</button></div>
+        </div>
+        <button type="button" class="clock-read" aria-label="Hear the time set"><span class="clock-digital"></span> <span class="vi clock-vi"></span></button>
+      </div>
+      <div class="feedback-slot"></div>
+      ${footer(`<button type="button" class="btn primary" data-act="serve">${esc(sit.clock.action || 'Set')}</button>`)}`;
+    play(sit.vi);
+    const show = () => {
+      stage.querySelector('.clock-hour').setAttribute('transform', `rotate(${(cur.h % 12) * 30 + cur.m / 2} 50 50)`);
+      stage.querySelector('.clock-minute').setAttribute('transform', `rotate(${cur.m * 6} 50 50)`);
+      stage.querySelector('.clock-digital').textContent = digital(cur);
+      stage.querySelector('.clock-vi').innerHTML = colorize(said(cur));
+      stage.querySelectorAll('.clock-m').forEach((b) => b.classList.toggle('on', Number(b.dataset.m) === cur.m));
+    };
+    const step = (d) => {
+      if (S.answered) return;
+      cur.h = ((cur.h - 1 + d + 12) % 12) + 1;
+      show();
+    };
+    stage.querySelector('.clock-minus').addEventListener('click', () => step(-1));
+    stage.querySelector('.clock-plus').addEventListener('click', () => step(1));
+    stage.querySelectorAll('.clock-m').forEach((b) =>
+      b.addEventListener('click', () => {
+        if (S.answered) return;
+        cur.m = Number(b.dataset.m);
+        show();
+      }),
+    );
+    stage.querySelector('.clock-read').addEventListener('click', () => play(said(cur)));
+    show();
+    stage.querySelector('[data-act=serve]').addEventListener('click', () => {
+      if (S.answered) return;
+      S.answered = true;
+      const ok = cur.h === want.h && cur.m === want.m;
+      S.situations.total += 1;
+      if (ok) S.situations.correct += 1;
+      record({ t: 'situation', w: sit.vi, ok, a: digital(cur), clock: true });
+      flash(ok);
+      if (ok) right();
+      else wrong();
+      stage.querySelectorAll('.clock-controls button').forEach((b) => (b.disabled = true));
+      const reply = ok ? sit.reply : sit.replyMissed || null;
+      stage.querySelector('.feedback-slot').innerHTML = `<div class="verdict ${ok ? 'ok' : 'no'}">${ok ? 'Right' : 'It was'}: ${esc(digital(want))} <span class="vi">${colorize(said(want))}</span></div>
+        ${reply ? `<div class="say-reply"><span class="who">${esc(reply.who || '')}</span> <span class="vi">${gl(reply.vi)}</span> ${sayButton(reply.vi, 'Play')}<span class="en">${esc(reply.en || '')}</span></div>` : ''}
+        <div class="answer-box transcript"><div class="label">What was said</div><div class="vi transcript-vi">${gl(sit.vi)}</div><div class="transcript-en">${esc(sit.en)}</div><div class="row">${sayButton(sit.vi, 'Hear it again')} ${sayButton(sit.vi, 'Slow', 'slow')}</div>${sit.note ? `<p class="note">${esc(sit.note)}</p>` : ''}</div>`;
+      if (reply) play(reply.vi);
+      showNext();
+    });
+  }
+
   // Two endings: an option can carry its own reply (`replies`, keyed by the option's text), shown and played after the
   // learner picks it, right or wrong, so every choice gets an answer.
   function replyTo(replies, chosen) {
@@ -1462,6 +1543,7 @@ export function runSession(root, session, onDone, onQuit) {
     situation(step) {
       const sit = step.word;
       if (sit.tray) return trayExercise(sit);
+      if (sit.clock) return clockExercise(sit);
       const digits = !sit.options && sit.digits;
       // Options are shuffled each time, so the answer's position gives nothing away.
       const map = Boolean(sit.map && sit.options);

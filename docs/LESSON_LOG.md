@@ -2,6 +2,16 @@
 
 Why each lesson was planned the way it was, newest first. Written by the `/next-lesson` skill.
 
+## 2026-12-12: Issue 34, review issue with a new game, Set the clock ("The hour of the rat")
+
+- Data: issue 33, 72% first try, Just right, fun Good, story Interesting, 7.6 active minutes; who-said-it 5 of 6, the tray right, Pairs 8 of 12. Misses: trả heard as "to need", tờ as "why", tuổi typed tuoy, muộn and chỉ taken for each other in Pairs, tìm for chỉ, sao for tìm. Hardest: tuổi, trả, tờ, muộn, tìm, chỉ, sao. Note: "the mixups always bring the same ones i already know like need and soup." 70 of 141 words due: another review issue.
+- What changes and why:
+  - Mix-ups (the note): `mixupsFor` ranked pairs by all-time count and never looked at practice, so cần/này came back in every issue since 12-07 though the learner got it right four times running. A pair now retires once both words are told apart in mix-up practice after its last confusion, newest confusions come first, and a review issue adds at most one automatic pair, none sharing a word with the lesson's. The lesson's pairs are trả/tờ (the two weakest, both heard as tuổi) and muộn/chỉ (confused both ways in issue 33). To beat: no mix-up miss on trả, tờ, muộn or chỉ, and no note about repeats.
+  - New headline format, Set the clock (engine: `clock` on situations): hear a time and set an analog clock (hour − and +, :00 or :30 rưỡi); the readout speaks the time set. Times picked so the scene does not give them away (11:30 lunch, 7:00 dinner, 8:30 market), mười một against mười hai. rưỡi comes back in a new use (giờ rưỡi, half past; met with prices). To beat: clocks 3 of 3, fun Good or better.
+  - The weak words carry the scenes: muộn and sao (Sao muộn thế?, Xin lỗi, đến muộn!), trả (Mình trả!), dậy, giờ. No combos (two gave real-life answers away). Remember cues rewritten for tuổi, trả, tờ, muộn and chỉ, each against the word it was taken for.
+- Story (sources: vi Can Chi, en Earthly Branches, en Vietnamese zodiac): the twelve old two-hour hours named with the earthly branches and linked to animals (giờ Tý 23–1, giờ Ngọ at noon), the folk reasons (chickens into the coop at giờ Dậu, pigs sleeping soundest at giờ Hợi), and the cat for Mão, so tuổi Mão is a cat. Cover `zodiac` (issue 24's), beat icons clock, chicken, age.
+- Reviews: the Vietnamese reviewer fixed the tuổi and tờ cues (tuổi has the ô; ơ is long), Bà's first line (in the morning, not at breakfast), added nhé to Bà's market line and a confirming reply; the fact-check made the hours "linked to" animals, dropped "a century ago", said tuổi Mão, and softened the bill custom; the design review removed the combos that taught two answers word for word, the give-away picture and options on Sao muộn thế?, moved the guessable 12:00 and 6:00 clocks, and capped the automatic mix-ups.
+
 ## 2026-12-12: Issue 33, review issue with a new interaction, Who said it? ("The gate that still stands")
 
 - Data: issue 32, 84% first try, fun Fun, story Interesting, 7.4 active minutes; note: "I like the different interactions, keep adding more." All three tray screens failed: a tap both played and added an item, so listening filled the tray. Misses: người heard as tìm, cần typed canh, nào typed nau, the combo Không bớt! heard as How old?. 87 words due: another review issue. The owner asked for a new lesson.

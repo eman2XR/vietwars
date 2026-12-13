@@ -24,6 +24,11 @@ def nfc(s):
     return unicodedata.normalize("NFC", s).strip()
 
 
+CLOCK_HOURS = ["một", "hai", "ba", "bốn", "năm", "sáu", "bảy", "tám", "chín", "mười", "mười một", "mười hai"]
+# Every time Set the clock can show (clockWords in web/js/lesson.js): its readout plays them.
+CLOCK_TEXTS = [f"{h} giờ{r}" for h in CLOCK_HOURS for r in ("", " rưỡi")]
+
+
 def lesson_texts(lesson):
     texts = []
     for w in lesson.get("words", []):
@@ -36,6 +41,8 @@ def lesson_texts(lesson):
     texts.extend(c["vi"] for c in lesson.get("combos", []))
     texts.extend(x["vi"] for x in lesson.get("situations", []))
     texts.extend(it["vi"] for x in lesson.get("situations", []) for it in (x.get("tray") or {}).get("items", []))
+    if any(x.get("clock") for x in lesson.get("situations", [])):
+        texts.extend(CLOCK_TEXTS)
     texts.extend([r["vi"] for x in lesson.get("situations", []) for r in (x.get("reply"), x.get("replyMissed")) if r and r.get("vi")])
     texts.extend([r["vi"] for x in lesson.get("situations", []) + [d.get("check", {}) for d in lesson.get("dialogues", [])] for r in (x.get("replies") or {}).values() if r.get("vi")])
     for d in lesson.get("dialogues", []):
