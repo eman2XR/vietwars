@@ -471,14 +471,16 @@ function home() {
   const current = LESSONS[currentIdx];
   const done = states.filter((s) => s === 'done').length;
   const f = current?.feature || {};
-  const meta = current ? [current.words.length ? `${current.words.length} new words` : 'Review issue', current.quiz?.length ? `${current.quiz.length}-question quiz` : '', 'Rush hour'].filter(Boolean).join(' · ') : '';
+  const comingBack = due.length && current && lessonState(currentIdx, p) === 'open' ? `brings back ${Math.min(due.length, current.reviewOnly ? DUE_IN_REVIEW_ISSUE : DUE_IN_ISSUE)} of your ${due.length} due words` : '';
+  const meta = current ? [current.words.length ? `${current.words.length} new words` : 'Review issue', current.quiz?.length ? `${current.quiz.length}-question quiz` : '', comingBack, 'Rush hour'].filter(Boolean).join(' · ') : '';
   const place = savedPlace(current);
   const notice = store.settings().notice;
   if (notice) store.saveSettings({ ...store.settings(), notice: null });
 
   let reviewHTML;
   const waiting = current && states[currentIdx] === 'open';
-  if (due.length && waiting) reviewHTML = `<p class="review-line"><b>${due.length} words due</b> · they come back inside issue ${current.number}</p>`;
+  // While an issue is waiting its due words come back inside it, so there is nothing to tap here: the cover says so.
+  if (due.length && waiting) reviewHTML = '';
   else if (due.length > ROUND) reviewHTML = `<div class="review-text"><div class="label">Review desk</div><p><b>${due.length} words</b> due today. Reviews go in rounds of ${ROUND}, weakest first: do one now, the next one later.</p></div><a class="btn primary small" href="#/review">Review ${ROUND}</a>`;
   else if (due.length) reviewHTML = `<div class="review-text"><div class="label">Review desk</div><p><b>${due.length} word${due.length === 1 ? '' : 's'}</b> due today, before they fade.</p></div><a class="btn primary small" href="#/review">Review</a>`;
   else if (nd) reviewHTML = `<p class="review-line">Reviews all caught up · next ${esc(relative(nd))}</p>`;
