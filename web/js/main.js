@@ -484,20 +484,16 @@ function home() {
   else if (nd) reviewHTML = `<p class="review-line">Reviews all caught up · next ${esc(relative(nd))}</p>`;
   else reviewHTML = '';
 
-  // The passport shows the newest stamps and the issues list the newest issues; the rest fold away (the learner,
-  // 2026-12-13: the home page was "getting out of hand" at 34 issues).
-  const stampSlot = (l) => {
-    const lp = p.lessons[l.id];
-    return `<a class="passport-slot" href="#/lesson/${esc(l.id)}" aria-label="${esc(l.title)}">${stampHTML(l, lp?.attempts ? lp.grade || 'complete' : '', lp?.first ? shortDate(lp.first) : '')}</a>`;
-  };
-  const recentStamps = LESSONS.slice(-5);
-  const olderStamps = LESSONS.slice(0, -5);
+  // One list of issues, each with its stamp (the passport), newest first; older issues fold away (the learner,
+  // 2026-12-13: the home page was "getting out of hand", and stamps and issues listed the same things twice).
   const issueRow = (i) => {
     const l = LESSONS[i];
     const st = states[i];
     const lp = p.lessons[l.id];
+    const grade = lp?.attempts ? lp.grade || 'complete' : '';
     const status = { done: `${Math.round((lp?.best || 0) * 100)}%`, open: 'New', locked: 'Later' }[st];
-    const inner = `<span class="issue-num">${esc(l.number)}</span><span class="issue-body"><span class="issue-title">${esc(l.feature?.title || l.title)}</span><span class="vi issue-vi">${colorize(l.vi)}</span></span><span class="issue-status">${esc(status)}</span>`;
+    const when = st === 'done' && lp?.first ? `<small>${esc(new Date(lp.first).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }))}</small>` : '';
+    const inner = `<span class="issue-stamp">${stampHTML(l, grade)}</span><span class="issue-body"><span class="issue-title">${esc(l.feature?.title || l.title)}</span><span class="issue-sub">No. ${esc(l.number)} · <span class="vi">${colorize(l.vi)}</span></span></span><span class="issue-status">${esc(status)}${when}</span>`;
     return st === 'locked' ? `<div class="issue status-locked">${inner}</div>` : `<a class="issue status-${st}" href="#/lesson/${esc(l.id)}">${inner}</a>`;
   };
   const newestFirst = LESSONS.map((_, i) => i).reverse();
@@ -536,13 +532,7 @@ function home() {
       ${MILESTONES.length ? rankLine(ms) : ''}
       ${reviewHTML ? `<section class="review-card ${due.length ? 'is-due' : ''}">${reviewHTML}</section>` : ''}
       ${outbox ? `<div class="outbox-note">${outbox} result${outbox === 1 ? '' : 's'} not sent yet. <a href="#/settings">Send</a></div>` : ''}
-      <h2 class="section-title">Passport <small>${done} stamp${done === 1 ? '' : 's'}</small></h2>
-      <div class="passport">
-        ${recentStamps.map(stampSlot).join('')}
-        <div class="passport-slot future"><div class="stamp empty"><div class="stamp-inner"><div class="stamp-num">Next</div><div class="stamp-label">Written from your results</div></div></div></div>
-      </div>
-      ${olderStamps.length ? `<details class="more"><summary>All ${LESSONS.length} stamps</summary><div class="passport">${olderStamps.map(stampSlot).join('')}</div></details>` : ''}
-      <h2 class="section-title">All issues</h2>
+      <h2 class="section-title">Issues <small>${done} stamp${done === 1 ? '' : 's'} in your passport</small></h2>
       <div class="issues compact">${newestFirst.slice(0, 5).map(issueRow).join('')}</div>
       ${newestFirst.length > 5 ? `<details class="more"><summary>Earlier issues (${newestFirst.length - 5})</summary><div class="issues compact">${newestFirst.slice(5).map(issueRow).join('')}</div></details>` : ''}
       <div class="row links"><a class="text-link" href="#/words">Your words</a><a class="text-link" href="#/milestones">Milestones</a><a class="text-link" href="#/settings">Style and settings</a></div>

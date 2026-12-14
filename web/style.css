@@ -311,8 +311,6 @@ a { color: var(--accent); }
 }
 
 /* Passport and stamps */
-.passport { display: grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 14px; }
-.passport-slot { text-decoration: none; color: var(--ink); display: flex; justify-content: center; }
 .stamp {
   position: relative; width: 104px; padding: 6px;
   background: radial-gradient(circle at center, transparent 3px, var(--card) 3.4px) -6px -6px / 11px 11px;
@@ -334,32 +332,28 @@ a { color: var(--accent); }
   background: color-mix(in srgb, var(--card) 70%, transparent);
 }
 .stamp.grade-distinction .postmark { border-color: var(--gold); color: var(--gold); }
-.passport-slot.future .stamp-inner { justify-content: center; gap: 8px; }
-.passport-slot.future .stamp-label { font-family: var(--sans); font-size: 0.75rem; font-weight: 500; color: var(--muted); }
 
 /* Issues list */
 .issues { display: grid; gap: 0; }
 .issue { display: grid; grid-template-columns: 112px 1fr; gap: 16px; align-items: center; padding: 14px 0; border-bottom: 1px solid var(--rule); text-decoration: none; color: var(--ink); }
-.issue-art { margin: 0; aspect-ratio: 400 / 250; background: var(--soft); border: 1px solid var(--rule); }
-.issue-art .pic { width: 100%; height: 100%; }
-.issue h3 { font-family: var(--display); font-weight: 600; font-size: 1.2rem; line-height: 1.2; margin: 0 0 4px; }
-.issue p { margin: 0; color: var(--muted); font-size: 0.92rem; }
-.issue .kicker { margin-bottom: 2px; }
 .issue.status-locked { opacity: 0.5; }
-/* Compact home lists: one line per issue, and folded sections for older stamps and issues. */
-.issues.compact .issue { grid-template-columns: 2.2em 1fr auto; gap: 10px; min-height: 52px; padding: 8px 0; }
-.issue-num { font-family: var(--display); color: var(--accent); font-size: 1.05rem; text-align: right; }
+/* Home: one compact list of issues, each led by a small copy of its stamp; older issues fold away. */
+.issues.compact .issue { grid-template-columns: 52px 1fr auto; gap: 12px; min-height: 64px; padding: 8px 0; }
+.issue-stamp .stamp { width: 52px; padding: 3px; background-size: 7px 7px; background-position: -4px -4px; }
+.issue-stamp .stamp-inner { min-height: 0; padding: 3px; }
+.issue-stamp .stamp-art { height: 38px; }
+.issue-stamp .stamp-label, .issue-stamp .stamp-num { display: none; }
 .issue-body { display: flex; flex-direction: column; min-width: 0; }
 .issue-title { font-family: var(--display); font-weight: 600; font-size: 1.02rem; line-height: 1.2; }
-.issue-vi { font-size: 0.88rem; color: var(--muted); }
-.issue-status { font-size: 0.85rem; color: var(--muted); white-space: nowrap; }
+.issue-sub { font-size: 0.85rem; color: var(--muted); }
+.issue-status { display: flex; flex-direction: column; align-items: flex-end; font-size: 0.9rem; color: var(--ink); white-space: nowrap; }
+.issue-status small { font-size: 0.75rem; color: var(--muted); }
 .issue.status-open .issue-status { color: var(--accent); font-weight: 600; }
 details.more { margin-top: 6px; }
 details.more > summary { min-height: 44px; display: flex; align-items: center; justify-content: center; cursor: pointer; color: var(--accent); font-weight: 600; font-size: 0.92rem; list-style: none; }
 details.more > summary::-webkit-details-marker { display: none; }
 details.more > summary::after { content: ' +'; white-space: pre; }
 details.more[open] > summary::after { content: ' −'; }
-details.more .passport { margin-top: 8px; }
 .section-title small { font-family: var(--sans); font-size: 0.75rem; font-weight: 500; color: var(--muted); letter-spacing: 0; text-transform: none; margin-left: 6px; }
 .review-line { margin: 0; font-size: 0.95rem; }
 .milestone-news.compact { display: flex; align-items: center; gap: 8px; padding: 6px 6px 6px 14px; border-width: 1px; }
