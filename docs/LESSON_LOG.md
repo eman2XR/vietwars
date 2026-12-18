@@ -2,6 +2,10 @@
 
 Why each lesson was planned the way it was, newest first. Written by the `/next-lesson` skill.
 
+## 2026-12-18: Progress review and issue 35 plan
+
+Synced both lesson-34 attempts (51 sessions total). See `learner/REVIEW.md`: 112/141 words reach the recognition threshold, but repeated sentence/word-order failures remain beneath 92–96% word-drill scores. Next: review-only "Meet me at the café", prioritising nghe/người, muộn in context and đến–muộn order. No new lesson published in this review; known list unchanged.
+
 ## 2026-12-12: Issue 34, review issue with a new game, Set the clock ("The hour of the rat")
 
 - Data: issue 33, 72% first try, Just right, fun Good, story Interesting, 7.6 active minutes; who-said-it 5 of 6, the tray right, Pairs 8 of 12. Misses: trả heard as "to need", tờ as "why", tuổi typed tuoy, muộn and chỉ taken for each other in Pairs, tìm for chỉ, sao for tìm. Hardest: tuổi, trả, tờ, muộn, tìm, chỉ, sao. Note: "the mixups always bring the same ones i already know like need and soup." 70 of 141 words due: another review issue.

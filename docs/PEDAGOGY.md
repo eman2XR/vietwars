@@ -116,6 +116,14 @@ Fun was "Good" in issues 3 to 5, 9 (the haggle) and 11 (... quá! reactions), an
 
 ## Using the data
 
+### Recognition is not conversation (review of 2026-12-18)
+
+- Read `learner/REVIEW.md` before planning. Headline `firstTryAccuracy` scores word drills only; it excludes situations, say and dialogue. Report them separately. A high score on a repeated issue is not proof of transfer or independent speaking.
+- Prioritise a fresh confusion or the same short message missed on two dates over old error totals. Correct isolated words can fail in sentences (muộn); teach the smallest useful chunk and check it in another scene after a delay. A recent miss matters even when rolling meaning is 0.8 (nghe).
+- Meaning retrieval, word order and tone/letter marks are different targets. Keep lenient typing and shortest functional lines. Tone-variant tile errors do not establish meaning failure. Pair matching and tiles support learning; they do not measure uncued speech.
+- Keep review-only lessons for now, including issue 35. A due date is not a diagnosis of forgetting. After three distinct consolidation issues, review functional performance and discuss a small new-word trial rather than relying solely on a backlog below 20; until that review, the current no-new-words rule applies.
+- Respect the approved 50% local audio speed; later faster-listening trials should be optional. Preserve pitch and allow enough time for longer clips. Record speed changes before comparing listening latency or claiming fluent street listening.
+
 `learner/SUMMARY.md` has a **Where the learner struggles** table (struggle score from failed first tries, slow answers, hints, replays and revealed answers), accuracy and speed by **exercise type**, time per phase, long pauses, unfinished attempts, tone and meaning confusions, and every feedback note. Plan from it: review the highest-struggle words, give them new hooks or pictures, and lean on the exercise types that work (listening and real life) when another type is failing.
 
 ## Writing an issue

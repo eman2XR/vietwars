@@ -1,0 +1,957 @@
+{
+ "schema": 3,
+ "resultId": "d5b33ebe-4e75-455b-98d1-91d76ae3aef6",
+ "kind": "lesson",
+ "lessonId": "lesson-34",
+ "lessonTitle": "Set the clock",
+ "appVersion": "5",
+ "style": "paper",
+ "device": "Mac",
+ "startedAt": "2026-12-18T00:26:15.933Z",
+ "finishedAt": "2026-12-18T00:32:19.053Z",
+ "durationSec": 363,
+ "activeSec": 320,
+ "summary": {
+  "firstTryAccuracy": 0.92,
+  "exercises": 26,
+  "bestStreak": 22,
+  "grade": "distinction",
+  "speedScore": 380,
+  "speedAnswered": 12,
+  "speedCorrect": 11,
+  "bestCombo": 9
+ },
+ "article": {
+  "readSec": 2,
+  "factsShown": 0
+ },
+ "quiz": null,
+ "situations": {
+  "correct": 5,
+  "total": 7
+ },
+ "dialogues": {
+  "correct": 1,
+  "total": 1
+ },
+ "timing": {
+  "drills": 184,
+  "conversation": 22,
+  "reallife": 91,
+  "rush": 30,
+  "article": 2,
+  "pauses": 0,
+  "longestPauseSec": 28
+ },
+ "toneMarks": "relaxed",
+ "words": [
+  {
+   "vi": "sao",
+   "en": "why; how come",
+   "failures": 0,
+   "timeSec": 9,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "perfect"
+   },
+   "attempts": 2,
+   "msMedian": 5309,
+   "known": false
+  },
+  {
+   "vi": "tuổi",
+   "en": "age, years old; the animal of your birth year",
+   "failures": 0,
+   "timeSec": 8,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "marks"
+   },
+   "attempts": 2,
+   "msMedian": 4250,
+   "known": false
+  },
+  {
+   "vi": "trả",
+   "en": "to pay; to give back",
+   "failures": 0,
+   "timeSec": 7,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 2,
+   "msMedian": 5584,
+   "known": false
+  },
+  {
+   "vi": "tờ",
+   "en": "a sheet; the word for counting banknotes and newspapers",
+   "failures": 0,
+   "timeSec": 16,
+   "replays": 5,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "marks"
+   },
+   "attempts": 3,
+   "msMedian": 3071,
+   "known": false
+  },
+  {
+   "vi": "muộn",
+   "en": "late",
+   "failures": 1,
+   "timeSec": 6,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 2,
+   "msMedian": 3089,
+   "known": false
+  },
+  {
+   "vi": "tìm",
+   "en": "to look for, to search",
+   "failures": 0,
+   "timeSec": 4,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 4068,
+   "known": false
+  },
+  {
+   "vi": "chỉ",
+   "en": "only, just",
+   "failures": 0,
+   "timeSec": 16,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "tone"
+   },
+   "attempts": 5,
+   "msMedian": 2543,
+   "known": false
+  },
+  {
+   "vi": "cân",
+   "en": "a kilo; also: scale, to weigh",
+   "failures": 0,
+   "timeSec": 2,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 1987,
+   "known": false
+  },
+  {
+   "vi": "nhăm",
+   "en": "five after the tens, a casual spoken form of lăm (as in 25)",
+   "failures": 0,
+   "timeSec": 2,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 2454,
+   "known": false
+  },
+  {
+   "vi": "nấu",
+   "en": "to cook",
+   "failures": 0,
+   "timeSec": 6,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 6083,
+   "known": false
+  },
+  {
+   "vi": "thích",
+   "en": "to like",
+   "failures": 0,
+   "timeSec": 7,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 7419,
+   "known": false
+  },
+  {
+   "vi": "cần",
+   "en": "to need",
+   "failures": 0,
+   "timeSec": 9,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 8516,
+   "known": false
+  },
+  {
+   "vi": "nào",
+   "en": "which",
+   "failures": 0,
+   "timeSec": 9,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 8946,
+   "known": false
+  },
+  {
+   "vi": "to",
+   "en": "big",
+   "failures": 0,
+   "timeSec": 12,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 11699,
+   "known": false
+  },
+  {
+   "vi": "ngồi",
+   "en": "to sit",
+   "failures": 0,
+   "timeSec": 17,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 16718,
+   "known": false
+  },
+  {
+   "vi": "xe",
+   "en": "a vehicle (motorbike, car, bus)",
+   "failures": 0,
+   "timeSec": 18,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 17768,
+   "known": false
+  },
+  {
+   "vi": "giá",
+   "en": "a price",
+   "failures": 0,
+   "timeSec": 2,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 1986,
+   "known": false
+  },
+  {
+   "vi": "dậy",
+   "en": "to get up, to wake up",
+   "failures": 0,
+   "timeSec": 5,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 5229,
+   "known": false
+  },
+  {
+   "vi": "nghe",
+   "en": "to hear, to listen",
+   "failures": 1,
+   "timeSec": 7,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "reverse": false
+   },
+   "attempts": 1,
+   "msMedian": 6968,
+   "known": false
+  },
+  {
+   "vi": "người",
+   "en": "a person; people",
+   "failures": 1,
+   "timeSec": 7,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "reverse": false
+   },
+   "attempts": 1,
+   "msMedian": 6969,
+   "known": false
+  }
+ ],
+ "warmup": [],
+ "toneConfusions": [],
+ "meaningConfusions": [
+  {
+   "target": "muộn",
+   "chose": "only, just",
+   "t": "listen"
+  },
+  {
+   "target": "muộn",
+   "chose": "which",
+   "t": "speed"
+  }
+ ],
+ "typed": [
+  {
+   "target": "chỉ",
+   "answer": "chi",
+   "grade": "tone",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1776,
+   "dictation": true
+  },
+  {
+   "target": "chỉ",
+   "answer": "chi",
+   "grade": "tone",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 5225,
+   "dictation": true
+  },
+  {
+   "target": "chỉ",
+   "answer": "chi",
+   "grade": "tone",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1682,
+   "dictation": true
+  },
+  {
+   "target": "sao",
+   "answer": "sao",
+   "grade": "perfect",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1711,
+   "dictation": true
+  },
+  {
+   "target": "tuổi",
+   "answer": "tuoi",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1877,
+   "deletes": 1
+  },
+  {
+   "target": "tờ",
+   "answer": "to",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1687,
+   "dictation": true
+  }
+ ],
+ "feedback": {
+  "difficulty": "Just right",
+  "fun": "Good",
+  "article": "Interesting",
+  "hardest": [
+   "nghe",
+   "người"
+  ],
+  "wantNext": null,
+  "note": null
+ },
+ "events": [
+  {
+   "t": "listen",
+   "w": "tờ",
+   "ok": true,
+   "a": "a sheet; the word for counting banknotes and newspapers",
+   "ms": 9836,
+   "plays": 5
+  },
+  {
+   "t": "listen",
+   "w": "chỉ",
+   "ok": true,
+   "a": "only, just",
+   "ms": 1837
+  },
+  {
+   "t": "listen",
+   "w": "tìm",
+   "ok": true,
+   "a": "to look for, to search",
+   "ms": 4068
+  },
+  {
+   "t": "listen",
+   "w": "muộn",
+   "ok": true,
+   "a": "late",
+   "ms": 3089
+  },
+  {
+   "t": "listen",
+   "w": "trả",
+   "ok": true,
+   "a": "to pay; to give back",
+   "ms": 5584,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "cân",
+   "ok": true,
+   "a": "a kilo; also: scale, to weigh",
+   "ms": 1987
+  },
+  {
+   "t": "listen",
+   "w": "tuổi",
+   "ok": true,
+   "a": "age, years old; the animal of your birth year",
+   "ms": 4095
+  },
+  {
+   "t": "listen",
+   "w": "sao",
+   "ok": true,
+   "a": "why; how come",
+   "ms": 5309
+  },
+  {
+   "t": "type",
+   "w": "chỉ",
+   "ok": true,
+   "g": "tone",
+   "a": "chi",
+   "ms": 2317,
+   "dictation": true,
+   "hints": 0,
+   "firstKeyMs": 1776
+  },
+  {
+   "t": "type",
+   "w": "chỉ",
+   "ok": true,
+   "g": "tone",
+   "a": "chi",
+   "ms": 5788,
+   "dictation": true,
+   "plays": 1,
+   "hints": 0,
+   "firstKeyMs": 5225
+  },
+  {
+   "t": "type",
+   "w": "chỉ",
+   "ok": true,
+   "g": "tone",
+   "a": "chi",
+   "ms": 3214,
+   "dictation": true,
+   "hints": 0,
+   "firstKeyMs": 1682
+  },
+  {
+   "t": "marks",
+   "w": "chỉ",
+   "ok": true,
+   "a": "chỉ",
+   "ms": 5304
+  },
+  {
+   "t": "type",
+   "w": "sao",
+   "ok": true,
+   "g": "perfect",
+   "a": "sao",
+   "ms": 3301,
+   "dictation": true,
+   "hints": 0,
+   "firstKeyMs": 1711
+  },
+  {
+   "t": "type",
+   "w": "tuổi",
+   "ok": true,
+   "g": "marks",
+   "a": "tuoi",
+   "ms": 4250,
+   "hints": 0,
+   "firstKeyMs": 1877,
+   "deletes": 1
+  },
+  {
+   "t": "marks",
+   "w": "tuổi",
+   "ok": false,
+   "a": "tuỏi",
+   "ms": 5486
+  },
+  {
+   "t": "type",
+   "w": "tờ",
+   "ok": true,
+   "g": "marks",
+   "a": "to",
+   "ms": 3071,
+   "dictation": true,
+   "hints": 0,
+   "firstKeyMs": 1687
+  },
+  {
+   "t": "marks",
+   "w": "tờ",
+   "ok": true,
+   "a": "tờ",
+   "ms": 5414
+  },
+  {
+   "t": "reverse",
+   "w": "nhăm",
+   "ok": true,
+   "a": "nhăm",
+   "ms": 2454
+  },
+  {
+   "t": "reverse",
+   "w": "nấu",
+   "ok": true,
+   "a": "nấu",
+   "ms": 6083
+  },
+  {
+   "t": "reverse",
+   "w": "thích",
+   "ok": true,
+   "a": "thích",
+   "ms": 7419
+  },
+  {
+   "t": "reverse",
+   "w": "cần",
+   "ok": true,
+   "a": "cần",
+   "ms": 8516
+  },
+  {
+   "t": "reverse",
+   "w": "nào",
+   "ok": true,
+   "a": "nào",
+   "ms": 8946
+  },
+  {
+   "t": "reverse",
+   "w": "to",
+   "ok": true,
+   "a": "to",
+   "ms": 11699
+  },
+  {
+   "t": "reverse",
+   "w": "ngồi",
+   "ok": true,
+   "a": "ngồi",
+   "ms": 16718
+  },
+  {
+   "t": "reverse",
+   "w": "xe",
+   "ok": true,
+   "a": "xe",
+   "ms": 17768
+  },
+  {
+   "t": "reverse",
+   "w": "giá",
+   "ok": true,
+   "a": "giá",
+   "ms": 1986
+  },
+  {
+   "t": "reverse",
+   "w": "dậy",
+   "ok": true,
+   "a": "dậy",
+   "ms": 5229
+  },
+  {
+   "t": "reverse",
+   "w": "nghe",
+   "ok": false,
+   "a": "người",
+   "ms": 6968
+  },
+  {
+   "t": "reverse",
+   "w": "người",
+   "ok": false,
+   "a": "nghe",
+   "ms": 6969
+  },
+  {
+   "t": "listen",
+   "w": "tờ",
+   "ok": true,
+   "a": "a sheet; the word for counting banknotes and newspapers",
+   "ms": 2964,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "trả",
+   "ok": true,
+   "a": "to pay; to give back",
+   "ms": 1052,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "chỉ",
+   "ok": true,
+   "a": "only, just",
+   "ms": 2543,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "muộn",
+   "ok": false,
+   "a": "only, just",
+   "ms": 2626,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "dialogue",
+   "w": "Bedtime at Bà's",
+   "ok": true,
+   "a": "Sáu giờ rưỡi.",
+   "ms": 22251
+  },
+  {
+   "t": "say",
+   "w": "7:00",
+   "ok": true,
+   "g": "tone",
+   "a": "bày giờ",
+   "ms": 17267,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Tám giờ rưỡi đi chợ nhé!",
+   "ok": true,
+   "a": "8:30",
+   "ms": 25754,
+   "plays": 1
+  },
+  {
+   "t": "situation",
+   "w": "Mười một giờ rưỡi, gặp ở quán phở!",
+   "ok": true,
+   "a": "11:30",
+   "ms": 14093,
+   "plays": 1
+  },
+  {
+   "t": "situation",
+   "w": "Sao muộn thế?",
+   "ok": false,
+   "a": "Why so early?",
+   "ms": 10175
+  },
+  {
+   "t": "say",
+   "w": "Sorry, I'm late!",
+   "ok": false,
+   "g": "wrong",
+   "a": "xin lỗi muộn đện",
+   "ms": 8189,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Mình trả!",
+   "ok": true,
+   "a": "I'll pay!",
+   "ms": 6256,
+   "plays": 2
+  },
+  {
+   "t": "situation",
+   "w": "Bảy giờ về ăn cơm nhé!",
+   "ok": true,
+   "a": "7:00",
+   "ms": 9526,
+   "plays": 1
+  },
+  {
+   "t": "speed",
+   "w": "sao",
+   "ok": true,
+   "a": "why; how come",
+   "ms": 3971
+  },
+  {
+   "t": "speed",
+   "w": "chỉ",
+   "ok": true,
+   "a": "only, just",
+   "ms": 2488
+  },
+  {
+   "t": "speed",
+   "w": "muộn",
+   "ok": false,
+   "a": "which",
+   "ms": 2023
+  },
+  {
+   "t": "speed",
+   "w": "tìm",
+   "ok": true,
+   "a": "to look for, to search",
+   "ms": 3436
+  },
+  {
+   "t": "speed",
+   "w": "to",
+   "ok": true,
+   "a": "big",
+   "ms": 1849
+  },
+  {
+   "t": "speed",
+   "w": "thích",
+   "ok": true,
+   "a": "to like",
+   "ms": 1770
+  },
+  {
+   "t": "speed",
+   "w": "cần",
+   "ok": true,
+   "a": "to need",
+   "ms": 2612
+  },
+  {
+   "t": "speed",
+   "w": "xe",
+   "ok": true,
+   "a": "a vehicle (motorbike, car, bus)",
+   "ms": 1849
+  },
+  {
+   "t": "speed",
+   "w": "muộn",
+   "ok": true,
+   "a": "late",
+   "ms": 2654
+  },
+  {
+   "t": "speed",
+   "w": "thích",
+   "ok": true,
+   "a": "to like",
+   "ms": 1390
+  },
+  {
+   "t": "speed",
+   "w": "chỉ",
+   "ok": true,
+   "a": "only, just",
+   "ms": 1691
+  },
+  {
+   "t": "speed",
+   "w": "ngồi",
+   "ok": true,
+   "a": "to sit",
+   "ms": 4553
+  }
+ ],
+ "issue": 98
+}

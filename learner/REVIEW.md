@@ -1,4 +1,8 @@
-# Progress review, 2026-12-09
+# Progress review, 2026-12-18
+
+Current assessment and next-lesson plan: [Review of all 51 sessions](REVIEW-2026-12-18.md). This supersedes the older assessment below; the next lesson remains review-only, with nghe/người, muộn in context and đến–muộn order as priorities.
+
+## Previous review, 2026-12-09 (historical)
 
 ## Where things stand
 
