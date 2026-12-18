@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generates an audio clip for every Vietnamese string in the lessons, using the macOS voice Linh.
+"""Generates lesson audio with macOS Linh or free local VieNeu-TTS on Linux.
 
 Clips are named by a hash of their text and listed in web/audio/index.json, which the site reads.
 Existing clips are kept; clips no lesson uses any more are deleted. Use --force to regenerate all.
@@ -11,6 +11,7 @@ import json
 import re
 import subprocess
 import sys
+import tempfile
 import unicodedata
 from pathlib import Path
 
@@ -69,10 +70,36 @@ def clip_id(text):
     return hashlib.sha1(text.encode("utf-8")).hexdigest()[:12]
 
 
+def vieneu_generator():
+    import imageio_ffmpeg
+    from vieneu import Vieneu
+
+    model = Vieneu(backend="onnx", precision="fp32")
+    encoder = imageio_ffmpeg.get_ffmpeg_exe()
+
+    def generate(text, path):
+        with tempfile.TemporaryDirectory(prefix="vietwars-audio-") as temporary:
+            source = Path(temporary) / "source.wav"
+            model.save(model.infer(text, voice="Ngọc Linh"), str(source))
+            target = path.with_suffix(".tmp.m4a")
+            try:
+                subprocess.run([encoder, "-nostdin", "-y", "-loglevel", "error",
+                                "-i", str(source), "-af", "atempo=0.5",
+                                "-c:a", "aac", "-b:a", "128k", str(target)], check=True)
+                target.replace(path)
+            finally:
+                target.unlink(missing_ok=True)
+
+    return generate
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--force", action="store_true", help="regenerate every clip")
+    parser.add_argument("--backend", choices=["auto", "linh", "vieneu"], default="auto")
     args = parser.parse_args()
+    backend = args.backend if args.backend != "auto" else ("linh" if sys.platform == "darwin" else "vieneu")
+    generate = None
 
     AUDIO.mkdir(parents=True, exist_ok=True)
     texts = all_texts()
@@ -84,10 +111,15 @@ def main():
         path = AUDIO / f"{cid}.m4a"
         if path.exists() and not args.force:
             continue
-        subprocess.run(
-            ["say", "-v", VOICE, "-o", str(path), "--data-format=aac", text],
-            check=True,
-        )
+        if backend == "vieneu":
+            if generate is None:
+                generate = vieneu_generator()
+            generate(text, path)
+        else:
+            subprocess.run(
+                ["say", "-v", VOICE, "-o", str(path), "--data-format=aac", text],
+                check=True,
+            )
         made += 1
 
     keep = {f"{cid}.m4a" for cid in index.values()}

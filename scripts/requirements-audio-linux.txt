@@ -1,0 +1,4 @@
+vieneu==3.8.7
+tokenizers==0.22.2
+huggingface-hub==1.33.0
+imageio-ffmpeg==0.6.0

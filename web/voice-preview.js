@@ -7,8 +7,8 @@ document.querySelectorAll('button[data-correct]').forEach((button) => {
   });
 });
 document.querySelectorAll('audio').forEach((player) => {
-  player.defaultPlaybackRate = 0.75;
-  player.playbackRate = 0.75;
+  player.defaultPlaybackRate = 0.5;
+  player.playbackRate = 0.5;
   player.preservesPitch = true;
   player.webkitPreservesPitch = true;
   player.addEventListener('play', () => {

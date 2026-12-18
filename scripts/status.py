@@ -5,8 +5,8 @@
   python3 scripts/status.py --json     the same as JSON
   python3 scripts/status.py --decide   prints one action: answer-questions, ingest, review-progress, adjust-lesson, next-lesson or wait
 
-Rules: questions from the learner (Ask on the site) are answered first, then results waiting on GitHub are ingested. A new lesson is built only when the newest
-lesson has been played (so one unplayed lesson is always ready, never a pile of them), and at most
+Rules: questions from the learner (Ask on the site) are answered first, then results waiting on GitHub are ingested. A new lesson is built only when every existing
+lesson has been finished (so one unplayed lesson is always ready, never a pile of them), and at most
 two lessons are added per day. A progress review is due after five sessions or seven days since the last one.
 If the learner has closed the newest lesson midway twice without finishing it, the lesson needs adjusting.
 """
@@ -78,6 +78,7 @@ def state():
         "lessons": len(index),
         "newestLesson": newest["id"] if newest else None,
         "newestPlayed": bool(newest and newest["id"] in played),
+        "pendingLessons": [lesson["id"] for lesson in index if lesson["id"] not in played],
         "newestUnfinished": unfinished,
         "lessonsAddedToday": added_today,
         "results": len(results),
@@ -93,6 +94,8 @@ def state():
 
 
 def decide(s):
+    if s.get("githubError"):
+        return "wait"
     if s["questionsWaiting"]:
         return "answer-questions"
     if s["resultsWaitingOnGitHub"]:
@@ -101,7 +104,7 @@ def decide(s):
         return "review-progress"
     if not s["newestPlayed"] and s["newestUnfinished"] >= 2:
         return "adjust-lesson"
-    if s["newestPlayed"] and s["lessonsAddedToday"] < MAX_LESSONS_PER_DAY:
+    if s["newestPlayed"] and not s["pendingLessons"] and s["lessonsAddedToday"] < MAX_LESSONS_PER_DAY:
         return "next-lesson"
     return "wait"
 
