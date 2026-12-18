@@ -19,6 +19,8 @@ ROOT = Path(__file__).resolve().parent.parent
 WEB = ROOT / "web"
 AUDIO = WEB / "audio"
 VOICE = "Linh"
+# Next-lesson preference after issue 35: faster than half-speed, louder speech.
+VIENEU_FILTER = "atempo=0.75,loudnorm=I=-16:TP=-1.5:LRA=11"
 
 
 def nfc(s):
@@ -84,7 +86,7 @@ def vieneu_generator():
             target = path.with_suffix(".tmp.m4a")
             try:
                 subprocess.run([encoder, "-nostdin", "-y", "-loglevel", "error",
-                                "-i", str(source), "-af", "atempo=0.5",
+                                "-i", str(source), "-af", VIENEU_FILTER,
                                 "-c:a", "aac", "-b:a", "128k", str(target)], check=True)
                 target.replace(path)
             finally:

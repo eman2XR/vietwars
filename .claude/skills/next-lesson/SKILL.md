@@ -76,6 +76,8 @@ node scripts/plan.mjs lesson-NN
 
 Fix every error. Judge every warning: fix it, or note in the log why it stays. `plan.mjs` prints the number of answers (aim for about 45) and where each story beat lands; move or untie beats until they are spread through the whole issue.
 
+Audio preference updated after issue 35: use the Linux VieNeu generator's 75% speed and loudness normalization (-16 LUFS, -1.5 dB true peak), superseding 50%. Check reused phrase clips for consistent speed and loudness too; existing files are otherwise retained by the generator. See the latest entry in `learner/NOTES.md`.
+
 ## 5. Review
 
 Run three reviews as subagents in parallel. Give each the file path and the context, not your opinion of the lesson. Ask for "must fix" and "suggestions" with the field path and an exact replacement, under 700 words.
