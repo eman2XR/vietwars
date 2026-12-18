@@ -2,23 +2,25 @@
   "updated": "2026-12-18",
   "reviewedAt": "2026-12-18",
   "nextLessonPlan": {
-    "number": 35,
-    "title": "Meet me at the café",
+    "number": 36,
+    "title": "Tomorrow, not today",
     "reviewOnly": true,
     "focus": [
-      "nghe",
-      "người",
-      "muộn",
+      "rét",
+      "ngày mai",
+      "về",
+      "thử",
       "đến",
-      "tìm",
-      "chỉ"
+      "muộn",
+      "người",
+      "trả",
+      "tờ"
     ],
-    "goal": "Transfer familiar words into short useful messages: distinguish nghe/người, understand muộn in new sentences, and put đến before muộn.",
-    "duration": "5–7 active minutes; validate with 50% audio",
-    "details": "learner/REVIEW-2026-12-18.md",
+    "goal": "Recognize cold weather and return plans, distinguish về/thử, transfer action + muộn from arrival to going home, distinguish count and denomination of notes.",
+    "duration": "5–7 active minutes; 75% speed for newly generated clips",
     "status": "published",
-    "reassessAfter": "Three distinct consolidation lessons: review functional performance and discuss a small new-word trial; do not automatically override review-only mode.",
-    "lesson": "lesson-35"
+    "lesson": "lesson-36",
+    "reassessAfter": "Three distinct consolidation lessons: review functional performance and discuss a small new-word trial; do not automatically override review-only mode."
   },
   "goal": "Basic conversation at a dinner table (a meal with a Hà Nội family or friends) and understanding basic street talk (sellers, waiters, drivers, neighbours) in Northern Vietnamese. Vocabulary keeps growing, and from issue 6 every issue also teaches one sentence frame and one short dialogue built from known words, alternating between the table and the street (the learner set this goal on 2026-11-22; see docs/PEDAGOGY.md, Conversation).",
   "phases": [
@@ -461,8 +463,8 @@
       "id": "review-31",
       "title": "Review issues: words coming back",
       "status": "active",
-      "lesson": "lesson-35",
-      "notes": "The learner asked on 2026-12-09 for review-only issues while 88 words were due. No new words; 20 due words per issue (8 heard, 12 in Pairs). Issue 31: mưa ngâu story, a tea stall in the rain, a xe ôm haggle. Back to new words (the weather unit next) when fewer than 20 are due. Issue 31 played 2026-12-11: 72%, fun OK, story Skipped it, Pairs 12/12. Issue 32: Mind the stall (a new game), Bà's fruit stall; the night markets of the first lunar month. Issue 32 played 2026-12-12: 84%, Fun, Interesting; trays failed (fixed). Issue 33: Who said it? at Ô Quan Chưởng. Issue 33 played 2026-12-13: 72%, Good, Interesting, who-said-it 5/6; the learner said the mix-ups keep bringing pairs they know (cần). Issue 34: Set the clock (a new game), a day by the clock; the old animal hours (giờ Tý). 70 words due. Issue 34 complete: latest 92% drill score, but nghe/người swapped, muộn misunderstood twice across repeats, and đến–muộn reversed twice. Issue 35: Meet me at the café, zero new words, contextual consolidation with Café Lâm paintings story. 104 due; do not treat due as forgotten. Reassess after three distinct consolidation lessons before proposing a new-word trial."
+      "lesson": "lesson-36",
+      "notes": "The learner asked on 2026-12-09 for review-only issues while 88 words were due. No new words; 20 due words per issue (8 heard, 12 in Pairs). Issue 31: mưa ngâu story, a tea stall in the rain, a xe ôm haggle. Back to new words (the weather unit next) when fewer than 20 are due. Issue 31 played 2026-12-11: 72%, fun OK, story Skipped it, Pairs 12/12. Issue 32: Mind the stall (a new game), Bà's fruit stall; the night markets of the first lunar month. Issue 32 played 2026-12-12: 84%, Fun, Interesting; trays failed (fixed). Issue 33: Who said it? at Ô Quan Chưởng. Issue 33 played 2026-12-13: 72%, Good, Interesting, who-said-it 5/6; the learner said the mix-ups keep bringing pairs they know (cần). Issue 34: Set the clock (a new game), a day by the clock; the old animal hours (giờ Tý). 70 words due. Issue 34 complete: latest 92% drill score, but nghe/người swapped, muộn misunderstood twice across repeats, and đến–muộn reversed twice. Issue 35: Meet me at the café, zero new words, contextual consolidation with Café Lâm paintings story. 104 due; do not treat due as forgotten. Reassess after three distinct consolidation lessons before proposing a new-word trial. Issue 36: Tomorrow, not today; 84 due, no new vocabulary; focus rét/ngày mai/về/thử and action + muộn, exact note counts, person versus place, Two endings and a tray. Reassess functional performance after three distinct consolidation issues before proposing any new-word trial. Latest issue 35 result: 83% drills, 14/14 rush, 3/4 comprehension, 1/3 say, dialogue 0/1, 6.0 active minutes. Issue 36 is the second distinct consolidation issue since the December 18 review."
     },
     {
       "id": "weather",

@@ -1,0 +1,915 @@
+{
+ "schema": 3,
+ "resultId": "99223ed5-256e-491c-ba77-3a09f25f1274",
+ "kind": "lesson",
+ "lessonId": "lesson-35",
+ "lessonTitle": "Meet me at the café",
+ "appVersion": "5",
+ "style": "paper",
+ "device": "Mac",
+ "startedAt": "2026-12-18T01:00:37.086Z",
+ "finishedAt": "2026-12-18T01:07:07.720Z",
+ "durationSec": 391,
+ "activeSec": 383,
+ "summary": {
+  "firstTryAccuracy": 0.83,
+  "exercises": 24,
+  "bestStreak": 8,
+  "grade": "merit",
+  "speedScore": 600,
+  "speedAnswered": 14,
+  "speedCorrect": 14,
+  "bestCombo": 14
+ },
+ "article": {
+  "readSec": 17,
+  "factsShown": 0
+ },
+ "quiz": null,
+ "situations": {
+  "correct": 4,
+  "total": 7
+ },
+ "dialogues": {
+  "correct": 0,
+  "total": 1
+ },
+ "timing": {
+  "drills": 196,
+  "conversation": 33,
+  "reallife": 76,
+  "rush": 37,
+  "article": 17,
+  "pauses": 1,
+  "longestPauseSec": 61
+ },
+ "toneMarks": "relaxed",
+ "words": [
+  {
+   "vi": "anh",
+   "en": "older brother; you (to a man a bit older)",
+   "failures": 0,
+   "timeSec": 3,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 2802,
+   "known": false
+  },
+  {
+   "vi": "chị",
+   "en": "older sister; you (to a woman a bit older)",
+   "failures": 0,
+   "timeSec": 5,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 4554,
+   "known": false
+  },
+  {
+   "vi": "rét",
+   "en": "cold (of the weather, and how you feel in it)",
+   "failures": 1,
+   "timeSec": 12,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0.5,
+   "meaning": 1,
+   "form": 0,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "type": "wrong"
+   },
+   "attempts": 3,
+   "msMedian": 4404,
+   "known": false
+  },
+  {
+   "vi": "xem",
+   "en": "to watch; to look at",
+   "failures": 0,
+   "timeSec": 11,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "perfect"
+   },
+   "attempts": 2,
+   "msMedian": 5538,
+   "known": false
+  },
+  {
+   "vi": "đường",
+   "en": "sugar (also: road)",
+   "failures": 0,
+   "timeSec": 5,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "marks"
+   },
+   "attempts": 2,
+   "msMedian": 3183,
+   "known": false
+  },
+  {
+   "vi": "ít",
+   "en": "a little; few",
+   "failures": 0,
+   "timeSec": 3,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 3444,
+   "known": false
+  },
+  {
+   "vi": "ngày mai",
+   "en": "tomorrow",
+   "failures": 2,
+   "timeSec": 14,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0.5,
+   "meaning": 1,
+   "form": 0,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "type": "wrong"
+   },
+   "attempts": 3,
+   "msMedian": 4931,
+   "known": false
+  },
+  {
+   "vi": "ở",
+   "en": "at, in; to be (somewhere), to live (somewhere)",
+   "failures": 0,
+   "timeSec": 4,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 3681,
+   "known": false
+  },
+  {
+   "vi": "nhỏ",
+   "en": "small",
+   "failures": 0,
+   "timeSec": 9,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 8955,
+   "known": false
+  },
+  {
+   "vi": "về",
+   "en": "to go home, to go back",
+   "failures": 1,
+   "timeSec": 11,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "reverse": false
+   },
+   "attempts": 1,
+   "msMedian": 11235,
+   "known": false
+  },
+  {
+   "vi": "thử",
+   "en": "to try (on, out)",
+   "failures": 1,
+   "timeSec": 11,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "reverse": false
+   },
+   "attempts": 1,
+   "msMedian": 11236,
+   "known": false
+  },
+  {
+   "vi": "bao nhiêu",
+   "en": "how much, how many",
+   "failures": 0,
+   "timeSec": 5,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 5073,
+   "known": false
+  },
+  {
+   "vi": "xong",
+   "en": "finished, done (a task, a meal)",
+   "failures": 0,
+   "timeSec": 5,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 4903,
+   "known": false
+  },
+  {
+   "vi": "ba",
+   "en": "three",
+   "failures": 0,
+   "timeSec": 8,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 7817,
+   "known": false
+  },
+  {
+   "vi": "chuối",
+   "en": "banana",
+   "failures": 0,
+   "timeSec": 10,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 9641,
+   "known": false
+  },
+  {
+   "vi": "bát",
+   "en": "bowl (a rice bowl)",
+   "failures": 0,
+   "timeSec": 11,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 11240,
+   "known": false
+  },
+  {
+   "vi": "là",
+   "en": "to be (is, am, are, with a name or a thing)",
+   "failures": 0,
+   "timeSec": 20,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 19592,
+   "known": false
+  },
+  {
+   "vi": "nói",
+   "en": "to speak, to say",
+   "failures": 0,
+   "timeSec": 15,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 14740,
+   "known": false
+  },
+  {
+   "vi": "vào",
+   "en": "to come in, to go in",
+   "failures": 0,
+   "timeSec": 11,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 10869,
+   "known": false
+  },
+  {
+   "vi": "học",
+   "en": "to study, to learn",
+   "failures": 0,
+   "timeSec": 18,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 18062,
+   "known": false
+  }
+ ],
+ "warmup": [],
+ "toneConfusions": [],
+ "meaningConfusions": [],
+ "typed": [
+  {
+   "target": "rét",
+   "answer": "roi",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 3703
+  },
+  {
+   "target": "xem",
+   "answer": "xem",
+   "grade": "perfect",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 3940
+  },
+  {
+   "target": "đường",
+   "answer": "duong",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1301
+  },
+  {
+   "target": "ngày mai",
+   "answer": "nay may",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1537
+  },
+  {
+   "target": "rét",
+   "answer": "rét",
+   "grade": "perfect",
+   "tiles": true,
+   "retry": true
+  },
+  {
+   "target": "ngày mai",
+   "answer": "ngày mái",
+   "grade": "tone",
+   "tiles": true,
+   "retry": true
+  }
+ ],
+ "feedback": {
+  "difficulty": "Just right",
+  "fun": "OK",
+  "article": "Interesting",
+  "hardest": [
+   "rét",
+   "ngày mai",
+   "về",
+   "thử"
+  ],
+  "wantNext": null,
+  "note": null
+ },
+ "events": [
+  {
+   "t": "listen",
+   "w": "ngày mai",
+   "ok": true,
+   "a": "tomorrow",
+   "ms": 5562
+  },
+  {
+   "t": "listen",
+   "w": "chị",
+   "ok": true,
+   "a": "older sister; you (to a woman a bit older)",
+   "ms": 4554,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "ở",
+   "ok": true,
+   "a": "at, in; to be (somewhere), to live (somewhere)",
+   "ms": 3681,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "anh",
+   "ok": true,
+   "a": "older brother; you (to a man a bit older)",
+   "ms": 2802
+  },
+  {
+   "t": "listen",
+   "w": "ít",
+   "ok": true,
+   "a": "a little; few",
+   "ms": 3444,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "xem",
+   "ok": true,
+   "a": "to watch; to look at",
+   "ms": 5158
+  },
+  {
+   "t": "listen",
+   "w": "rét",
+   "ok": true,
+   "a": "cold (of the weather, and how you feel in it)",
+   "ms": 2421,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "đường",
+   "ok": true,
+   "a": "sugar (also: road)",
+   "ms": 1654
+  },
+  {
+   "t": "type",
+   "w": "rét",
+   "ok": false,
+   "g": "wrong",
+   "a": "roi",
+   "ms": 5108,
+   "hints": 0,
+   "firstKeyMs": 3703
+  },
+  {
+   "t": "type",
+   "w": "xem",
+   "ok": true,
+   "g": "perfect",
+   "a": "xem",
+   "ms": 5538,
+   "hints": 0,
+   "firstKeyMs": 3940
+  },
+  {
+   "t": "type",
+   "w": "đường",
+   "ok": true,
+   "g": "marks",
+   "a": "duong",
+   "ms": 3183,
+   "hints": 0,
+   "firstKeyMs": 1301
+  },
+  {
+   "t": "marks",
+   "w": "đường",
+   "ok": false,
+   "a": "đương",
+   "ms": 4487
+  },
+  {
+   "t": "type",
+   "w": "ngày mai",
+   "ok": false,
+   "g": "wrong",
+   "a": "nay may",
+   "ms": 3158,
+   "hints": 0,
+   "firstKeyMs": 1537
+  },
+  {
+   "t": "type",
+   "w": "rét",
+   "g": "perfect",
+   "a": "rét",
+   "ms": 4404,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "reverse",
+   "w": "bao nhiêu",
+   "ok": true,
+   "a": "bao nhiêu",
+   "ms": 5073
+  },
+  {
+   "t": "reverse",
+   "w": "nhỏ",
+   "ok": true,
+   "a": "nhỏ",
+   "ms": 8955
+  },
+  {
+   "t": "reverse",
+   "w": "về",
+   "ok": false,
+   "a": "thử",
+   "ms": 11235
+  },
+  {
+   "t": "reverse",
+   "w": "thử",
+   "ok": false,
+   "a": "về",
+   "ms": 11236
+  },
+  {
+   "t": "reverse",
+   "w": "xong",
+   "ok": true,
+   "a": "xong",
+   "ms": 4903
+  },
+  {
+   "t": "reverse",
+   "w": "ba",
+   "ok": true,
+   "a": "ba",
+   "ms": 7817
+  },
+  {
+   "t": "reverse",
+   "w": "chuối",
+   "ok": true,
+   "a": "chuối",
+   "ms": 9641
+  },
+  {
+   "t": "reverse",
+   "w": "bát",
+   "ok": true,
+   "a": "bát",
+   "ms": 11240
+  },
+  {
+   "t": "type",
+   "w": "ngày mai",
+   "g": "tone",
+   "a": "ngày mái",
+   "ms": 4931,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "reverse",
+   "w": "vào",
+   "ok": true,
+   "a": "vào",
+   "ms": 10869
+  },
+  {
+   "t": "reverse",
+   "w": "nói",
+   "ok": true,
+   "a": "nói",
+   "ms": 14740
+  },
+  {
+   "t": "reverse",
+   "w": "học",
+   "ok": true,
+   "a": "học",
+   "ms": 18062
+  },
+  {
+   "t": "reverse",
+   "w": "là",
+   "ok": true,
+   "a": "là",
+   "ms": 19592
+  },
+  {
+   "t": "listen",
+   "w": "nghe",
+   "ok": true,
+   "a": "to hear, to listen",
+   "ms": 1384,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "người",
+   "ok": true,
+   "a": "a person; people",
+   "ms": 1161,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "dialogue",
+   "w": "Finding each other",
+   "ok": false,
+   "a": "Tìm quán.",
+   "ms": 32712
+  },
+  {
+   "t": "situation",
+   "w": "Không nghe!",
+   "ok": true,
+   "a": "Your friend can't hear.",
+   "ms": 10749,
+   "plays": 1
+  },
+  {
+   "t": "say",
+   "w": "Sorry, I'm late.",
+   "ok": false,
+   "g": "wrong",
+   "a": "xin lỗi muộn đễn",
+   "ms": 8096,
+   "tiles": true
+  },
+  {
+   "t": "say",
+   "w": "Only one iced coffee with condensed milk.",
+   "ok": false,
+   "g": "wrong",
+   "a": "một chi đá",
+   "ms": 21850,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Đến muộn rồi!",
+   "ok": true,
+   "a": "You're late.",
+   "ms": 7600,
+   "plays": 1
+  },
+  {
+   "t": "situation",
+   "w": "Trả hai tờ mười nghìn.",
+   "ok": false,
+   "a": "One 20,000₫ note",
+   "ms": 7429,
+   "plays": 1
+  },
+  {
+   "t": "situation",
+   "w": "Muộn rồi, về thôi!",
+   "ok": true,
+   "a": "It's late.",
+   "ms": 11305,
+   "plays": 1
+  },
+  {
+   "t": "say",
+   "w": "I'll arrive late.",
+   "ok": true,
+   "g": "perfect",
+   "a": "đến muộn",
+   "ms": 8538,
+   "tiles": true
+  },
+  {
+   "t": "speed",
+   "w": "ngày mai",
+   "ok": true,
+   "a": "tomorrow",
+   "ms": 2591
+  },
+  {
+   "t": "speed",
+   "w": "anh",
+   "ok": true,
+   "a": "older brother; you (to a man a bit older)",
+   "ms": 1837
+  },
+  {
+   "t": "speed",
+   "w": "rét",
+   "ok": true,
+   "a": "cold (of the weather, and how you feel in it)",
+   "ms": 3362
+  },
+  {
+   "t": "speed",
+   "w": "xong",
+   "ok": true,
+   "a": "finished, done (a task, a meal)",
+   "ms": 5222
+  },
+  {
+   "t": "speed",
+   "w": "đường",
+   "ok": true,
+   "a": "sugar (also: road)",
+   "ms": 1937
+  },
+  {
+   "t": "speed",
+   "w": "vào",
+   "ok": true,
+   "a": "to come in, to go in",
+   "ms": 2888
+  },
+  {
+   "t": "speed",
+   "w": "bao nhiêu",
+   "ok": true,
+   "a": "how much, how many",
+   "ms": 2151
+  },
+  {
+   "t": "speed",
+   "w": "bát",
+   "ok": true,
+   "a": "bowl (a rice bowl)",
+   "ms": 2746
+  },
+  {
+   "t": "speed",
+   "w": "ít",
+   "ok": true,
+   "a": "a little; few",
+   "ms": 1712
+  },
+  {
+   "t": "speed",
+   "w": "xong",
+   "ok": true,
+   "a": "finished, done (a task, a meal)",
+   "ms": 4647
+  },
+  {
+   "t": "speed",
+   "w": "đường",
+   "ok": true,
+   "a": "sugar (also: road)",
+   "ms": 1595
+  },
+  {
+   "t": "speed",
+   "w": "bao nhiêu",
+   "ok": true,
+   "a": "how much, how many",
+   "ms": 1717
+  },
+  {
+   "t": "speed",
+   "w": "ba",
+   "ok": true,
+   "a": "three",
+   "ms": 2877
+  },
+  {
+   "t": "speed",
+   "w": "xong",
+   "ok": true,
+   "a": "finished, done (a task, a meal)",
+   "ms": 1767
+  }
+ ],
+ "issue": 99
+}

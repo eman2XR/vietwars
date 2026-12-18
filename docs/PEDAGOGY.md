@@ -93,7 +93,7 @@ Fun was "Good" in issues 3 to 5, 9 (the haggle) and 11 (... quá! reactions), an
 | Tone rush | rush hour asks the tone of each one-syllable word heard (`"rush": "tones"`): the choices are the word written with four tones, never hỏi with huyền (the audio voice's hỏi falls). Issue 23: 0 of 4 with tone names as choices; written words since | 23 |
 | Sound clinic | taught words the learner keeps misspelling, heard against the word they turn into (`spell`: cần or cành, cân or canh, gà or cà), then typed from their meaning | 25 |
 | The visit | one chain across places through an evening (a stall on the way, the door, the table, the door again); the learner speaks first at least once | 24 |
-| Two endings | every option gets its own reply (`replies` on situations and the dialogue check), funny when wrong | 19 |
+| Two endings | every option gets its own reply (`replies` on situations and the dialogue check), funny when wrong | 19, 36 |
 
 **Rhythm.** Alternate table and street (Conversation, above). Vary the kind of story (history or legend, food, a place, language, people, a craft). And every fifth issue is a **clinic** (issue 8 was one, "Just right"): no new topic, its words are the learner's leeches and mix-ups (the review desk's confusions and the struggle table), taught with new hooks, `remember` cues and pictures, in a format that has not been used recently.
 
@@ -122,7 +122,7 @@ Fun was "Good" in issues 3 to 5, 9 (the haggle) and 11 (... quá! reactions), an
 - Prioritise a fresh confusion or the same short message missed on two dates over old error totals. Correct isolated words can fail in sentences (muộn); teach the smallest useful chunk and check it in another scene after a delay. A recent miss matters even when rolling meaning is 0.8 (nghe).
 - Meaning retrieval, word order and tone/letter marks are different targets. Keep lenient typing and shortest functional lines. Tone-variant tile errors do not establish meaning failure. Pair matching and tiles support learning; they do not measure uncued speech.
 - Keep review-only lessons for now, including issue 35. A due date is not a diagnosis of forgetting. After three distinct consolidation issues, review functional performance and discuss a small new-word trial rather than relying solely on a backlog below 20; until that review, the current no-new-words rule applies.
-- Respect the approved 50% local audio speed; later faster-listening trials should be optional. Preserve pitch and allow enough time for longer clips. Record speed changes before comparing listening latency or claiming fluent street listening.
+- Respect the learner's updated trial of 75% speed for new Ngọc Linh clips, normalized to -16 LUFS and -1.5 dB true peak; leave existing clips unchanged unless explicitly requested. Preserve pitch and allow enough time for longer clips. Record speed changes before comparing listening latency or claiming fluent street listening.
 
 `learner/SUMMARY.md` has a **Where the learner struggles** table (struggle score from failed first tries, slow answers, hints, replays and revealed answers), accuracy and speed by **exercise type**, time per phase, long pauses, unfinished attempts, tone and meaning confusions, and every feedback note. Plan from it: review the highest-struggle words, give them new hooks or pictures, and lean on the exercise types that work (listening and real life) when another type is failing.
 
