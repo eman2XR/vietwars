@@ -29,7 +29,7 @@ function localDay(t) {
 }
 
 // The newest issue not yet played, if any: its due words are reviewed inside it, so no separate reminder is sent.
-function waitingIssue() {
+export function waitingIssue() {
   const index = JSON.parse(readFileSync(`${ROOT}web/lessons/index.json`, 'utf8')).lessons;
   const played = new Set(loadResults().filter((r) => r.kind === 'lesson' && !r.partial).map((r) => r.lessonId));
   return index.find((l) => !played.has(l.id)) || null;

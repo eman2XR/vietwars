@@ -12,12 +12,12 @@ One round, cheap when there is nothing to do. Read `CLAUDE.md` once per session.
 1. `python3 scripts/status.py --decide`
 2. Act on the answer, then decide again, until it says `wait` (at most three actions per round):
    - `answer-questions`: the learner asked something under Ask on the site. Answer every open question (see "Answering a question" below), then decide again.
-   - `ingest`: run `python3 scripts/ingest.py`, then decide again. This also saves devices that asked for notifications and sends each a welcome notification (`scripts/push.mjs inbox`), saves Feedback for the editors notes (the Ask page) to `learner/feedback/`, and saves Talk transcripts (live conversations) to `learner/talks/`. Read new notes and transcripts: anything the learner asked for, struggled with or said about the lessons or the site is feedback. Add it to `learner/NOTES.md` (dated) so the next plan uses it, and fix small site problems they mention.
+   - `ingest`: run `python3 scripts/ingest.py`, then decide again. This also saves Feedback for the editors notes (the Ask page) to `learner/feedback/`, and saves Talk transcripts (live conversations) to `learner/talks/`. Read new notes and transcripts: anything the learner asked for, struggled with or said about the lessons or the site is feedback. Add it to `learner/NOTES.md` (dated) so the next plan uses it, and fix small site problems they mention.
    - `review-progress`: follow the `review-progress` skill, then decide again.
    - `adjust-lesson`: the learner closed the newest issue midway at least twice. Follow the "Adjusting an issue" section of the `next-lesson` skill: make the current issue easier or shorter instead of adding a new one.
    - `next-lesson`: follow the `next-lesson` skill. One lesson per round at most.
    - `wait`: nothing to do. Reply with one line, such as "No new results; issue 3 is waiting to be read." Do not repeat the status in detail.
-3. Before replying, run `node scripts/reviews.mjs notify`: when words are due for review it sends one reminder to the learner's phone, at most once a day, and otherwise does nothing. Mention it in the reply only if it sent one.
+3. Cloud notifications handles device registration and daily review reminders independently. Do not send them again from a local script.
 4. If a step fails (no network, `gh` not signed in, a check that keeps failing after two fixes), stop, say what failed in one or two lines, and leave the working tree clean or committed. Never force-push, never delete results or history to get past a limit.
 
 ## Answering a question
@@ -30,7 +30,7 @@ The learner is waiting, often in the middle of an issue, so answer each question
    - `phrases`: one to six things to say or hear, each `{"vi": "...", "en": "..."}`, written as a Hà Nội speaker would say them. The site gives each one a play button.
    - Be sure. Check facts about history or culture on Wikipedia (`curl -s "https://en.wikipedia.org/w/index.php?title=TITLE&action=raw"`, or vi.wikipedia.org). If a question has no single right answer, say what people commonly say and why. If you cannot answer it well, say so and suggest where it will come up in a later issue.
 3. Before posting, have one subagent check the Vietnamese (spelling, tone marks, Northern usage, whether a Hà Nội speaker would say it that way). Give it the question and your JSON, not your reasoning; fix what it finds.
-4. `python3 scripts/questions.py answer N FILE --dry-run` to check the comment, then without `--dry-run` to post it. That comments on the issue, closes it and updates `learner/questions.json`. Then tell the learner's phone: `node scripts/push.mjs send --title "Your question has an answer" --body "<the question, shortened>" --url "#/ask" --tag answer`.
+4. `python3 scripts/questions.py answer N FILE --dry-run` to check the comment, then without `--dry-run` to post it. That comments on the issue, closes it and updates `learner/questions.json`. The Cloud notifications workflow sends the answer notification when it receives the marked answer comment.
 5. If a question asks for a topic, a change to the site or more practice of something, add it to `learner/NOTES.md` so the next lesson or review uses it. Commit `learner/` with the next lesson, or on its own if no lesson is due.
 
 ## Limits

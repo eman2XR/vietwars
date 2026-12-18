@@ -13,7 +13,7 @@ import { deckFromResult } from './deck.js';
 import { lessonSteps, reviewSteps, runSession, stampHTML, fitToTime, REVIEW_FIT, clockWords } from './lesson.js';
 import { queue, flush, testToken, pullResults, queueFeedback, REPO } from './sync.js';
 import { picture } from './pictures.js';
-import { pushSupport, currentSubscription, enablePush, disablePush, loadPushKeys } from './push.js';
+import { pushSupport, currentSubscription, enablePush, disablePush, subscriptionNeedsReconnect } from './push.js';
 import { openTalk, setTalkContext, talkKey, findModel } from './talk.js';
 import { milestoneState, sayingWords, milestoneDates } from './milestones.js';
 import { mixupsFor, realLifeFor } from './adapt.js';
@@ -714,10 +714,12 @@ async function drawNotify(message = '') {
     el.innerHTML = '<p class="hint">This browser cannot show notifications from the site.</p>';
     return;
   }
-  loadPushKeys().catch(() => {});
   const sub = await currentSubscription().catch(() => null);
+  const reconnect = await subscriptionNeedsReconnect(sub).catch(() => false);
   const denied = Notification.permission === 'denied';
-  el.innerHTML = sub
+  el.innerHTML = reconnect
+    ? `<p>The notification sender has moved to the cloud. Reconnect this device once.</p><div class="row"><button class="btn primary small" type="button" data-act="notify-on"${denied ? ' disabled' : ''}>Reconnect notifications</button><button class="btn ghost small" type="button" data-act="notify-off">Turn off</button></div><p class="notify-status hint">${esc(message)}</p>`
+    : sub
     ? `<p>On for this device.</p><div class="row"><button class="btn ghost small" type="button" data-act="notify-off">Turn off</button></div><p class="notify-status hint">${esc(message)}</p>`
     : `<div class="row"><button class="btn primary small" type="button" data-act="notify-on"${denied ? ' disabled' : ''}>Notify me</button></div><p class="notify-status hint">${esc(message || (denied ? 'Notifications are blocked. Allow them for this site or app in Settings, under Notifications.' : ''))}</p>`;
 }
@@ -868,7 +870,7 @@ function settingsPage() {
           return;
         }
         const sent = await flush();
-        await drawNotify(sent.left ? (store.settings().token ? 'On. The request will be sent when you are online.' : 'On. Add your GitHub token below so the request can reach the editors.') : 'On. A welcome notification arrives after the editors\' next round, a few times a day.');
+        await drawNotify(sent.left ? (store.settings().token ? 'On. The request will be sent when you are online.' : 'On. Add your GitHub token below so the request can reach the editors.') : 'On. A welcome notification should arrive when the cloud sender processes this request.');
       } catch (err) {
         note.textContent = `Could not turn on notifications: ${err.message}`;
       }

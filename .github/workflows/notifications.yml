@@ -1,0 +1,85 @@
+name: Cloud notifications
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Operation (setup only once after adding the secret)
+        type: choice
+        options:
+          - setup
+          - test
+          - check
+        default: check
+  workflow_run:
+    workflows: ["Deploy site"]
+    types: [completed]
+    branches: [main]
+  issues:
+    types: [opened]
+  issue_comment:
+    types: [created]
+  schedule:
+    - cron: '17 9 * * *'
+
+permissions: {}
+
+jobs:
+  setup:
+    if: github.event_name == 'workflow_dispatch' && inputs.mode == 'setup' && github.ref == 'refs/heads/main' && github.actor == 'eman2XR'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Derive and publish only the public notification keys
+        env:
+          VIETWARS_PUSH_SEED: ${{ secrets.VIETWARS_PUSH_SEED }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tmp=$(mktemp)
+          trap 'rm -f "$tmp"' EXIT
+          node scripts/cloud_push.mjs public > "$tmp"
+          cp "$tmp" web/push.json
+          if ! git diff --quiet -- web/push.json; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add -- web/push.json
+            git commit -m "Configure cloud notification public keys"
+            git push origin HEAD:main
+          fi
+          # A push using GITHUB_TOKEN does not start the Pages workflow.
+          gh workflow run pages.yml --ref main
+  notify:
+    if: >-
+      (github.event_name == 'workflow_dispatch' && inputs.mode != 'setup' && github.ref == 'refs/heads/main' && github.actor == 'eman2XR') ||
+      (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.head_repository.full_name == github.repository) ||
+      (github.event_name == 'issues' && github.event.issue.user.login == 'eman2XR' && startsWith(github.event.issue.title, 'Notifications for ') && contains(github.event.issue.body, '<!-- vietwars-push -->')) ||
+      (github.event_name == 'issue_comment' && !github.event.issue.pull_request && github.event.issue.user.login == 'eman2XR' && contains(github.event.issue.body, '<!-- vietwars-question -->') && contains(github.event.comment.body, '<!-- vietwars-answer ') && (github.event.comment.user.login == 'eman2XR' || github.event.comment.author_association == 'OWNER' || github.event.comment.author_association == 'MEMBER' || github.event.comment.author_association == 'COLLABORATOR')) ||
+      github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+      actions: read
+    steps:
+      # Always use trusted main code, not a PR head or a downloaded run artifact.
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Send notifications
+        env:
+          VIETWARS_PUSH_SEED: ${{ secrets.VIETWARS_PUSH_SEED }}
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/cloud_push.mjs

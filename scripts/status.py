@@ -50,8 +50,7 @@ def open_issues():
         if m and m.group(1) not in saved:
             waiting += 1
     questions = sum(1 for i in issues if "<!-- vietwars-question -->" in (i.get("body") or ""))
-    # A device asking for notifications is saved by ingest (scripts/push.mjs inbox), like a result.
-    waiting += sum(1 for i in issues if "<!-- vietwars-push -->" in (i.get("body") or ""))
+    # Cloud notifications handles sealed device requests independently of lesson ingestion.
     # So is the transcript of a live conversation (Talk in the app).
     waiting += sum(1 for i in issues if "<!-- vietwars-talk -->" in (i.get("body") or ""))
     waiting += sum(1 for i in issues if "<!-- vietwars-feedback -->" in (i.get("body") or ""))

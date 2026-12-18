@@ -1,5 +1,5 @@
-// Notifications for the Home Screen app. Subscribes this device to Web Push and posts the subscription, sealed with the
-// editors' inbox key from push.json, as a GitHub issue that the lesson loop reads (scripts/push.mjs inbox).
+// Notifications for the Home Screen app. The subscription is sealed with the
+// public inbox key and posted as a GitHub issue for the cloud notification sender.
 
 import { store } from './store.js';
 
@@ -9,7 +9,7 @@ const INBOX_INFO = 'vietwars inbox v1';
 const b64u = (bytes) => btoa(String.fromCharCode(...new Uint8Array(bytes))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
 const unb64u = (s) => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/') + '==='.slice((s.length + 3) % 4)), (c) => c.charCodeAt(0));
 
-// Encrypts data so that only the private inbox key on the editors' Mac can open it: ECDH, HKDF, then AES-256-GCM.
+// Encrypts data so that only the private inbox key can open it: ECDH, HKDF, then AES-256-GCM.
 export async function seal(data, inboxPublic, subtle = crypto.subtle) {
   const inboxKey = await subtle.importKey('raw', unb64u(inboxPublic), { name: 'ECDH', namedCurve: 'P-256' }, false, []);
   const pair = await subtle.generateKey({ name: 'ECDH', namedCurve: 'P-256' }, true, ['deriveBits']);
@@ -45,6 +45,12 @@ function sameKey(a, b) {
   if (!a || a.byteLength !== b.byteLength) return false;
   const x = new Uint8Array(a);
   return x.every((v, i) => v === b[i]);
+}
+
+export async function subscriptionNeedsReconnect(sub) {
+  if (!sub) return false;
+  const keys = await loadPushKeys();
+  return !sameKey(sub.options?.applicationServerKey, unb64u(keys.vapid));
 }
 
 // Call straight from a tap: asks for permission, subscribes, and queues the sealed subscription for the editors.

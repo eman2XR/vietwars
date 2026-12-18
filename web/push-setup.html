@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+  <title>Cloud notifications · Học tiếng Việt</title>
+  <style>
+    :root{color-scheme:light dark; font-family:system-ui,sans-serif}
+    body{max-width:35rem;margin:0 auto;padding:2rem 1rem;line-height:1.6}
+    h1{font-family:Georgia,serif;line-height:1.2}
+    button,a.button{display:inline-block;border:0;border-radius:.4rem;background:#962e28;color:white;text-decoration:none;padding:.8rem 1rem;font:inherit;font-weight:600;cursor:pointer}
+    button:disabled{opacity:.5;cursor:default}
+    input{display:block;box-sizing:border-box;width:100%;font:inherit;padding:.8rem;margin:.6rem 0;border:1px solid #888;border-radius:.4rem}
+    code{overflow-wrap:anywhere} li{padding-bottom:1.1rem}
+    a{color:inherit} .hint{opacity:.8}
+  </style>
+  <script src="push-setup.js" defer></script>
+</head>
+<body>
+  <a href="./">‹ Học tiếng Việt</a>
+  <h1>Set up cloud notifications</h1>
+  <p>One-time setup for the site owner. No Mac is needed. Your secret is generated in this browser, never stored or sent by this page.</p>
+  <ol>
+    <li><strong>Generate the notification secret.</strong><br>
+      <button id="generate" type="button">Generate secret</button>
+      <input id="seed" type="password" autocomplete="off" readonly aria-label="Generated notification secret" placeholder="A new secret will appear here">
+      <button id="copy" type="button" disabled>Copy secret</button>
+      <p id="status" class="hint" aria-live="polite"></p>
+    </li>
+    <li><strong>Save it in GitHub.</strong> Open the secure repository secret form, enter <code>VIETWARS_PUSH_SEED</code> as the name, paste the copied secret as the value and select Add secret.
+      <p><a class="button" href="https://github.com/eman2XR/vietwars/settings/secrets/actions/new" target="_blank" rel="noopener noreferrer">Open GitHub secret form</a></p>
+      <p class="hint">Do not share this secret in chat or add it to the repository. If a secret already exists, do not replace it unless you intentionally want to reconnect every device.</p>
+    </li>
+    <li><strong>Tell the editor when the secret is saved.</strong> The editor can run the cloud setup to publish the public keys. Then open Tiếng Việt on each Home Screen and reconnect notifications under Settings.</li>
+  </ol>
+</body>
+</html>
