@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>A tiny café lesson · Học tiếng Việt</title>
+  <link rel="stylesheet" href="audio-test.css">
+</head>
+<body>
+  <main>
+    <a href="./">← Back to your lessons</a>
+    <p class="eyebrow">VOICE TEST · ABOUT ONE MINUTE</p>
+    <h1>A tiny café stop</h1>
+    <p>Try the new AI-generated Northern Vietnamese voice: Ngọc Linh, made locally with VieNeu-TTS. This test won’t affect your progress.</p>
+    <section aria-labelledby="order">
+      <h2 id="order">1. Order a coffee</h2>
+      <p lang="vi">Một cà phê sữa đá. Ít đường. Bao nhiêu?</p>
+      <p class="translation">One iced coffee with condensed milk. Less sugar. How much?</p>
+      <audio controls preload="none" aria-label="Listen to the coffee order" src="voice-test/coffee.wav"></audio>
+      <p>Listen, then try saying it back.</p>
+    </section>
+    <section aria-labelledby="listen">
+      <h2 id="listen">2. Catch the price</h2>
+      <p>How much is the iced tea in the <strong>first sentence</strong>?</p>
+      <audio controls preload="none" aria-label="Listen for the iced tea price" src="voice-test/price.wav"></audio>
+      <div class="choices" role="group" aria-label="Choose the price">
+        <button type="button" data-correct="true">3,000₫</button>
+        <button type="button" data-correct="false">13,000₫</button>
+        <button type="button" data-correct="false">30,000₫</button>
+      </div>
+      <p id="feedback" role="status" aria-live="polite"></p>
+      <details><summary>Read what you heard</summary><p lang="vi">Trà đá ba nghìn. Ba mươi nghìn. Dừng đây!</p><p>Iced tea, three thousand. Thirty thousand. Stop here!</p></details>
+    </section>
+    <p class="translation">How does the voice sound? Tell me in our chat—especially if words sound rushed, unclear, or missing.</p>
+  </main>
+  <script src="voice-preview.js" defer></script>
+</body>
+</html>

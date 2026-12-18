@@ -7,6 +7,9 @@ const AUDIO = 'vw-audio-v3';
 const SHELL_FILES = [
   './',
   'index.html',
+  'audio-test.html',
+  'audio-test.css',
+  'voice-preview.js',
   'style.css',
   'manifest.webmanifest',
   'js/main.js',
