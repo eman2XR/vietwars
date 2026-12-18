@@ -1,0 +1,279 @@
+{
+  "id": "lesson-35",
+  "number": 35,
+  "title": "Meet me at the café",
+  "vi": "Gặp ở quán cà phê",
+  "theme": "review-only café rendezvous: nghe and người, understanding muộn in context, and the word order đến muộn",
+  "intro": "A friend, a phone call, and a coffee slowly dripping. Find each other, explain the delay, and order before the conversation gets away from you.",
+  "reviewOnly": true,
+  "cover": {
+    "picture": {
+      "kind": "scene",
+      "name": "cafe"
+    }
+  },
+  "feature": {
+    "kicker": "Coffee and company",
+    "title": "The paintings that paid for coffee",
+    "dek": "At Café Lâm in Hà Nội, conversations left something on the walls.",
+    "intro": "At Café Lâm on Nguyễn Hữu Huân Street in Hà Nội, some artists once settled their coffee bills with paintings. Their meetings helped turn a café into an art collection.",
+    "beats": [
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "phin"
+        },
+        "text": "Vietnam Television recounts how artists short of money drank coffee on credit at Nguyễn Văn Lâm’s café. When their tabs grew, some offered paintings to settle them. Lâm accepted different styles: he did not insist that every artist paint the same way."
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "cafeMeeting"
+        },
+        "text": "The café became a meeting place for artists, including Bùi Xuân Phái, known for pictures of old Hà Nội. A small coffee shop could hold both everyday conversation and work by painters whose names would travel far beyond its tables."
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "cafePhone"
+        },
+        "text": "Not every painting was payment. Artists also gave Lâm pictures out of affection, and younger painters hoped to hang their work beside their elders’. The collection grew through relationships as well as debts. A café meeting could leave more behind than an empty cup."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Phạm Mỹ / Thể thao & Văn hóa, republished by VTV: Hà Nội, cà phê và Phố Phái (2016)",
+        "url": "https://vtv.vn/thong-tin-tong-hop/ha-noi-ca-phe-va-pho-phai-20160929175602555.htm"
+      },
+      {
+        "title": "Sarah Tilton: Café Lam (1995)",
+        "url": "https://thingsasian.com/node/399.html"
+      }
+    ]
+  },
+  "words": [],
+  "mixups": [
+    [
+      "nghe",
+      "người"
+    ]
+  ],
+  "combos": [],
+  "grammar": {
+    "title": "đến muộn: arrive late",
+    "text": "đến means arrive; muộn means late. Put the action first: đến muộn, arrive late. Muộn rồi! means it is late already.",
+    "examples": [
+      {
+        "vi": "Đến muộn.",
+        "en": "Arrive late."
+      },
+      {
+        "vi": "Muộn rồi!",
+        "en": "It's late already!"
+      }
+    ]
+  },
+  "dialogues": [
+    {
+      "title": "Finding each other",
+      "setting": "street",
+      "picture": {
+        "kind": "icon",
+        "name": "cafePhone"
+      },
+      "lines": [
+        {
+          "who": "Friend, on the phone",
+          "vi": "Nghe không?",
+          "en": "Can you hear?"
+        },
+        {
+          "who": "You",
+          "vi": "Nghe! Ở đâu?",
+          "en": "Yes, I can hear! Where are you?",
+          "you": true
+        },
+        {
+          "who": "Friend",
+          "vi": "Ở quán cà phê. Tìm người hay tìm quán?",
+          "en": "At the café. Are you looking for a person or the café?"
+        }
+      ],
+      "check": {
+        "ask": "You can see the café, but not your friend. What are you looking for?",
+        "options": [
+          "Tìm người.",
+          "Tìm quán.",
+          "Không nghe."
+        ],
+        "answer": "Tìm người.",
+        "note": "người is a person. nghe is to hear or listen. Tìm người: looking for someone.",
+        "replies": {
+          "Tìm người.": {
+            "who": "Friend",
+            "vi": "Đây! Vào đi!",
+            "en": "Here! Come in!"
+          },
+          "Tìm quán.": {
+            "who": "Friend",
+            "vi": "Quán ở đây!",
+            "en": "The café is here!"
+          },
+          "Không nghe.": {
+            "who": "Friend",
+            "vi": "Nghe không?",
+            "en": "Can you hear?"
+          }
+        }
+      }
+    }
+  ],
+  "situations": [
+    {
+      "chain": "rendezvous",
+      "who": "Friend, on a call",
+      "picture": {
+        "kind": "icon",
+        "name": "cafePhone"
+      },
+      "vi": "Không nghe!",
+      "en": "I can't hear!",
+      "ask": "What is the problem on the call?",
+      "options": [
+        "Your friend can't hear.",
+        "Your friend can't find someone.",
+        "Your friend is late."
+      ],
+      "answer": "Your friend can't hear.",
+      "note": "On this call, Không nghe! means I can't hear! nghe means hear or listen; người means a person."
+    },
+    {
+      "chain": "rendezvous",
+      "who": "You, joining your friend",
+      "picture": {
+        "kind": "icon",
+        "name": "cafeMeeting"
+      },
+      "say": "Sorry, I'm late.",
+      "vi": "Xin lỗi, đến muộn.",
+      "accept": [
+        "Xin lỗi, đến muộn.",
+        "Xin lỗi, mình đến muộn.",
+        "Mình đến muộn, xin lỗi."
+      ],
+      "en": "Sorry, I'm late.",
+      "ask": "Apologise for arriving late.",
+      "note": "The action comes first: đến, arrive; then muộn, late.",
+      "reply": {
+        "who": "Friend",
+        "vi": "Ngồi đi!",
+        "en": "Sit down!"
+      }
+    },
+    {
+      "chain": "rendezvous",
+      "who": "You, ordering",
+      "picture": {
+        "kind": "icon",
+        "name": "phin"
+      },
+      "say": "Only one iced coffee with condensed milk.",
+      "vi": "Chỉ một nâu đá.",
+      "accept": [
+        "Chỉ một nâu đá.",
+        "Chỉ một cà phê nâu đá.",
+        "Một nâu đá thôi."
+      ],
+      "en": "Only one iced coffee with condensed milk.",
+      "ask": "Your friend already has a drink. Order just one for yourself.",
+      "note": "chỉ means only; tìm means look for. Chỉ một nâu đá: only one iced coffee with condensed milk.",
+      "reply": {
+        "who": "Server",
+        "vi": "Một nâu đá!",
+        "en": "One iced coffee with condensed milk!"
+      }
+    },
+    {
+      "chain": "rendezvous",
+      "who": "Friend, recalling your arrival",
+      "picture": {
+        "kind": "scene",
+        "name": "cafe"
+      },
+      "vi": "Đến muộn rồi!",
+      "en": "You've arrived late!",
+      "ask": "What does your friend say about your arrival?",
+      "options": [
+        "You're late.",
+        "You're early.",
+        "You're at the wrong café."
+      ],
+      "answer": "You're late.",
+      "note": "muộn means late, not early. đến muộn: arrive late."
+    },
+    {
+      "chain": "rendezvous",
+      "who": "Friend, explaining what to pay",
+      "picture": {
+        "kind": "icon",
+        "name": "pay"
+      },
+      "vi": "Trả hai tờ mười nghìn.",
+      "en": "Pay with two ten-thousand-dong notes.",
+      "ask": "Which notes does your friend ask you to pay with?",
+      "options": [
+        "Two 10,000₫ notes",
+        "One 20,000₫ note",
+        "One 10,000₫ note"
+      ],
+      "answer": "Two 10,000₫ notes",
+      "note": "trả: pay. hai tờ mười nghìn: two ten-thousand-dong notes."
+    },
+    {
+      "chain": "rendezvous",
+      "who": "Friend, looking at the time",
+      "picture": {
+        "kind": "scene",
+        "name": "cafe"
+      },
+      "vi": "Muộn rồi, về thôi!",
+      "en": "It's late; let's go home!",
+      "ask": "Why does your friend suggest going home?",
+      "options": [
+        "It's late.",
+        "It's cold.",
+        "The coffee is expensive."
+      ],
+      "answer": "It's late.",
+      "note": "Muộn rồi: it's late already. The same muộn as in đến muộn."
+    },
+    {
+      "chain": "rendezvous",
+      "who": "You, arranging dinner",
+      "picture": {
+        "kind": "icon",
+        "name": "cafeMeeting"
+      },
+      "say": "I'll arrive late.",
+      "vi": "Đến muộn.",
+      "accept": [
+        "Đến muộn.",
+        "Mình đến muộn."
+      ],
+      "en": "I'll arrive late.",
+      "ask": "You have dinner plans tomorrow. Tell your friend you will arrive late.",
+      "note": "đến muộn: arrive late. Keep the action before muộn in this new setting."
+    }
+  ],
+  "challenge": {
+    "title": "One message, no tiles",
+    "text": "Before your next meeting, look away and say where you are: Ở quán cà phê. (At the café.) If you arrive late, say Xin lỗi, đến muộn. (Sorry, I’m late.) Then check your words against the lesson. This is speaking practice, not a scored pronunciation test."
+  },
+  "stamp": {
+    "label": "Gặp ở quán",
+    "picture": {
+      "kind": "icon",
+      "name": "cafeMeeting"
+    }
+  }
+}

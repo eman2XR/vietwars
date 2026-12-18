@@ -1772,6 +1772,26 @@ const ICONS = {
     ink: `${person(32, 82, 52, { hair: 'long', dress: true }).ink}${person(88, 82, 48).ink}${person(60, 84, 62, { fill: 'k-tint' }).ink}
       <path d="M17 50 L13 68 M47 50 L51 68 M74 53 L70 70 M102 53 L106 70 M46 46 L41 64 M74 46 L79 64"/>`,
   },
+  // Two friends meeting over coffee, and a call outside the café.
+  cafeMeeting: {
+    tone: 'warm',
+    seed: 467,
+    ink: `${person(27, 86, 54, { fill: 'k-tint' }).ink}${person(94, 86, 52, { hair: 'long' }).ink}
+      <ellipse class="k-paper" stroke-width="2" cx="60" cy="66" rx="25" ry="7"/>
+      <path stroke-width="2" d="M43 69 L39 88 M77 69 L81 88"/>
+      <path class="k-paper" stroke-width="1.7" d="M50 52 H65 L63 63 H52 Z M65 54 Q73 52 70 59 L64 59"/>
+      <path class="k-tint" stroke-width="1.5" d="M49 44 H66 V51 H49 Z M47 44 H68 M53 41 H62"/>`,
+  },
+  cafePhone: {
+    tone: 'cool',
+    seed: 469,
+    ink: `<path class="k-paper" stroke-width="2" d="M22 22 Q22 17 28 17 H51 Q57 17 57 23 V79 Q57 85 51 85 H28 Q22 85 22 79 Z"/>
+      <path class="k-pale" stroke-width="1.5" d="M27 29 H52 V71 H27 Z M33 23 H45"/>
+      <circle class="k-paper" cx="39" cy="78" r="2"/>
+      <path class="k-paper" stroke-width="2" d="M75 52 H100 L97 76 H78 Z M100 56 Q113 54 109 66 L99 67"/>
+      <path class="k-tint" stroke-width="1.7" d="M74 39 H102 V50 H74 Z M71 39 H105 M81 35 H95"/>
+      <path stroke-width="1.7" d="M65 39 Q71 48 65 57 M62 44 Q65 48 62 52 M68 80 H111"/>`,
+  },
   // chỉ: only: a single plate of grilled fish and one finger raised beside it.
   onlyOne: {
     tone: 'earth',
