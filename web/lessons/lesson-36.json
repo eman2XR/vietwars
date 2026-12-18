@@ -1,0 +1,321 @@
+{
+  "id": "lesson-36",
+  "number": 36,
+  "title": "Tomorrow, not today",
+  "vi": "Ngày mai, không phải hôm nay",
+  "theme": "review-only winter plans: về versus thử, ngày mai, rét, verb + muộn, and exact banknotes",
+  "intro": "The cool highlands, a trip tomorrow, and a family meal. Choose what you say, hear how the conversation changes, and count out the right notes.",
+  "reviewOnly": true,
+  "cover": {
+    "picture": {
+      "kind": "scene",
+      "name": "seasons"
+    }
+  },
+  "feature": {
+    "kicker": "From the coast to the highlands",
+    "title": "The train with teeth",
+    "dek": "Why one Vietnamese railway needed a toothed rail to reach the cool highlands.",
+    "intro": "The old Tháp Chàm–Đà Lạt railway linked the coastal plain to the cool Central Highlands. Opened along its full length in 1932, it was an 84-kilometre line with an unusual answer to steep hills.",
+    "beats": [
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "train"
+        },
+        "text": "French colonial authorities wanted to connect the lowlands with their planned highland resort at Đà Lạt. Building the line took years: the trains first reached the foot of the mountains, then work continued up the difficult slopes."
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "train"
+        },
+        "text": "On the steepest stretches, a toothed rail ran between the ordinary rails. A gear beneath the locomotive engaged those teeth, helping the train climb and control its descent. The mountains had changed the very shape of the railway."
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "ticket"
+        },
+        "text": "The long route fell out of use after wartime damage and a brief postwar reopening. About seven kilometres between Đà Lạt and Trại Mát were restored for visitors. This flatter stretch needs no toothed rail, but a ticket can still take you along part of the old route."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Lâm Đồng tourism portal: Chuyến tàu hoàng hôn về miền di sản",
+        "url": "https://visitlamdong.vn/vi/detailnews/?id=news_41201&t=chuyen-tau-hoang-hon-ve-mien-di-san"
+      },
+      {
+        "title": "Lâm Đồng Museum: Ga Đà Lạt – ga xe lửa độc đáo nhất Việt Nam",
+        "url": "https://baotanglamdong.com.vn/research/ga-da-lat-ga-xe-lua-doc-dao-nhat-viet-nam"
+      },
+      {
+        "title": "Da Lat–Thap Cham railway",
+        "url": "https://en.wikipedia.org/wiki/Da_Lat%E2%80%93Thap_Cham_railway"
+      }
+    ]
+  },
+  "words": [],
+  "mixups": [
+    [
+      "về",
+      "thử"
+    ]
+  ],
+  "combos": [],
+  "grammar": {
+    "title": "Action first, then muộn",
+    "text": "For being late, put muộn after the action: đến muộn (arrive late), về muộn (go home late). A day such as ngày mai (tomorrow) can come first.",
+    "examples": [
+      {
+        "vi": "Anh đến muộn.",
+        "en": "You arrived late."
+      },
+      {
+        "vi": "Mình về muộn.",
+        "en": "I'll go home late."
+      }
+    ]
+  },
+  "dialogues": [
+    {
+      "title": "A plan at the table",
+      "setting": "table",
+      "picture": {
+        "kind": "icon",
+        "name": "ricebowl"
+      },
+      "lines": [
+        {
+          "who": "Friend",
+          "vi": "Hôm nay rét không?",
+          "en": "Is it cold today?"
+        },
+        {
+          "who": "You",
+          "vi": "Rét quá! Mình muốn ngồi đây.",
+          "en": "It's so cold! I want to sit here.",
+          "you": true
+        },
+        {
+          "who": "Friend",
+          "vi": "Ngày mai mình gặp ở đâu?",
+          "en": "Where shall we meet tomorrow?"
+        }
+      ],
+      "check": {
+        "ask": "You and your friend plan to meet for coffee tomorrow. Where should you suggest meeting?",
+        "options": [
+          "Ở quán cà phê nhé!",
+          "Ở khách sạn nhé!",
+          "Ở chợ nhé!"
+        ],
+        "answer": "Ở quán cà phê nhé!",
+        "note": "The place follows ở: at the café, at the hotel, at the market.",
+        "replies": {
+          "Ở quán cà phê nhé!": {
+            "who": "Friend",
+            "vi": "Được, ngày mai gặp nhé!",
+            "en": "OK, see you tomorrow!"
+          },
+          "Ở khách sạn nhé!": {
+            "who": "Friend",
+            "vi": "Không, ở quán cà phê!",
+            "en": "No, at the café!"
+          },
+          "Ở chợ nhé!": {
+            "who": "Friend",
+            "vi": "Không, gặp ở quán cà phê.",
+            "en": "No, meet at the café."
+          }
+        }
+      }
+    }
+  ],
+  "situations": [
+    {
+      "who": "Friend, arriving for breakfast",
+      "picture": {
+        "kind": "icon",
+        "name": "friend"
+      },
+      "vi": "Sáng nay rét quá!",
+      "en": "It's so cold this morning!",
+      "ask": "What is your friend commenting on?",
+      "options": [
+        "The cold weather.",
+        "The late start.",
+        "The hot food."
+      ],
+      "answer": "The cold weather.",
+      "note": "rét is cold weather or feeling cold; it ends in t and has a sắc mark on e."
+    },
+    {
+      "who": "Friend, making plans",
+      "picture": {
+        "kind": "icon",
+        "name": "phone"
+      },
+      "vi": "Ngày mai về không?",
+      "en": "Are you going home tomorrow?",
+      "ask": "Reply that you're going home tomorrow, not today.",
+      "options": [
+        "Ngày mai mình về.",
+        "Hôm nay mình về.",
+        "Mình chưa về."
+      ],
+      "answer": "Ngày mai mình về.",
+      "note": "ngày mai is tomorrow; về is to return or go home.",
+      "replies": {
+        "Ngày mai mình về.": {
+          "who": "Friend",
+          "vi": "Được, ngày mai nhé!",
+          "en": "OK, tomorrow then!"
+        },
+        "Hôm nay mình về.": {
+          "who": "Friend",
+          "vi": "Hôm nay à?",
+          "en": "Today?"
+        },
+        "Mình chưa về.": {
+          "who": "Friend",
+          "vi": "Thế ngày mai về không?",
+          "en": "So are you going home tomorrow?"
+        }
+      }
+    },
+    {
+      "who": "You, sending a message",
+      "picture": {
+        "kind": "icon",
+        "name": "phone"
+      },
+      "say": "I'll arrive late.",
+      "vi": "Mình đến muộn.",
+      "accept": [
+        "Mình đến muộn.",
+        "Đến muộn.",
+        "Tôi đến muộn."
+      ],
+      "en": "I'll arrive late.",
+      "ask": "Your friend is waiting for you at the market. Tell them you'll arrive late.",
+      "note": "Say what you do (đến) before muộn (late).",
+      "reply": {
+        "who": "Friend",
+        "vi": "Được, mình đợi.",
+        "en": "OK, I'll wait."
+      }
+    },
+    {
+      "who": "A friend, offering food",
+      "picture": {
+        "kind": "icon",
+        "name": "dish"
+      },
+      "vi": "Thử món này nhé!",
+      "en": "Try this dish!",
+      "ask": "What does your friend suggest?",
+      "options": [
+        "Try this dish.",
+        "Go home now.",
+        "Order a cold drink."
+      ],
+      "answer": "Try this dish.",
+      "note": "thử = try; về = go home. Listen for the different vowel and tone."
+    },
+    {
+      "who": "A friend, splitting the bill",
+      "picture": {
+        "kind": "icon",
+        "name": "pay"
+      },
+      "vi": "Trả hai tờ hai mươi nghìn nhé!",
+      "en": "Pay with two 20,000-dong notes, please.",
+      "ask": "Pick the exact banknotes requested, not just a matching total. Use + and − to count.",
+      "tray": {
+        "action": "Pay",
+        "items": [
+          {
+            "vi": "tờ mười nghìn",
+            "label": "10.000₫",
+            "picture": {
+              "kind": "note",
+              "label": "10.000"
+            }
+          },
+          {
+            "vi": "tờ hai mươi nghìn",
+            "label": "20.000₫",
+            "picture": {
+              "kind": "note",
+              "label": "20.000"
+            }
+          },
+          {
+            "vi": "tờ năm mươi nghìn",
+            "label": "50.000₫",
+            "picture": {
+              "kind": "note",
+              "label": "50.000"
+            }
+          }
+        ],
+        "answer": {
+          "tờ hai mươi nghìn": 2
+        }
+      },
+      "note": "hai tờ = two separate notes. The sum is 40,000₫, but four 10,000₫ notes are not what your friend asked for."
+    },
+    {
+      "who": "Friend, sending a voice message",
+      "picture": {
+        "kind": "icon",
+        "name": "phone"
+      },
+      "vi": "Mình đang tìm người này.",
+      "en": "I'm looking for this person.",
+      "ask": "What is your friend looking for?",
+      "options": [
+        "A person.",
+        "A café.",
+        "A ticket."
+      ],
+      "answer": "A person.",
+      "note": "người means person; quán means café or eatery; vé means ticket."
+    },
+    {
+      "who": "You, messaging an older sibling from dinner",
+      "picture": {
+        "kind": "icon",
+        "name": "phone"
+      },
+      "say": "I'll go home late.",
+      "vi": "Em về muộn.",
+      "accept": [
+        "Em về muộn.",
+        "Về muộn.",
+        "Mình về muộn.",
+        "Tôi về muộn."
+      ],
+      "en": "I'll go home late.",
+      "ask": "You won't be home until late. Tell your older sibling.",
+      "note": "Same order as đến muộn, but change the action to về: go home.",
+      "reply": {
+        "who": "Family member",
+        "vi": "Được, không sao.",
+        "en": "OK, no problem."
+      }
+    }
+  ],
+  "challenge": {
+    "title": "Three messages, no tiles",
+    "text": "Look away and say: I'll arrive late; I'll go home late; I'll go home tomorrow. The action comes before muộn. After trying all three, check the wording against the lesson. This is unscored speaking practice."
+  },
+  "stamp": {
+    "label": "Ngày mai",
+    "picture": {
+      "kind": "icon",
+      "name": "train"
+    }
+  }
+}

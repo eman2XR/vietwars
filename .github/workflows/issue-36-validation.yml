@@ -6,20 +6,21 @@ on:
       - '.github/workflows/issue-36-validation.yml'
       - 'web/lessons/lesson-36.json'
 permissions:
-  contents: read
+  contents: write
   issues: read
 concurrency:
   group: issue-36-preparation
   cancel-in-progress: true
 jobs:
   prepare:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 35
     env:
-      GH_TOKEN: ${{ github.token }}
       TZ: Europe/London
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -27,12 +28,16 @@ jobs:
         with:
           python-version: '3.12'
       - name: Read live results and review progress
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           python3 scripts/ingest.py
           python3 scripts/status.py --json
           node scripts/reviews.mjs
           python3 scripts/outcomes.py
       - name: Check lesson eligibility
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           python3 - <<'PY'
           import json, subprocess, pathlib
@@ -46,7 +51,7 @@ jobs:
       - name: Test new lesson (once written)
         if: ${{ hashFiles('web/lessons/lesson-36.json') != '' }}
         run: |
-          python3 -m pip install -r scripts/requirements-audio-linux.txt playwright
+          python3 -m pip install -r scripts/requirements-audio-linux.txt playwright pillow
           python3 -m playwright install --with-deps webkit
           python3 scripts/make_audio.py --backend vieneu
           node --test
@@ -54,14 +59,58 @@ jobs:
           python3 scripts/check_lessons.py
           node scripts/plan.mjs lesson-36
           python3 scripts/check_site.py
+      - name: Verify new audio and prepare review images
+        if: ${{ hashFiles('web/lessons/lesson-36.json') != '' }}
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, subprocess, sys
+          sys.path.insert(0, 'scripts')
+          from make_audio import lesson_texts, nfc
+          lesson=json.loads(pathlib.Path('web/lessons/lesson-36.json').read_text())
+          index=json.loads(pathlib.Path('web/audio/index.json').read_text())
+          for t in sorted(set(lesson_texts(lesson))):
+              clip=pathlib.Path('web/audio')/(index[nfc(t)]+'.m4a')
+              subprocess.run(['ffmpeg','-v','error','-i',str(clip),'-f','null','-'],check=True)
+          print(f'Decoded {len(set(lesson_texts(lesson)))} authored clips')
+          from PIL import Image, ImageOps, ImageDraw
+          out=pathlib.Path('.checks/issue36-sheets')
+          out.mkdir(parents=True,exist_ok=True)
+          for folder in sorted(pathlib.Path('.checks').iterdir()):
+              if not folder.is_dir() or folder==out: continue
+              files=[f for f in sorted(folder.glob('*.png')) if 'review-issue' in f.name]
+              if not files: files=sorted(folder.glob('*.png'))
+              if not files: continue
+              for i in range(0,len(files),10):
+                  group=files[i:i+10]
+                  sheet=Image.new('RGB',(1000, 540*((len(group)+3)//4)), '#eeeeee')
+                  draw=ImageDraw.Draw(sheet)
+                  for j,f in enumerate(group):
+                      im=Image.open(f).convert('RGB')
+                      im.thumbnail((238,510))
+                      x=(j%4)*250; y=(j//4)*540
+                      sheet.paste(im,(x+(250-im.width)//2,y+22))
+                      draw.text((x+4,y+4),f.name[:34],fill='black')
+                  sheet.save(out/f'{folder.name}-{i//10+1}.jpg',quality=75,optimize=True)
+          PY
+      - name: Save validated outputs on the preparation branch
+        if: ${{ hashFiles('web/lessons/lesson-36.json') != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$GITHUB_REF_NAME" = 'issue-36-preparation-20261218'
+          git add -- web/audio learner/results learner/profile.json learner/SUMMARY.md learner/questions.json learner/feedback learner/talks
+          git diff --cached --stat
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Save validated issue 36 speech and synced learner results"
+            gh auth setup-git
+            git push origin HEAD:refs/heads/issue-36-preparation-20261218
+          fi
       - name: Save generated files and screenshots
         if: ${{ hashFiles('web/lessons/lesson-36.json') != '' }}
         uses: actions/upload-artifact@v4
         with:
           name: issue-36-validated
           path: |
-            web/audio/
-            learner/
             .checks/
           include-hidden-files: true
           retention-days: 2

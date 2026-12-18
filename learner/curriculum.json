@@ -2,23 +2,25 @@
   "updated": "2026-12-18",
   "reviewedAt": "2026-12-18",
   "nextLessonPlan": {
-    "number": 35,
-    "title": "Meet me at the café",
+    "number": 36,
+    "title": "Tomorrow, not today",
     "reviewOnly": true,
     "focus": [
-      "nghe",
-      "người",
-      "muộn",
+      "rét",
+      "ngày mai",
+      "về",
+      "thử",
       "đến",
-      "tìm",
-      "chỉ"
+      "muộn",
+      "người",
+      "trả",
+      "tờ"
     ],
-    "goal": "Transfer familiar words into short useful messages: distinguish nghe/người, understand muộn in new sentences, and put đến before muộn.",
-    "duration": "5–7 active minutes; validate with 50% audio",
-    "details": "learner/REVIEW-2026-12-18.md",
-    "status": "published",
-    "reassessAfter": "Three distinct consolidation lessons: review functional performance and discuss a small new-word trial; do not automatically override review-only mode.",
-    "lesson": "lesson-35"
+    "goal": "Recognize cold weather and return plans, distinguish về/thử, transfer action + muộn from arrival to going home, distinguish count and denomination of notes.",
+    "duration": "5–7 active minutes; 75% speed for newly generated clips",
+    "status": "planned",
+    "lesson": "lesson-36",
+    "reassessAfter": "Three distinct consolidation lessons: review functional performance and discuss a small new-word trial; do not automatically override review-only mode."
   },
   "goal": "Basic conversation at a dinner table (a meal with a Hà Nội family or friends) and understanding basic street talk (sellers, waiters, drivers, neighbours) in Northern Vietnamese. Vocabulary keeps growing, and from issue 6 every issue also teaches one sentence frame and one short dialogue built from known words, alternating between the table and the street (the learner set this goal on 2026-11-22; see docs/PEDAGOGY.md, Conversation).",
   "phases": [
