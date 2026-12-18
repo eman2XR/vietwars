@@ -1,0 +1,67 @@
+name: Temporary issue 36 preparation
+on:
+  push:
+    branches: [issue-36-preparation-20261218]
+    paths:
+      - '.github/workflows/issue-36-validation.yml'
+      - 'web/lessons/lesson-36.json'
+permissions:
+  contents: read
+  issues: read
+concurrency:
+  group: issue-36-preparation
+  cancel-in-progress: true
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TZ: Europe/London
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read live results and review progress
+        run: |
+          python3 scripts/ingest.py
+          python3 scripts/status.py --json
+          node scripts/reviews.mjs
+          python3 scripts/outcomes.py
+      - name: Check lesson eligibility
+        run: |
+          python3 - <<'PY'
+          import json, subprocess, pathlib
+          state=json.loads(subprocess.check_output(["python3","scripts/status.py","--json"], text=True))
+          staged=pathlib.Path("web/lessons/lesson-36.json").exists()
+          assert not state["githubError"] and not state["resultsWaitingOnGitHub"] and not state["questionsWaiting"], state
+          assert state["pendingLessons"] == (["lesson-36"] if staged else []), state
+          assert state["lessonsAddedToday"] <= (2 if staged else 1), state
+          assert state["sessionsSinceReview"] < 5 and (state["daysSinceReview"] or 0) < 7, state
+          PY
+      - name: Test new lesson (once written)
+        if: ${{ hashFiles('web/lessons/lesson-36.json') != '' }}
+        run: |
+          python3 -m pip install -r scripts/requirements-audio-linux.txt playwright
+          python3 -m playwright install --with-deps webkit
+          python3 scripts/make_audio.py --backend vieneu
+          node --test
+          python3 -m unittest discover -s tests -p 'test_*.py'
+          python3 scripts/check_lessons.py
+          node scripts/plan.mjs lesson-36
+          python3 scripts/check_site.py
+      - name: Save generated files and screenshots
+        if: ${{ hashFiles('web/lessons/lesson-36.json') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: issue-36-validated
+          path: |
+            web/audio/
+            learner/
+            .checks/
+          include-hidden-files: true
+          retention-days: 2
