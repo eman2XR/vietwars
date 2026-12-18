@@ -48,17 +48,24 @@ jobs:
           assert state["lessonsAddedToday"] <= (2 if staged else 1), state
           assert state["sessionsSinceReview"] < 5 and (state["daysSinceReview"] or 0) < 7, state
           PY
-      - name: Test new lesson (once written)
+      - name: Install voice generator and WebKit
         if: ${{ hashFiles('web/lessons/lesson-36.json') != '' }}
         run: |
           python3 -m pip install -r scripts/requirements-audio-linux.txt playwright pillow
           python3 -m playwright install --with-deps webkit
-          python3 scripts/make_audio.py --backend vieneu
+      - name: Generate new speech
+        if: ${{ hashFiles('web/lessons/lesson-36.json') != '' }}
+        run: python3 scripts/make_audio.py --backend vieneu
+      - name: Validate lesson and unit tests
+        if: ${{ hashFiles('web/lessons/lesson-36.json') != '' }}
+        run: |
           node --test
           python3 -m unittest discover -s tests -p 'test_*.py'
           python3 scripts/check_lessons.py
           node scripts/plan.mjs lesson-36
-          python3 scripts/check_site.py
+      - name: Verify all five Apple-device layouts
+        if: ${{ hashFiles('web/lessons/lesson-36.json') != '' }}
+        run: python3 scripts/check_site.py
       - name: Verify new audio and prepare review images
         if: ${{ hashFiles('web/lessons/lesson-36.json') != '' }}
         run: |
@@ -66,11 +73,13 @@ jobs:
           import json, pathlib, subprocess, sys
           sys.path.insert(0, 'scripts')
           from make_audio import lesson_texts, nfc
+          import imageio_ffmpeg
+          encoder=imageio_ffmpeg.get_ffmpeg_exe()
           lesson=json.loads(pathlib.Path('web/lessons/lesson-36.json').read_text())
           index=json.loads(pathlib.Path('web/audio/index.json').read_text())
           for t in sorted(set(lesson_texts(lesson))):
               clip=pathlib.Path('web/audio')/(index[nfc(t)]+'.m4a')
-              subprocess.run(['ffmpeg','-v','error','-i',str(clip),'-f','null','-'],check=True)
+              subprocess.run([encoder,'-v','error','-i',str(clip),'-f','null','-'],check=True)
           print(f'Decoded {len(set(lesson_texts(lesson)))} authored clips')
           from PIL import Image, ImageOps, ImageDraw
           out=pathlib.Path('.checks/issue36-sheets')
@@ -99,6 +108,7 @@ jobs:
         run: |
           test "$GITHUB_REF_NAME" = 'issue-36-preparation-20261218'
           git add -- web/audio learner/results learner/profile.json learner/SUMMARY.md learner/questions.json learner/feedback learner/talks
+          git add -f -- .checks/issue36-sheets
           git diff --cached --stat
           if ! git diff --cached --quiet; then
             git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Save validated issue 36 speech and synced learner results"
