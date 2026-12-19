@@ -41,6 +41,10 @@ def open_issues():
     except Exception as e:
         return None, None, str(e).splitlines()[0] if str(e) else "gh failed"
     issues = json.loads(out)
+    return count_issues(issues)
+
+
+def count_issues(issues):
     saved = {json.loads(p.read_text(encoding="utf-8"))["resultId"] for p in (ROOT / "learner" / "results").glob("*.json")}
     waiting = 0
     for i in issues:
@@ -57,7 +61,7 @@ def open_issues():
     return waiting, questions, None
 
 
-def state():
+def state(issues=None):
     index = load("web/lessons/index.json", {"lessons": []})["lessons"]
     newest = index[-1] if index else None
     results = [json.loads(p.read_text(encoding="utf-8")) for p in sorted((ROOT / "learner" / "results").glob("*.json"))]
@@ -70,7 +74,7 @@ def state():
     since = [r for r in results if not r.get("partial") and (not reviewed or r["finishedAt"][:10] > reviewed)]
     days = (dt.date.today() - dt.date.fromisoformat(reviewed)).days if reviewed else None
     nxt = next((u for u in cur.get("units", []) if u.get("status") == "planned"), None)
-    waiting, questions, gh_error = open_issues()
+    waiting, questions, gh_error = open_issues() if issues is None else count_issues(issues)
     profile = load("learner/profile.json", {})
     return {
         "today": today,

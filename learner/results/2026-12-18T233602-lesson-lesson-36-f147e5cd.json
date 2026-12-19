@@ -1,0 +1,969 @@
+{
+ "schema": 3,
+ "resultId": "f147e5cd-c980-4c29-ba6f-3df835c472ff",
+ "kind": "lesson",
+ "lessonId": "lesson-36",
+ "lessonTitle": "Tomorrow, not today",
+ "appVersion": "5",
+ "style": "paper",
+ "device": "iPhone",
+ "startedAt": "2026-12-18T23:29:13.680Z",
+ "finishedAt": "2026-12-18T23:36:02.824Z",
+ "durationSec": 409,
+ "activeSec": 371,
+ "summary": {
+  "firstTryAccuracy": 0.58,
+  "exercises": 24,
+  "bestStreak": 7,
+  "grade": "complete",
+  "speedScore": 270,
+  "speedAnswered": 14,
+  "speedCorrect": 11,
+  "bestCombo": 5
+ },
+ "article": {
+  "readSec": 6,
+  "factsShown": 0
+ },
+ "quiz": null,
+ "situations": {
+  "correct": 5,
+  "total": 7
+ },
+ "dialogues": {
+  "correct": 1,
+  "total": 1
+ },
+ "timing": {
+  "drills": 209,
+  "conversation": 29,
+  "reallife": 81,
+  "rush": 34,
+  "article": 6,
+  "pauses": 0,
+  "longestPauseSec": 47
+ },
+ "toneMarks": "relaxed",
+ "words": [
+  {
+   "vi": "nghe",
+   "en": "to hear, to listen",
+   "failures": 2,
+   "timeSec": 16,
+   "replays": 2,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0.5,
+   "meaning": 1,
+   "form": 0,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "type": "wrong"
+   },
+   "attempts": 3,
+   "msMedian": 5934,
+   "known": false
+  },
+  {
+   "vi": "người",
+   "en": "a person; people",
+   "failures": 2,
+   "timeSec": 13,
+   "replays": 0,
+   "hints": 1,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0.5,
+   "meaning": 1,
+   "form": 0,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "type": "wrong"
+   },
+   "attempts": 3,
+   "msMedian": 2950,
+   "known": false
+  },
+  {
+   "vi": "rét",
+   "en": "cold (of the weather, and how you feel in it)",
+   "failures": 0,
+   "timeSec": 2,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 1699,
+   "known": false
+  },
+  {
+   "vi": "ngày mai",
+   "en": "tomorrow",
+   "failures": 1,
+   "timeSec": 18,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0.5,
+   "meaning": 1,
+   "form": 0,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "type": "wrong"
+   },
+   "attempts": 3,
+   "msMedian": 5151,
+   "known": false
+  },
+  {
+   "vi": "về",
+   "en": "to go home, to go back",
+   "failures": 0,
+   "timeSec": 5,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 2,
+   "msMedian": 2698,
+   "known": false
+  },
+  {
+   "vi": "thử",
+   "en": "to try (on, out)",
+   "failures": 1,
+   "timeSec": 15,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0.5,
+   "meaning": 0,
+   "form": 1,
+   "stars": 1,
+   "firstTry": {
+    "listen": false,
+    "type": "marks"
+   },
+   "attempts": 4,
+   "msMedian": 3650,
+   "known": false
+  },
+  {
+   "vi": "to",
+   "en": "big",
+   "failures": 0,
+   "timeSec": 2,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 1967,
+   "known": false
+  },
+  {
+   "vi": "xe",
+   "en": "a vehicle (motorbike, car, bus)",
+   "failures": 0,
+   "timeSec": 3,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 2719,
+   "known": false
+  },
+  {
+   "vi": "tờ",
+   "en": "a sheet; the word for counting banknotes and newspapers",
+   "failures": 1,
+   "timeSec": 13,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "reverse": false
+   },
+   "attempts": 1,
+   "msMedian": 13320,
+   "known": false
+  },
+  {
+   "vi": "tìm",
+   "en": "to look for, to search",
+   "failures": 1,
+   "timeSec": 13,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "reverse": false
+   },
+   "attempts": 1,
+   "msMedian": 13319,
+   "known": false
+  },
+  {
+   "vi": "đúng",
+   "en": "right, correct",
+   "failures": 0,
+   "timeSec": 19,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 18919,
+   "known": false
+  },
+  {
+   "vi": "sáu",
+   "en": "six",
+   "failures": 0,
+   "timeSec": 7,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 6519,
+   "known": false
+  },
+  {
+   "vi": "bạn",
+   "en": "friend; you (to someone your own age)",
+   "failures": 0,
+   "timeSec": 8,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 7867,
+   "known": false
+  },
+  {
+   "vi": "quả",
+   "en": "fruit; also the counting word for fruit",
+   "failures": 0,
+   "timeSec": 11,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 10667,
+   "known": false
+  },
+  {
+   "vi": "cam",
+   "en": "orange (the fruit)",
+   "failures": 0,
+   "timeSec": 12,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 12421,
+   "known": false
+  },
+  {
+   "vi": "lấy",
+   "en": "to take; I'll have (at a stall or at the table)",
+   "failures": 0,
+   "timeSec": 13,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 13354,
+   "known": false
+  },
+  {
+   "vi": "vé",
+   "en": "a ticket",
+   "failures": 1,
+   "timeSec": 5,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "reverse": false
+   },
+   "attempts": 1,
+   "msMedian": 4848,
+   "known": false
+  },
+  {
+   "vi": "xuống",
+   "en": "to get off, to go down",
+   "failures": 1,
+   "timeSec": 5,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "reverse": false
+   },
+   "attempts": 1,
+   "msMedian": 4849,
+   "known": false
+  },
+  {
+   "vi": "thôi",
+   "en": "that's enough, OK then; only (at the end)",
+   "failures": 1,
+   "timeSec": 10,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "reverse": false
+   },
+   "attempts": 1,
+   "msMedian": 9784,
+   "known": false
+  },
+  {
+   "vi": "này",
+   "en": "this (right here)",
+   "failures": 1,
+   "timeSec": 14,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "reverse": false
+   },
+   "attempts": 1,
+   "msMedian": 13867,
+   "known": false
+  }
+ ],
+ "warmup": [],
+ "toneConfusions": [],
+ "meaningConfusions": [
+  {
+   "target": "thử",
+   "chose": "to hear, to listen",
+   "t": "listen"
+  },
+  {
+   "target": "thử",
+   "chose": "to hear, to listen",
+   "t": "speed"
+  },
+  {
+   "target": "thử",
+   "chose": "big",
+   "t": "speed"
+  },
+  {
+   "target": "lấy",
+   "chose": "this (right here)",
+   "t": "speed"
+  }
+ ],
+ "typed": [
+  {
+   "target": "ngày mai",
+   "answer": "ngay may",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1665,
+   "deletes": 3,
+   "dictation": true
+  },
+  {
+   "target": "người",
+   "answer": "nguoy",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 1,
+   "keys": 0,
+   "firstKeyMs": 5185
+  },
+  {
+   "target": "thử",
+   "answer": "thu",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1773
+  },
+  {
+   "target": "ngày mai",
+   "answer": "ngày mai",
+   "grade": "perfect",
+   "tiles": true,
+   "retry": true
+  },
+  {
+   "target": "nghe",
+   "answer": "bghe",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 3858,
+   "dictation": true
+  },
+  {
+   "target": "người",
+   "answer": "ngưởi",
+   "grade": "tone",
+   "tiles": true,
+   "retry": true
+  },
+  {
+   "target": "nghe",
+   "answer": "nghẻ",
+   "grade": "tone",
+   "tiles": true,
+   "retry": true
+  }
+ ],
+ "feedback": {
+  "difficulty": null,
+  "fun": "OK",
+  "article": "Skipped it",
+  "hardest": [
+   "nghe",
+   "người",
+   "ngày mai",
+   "thử",
+   "tờ",
+   "tìm",
+   "vé",
+   "xuống",
+   "thôi",
+   "này"
+  ],
+  "wantNext": null,
+  "note": null
+ },
+ "events": [
+  {
+   "t": "listen",
+   "w": "về",
+   "ok": true,
+   "a": "to go home, to go back",
+   "ms": 2698
+  },
+  {
+   "t": "listen",
+   "w": "rét",
+   "ok": true,
+   "a": "cold (of the weather, and how you feel in it)",
+   "ms": 1699
+  },
+  {
+   "t": "listen",
+   "w": "ngày mai",
+   "ok": true,
+   "a": "tomorrow",
+   "ms": 5151
+  },
+  {
+   "t": "listen",
+   "w": "to",
+   "ok": true,
+   "a": "big",
+   "ms": 1967
+  },
+  {
+   "t": "listen",
+   "w": "nghe",
+   "ok": true,
+   "a": "to hear, to listen",
+   "ms": 5934,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "thử",
+   "ok": false,
+   "a": "to hear, to listen",
+   "ms": 2867
+  },
+  {
+   "t": "listen",
+   "w": "xe",
+   "ok": true,
+   "a": "a vehicle (motorbike, car, bus)",
+   "ms": 2719
+  },
+  {
+   "t": "listen",
+   "w": "người",
+   "ok": true,
+   "a": "a person; people",
+   "ms": 2950
+  },
+  {
+   "t": "type",
+   "w": "ngày mai",
+   "ok": false,
+   "g": "wrong",
+   "a": "ngay may",
+   "ms": 8102,
+   "dictation": true,
+   "hints": 0,
+   "firstKeyMs": 1665,
+   "deletes": 3
+  },
+  {
+   "t": "listen",
+   "w": "thử",
+   "ok": true,
+   "a": "to try (on, out)",
+   "ms": 6133,
+   "retry": true,
+   "plays": 1
+  },
+  {
+   "t": "type",
+   "w": "người",
+   "ok": false,
+   "g": "wrong",
+   "a": "nguoy",
+   "ms": 7818,
+   "hints": 1,
+   "firstKeyMs": 5185
+  },
+  {
+   "t": "type",
+   "w": "thử",
+   "ok": true,
+   "g": "marks",
+   "a": "thu",
+   "ms": 3650,
+   "hints": 0,
+   "firstKeyMs": 1773
+  },
+  {
+   "t": "marks",
+   "w": "thử",
+   "ok": false,
+   "a": "thủ",
+   "ms": 5717
+  },
+  {
+   "t": "type",
+   "w": "ngày mai",
+   "g": "perfect",
+   "a": "ngày mai",
+   "ms": 5034,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "type",
+   "w": "nghe",
+   "ok": false,
+   "g": "wrong",
+   "a": "bghe",
+   "ms": 6134,
+   "dictation": true,
+   "plays": 1,
+   "hints": 0,
+   "firstKeyMs": 3858
+  },
+  {
+   "t": "type",
+   "w": "người",
+   "g": "tone",
+   "a": "ngưởi",
+   "ms": 2200,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "reverse",
+   "w": "sáu",
+   "ok": true,
+   "a": "sáu",
+   "ms": 6519
+  },
+  {
+   "t": "reverse",
+   "w": "tìm",
+   "ok": false,
+   "a": "tờ",
+   "ms": 13319
+  },
+  {
+   "t": "reverse",
+   "w": "tờ",
+   "ok": false,
+   "a": "tìm",
+   "ms": 13320
+  },
+  {
+   "t": "reverse",
+   "w": "đúng",
+   "ok": true,
+   "a": "đúng",
+   "ms": 18919
+  },
+  {
+   "t": "reverse",
+   "w": "bạn",
+   "ok": true,
+   "a": "bạn",
+   "ms": 7867
+  },
+  {
+   "t": "reverse",
+   "w": "quả",
+   "ok": true,
+   "a": "quả",
+   "ms": 10667
+  },
+  {
+   "t": "reverse",
+   "w": "cam",
+   "ok": true,
+   "a": "cam",
+   "ms": 12421
+  },
+  {
+   "t": "reverse",
+   "w": "lấy",
+   "ok": true,
+   "a": "lấy",
+   "ms": 13354
+  },
+  {
+   "t": "type",
+   "w": "nghe",
+   "g": "tone",
+   "a": "nghẻ",
+   "ms": 4137,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "reverse",
+   "w": "vé",
+   "ok": false,
+   "a": "xuống",
+   "ms": 4848
+  },
+  {
+   "t": "reverse",
+   "w": "xuống",
+   "ok": false,
+   "a": "vé",
+   "ms": 4849
+  },
+  {
+   "t": "reverse",
+   "w": "thôi",
+   "ok": false,
+   "a": "xuống",
+   "ms": 9784
+  },
+  {
+   "t": "reverse",
+   "w": "này",
+   "ok": false,
+   "a": "thôi",
+   "ms": 13867
+  },
+  {
+   "t": "listen",
+   "w": "về",
+   "ok": true,
+   "a": "to go home, to go back",
+   "ms": 2551,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "thử",
+   "ok": true,
+   "a": "to try (on, out)",
+   "ms": 2016,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "dialogue",
+   "w": "A plan at the table",
+   "ok": true,
+   "a": "Ở quán cà phê nhé!",
+   "ms": 29118
+  },
+  {
+   "t": "say",
+   "w": "I'll go home late.",
+   "ok": true,
+   "g": "tone",
+   "a": "vễ muộn em",
+   "ms": 30186,
+   "tiles": true
+  },
+  {
+   "t": "say",
+   "w": "I'll arrive late.",
+   "ok": false,
+   "g": "wrong",
+   "a": "đến mình muộn",
+   "ms": 12836,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Thử món này nhé!",
+   "ok": true,
+   "a": "Try this dish.",
+   "ms": 5451,
+   "plays": 1
+  },
+  {
+   "t": "situation",
+   "w": "Trả hai tờ hai mươi nghìn nhé!",
+   "ok": false,
+   "a": "1 × 50.000₫",
+   "ms": 11335,
+   "plays": 2
+  },
+  {
+   "t": "situation",
+   "w": "Mình đang tìm người này.",
+   "ok": true,
+   "a": "A person.",
+   "ms": 7302,
+   "plays": 1
+  },
+  {
+   "t": "situation",
+   "w": "Sáng nay rét quá!",
+   "ok": true,
+   "a": "The cold weather.",
+   "ms": 5550,
+   "plays": 1
+  },
+  {
+   "t": "situation",
+   "w": "Ngày mai về không?",
+   "ok": true,
+   "a": "Ngày mai mình về.",
+   "ms": 8568
+  },
+  {
+   "t": "speed",
+   "w": "nghe",
+   "ok": true,
+   "a": "to hear, to listen",
+   "ms": 3716
+  },
+  {
+   "t": "speed",
+   "w": "thử",
+   "ok": false,
+   "a": "to hear, to listen",
+   "ms": 4681
+  },
+  {
+   "t": "speed",
+   "w": "bạn",
+   "ok": true,
+   "a": "friend; you (to someone your own age)",
+   "ms": 2915
+  },
+  {
+   "t": "speed",
+   "w": "tìm",
+   "ok": true,
+   "a": "to look for, to search",
+   "ms": 2832
+  },
+  {
+   "t": "speed",
+   "w": "này",
+   "ok": true,
+   "a": "this (right here)",
+   "ms": 2366
+  },
+  {
+   "t": "speed",
+   "w": "người",
+   "ok": true,
+   "a": "a person; people",
+   "ms": 3149
+  },
+  {
+   "t": "speed",
+   "w": "thử",
+   "ok": false,
+   "a": "big",
+   "ms": 1998
+  },
+  {
+   "t": "speed",
+   "w": "cam",
+   "ok": true,
+   "a": "orange (the fruit)",
+   "ms": 1648
+  },
+  {
+   "t": "speed",
+   "w": "này",
+   "ok": true,
+   "a": "this (right here)",
+   "ms": 2116
+  },
+  {
+   "t": "speed",
+   "w": "xuống",
+   "ok": true,
+   "a": "to get off, to go down",
+   "ms": 2281
+  },
+  {
+   "t": "speed",
+   "w": "sáu",
+   "ok": true,
+   "a": "six",
+   "ms": 1883
+  },
+  {
+   "t": "speed",
+   "w": "ngày mai",
+   "ok": true,
+   "a": "tomorrow",
+   "ms": 1580
+  },
+  {
+   "t": "speed",
+   "w": "lấy",
+   "ok": false,
+   "a": "this (right here)",
+   "ms": 1733
+  },
+  {
+   "t": "speed",
+   "w": "cam",
+   "ok": true,
+   "a": "orange (the fruit)",
+   "ms": 1364
+  }
+ ],
+ "issue": 101
+}

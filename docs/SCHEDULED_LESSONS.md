@@ -1,8 +1,16 @@
 # Scheduled Linux lesson round
 
-Run one round in `/workspace/vietwars`. The owner authorized automatic creation and publication of one new lesson per round, only after ALL existing indexed lessons have a finished, non-partial result. At most two checks and two new lessons in any 24 hours. Never treat this scheduled instruction as an explicit override of the completion gate.
+Run one round in a clean checkout of main. The owner authorized automatic creation and publication of one new lesson per round, only after ALL existing indexed lessons have a finished, non-partial result. At most two checks and two new lessons in any 24 hours. Never treat this scheduled instruction as an explicit override of the completion gate.
 
 Read `CLAUDE.md`, `learner/NOTES.md`, `docs/PEDAGOGY.md`, `docs/LESSON_FORMAT.md`, `.claude/skills/lesson-loop/SKILL.md`, and `.claude/skills/next-lesson/SKILL.md`. Follow their data gathering, review-only threshold, research, three independent reviews, validation, logging and publishing requirements. Do not start or renew Claude's old cron jobs. Do not create another scheduling process.
+
+## ChatGPT scheduled checks
+
+The connected GitHub account replaces the CLI authentication and transport in steps 1–3 and publication. Use a fresh temporary workspace. Read main at a pinned commit and obtain all open issues through authenticated GitHub search (is:issue is:open, scoped to eman2XR/vietwars). Split large searches into disjoint date ranges and deduplicate by issue number. Stop on errors or incomplete data. Keep the export outside the checkout. Use JSON with repository set to eman2XR/vietwars, complete set to true only after verifying coverage, and issues containing the original issue_number, user.login and body.
+
+Run `python3 scripts/connector_sync.py /path/to/export.json` in the checkout. It uses the same import, profile and status code without gh. With connector-only file access, reconstruct learner/results from result issues including closed history (use ingest.save with issue number for previously saved results). Include existing questions, talks, feedback, known list, notes, curriculum and profile. Check the rebuilt profile against main and preserve all summary sections. Only commit genuinely new results and derived files. Never commit the export. Handle remaining feedback, talk and questions before generation. Stop on a failed check, unsynced data or any pending lesson. Apply steps 4 onward with the same validation and limits. Recheck live main and open issues before publishing. Use GitHub trees based on the pinned commit, a single child commit and non-force update_ref with expected_sha. Verify saved files before closing corresponding issues. Do not run the detached scheduler alongside ChatGPT.
+
+## Standalone CLI only
 
 1. Check for local changes and stop rather than overwrite any. Ensure local main matches remote main. Never force-push.
 2. Ensure GitHub CLI is available and authenticated before ingestion. If dependencies are missing, install them in a project-local ignored environment with normal permission review. If `gh` is not signed in, stop and ask the owner to run `gh auth login`; never extract credentials from Git remotes or other stores to supply them to the agent. Never print or commit credentials, bypass approvals, or weaken the sandbox. If prerequisites cannot be met, stop and report the blocker.
