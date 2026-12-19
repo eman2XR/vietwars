@@ -912,6 +912,23 @@
    "articleSec": 6,
    "articleRating": "Skipped it",
    "warmupMissed": []
+  },
+  {
+   "finishedAt": "2026-12-19T08:36:36.673Z",
+   "kind": "lesson",
+   "lesson": "lesson-37",
+   "accuracy": 0.79,
+   "minutes": 7.7,
+   "device": "iPhone",
+   "style": "paper",
+   "speed": "12/13",
+   "battle": null,
+   "grade": "merit",
+   "bestStreak": 15,
+   "quiz": null,
+   "articleSec": 18,
+   "articleRating": "OK",
+   "warmupMissed": []
   }
  ],
  "lessons": {
@@ -1204,6 +1221,14 @@
    "last": "2026-12-18T23:36:02.824Z",
    "won": false,
    "ranks": []
+  },
+  "lesson-37": {
+   "attempts": 1,
+   "best": 0.79,
+   "latest": 0.79,
+   "last": "2026-12-19T08:36:36.673Z",
+   "won": false,
+   "ranks": []
   }
  },
  "words": {
@@ -1302,8 +1327,8 @@
   "gà": {
    "en": "chicken",
    "firstLesson": "lesson-01",
-   "sessions": 13,
-   "strength": 0.83,
+   "sessions": 14,
+   "strength": 1,
    "meaning": 1.0,
    "form": 0.33,
    "history": [
@@ -1319,10 +1344,11 @@
     0.5,
     0.5,
     1,
+    1,
     1
    ],
    "byExercise": {
-    "listen": 0.85,
+    "listen": 0.86,
     "spell": 1.0,
     "type": 0.36,
     "dictation": 0.1
@@ -1333,15 +1359,15 @@
    },
    "tappedKnowIt": false,
    "knownList": false,
-   "msMedian": 1834,
-   "lastSeen": "2026-12-12T01:48:45.832Z"
+   "msMedian": 1720,
+   "lastSeen": "2026-12-19T08:36:36.673Z"
   },
   "bò": {
    "en": "beef; cow",
    "firstLesson": "lesson-01",
-   "sessions": 6,
-   "strength": 1,
-   "meaning": 0.83,
+   "sessions": 7,
+   "strength": 0.67,
+   "meaning": 0.67,
    "form": 0.58,
    "history": [
     0.75,
@@ -1349,14 +1375,15 @@
     0.5,
     1,
     1,
-    1
+    1,
+    0
    ],
    "byExercise": {
     "listen": 0.83,
     "spell": 1.0,
     "type": 0.5,
     "dictation": 0.5,
-    "reverse": 1.0
+    "reverse": 0.5
    },
    "typedErrors": {
     "wrong": 1,
@@ -1364,8 +1391,8 @@
    },
    "tappedKnowIt": false,
    "knownList": false,
-   "msMedian": 10387,
-   "lastSeen": "2026-12-12T06:44:31.407Z"
+   "msMedian": 4186,
+   "lastSeen": "2026-12-19T08:36:36.673Z"
   },
   "cá": {
    "en": "fish",
@@ -2397,9 +2424,9 @@
   "ông": {
    "en": "grandfather; you (to an old man)",
    "firstLesson": "lesson-04",
-   "sessions": 8,
-   "strength": 1,
-   "meaning": 0.83,
+   "sessions": 9,
+   "strength": 0.67,
+   "meaning": 0.67,
    "form": 0.33,
    "history": [
     0.75,
@@ -2409,11 +2436,12 @@
     0.5,
     1,
     1,
-    1
+    1,
+    0
    ],
    "byExercise": {
     "listen": 0.75,
-    "reverse": 1.0,
+    "reverse": 0.67,
     "type": 0.42,
     "dictation": 0.0
    },
@@ -2423,8 +2451,8 @@
    },
    "tappedKnowIt": false,
    "knownList": false,
-   "msMedian": 8637,
-   "lastSeen": "2026-12-12T06:44:31.407Z"
+   "msMedian": 4187,
+   "lastSeen": "2026-12-19T08:36:36.673Z"
   },
   "bạn": {
    "en": "friend; you (to someone your own age)",
@@ -2490,13 +2518,14 @@
   "mua": {
    "en": "to buy",
    "firstLesson": "lesson-05",
-   "sessions": 6,
+   "sessions": 7,
    "strength": 1,
    "meaning": 0.83,
    "form": 1.0,
    "history": [
     1,
     0.5,
+    1,
     1,
     1,
     1,
@@ -2511,8 +2540,8 @@
    "typedErrors": {},
    "tappedKnowIt": false,
    "knownList": false,
-   "msMedian": 13569,
-   "lastSeen": "2026-12-12T06:44:31.407Z"
+   "msMedian": 11924,
+   "lastSeen": "2026-12-19T08:36:36.673Z"
   },
   "quả": {
    "en": "fruit; also the counting word for fruit",
@@ -2658,14 +2687,15 @@
   "thịt": {
    "en": "meat",
    "firstLesson": "lesson-05",
-   "sessions": 5,
-   "strength": 0.83,
+   "sessions": 6,
+   "strength": 1,
    "meaning": 1.0,
    "form": 0.33,
    "history": [
     1,
     1,
     0.5,
+    1,
     1,
     1
    ],
@@ -2681,8 +2711,8 @@
    },
    "tappedKnowIt": false,
    "knownList": false,
-   "msMedian": 5016,
-   "lastSeen": "2026-12-12T01:48:45.832Z"
+   "msMedian": 3667,
+   "lastSeen": "2026-12-19T08:36:36.673Z"
   },
   "bớt": {
    "en": "to take some off (a price); to reduce",
@@ -2861,10 +2891,10 @@
   "canh": {
    "en": "soup (a clear broth eaten with rice)",
    "firstLesson": "lesson-06",
-   "sessions": 9,
-   "strength": 0.83,
+   "sessions": 10,
+   "strength": 1,
    "meaning": 0.83,
-   "form": 0.67,
+   "form": 0.83,
    "history": [
     1,
     0.5,
@@ -2874,10 +2904,11 @@
     1,
     0.5,
     1,
+    1,
     1
    ],
    "byExercise": {
-    "listen": 0.89,
+    "listen": 0.9,
     "reverse": 1.0,
     "type": 1.0,
     "dictation": 0.5
@@ -2887,8 +2918,8 @@
    },
    "tappedKnowIt": false,
    "knownList": false,
-   "msMedian": 4717,
-   "lastSeen": "2026-12-12T01:48:45.832Z"
+   "msMedian": 3808,
+   "lastSeen": "2026-12-19T08:36:36.673Z"
   },
   "no": {
    "en": "full (after eating)",
@@ -3023,11 +3054,12 @@
   "trái": {
    "en": "left (the side)",
    "firstLesson": "lesson-07",
-   "sessions": 3,
+   "sessions": 4,
    "strength": 1,
    "meaning": 1.0,
    "form": 0.5,
    "history": [
+    1,
     1,
     1,
     1
@@ -3043,14 +3075,14 @@
    },
    "tappedKnowIt": false,
    "knownList": false,
-   "msMedian": 10368,
-   "lastSeen": "2026-12-12T01:48:45.832Z"
+   "msMedian": 3503,
+   "lastSeen": "2026-12-19T08:36:36.673Z"
   },
   "gần": {
    "en": "near, close by",
    "firstLesson": "lesson-07",
-   "sessions": 10,
-   "strength": 0.83,
+   "sessions": 11,
+   "strength": 1,
    "meaning": 1.0,
    "form": 0.25,
    "history": [
@@ -3062,6 +3094,7 @@
     0.5,
     1,
     0.5,
+    1,
     1,
     1
    ],
@@ -3078,8 +3111,8 @@
    },
    "tappedKnowIt": false,
    "knownList": false,
-   "msMedian": 4934,
-   "lastSeen": "2026-12-12T01:48:45.832Z"
+   "msMedian": 5336,
+   "lastSeen": "2026-12-19T08:36:36.673Z"
   },
   "rẽ": {
    "en": "to turn (at a corner)",
@@ -3204,13 +3237,14 @@
   "tư": {
    "en": "four, after the tens from 20 up",
    "firstLesson": "lesson-08",
-   "sessions": 6,
+   "sessions": 7,
    "strength": 1,
    "meaning": 1.0,
    "form": 0.33,
    "history": [
     0.75,
     0.5,
+    1,
     1,
     1,
     1,
@@ -3229,24 +3263,25 @@
    },
    "tappedKnowIt": false,
    "knownList": false,
-   "msMedian": 9217,
-   "lastSeen": "2026-12-12T06:44:31.407Z"
+   "msMedian": 12625,
+   "lastSeen": "2026-12-19T08:36:36.673Z"
   },
   "chục": {
    "en": "a set of ten things, as sellers count (ten eggs)",
    "firstLesson": "lesson-08",
-   "sessions": 4,
+   "sessions": 5,
    "strength": 1,
-   "meaning": 0.75,
+   "meaning": 0.8,
    "form": 0.5,
    "history": [
     0.33,
     1,
     1,
+    1,
     1
    ],
    "byExercise": {
-    "listen": 0.67,
+    "listen": 0.75,
     "spell": 1.0,
     "type": 0.0,
     "dictation": 0.5,
@@ -3258,18 +3293,19 @@
    },
    "tappedKnowIt": false,
    "knownList": false,
-   "msMedian": 11118,
-   "lastSeen": "2026-12-09T23:46:43.766Z"
+   "msMedian": 3267,
+   "lastSeen": "2026-12-19T08:36:36.673Z"
   },
   "hàng": {
    "en": "wares, goods; a shop or stall that sells them",
    "firstLesson": "lesson-09",
-   "sessions": 4,
+   "sessions": 5,
    "strength": 1,
    "meaning": 1.0,
    "form": 0.38,
    "history": [
     0.75,
+    1,
     1,
     1,
     1
@@ -3286,8 +3322,8 @@
    },
    "tappedKnowIt": false,
    "knownList": false,
-   "msMedian": 11255,
-   "lastSeen": "2026-12-12T01:48:45.832Z"
+   "msMedian": 7691,
+   "lastSeen": "2026-12-19T08:36:36.673Z"
   },
   "được": {
    "en": "OK, all right; can be done",
@@ -3457,13 +3493,14 @@
   "xin lỗi": {
    "en": "sorry; excuse me",
    "firstLesson": "lesson-10",
-   "sessions": 5,
+   "sessions": 6,
    "strength": 1,
    "meaning": 0.83,
    "form": 0.25,
    "history": [
     1,
     0.5,
+    1,
     1,
     1,
     1
@@ -3479,8 +3516,8 @@
    },
    "tappedKnowIt": false,
    "knownList": false,
-   "msMedian": 15285,
-   "lastSeen": "2026-12-12T06:44:31.407Z"
+   "msMedian": 3102,
+   "lastSeen": "2026-12-19T08:36:36.673Z"
   },
   "gặp": {
    "en": "to meet (someone)",
@@ -3686,11 +3723,12 @@
   "ngủ": {
    "en": "to sleep",
    "firstLesson": "lesson-12",
-   "sessions": 3,
+   "sessions": 4,
    "strength": 1,
    "meaning": 1.0,
    "form": 0.5,
    "history": [
+    1,
     1,
     1,
     1
@@ -3705,8 +3743,8 @@
    },
    "tappedKnowIt": false,
    "knownList": false,
-   "msMedian": 16134,
-   "lastSeen": "2026-12-12T06:44:31.407Z"
+   "msMedian": 4366,
+   "lastSeen": "2026-12-19T08:36:36.673Z"
   },
   "muốn": {
    "en": "to want (to)",
@@ -3972,13 +4010,14 @@
   "lạnh": {
    "en": "cold (of drinks and food; also of the weather)",
    "firstLesson": "lesson-15",
-   "sessions": 5,
+   "sessions": 6,
    "strength": 1,
    "meaning": 0.83,
    "form": 0.38,
    "history": [
     0.75,
     0,
+    1,
     1,
     1,
     1
@@ -3995,8 +4034,8 @@
    },
    "tappedKnowIt": false,
    "knownList": false,
-   "msMedian": 9533,
-   "lastSeen": "2026-12-12T06:44:31.407Z"
+   "msMedian": 7719,
+   "lastSeen": "2026-12-19T08:36:36.673Z"
   },
   "hôm nay": {
    "en": "today",
@@ -4087,9 +4126,9 @@
   "giờ": {
    "en": "o'clock; hour",
    "firstLesson": "lesson-16",
-   "sessions": 8,
-   "strength": 0.67,
-   "meaning": 0.67,
+   "sessions": 9,
+   "strength": 1,
+   "meaning": 0.83,
    "form": 0.25,
    "history": [
     0.5,
@@ -4098,6 +4137,7 @@
     0.5,
     1,
     0,
+    1,
     1,
     1
    ],
@@ -4114,8 +4154,8 @@
    },
    "tappedKnowIt": false,
    "knownList": false,
-   "msMedian": 6316,
-   "lastSeen": "2026-12-12T01:48:45.832Z"
+   "msMedian": 6786,
+   "lastSeen": "2026-12-19T08:36:36.673Z"
   },
   "cái": {
    "en": "thing; the word before an object",
@@ -4360,12 +4400,13 @@
   "đây": {
    "en": "here; this (pointing)",
    "firstLesson": "lesson-19",
-   "sessions": 3,
-   "strength": 0.83,
+   "sessions": 4,
+   "strength": 1,
    "meaning": 1.0,
    "form": 0.0,
    "history": [
     0.5,
+    1,
     1,
     1
    ],
@@ -4380,8 +4421,8 @@
    },
    "tappedKnowIt": false,
    "knownList": false,
-   "msMedian": 11617,
-   "lastSeen": "2026-12-12T06:44:31.407Z"
+   "msMedian": 8836,
+   "lastSeen": "2026-12-19T08:36:36.673Z"
   },
   "cần": {
    "en": "to need",
@@ -5139,11 +5180,12 @@
   "sáng": {
    "en": "morning; bright",
    "firstLesson": "lesson-28",
-   "sessions": 1,
+   "sessions": 2,
    "strength": 1,
    "meaning": 1.0,
    "form": 0.5,
    "history": [
+    1,
     1
    ],
    "byExercise": {
@@ -5151,12 +5193,12 @@
     "type": 0.5
    },
    "typedErrors": {
-    "tone": 1
+    "tone": 2
    },
    "tappedKnowIt": false,
    "knownList": false,
-   "msMedian": 4252,
-   "lastSeen": "2026-12-07T02:52:13.610Z"
+   "msMedian": 6052,
+   "lastSeen": "2026-12-19T08:36:36.673Z"
   },
   "dậy": {
    "en": "to get up, to wake up",
@@ -5248,37 +5290,41 @@
   "khách sạn": {
    "en": "a hotel",
    "firstLesson": "lesson-29",
-   "sessions": 1,
-   "strength": 1,
+   "sessions": 2,
+   "strength": 0.75,
    "meaning": 1.0,
-   "form": 0.5,
+   "form": 0.25,
    "history": [
-    1
+    1,
+    0.5
    ],
    "byExercise": {
     "listen": 1.0,
-    "type": 0.5
+    "type": 0.5,
+    "dictation": 0.0
    },
    "typedErrors": {
-    "tone": 1
+    "tone": 1,
+    "wrong": 1
    },
    "tappedKnowIt": false,
    "knownList": false,
-   "msMedian": 7174,
-   "lastSeen": "2026-12-07T23:46:35.234Z"
+   "msMedian": 6074,
+   "lastSeen": "2026-12-19T08:36:36.673Z"
   },
   "đến": {
    "en": "to arrive, to come; to (a place)",
    "firstLesson": "lesson-29",
-   "sessions": 1,
-   "strength": 1,
-   "meaning": 1.0,
+   "sessions": 2,
+   "strength": 0.5,
+   "meaning": 0.5,
    "form": 0.5,
    "history": [
-    1
+    1,
+    0
    ],
    "byExercise": {
-    "listen": 1.0,
+    "listen": 0.5,
     "type": 0.5
    },
    "typedErrors": {
@@ -5286,8 +5332,8 @@
    },
    "tappedKnowIt": false,
    "knownList": false,
-   "msMedian": 2970,
-   "lastSeen": "2026-12-07T23:46:35.234Z"
+   "msMedian": 10450,
+   "lastSeen": "2026-12-19T08:36:36.673Z"
   },
   "tìm": {
    "en": "to look for, to search",
@@ -5349,24 +5395,26 @@
   "mấy": {
    "en": "how many (a small number); a few",
    "firstLesson": "lesson-30",
-   "sessions": 1,
-   "strength": 1,
-   "meaning": 1.0,
+   "sessions": 2,
+   "strength": 0.75,
+   "meaning": 0.5,
    "form": 0.5,
    "history": [
-    1
+    1,
+    0.5
    ],
    "byExercise": {
-    "listen": 1.0,
-    "type": 0.5
+    "listen": 0.5,
+    "type": 0.5,
+    "dictation": 0.5
    },
    "typedErrors": {
-    "marks": 1
+    "marks": 2
    },
    "tappedKnowIt": false,
    "knownList": false,
-   "msMedian": 6069,
-   "lastSeen": "2026-12-09T23:46:43.766Z"
+   "msMedian": 2837,
+   "lastSeen": "2026-12-19T08:36:36.673Z"
   },
   "chỉ": {
    "en": "only, just",
@@ -5410,21 +5458,21 @@
   "đồng"
  ],
  "weakMeaning": [
+  "mấy",
   "nóng",
   "thôi",
   "thử",
   "tìm",
   "tờ",
+  "đến",
   "dừng",
   "trả",
+  "bò",
   "cháu",
   "cân",
-  "giờ",
   "muốn",
   "muộn",
-  "người",
-  "ngồi",
-  "nói"
+  "người"
  ],
  "weakSpelling": [
   "chào",
@@ -5444,7 +5492,7 @@
   "dừng"
  ],
  "strongest": [
-  "bò",
+  "gà",
   "trăm",
   "triệu",
   "mươi",
@@ -5531,17 +5579,17 @@
   "gà -> fish": 1
  },
  "typing": {
-  "wrong": 149,
-  "tone": 104,
-  "marks": 169,
-  "perfect": 70,
+  "wrong": 150,
+  "tone": 105,
+  "marks": 170,
+  "perfect": 71,
   "sound": 4
  },
  "unfinished": {
   "lesson-04": 1,
   "lesson-15": 1
  },
- "toneKeysUsed": "23/484",
+ "toneKeysUsed": "23/488",
  "feedback": [
   {
    "finishedAt": "2026-11-21T07:42:39.510Z",
@@ -6426,6 +6474,23 @@
    ],
    "wantNext": null,
    "note": null
+  },
+  {
+   "finishedAt": "2026-12-19T08:36:36.673Z",
+   "lesson": "lesson-37",
+   "kind": "lesson",
+   "difficulty": "Just right",
+   "fun": "Good",
+   "article": "OK",
+   "hardest": [
+    "khách sạn",
+    "đến",
+    "mấy",
+    "bò",
+    "ông"
+   ],
+   "wantNext": null,
+   "note": "The new voice needs to be slightly louder and slightly slower"
   }
  ],
  "struggle": {
@@ -6771,17 +6836,6 @@
     "studySec": 0,
     "struggle": 37
    },
-   "tìm": {
-    "attempts": 11,
-    "fails": 4,
-    "medianSec": 8.3,
-    "replays": 5,
-    "hints": 1,
-    "revealed": 0,
-    "deletes": 0,
-    "studySec": 10,
-    "struggle": 37
-   },
    "nước": {
     "attempts": 4,
     "fails": 2,
@@ -6848,17 +6902,6 @@
     "studySec": 6,
     "struggle": 35
    },
-   "đây": {
-    "attempts": 8,
-    "fails": 4,
-    "medianSec": 3.4,
-    "replays": 0,
-    "hints": 0,
-    "revealed": 0,
-    "deletes": 0,
-    "studySec": 1,
-    "struggle": 35
-   },
    "Mình thích cà phê.": {
     "attempts": 2,
     "fails": 1,
@@ -6868,6 +6911,17 @@
     "revealed": 0,
     "deletes": 0,
     "studySec": 0,
+    "struggle": 35
+   },
+   "tìm": {
+    "attempts": 12,
+    "fails": 4,
+    "medianSec": 8.2,
+    "replays": 5,
+    "hints": 1,
+    "revealed": 0,
+    "deletes": 0,
+    "studySec": 10,
     "struggle": 35
    },
    "một trăm linh hai": {
@@ -6914,6 +6968,17 @@
     "studySec": 0,
     "struggle": 32
    },
+   "đây": {
+    "attempts": 9,
+    "fails": 4,
+    "medianSec": 3.8,
+    "replays": 0,
+    "hints": 0,
+    "revealed": 0,
+    "deletes": 0,
+    "studySec": 1,
+    "struggle": 32
+   },
    "nóng": {
     "attempts": 14,
     "fails": 5,
@@ -6924,17 +6989,6 @@
     "deletes": 0,
     "studySec": 10,
     "struggle": 31
-   },
-   "chục": {
-    "attempts": 9,
-    "fails": 3,
-    "medianSec": 5.6,
-    "replays": 4,
-    "hints": 0,
-    "revealed": 0,
-    "deletes": 0,
-    "studySec": 6,
-    "struggle": 30
    },
    "gặp bạn": {
     "attempts": 1,
@@ -6956,17 +7010,6 @@
     "revealed": 0,
     "deletes": 0,
     "studySec": 0,
-    "struggle": 30
-   },
-   "nghe": {
-    "attempts": 10,
-    "fails": 3,
-    "medianSec": 6.6,
-    "replays": 2,
-    "hints": 1,
-    "revealed": 0,
-    "deletes": 0,
-    "studySec": 5,
     "struggle": 30
    },
    "mươi": {
@@ -7011,17 +7054,6 @@
     "revealed": 0,
     "deletes": 0,
     "studySec": 3,
-    "struggle": 29
-   },
-   "tờ": {
-    "attempts": 15,
-    "fails": 5,
-    "medianSec": 4.0,
-    "replays": 7,
-    "hints": 1,
-    "revealed": 0,
-    "deletes": 0,
-    "studySec": 6,
     "struggle": 29
    },
    "bún": {
@@ -7079,6 +7111,17 @@
     "studySec": 12,
     "struggle": 28
    },
+   "nghe": {
+    "attempts": 11,
+    "fails": 3,
+    "medianSec": 6.1,
+    "replays": 2,
+    "hints": 1,
+    "revealed": 0,
+    "deletes": 0,
+    "studySec": 5,
+    "struggle": 28
+   },
    "cá": {
     "attempts": 11,
     "fails": 4,
@@ -7123,6 +7166,17 @@
     "studySec": 13,
     "struggle": 27
    },
+   "chục": {
+    "attempts": 10,
+    "fails": 3,
+    "medianSec": 4.8,
+    "replays": 4,
+    "hints": 0,
+    "revealed": 0,
+    "deletes": 0,
+    "studySec": 6,
+    "struggle": 27
+   },
    "điện thoại": {
     "attempts": 16,
     "fails": 5,
@@ -7134,17 +7188,6 @@
     "studySec": 10,
     "struggle": 27
    },
-   "giờ": {
-    "attempts": 19,
-    "fails": 7,
-    "medianSec": 3.1,
-    "replays": 1,
-    "hints": 0,
-    "revealed": 0,
-    "deletes": 0,
-    "studySec": 8,
-    "struggle": 27
-   },
    "Mấy giờ rồi?": {
     "attempts": 3,
     "fails": 1,
@@ -7154,6 +7197,17 @@
     "revealed": 0,
     "deletes": 0,
     "studySec": 0,
+    "struggle": 27
+   },
+   "tờ": {
+    "attempts": 16,
+    "fails": 5,
+    "medianSec": 3.6,
+    "replays": 7,
+    "hints": 1,
+    "revealed": 0,
+    "deletes": 0,
+    "studySec": 6,
     "struggle": 27
    },
    "muộn": {
@@ -7209,6 +7263,17 @@
     "revealed": 0,
     "deletes": 0,
     "studySec": 3,
+    "struggle": 26
+   },
+   "giờ": {
+    "attempts": 20,
+    "fails": 7,
+    "medianSec": 3.2,
+    "replays": 1,
+    "hints": 0,
+    "revealed": 0,
+    "deletes": 0,
+    "studySec": 8,
     "struggle": 26
    },
    "đang": {
@@ -7332,17 +7397,6 @@
     "studySec": 0,
     "struggle": 24
    },
-   "gần": {
-    "attempts": 25,
-    "fails": 7,
-    "medianSec": 3.8,
-    "replays": 3,
-    "hints": 1,
-    "revealed": 0,
-    "deletes": 5,
-    "studySec": 4,
-    "struggle": 24
-   },
    "đói": {
     "attempts": 21,
     "fails": 7,
@@ -7377,7 +7431,7 @@
     "struggle": 24
    },
    "gà": {
-    "attempts": 37,
+    "attempts": 38,
     "fails": 12,
     "medianSec": 2.4,
     "replays": 1,
@@ -7385,6 +7439,17 @@
     "revealed": 0,
     "deletes": 2,
     "studySec": 0,
+    "struggle": 23
+   },
+   "gần": {
+    "attempts": 26,
+    "fails": 7,
+    "medianSec": 3.9,
+    "replays": 3,
+    "hints": 1,
+    "revealed": 0,
+    "deletes": 5,
+    "studySec": 4,
     "struggle": 23
    },
    "nấu": {
@@ -7442,17 +7507,6 @@
     "studySec": 18,
     "struggle": 22
    },
-   "hàng": {
-    "attempts": 10,
-    "fails": 2,
-    "medianSec": 4.1,
-    "replays": 1,
-    "hints": 2,
-    "revealed": 0,
-    "deletes": 4,
-    "studySec": 11,
-    "struggle": 22
-   },
    "Có cái này không?": {
     "attempts": 1,
     "fails": 0,
@@ -7486,6 +7540,17 @@
     "studySec": 6,
     "struggle": 22
    },
+   "khách sạn": {
+    "attempts": 5,
+    "fails": 1,
+    "medianSec": 6.1,
+    "replays": 1,
+    "hints": 0,
+    "revealed": 0,
+    "deletes": 0,
+    "studySec": 9,
+    "struggle": 22
+   },
    "rẻ hơn": {
     "attempts": 1,
     "fails": 0,
@@ -7517,17 +7582,6 @@
     "revealed": 0,
     "deletes": 0,
     "studySec": 11,
-    "struggle": 21
-   },
-   "tư": {
-    "attempts": 15,
-    "fails": 3,
-    "medianSec": 4.2,
-    "replays": 5,
-    "hints": 1,
-    "revealed": 0,
-    "deletes": 1,
-    "studySec": 16,
     "struggle": 21
    },
    "chào": {
@@ -7574,6 +7628,17 @@
     "studySec": 0,
     "struggle": 21
    },
+   "bò": {
+    "attempts": 16,
+    "fails": 4,
+    "medianSec": 3.5,
+    "replays": 0,
+    "hints": 0,
+    "revealed": 0,
+    "deletes": 1,
+    "studySec": 0,
+    "struggle": 20
+   },
    "mời": {
     "attempts": 7,
     "fails": 1,
@@ -7583,6 +7648,28 @@
     "revealed": 0,
     "deletes": 0,
     "studySec": 23,
+    "struggle": 20
+   },
+   "tư": {
+    "attempts": 16,
+    "fails": 3,
+    "medianSec": 4.5,
+    "replays": 5,
+    "hints": 1,
+    "revealed": 0,
+    "deletes": 1,
+    "studySec": 16,
+    "struggle": 20
+   },
+   "hàng": {
+    "attempts": 11,
+    "fails": 2,
+    "medianSec": 4.2,
+    "replays": 1,
+    "hints": 2,
+    "revealed": 0,
+    "deletes": 4,
+    "studySec": 11,
     "struggle": 20
    },
    "rồi": {
@@ -7607,6 +7694,17 @@
     "studySec": 19,
     "struggle": 20
    },
+   "đến": {
+    "attempts": 4,
+    "fails": 1,
+    "medianSec": 2.9,
+    "replays": 1,
+    "hints": 0,
+    "revealed": 0,
+    "deletes": 0,
+    "studySec": 2,
+    "struggle": 20
+   },
    "bốn": {
     "attempts": 9,
     "fails": 2,
@@ -7626,6 +7724,17 @@
     "hints": 0,
     "revealed": 0,
     "deletes": 1,
+    "studySec": 2,
+    "struggle": 19
+   },
+   "ông": {
+    "attempts": 22,
+    "fails": 5,
+    "medianSec": 3.0,
+    "replays": 2,
+    "hints": 0,
+    "revealed": 0,
+    "deletes": 2,
     "studySec": 2,
     "struggle": 19
    },
@@ -7805,17 +7914,6 @@
     "studySec": 0,
     "struggle": 18
    },
-   "thử": {
-    "attempts": 9,
-    "fails": 2,
-    "medianSec": 2.9,
-    "replays": 1,
-    "hints": 0,
-    "revealed": 0,
-    "deletes": 0,
-    "studySec": 8,
-    "struggle": 18
-   },
    "Ngồi đi, đợi chút!": {
     "attempts": 1,
     "fails": 0,
@@ -7826,17 +7924,6 @@
     "deletes": 0,
     "studySec": 0,
     "struggle": 18
-   },
-   "bò": {
-    "attempts": 15,
-    "fails": 3,
-    "medianSec": 3.5,
-    "replays": 0,
-    "hints": 0,
-    "revealed": 0,
-    "deletes": 1,
-    "studySec": 0,
-    "struggle": 17
    },
    "bún cá": {
     "attempts": 1,
@@ -7869,17 +7956,6 @@
     "revealed": 0,
     "deletes": 0,
     "studySec": 0,
-    "struggle": 17
-   },
-   "canh": {
-    "attempts": 25,
-    "fails": 4,
-    "medianSec": 3.1,
-    "replays": 3,
-    "hints": 3,
-    "revealed": 1,
-    "deletes": 0,
-    "studySec": 4,
     "struggle": 17
    },
    "gặp": {
@@ -7926,15 +8002,15 @@
     "studySec": 96,
     "struggle": 17
    },
-   "ông": {
-    "attempts": 21,
-    "fails": 4,
-    "medianSec": 3.0,
-    "replays": 2,
+   "mua": {
+    "attempts": 14,
+    "fails": 1,
+    "medianSec": 6.8,
+    "replays": 4,
     "hints": 0,
     "revealed": 0,
-    "deletes": 2,
-    "studySec": 2,
+    "deletes": 0,
+    "studySec": 5,
     "struggle": 16
    },
    "cháu": {
@@ -7946,6 +8022,17 @@
     "revealed": 0,
     "deletes": 0,
     "studySec": 5,
+    "struggle": 16
+   },
+   "canh": {
+    "attempts": 27,
+    "fails": 4,
+    "medianSec": 3.1,
+    "replays": 3,
+    "hints": 3,
+    "revealed": 1,
+    "deletes": 0,
+    "studySec": 4,
     "struggle": 16
    },
    "xe ôm": {
@@ -8014,6 +8101,17 @@
     "studySec": 9,
     "struggle": 16
    },
+   "thử": {
+    "attempts": 10,
+    "fails": 2,
+    "medianSec": 2.4,
+    "replays": 1,
+    "hints": 0,
+    "revealed": 0,
+    "deletes": 0,
+    "studySec": 8,
+    "struggle": 16
+   },
    "xe": {
     "attempts": 10,
     "fails": 2,
@@ -8047,6 +8145,17 @@
     "studySec": 9,
     "struggle": 16
    },
+   "mấy": {
+    "attempts": 5,
+    "fails": 1,
+    "medianSec": 2.8,
+    "replays": 0,
+    "hints": 0,
+    "revealed": 0,
+    "deletes": 0,
+    "studySec": 6,
+    "struggle": 16
+   },
    "ngon": {
     "attempts": 5,
     "fails": 1,
@@ -8078,17 +8187,6 @@
     "revealed": 0,
     "deletes": 0,
     "studySec": 56,
-    "struggle": 15
-   },
-   "mua": {
-    "attempts": 13,
-    "fails": 1,
-    "medianSec": 6.2,
-    "replays": 4,
-    "hints": 0,
-    "revealed": 0,
-    "deletes": 0,
-    "studySec": 5,
     "struggle": 15
    },
    "rẽ": {
@@ -8224,7 +8322,7 @@
     "struggle": 14
    },
    "lạnh": {
-    "attempts": 12,
+    "attempts": 13,
     "fails": 2,
     "medianSec": 2.7,
     "replays": 1,
@@ -8331,17 +8429,6 @@
     "revealed": 0,
     "deletes": 0,
     "studySec": 2,
-    "struggle": 12
-   },
-   "thịt": {
-    "attempts": 11,
-    "fails": 1,
-    "medianSec": 3.2,
-    "replays": 4,
-    "hints": 0,
-    "revealed": 0,
-    "deletes": 0,
-    "studySec": 3,
     "struggle": 12
    },
    "Được rồi!": {
@@ -8463,6 +8550,17 @@
     "revealed": 0,
     "deletes": 1,
     "studySec": 17,
+    "struggle": 11
+   },
+   "thịt": {
+    "attempts": 12,
+    "fails": 1,
+    "medianSec": 3.3,
+    "replays": 4,
+    "hints": 0,
+    "revealed": 0,
+    "deletes": 0,
+    "studySec": 3,
     "struggle": 11
    },
    "trăm rưỡi": {
@@ -8707,17 +8805,6 @@
     "studySec": 0,
     "struggle": 9
    },
-   "xin lỗi": {
-    "attempts": 12,
-    "fails": 1,
-    "medianSec": 2.3,
-    "replays": 0,
-    "hints": 0,
-    "revealed": 0,
-    "deletes": 7,
-    "studySec": 3,
-    "struggle": 9
-   },
    "Đang làm gì?": {
     "attempts": 1,
     "fails": 0,
@@ -8793,6 +8880,17 @@
     "revealed": 0,
     "deletes": 0,
     "studySec": 0,
+    "struggle": 8
+   },
+   "xin lỗi": {
+    "attempts": 13,
+    "fails": 1,
+    "medianSec": 2.4,
+    "replays": 0,
+    "hints": 0,
+    "revealed": 0,
+    "deletes": 7,
+    "studySec": 3,
     "struggle": 8
    },
    "Đi xem đi!": {
@@ -8916,6 +9014,17 @@
     "studySec": 0,
     "struggle": 7
    },
+   "ngủ": {
+    "attempts": 8,
+    "fails": 0,
+    "medianSec": 4.0,
+    "replays": 1,
+    "hints": 0,
+    "revealed": 0,
+    "deletes": 0,
+    "studySec": 3,
+    "struggle": 7
+   },
    "ít": {
     "attempts": 7,
     "fails": 0,
@@ -9026,15 +9135,15 @@
     "studySec": 0,
     "struggle": 7
    },
-   "khách sạn": {
-    "attempts": 2,
+   "sáng": {
+    "attempts": 4,
     "fails": 0,
-    "medianSec": 4.7,
-    "replays": 0,
+    "medianSec": 3.9,
+    "replays": 1,
     "hints": 0,
     "revealed": 0,
     "deletes": 0,
-    "studySec": 9,
+    "studySec": 6,
     "struggle": 7
    },
    "cá ngon": {
@@ -9101,17 +9210,6 @@
     "revealed": 0,
     "deletes": 0,
     "studySec": 0,
-    "struggle": 6
-   },
-   "ngủ": {
-    "attempts": 7,
-    "fails": 0,
-    "medianSec": 3.7,
-    "replays": 1,
-    "hints": 0,
-    "revealed": 0,
-    "deletes": 0,
-    "studySec": 3,
     "struggle": 6
    },
    "quán": {
@@ -9202,17 +9300,6 @@
     "studySec": 0,
     "struggle": 6
    },
-   "mấy": {
-    "attempts": 2,
-    "fails": 0,
-    "medianSec": 4.0,
-    "replays": 0,
-    "hints": 0,
-    "revealed": 0,
-    "deletes": 0,
-    "studySec": 6,
-    "struggle": 6
-   },
    "Phở gà bốn mươi lăm nghìn": {
     "attempts": 1,
     "fails": 0,
@@ -9258,9 +9345,9 @@
     "struggle": 5
    },
    "trái": {
-    "attempts": 7,
+    "attempts": 8,
     "fails": 0,
-    "medianSec": 3.6,
+    "medianSec": 3.5,
     "replays": 0,
     "hints": 0,
     "revealed": 0,
@@ -9453,17 +9540,6 @@
     "revealed": 0,
     "deletes": 0,
     "studySec": 0,
-    "struggle": 5
-   },
-   "sáng": {
-    "attempts": 2,
-    "fails": 0,
-    "medianSec": 3.5,
-    "replays": 0,
-    "hints": 0,
-    "revealed": 0,
-    "deletes": 0,
-    "studySec": 6,
     "struggle": 5
    },
    "rau": {
@@ -9883,22 +9959,11 @@
     "deletes": 0,
     "studySec": 0,
     "struggle": 3
-   },
-   "đến": {
-    "attempts": 2,
-    "fails": 0,
-    "medianSec": 2.2,
-    "replays": 0,
-    "hints": 0,
-    "revealed": 0,
-    "deletes": 0,
-    "studySec": 2,
-    "struggle": 3
    }
   },
   "exercises": {
    "listen": {
-    "answers": 1182,
+    "answers": 1196,
     "accuracy": 0.84,
     "medianSec": 3.2
    },
@@ -9908,39 +9973,39 @@
     "medianSec": 2.4
    },
    "reverse": {
-    "answers": 147,
+    "answers": 159,
     "accuracy": 0.86,
     "medianSec": 7.4
    },
    "type": {
-    "answers": 356,
+    "answers": 358,
     "accuracy": 0.62,
     "medianSec": 4.0
    },
    "speed": {
-    "answers": 430,
+    "answers": 443,
     "accuracy": 0.87,
     "medianSec": 2.7
    },
    "type (tiles)": {
-    "answers": 196,
-    "accuracy": 0.63,
+    "answers": 198,
+    "accuracy": 0.64,
     "medianSec": 5.2
    },
    "situation": {
-    "answers": 200,
+    "answers": 208,
     "accuracy": 0.68,
     "medianSec": 11.4
    },
    "type (from hearing)": {
-    "answers": 163,
+    "answers": 165,
     "accuracy": 0.7,
     "medianSec": 3.5
    },
    "dialogue": {
-    "answers": 32,
-    "accuracy": 0.78,
-    "medianSec": 24.9
+    "answers": 33,
+    "accuracy": 0.76,
+    "medianSec": 23.5
    },
    "say": {
     "answers": 17,
@@ -9950,14 +10015,14 @@
   },
   "phaseSeconds": {
    "words": 1141,
-   "drills": 11040,
-   "reallife": 4611,
-   "rush": 1314,
-   "article": 1857,
+   "drills": 11217,
+   "reallife": 4765,
+   "rush": 1350,
+   "article": 1875,
    "pauses": 46,
-   "longestPauseSec": 237291,
+   "longestPauseSec": 237342,
    "warmup": 23,
-   "conversation": 1155
+   "conversation": 1174
   }
  }
 }

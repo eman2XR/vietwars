@@ -1,0 +1,978 @@
+{
+ "schema": 3,
+ "resultId": "a0c5b9f6-1086-4fbf-bac8-5c32a7a2ada6",
+ "kind": "lesson",
+ "lessonId": "lesson-37",
+ "lessonTitle": "The Last Bus Home",
+ "appVersion": "5",
+ "style": "paper",
+ "device": "iPhone",
+ "startedAt": "2026-12-19T08:25:16.596Z",
+ "finishedAt": "2026-12-19T08:36:36.673Z",
+ "durationSec": 680,
+ "activeSec": 464,
+ "summary": {
+  "firstTryAccuracy": 0.79,
+  "exercises": 24,
+  "bestStreak": 15,
+  "grade": "merit",
+  "speedScore": 400,
+  "speedAnswered": 13,
+  "speedCorrect": 12,
+  "bestCombo": 6
+ },
+ "article": {
+  "readSec": 18,
+  "factsShown": 0
+ },
+ "quiz": null,
+ "situations": {
+  "correct": 7,
+  "total": 9
+ },
+ "dialogues": {
+  "correct": 0,
+  "total": 1
+ },
+ "timing": {
+  "drills": 177,
+  "reallife": 154,
+  "rush": 36,
+  "conversation": 19,
+  "article": 18,
+  "pauses": 0,
+  "longestPauseSec": 51
+ },
+ "toneMarks": "relaxed",
+ "words": [
+  {
+   "vi": "sáng",
+   "en": "morning; bright",
+   "failures": 0,
+   "timeSec": 10,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "tone"
+   },
+   "attempts": 2,
+   "msMedian": 6052,
+   "known": false
+  },
+  {
+   "vi": "khách sạn",
+   "en": "a hotel",
+   "failures": 1,
+   "timeSec": 18,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0.5,
+   "meaning": 1,
+   "form": 0,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "type": "wrong"
+   },
+   "attempts": 3,
+   "msMedian": 6074,
+   "known": false
+  },
+  {
+   "vi": "đến",
+   "en": "to arrive, to come; to (a place)",
+   "failures": 1,
+   "timeSec": 13,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "listen": false
+   },
+   "attempts": 2,
+   "msMedian": 10450,
+   "known": false
+  },
+  {
+   "vi": "chục",
+   "en": "a set of ten things, as sellers count (ten eggs)",
+   "failures": 0,
+   "timeSec": 3,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 3267,
+   "known": false
+  },
+  {
+   "vi": "mấy",
+   "en": "how many (a small number); a few",
+   "failures": 1,
+   "timeSec": 11,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0.5,
+   "meaning": 0,
+   "form": 1,
+   "stars": 1,
+   "firstTry": {
+    "listen": false,
+    "type": "marks"
+   },
+   "attempts": 3,
+   "msMedian": 2837,
+   "known": false
+  },
+  {
+   "vi": "gà",
+   "en": "chicken",
+   "failures": 0,
+   "timeSec": 2,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 1720,
+   "known": false
+  },
+  {
+   "vi": "thịt",
+   "en": "meat",
+   "failures": 0,
+   "timeSec": 4,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 3667,
+   "known": false
+  },
+  {
+   "vi": "canh",
+   "en": "soup (a clear broth eaten with rice)",
+   "failures": 0,
+   "timeSec": 7,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "perfect"
+   },
+   "attempts": 2,
+   "msMedian": 3808,
+   "known": false
+  },
+  {
+   "vi": "trái",
+   "en": "left (the side)",
+   "failures": 0,
+   "timeSec": 4,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 3503,
+   "known": false
+  },
+  {
+   "vi": "gần",
+   "en": "near, close by",
+   "failures": 0,
+   "timeSec": 5,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 5336,
+   "known": false
+  },
+  {
+   "vi": "hàng",
+   "en": "wares, goods; a shop or stall that sells them",
+   "failures": 0,
+   "timeSec": 8,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 7691,
+   "known": false
+  },
+  {
+   "vi": "giờ",
+   "en": "o'clock; hour",
+   "failures": 0,
+   "timeSec": 7,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 6786,
+   "known": false
+  },
+  {
+   "vi": "bò",
+   "en": "beef; cow",
+   "failures": 1,
+   "timeSec": 4,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "reverse": false
+   },
+   "attempts": 1,
+   "msMedian": 4186,
+   "known": false
+  },
+  {
+   "vi": "ông",
+   "en": "grandfather; you (to an old man)",
+   "failures": 1,
+   "timeSec": 4,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "reverse": false
+   },
+   "attempts": 1,
+   "msMedian": 4187,
+   "known": false
+  },
+  {
+   "vi": "mua",
+   "en": "to buy",
+   "failures": 0,
+   "timeSec": 12,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 11924,
+   "known": false
+  },
+  {
+   "vi": "tư",
+   "en": "four at the end of 24, 34 ... 94 (14 stays mười bốn)",
+   "failures": 0,
+   "timeSec": 13,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 12625,
+   "known": false
+  },
+  {
+   "vi": "xin lỗi",
+   "en": "sorry; excuse me",
+   "failures": 0,
+   "timeSec": 3,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 3102,
+   "known": false
+  },
+  {
+   "vi": "ngủ",
+   "en": "to sleep",
+   "failures": 0,
+   "timeSec": 4,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 4366,
+   "known": false
+  },
+  {
+   "vi": "lạnh",
+   "en": "cold (of drinks and food; also of the weather)",
+   "failures": 0,
+   "timeSec": 8,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 7719,
+   "known": false
+  },
+  {
+   "vi": "đây",
+   "en": "here; this (pointing)",
+   "failures": 0,
+   "timeSec": 9,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 8836,
+   "known": false
+  }
+ ],
+ "warmup": [],
+ "toneConfusions": [],
+ "meaningConfusions": [
+  {
+   "target": "đến",
+   "chose": "cold (of drinks and food; also of the weather)",
+   "t": "listen"
+  },
+  {
+   "target": "mấy",
+   "chose": "here; this (pointing)",
+   "t": "listen"
+  },
+  {
+   "target": "gà",
+   "chose": "here; this (pointing)",
+   "t": "speed"
+  }
+ ],
+ "typed": [
+  {
+   "target": "khách sạn",
+   "answer": "kakh sah",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 4200,
+   "dictation": true
+  },
+  {
+   "target": "sáng",
+   "answer": "sang",
+   "grade": "tone",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1646
+  },
+  {
+   "target": "canh",
+   "answer": "canh",
+   "grade": "perfect",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1906
+  },
+  {
+   "target": "mấy",
+   "answer": "may",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1621,
+   "dictation": true
+  },
+  {
+   "target": "khách sạn",
+   "answer": "khách sạn",
+   "grade": "perfect",
+   "tiles": true,
+   "retry": true
+  }
+ ],
+ "feedback": {
+  "difficulty": "Just right",
+  "fun": "Good",
+  "article": "OK",
+  "hardest": [
+   "khách sạn",
+   "đến",
+   "mấy",
+   "bò",
+   "ông"
+  ],
+  "wantNext": null,
+  "note": "The new voice needs to be slightly louder and slightly slower"
+ },
+ "events": [
+  {
+   "t": "listen",
+   "w": "đến",
+   "ok": false,
+   "a": "cold (of drinks and food; also of the weather)",
+   "ms": 10450,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "chục",
+   "ok": true,
+   "a": "a set of ten things, as sellers count (ten eggs)",
+   "ms": 3267
+  },
+  {
+   "t": "listen",
+   "w": "mấy",
+   "ok": false,
+   "a": "here; this (pointing)",
+   "ms": 2683
+  },
+  {
+   "t": "listen",
+   "w": "gà",
+   "ok": true,
+   "a": "chicken",
+   "ms": 1720
+  },
+  {
+   "t": "listen",
+   "w": "đến",
+   "ok": true,
+   "a": "to arrive, to come; to (a place)",
+   "ms": 2886,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "sáng",
+   "ok": true,
+   "a": "morning; bright",
+   "ms": 6052,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "mấy",
+   "ok": true,
+   "a": "how many (a small number); a few",
+   "ms": 5750,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "thịt",
+   "ok": true,
+   "a": "meat",
+   "ms": 3667
+  },
+  {
+   "t": "listen",
+   "w": "canh",
+   "ok": true,
+   "a": "soup (a clear broth eaten with rice)",
+   "ms": 2834
+  },
+  {
+   "t": "listen",
+   "w": "khách sạn",
+   "ok": true,
+   "a": "a hotel",
+   "ms": 6074,
+   "plays": 1
+  },
+  {
+   "t": "type",
+   "w": "khách sạn",
+   "ok": false,
+   "g": "wrong",
+   "a": "kakh sah",
+   "ms": 7941,
+   "dictation": true,
+   "hints": 0,
+   "firstKeyMs": 4200
+  },
+  {
+   "t": "type",
+   "w": "sáng",
+   "ok": true,
+   "g": "tone",
+   "a": "sang",
+   "ms": 3471,
+   "hints": 0,
+   "firstKeyMs": 1646
+  },
+  {
+   "t": "marks",
+   "w": "sáng",
+   "ok": false,
+   "a": "sàng",
+   "ms": 4771
+  },
+  {
+   "t": "type",
+   "w": "canh",
+   "ok": true,
+   "g": "perfect",
+   "a": "canh",
+   "ms": 3808,
+   "hints": 0,
+   "firstKeyMs": 1906
+  },
+  {
+   "t": "type",
+   "w": "mấy",
+   "ok": true,
+   "g": "marks",
+   "a": "may",
+   "ms": 2837,
+   "dictation": true,
+   "hints": 0,
+   "firstKeyMs": 1621
+  },
+  {
+   "t": "marks",
+   "w": "mấy",
+   "ok": true,
+   "a": "mấy",
+   "ms": 6319
+  },
+  {
+   "t": "type",
+   "w": "khách sạn",
+   "g": "perfect",
+   "a": "khách sạn",
+   "ms": 3822,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "reverse",
+   "w": "trái",
+   "ok": true,
+   "a": "trái",
+   "ms": 3503
+  },
+  {
+   "t": "reverse",
+   "w": "gần",
+   "ok": true,
+   "a": "gần",
+   "ms": 5336
+  },
+  {
+   "t": "reverse",
+   "w": "giờ",
+   "ok": true,
+   "a": "giờ",
+   "ms": 6786
+  },
+  {
+   "t": "reverse",
+   "w": "hàng",
+   "ok": true,
+   "a": "hàng",
+   "ms": 7691
+  },
+  {
+   "t": "reverse",
+   "w": "bò",
+   "ok": false,
+   "a": "ông",
+   "ms": 4186
+  },
+  {
+   "t": "reverse",
+   "w": "ông",
+   "ok": false,
+   "a": "bò",
+   "ms": 4187
+  },
+  {
+   "t": "reverse",
+   "w": "mua",
+   "ok": true,
+   "a": "mua",
+   "ms": 11924
+  },
+  {
+   "t": "reverse",
+   "w": "tư",
+   "ok": true,
+   "a": "tư",
+   "ms": 12625
+  },
+  {
+   "t": "reverse",
+   "w": "xin lỗi",
+   "ok": true,
+   "a": "xin lỗi",
+   "ms": 3102
+  },
+  {
+   "t": "reverse",
+   "w": "ngủ",
+   "ok": true,
+   "a": "ngủ",
+   "ms": 4366
+  },
+  {
+   "t": "reverse",
+   "w": "lạnh",
+   "ok": true,
+   "a": "lạnh",
+   "ms": 7719
+  },
+  {
+   "t": "reverse",
+   "w": "đây",
+   "ok": true,
+   "a": "đây",
+   "ms": 8836
+  },
+  {
+   "t": "listen",
+   "w": "nghe",
+   "ok": true,
+   "a": "to hear, to listen",
+   "ms": 2854,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "thử",
+   "ok": true,
+   "a": "to try (on, out)",
+   "ms": 1283,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "tìm",
+   "ok": true,
+   "a": "to look for, to search",
+   "ms": 3554,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "tờ",
+   "ok": true,
+   "a": "a sheet; the word for counting banknotes and newspapers",
+   "ms": 1484,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "situation",
+   "w": "Nghe này!",
+   "ok": true,
+   "a": "Hold the phone to your ear",
+   "ms": 28665,
+   "plays": 2
+  },
+  {
+   "t": "story",
+   "ms": 1575
+  },
+  {
+   "t": "situation",
+   "w": "Tìm mình ở chợ nhé!",
+   "ok": true,
+   "a": "Market",
+   "ms": 14085,
+   "plays": 1
+  },
+  {
+   "t": "situation",
+   "w": "Thử cam đi!",
+   "ok": true,
+   "a": "Taste a slice",
+   "ms": 22420,
+   "plays": 2
+  },
+  {
+   "t": "situation",
+   "w": "Xe đến muộn quá!",
+   "ok": false,
+   "a": "Một vé.",
+   "ms": 10429,
+   "plays": 1
+  },
+  {
+   "t": "story",
+   "ms": 1632
+  },
+  {
+   "t": "situation",
+   "w": "Tìm hai tờ mười nghìn nhé!",
+   "ok": true,
+   "a": "2 notes",
+   "ms": 9238,
+   "plays": 1
+  },
+  {
+   "t": "situation",
+   "w": "Trả hai tờ mười nghìn nhé!",
+   "ok": true,
+   "a": "2 × 10.000₫",
+   "ms": 25116,
+   "plays": 3
+  },
+  {
+   "t": "say",
+   "w": "I’ll arrive late.",
+   "ok": true,
+   "g": "perfect",
+   "a": "mình đến muộn",
+   "ms": 15169,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Đến hồ rồi. Ai xuống?",
+   "ok": true,
+   "a": "Em xuống!",
+   "ms": 18191
+  },
+  {
+   "t": "story",
+   "ms": 6039
+  },
+  {
+   "t": "situation",
+   "w": "Ba tờ năm nghìn nhé!",
+   "ok": false,
+   "a": "1 × 5.000₫",
+   "ms": 10760,
+   "plays": 1
+  },
+  {
+   "t": "speed",
+   "w": "tư",
+   "ok": true,
+   "a": "four at the end of 24, 34 ... 94 (14 stays mười bốn)",
+   "ms": 2794
+  },
+  {
+   "t": "speed",
+   "w": "đây",
+   "ok": true,
+   "a": "here; this (pointing)",
+   "ms": 1837
+  },
+  {
+   "t": "speed",
+   "w": "ngủ",
+   "ok": true,
+   "a": "to sleep",
+   "ms": 1856
+  },
+  {
+   "t": "speed",
+   "w": "trái",
+   "ok": true,
+   "a": "left (the side)",
+   "ms": 1736
+  },
+  {
+   "t": "speed",
+   "w": "xin lỗi",
+   "ok": true,
+   "a": "sorry; excuse me",
+   "ms": 1748
+  },
+  {
+   "t": "speed",
+   "w": "hàng",
+   "ok": true,
+   "a": "wares, goods; a shop or stall that sells them",
+   "ms": 3675
+  },
+  {
+   "t": "speed",
+   "w": "gà",
+   "ok": false,
+   "a": "here; this (pointing)",
+   "ms": 6266
+  },
+  {
+   "t": "speed",
+   "w": "sáng",
+   "ok": true,
+   "a": "morning; bright",
+   "ms": 2676
+  },
+  {
+   "t": "speed",
+   "w": "giờ",
+   "ok": true,
+   "a": "o'clock; hour",
+   "ms": 2082
+  },
+  {
+   "t": "speed",
+   "w": "khách sạn",
+   "ok": true,
+   "a": "a hotel",
+   "ms": 3468
+  },
+  {
+   "t": "speed",
+   "w": "thịt",
+   "ok": true,
+   "a": "meat",
+   "ms": 2252
+  },
+  {
+   "t": "speed",
+   "w": "trái",
+   "ok": true,
+   "a": "left (the side)",
+   "ms": 2369
+  },
+  {
+   "t": "speed",
+   "w": "hàng",
+   "ok": true,
+   "a": "wares, goods; a shop or stall that sells them",
+   "ms": 2765
+  },
+  {
+   "t": "dialogue",
+   "w": "Outside your front door",
+   "ok": false,
+   "a": "Mình xuống ở chợ.",
+   "ms": 18844
+  }
+ ],
+ "issue": 102
+}
