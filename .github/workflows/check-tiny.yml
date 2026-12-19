@@ -1,0 +1,38 @@
+name: Test TinyVoca lesson generation
+on:
+  push:
+    branches: [tinyvoca-integration-20261219]
+permissions:
+  contents: read
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: datmt/tiny-voca-vi
+          ref: 5a9bbbcf3f1a3d95ec1f4c81804df6ff3b61fa88
+          path: .checks/tiny-voca-vi
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r scripts/requirements-audio-linux.txt
+      - run: python -m unittest discover -s tests -p 'test_*.py'
+      - run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import make_audio as m, soundfile as sf, subprocess, imageio_ffmpeg, numpy as np
+          generate=m.tinyvoca_generator()
+          for key,phrase in [('tra','trả'),('price','Trà đá ba nghìn.'),('coffee','Một cà phê sữa đá.')]:
+              path=m.ROOT/(key+'.m4a')
+              generate(phrase,path)
+              old,sr=sf.read(m.WEB/'voice-alternatives'/('tiny-nf-'+key+'.wav'))
+              raw=subprocess.check_output([imageio_ffmpeg.get_ffmpeg_exe(),'-loglevel','error','-i',str(path),'-f','f32le','-'])
+              y=np.frombuffer(raw,dtype='<f4')
+              print('CHECK',key,len(old)/sr,len(y)/sr,10*np.log10(np.mean(y*y)/np.mean(old*old)),np.max(np.abs(y)))
+              assert 0.1 < np.max(np.abs(y)) < 1 and len(y)>len(old)
+          PY
+      - run: python scripts/check_lessons.py
