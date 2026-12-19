@@ -1,0 +1,77 @@
+name: Generate isolated alternate voice samples
+on:
+  push:
+    branches: [voice-alternatives-20261219]
+    paths: ['.github/workflows/voice-alternatives.yml', 'tools/voice-alternatives.py']
+permissions:
+  contents: read
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - engine: vtts
+            repo: tronghieuit/v-tts
+            ref: e22eef3267869375e40a096b376cde94aa41e610
+          - engine: tiny
+            repo: datmt/tiny-voca-vi
+            ref: 5a9bbbcf3f1a3d95ec1f4c81804df6ff3b61fa88
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ matrix.repo }}
+          ref: ${{ matrix.ref }}
+          path: upstream
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install CPU inference dependencies
+        run: python -m pip install 'numpy<2' onnxruntime soundfile 'huggingface_hub<1' viphoneme
+      - name: Generate samples
+        run: python tools/voice-alternatives.py ${{ matrix.engine }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: samples-${{ matrix.engine }}
+          path: out/*.wav
+          if-no-files-found: error
+  collect:
+    if: ${{ always() && !cancelled() }}
+    needs: generate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: samples-*
+          path: downloaded
+          merge-multiple: true
+      - name: Validate and commit audio only to comparison branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p web/voice-alternatives
+          shopt -s nullglob
+          count=0
+          for f in downloaded/*.wav; do
+            n=$(basename "$f")
+            [[ "$n" =~ ^(vtts-nf|vtts-nm1|tiny-nf)-(tra|price|coffee)\.wav$ ]] || exit 1
+            [[ $(stat -c %s "$f") -lt 1500000 ]] || exit 1
+            ffmpeg -v error -i "$f" -f null -
+            cp "$f" "web/voice-alternatives/$n"
+            count=$((count+1))
+          done
+          [[ $count -ge 3 ]]
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add web/voice-alternatives/*.wav
+          git commit -m 'Add generated alternate Vietnamese samples'
+          git push origin HEAD:refs/heads/voice-alternatives-20261219
