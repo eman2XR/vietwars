@@ -20,13 +20,31 @@ export async function loadAudio() {
 
 const blobs = {};
 
+// These text IDs have replacement recordings for lessons 35–36. Bypass cached VieNeu
+// audio without invalidating the learner's other offline recordings.
+const rerecorded = new Set([
+  '03ee2c29e0d1', '07190e8596f6', '08a26618ed9a', '20a15dab336a', '2aee4cfa65a5',
+  '31dc77c08e7e', '343732582809', '35457d322b44', '4c2e5ec76d1c', '55a2a06c3807',
+  '5dd365773680', '5eb0456c70b0', '6854a26d51ac', '6c2c2f8ef1f4', '6fe34e188b5c',
+  '71d8eb06f369', '77a03a59f080', '78e4336fa183', '78f47e9cda52', '7c59526dbdf0',
+  '821ad0fb7ccf', '8eb40be9b815', '96962aec37e8', '9a67d37ff46a', '9e4b96832697',
+  'a3c8e382e5fc', 'a76fc5db5de8', 'b498670aa440', 'c0f568b33ef2', 'c15b2f21407a',
+  'c39d57374c64', 'c3c89c336c0a', 'd33f65ef2850', 'd6883e7752c0', 'e31e8dd49187',
+  'eeeea10fc125', 'ef2b447018fc', 'f0eee166c7ac', 'f2c4a613fa1e', 'f4f86ab59312',
+  'f96fd829a5e3',
+]);
+
+function clipUrl(id) {
+  return `audio/${id}.m4a${rerecorded.has(id) ? '?rev=2' : ''}`;
+}
+
 // Fetches clips into memory ahead of time, so playback starts instantly and works offline.
 export async function preload(texts) {
   const ids = [...new Set(texts.map((t) => clips[nfc(t).trim()]).filter((id) => id && !blobs[id]))];
   await Promise.all(
     ids.map(async (id) => {
       try {
-        const res = await fetch(`audio/${id}.m4a`);
+        const res = await fetch(clipUrl(id));
         if (res.ok) blobs[id] = URL.createObjectURL(await res.blob());
       } catch {
         /* Falls back to streaming the file when played. */
@@ -62,7 +80,7 @@ export function play(text, { slow = false } = {}) {
     return;
   }
   player.pause();
-  player.src = blobs[id] || `audio/${id}.m4a`;
+  player.src = blobs[id] || clipUrl(id);
   player.playbackRate = slow ? 0.65 : 1;
   player.preservesPitch = true;
   player.webkitPreservesPitch = true;
@@ -84,7 +102,7 @@ export function playAll(texts, gap = 450) {
       return;
     }
     player.pause();
-    player.src = blobs[id] || `audio/${id}.m4a`;
+    player.src = blobs[id] || clipUrl(id);
     player.playbackRate = 1;
     player.onended = () => {
       player.onended = null;
