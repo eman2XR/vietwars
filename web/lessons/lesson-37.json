@@ -1,0 +1,513 @@
+{
+  "id": "lesson-37",
+  "number": 37,
+  "title": "The Last Bus Home",
+  "vi": "Xe buýt về nhà",
+  "theme": "An evening in Hà Nội, from a voice message to the stop near home",
+  "intro": "Your friend has sent a voice message. Find each other, catch the last bus and get home with a late-night snack.",
+  "reviewOnly": true,
+  "journey": true,
+  "cover": {
+    "picture": {
+      "kind": "scene",
+      "name": "swordLake"
+    }
+  },
+  "feature": {
+    "kicker": "Hà Nội after dark",
+    "title": "The voice on the bicycle",
+    "dek": "A familiar call, a basket of hot food and a voice that never gets tired.",
+    "intro": "The last bus is due. As you open a message from a friend, another voice floats down the street. A woman cycles past selling sticky rice, but her lips never move.",
+    "beats": [
+      {
+        "beforeTurn": 2,
+        "picture": {
+          "kind": "icon",
+          "name": "listen"
+        },
+        "text": "A street seller in Hà Nội has to be heard above the traffic. One person interviewed by Voice of Vietnam could tell roasted corn from steamed buns just by hearing the call."
+      },
+      {
+        "beforeTurn": 5,
+        "picture": {
+          "kind": "icon",
+          "name": "clock"
+        },
+        "text": "As the bus pulls away, think of a sticky rice seller who told a local reporter that her shift starts at eight in the evening. She cycles until her basket is empty, even in light rain."
+      },
+      {
+        "beforeTurn": 9,
+        "picture": {
+          "kind": "icon",
+          "name": "stall"
+        },
+        "text": "Her basket rides on the back of the bike. A little speaker at the front plays a recording of the call. At nearly one in the morning, the reporter heard it across a junction and crossed for a 15,000₫ helping of coconut sticky rice."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Người Hà Nội · Night sellers on the streets of Hà Nội",
+        "url": "https://nguoihanoi.vn/bai-3-sau-lang-tieng-rao-dem-den-pho-tay-ron-rang-92310.html"
+      },
+      {
+        "title": "Voice of Vietnam · The sound of street calls",
+        "url": "https://vov.gov.vn/ha-noi-song-va-yeu-dac-san-tieng-rao-dtnew-764951"
+      },
+      {
+        "title": "Government News · Hà Nội bus fares from November 2024",
+        "url": "https://thanglong.chinhphu.vn/ha-noi-tang-gia-ve-xe-buyt-tu-ngay-1-11-103241011082500767.htm"
+      }
+    ]
+  },
+  "words": [],
+  "mixups": [
+    [
+      "thử",
+      "nghe"
+    ]
+  ],
+  "combos": [],
+  "grammar": {
+    "title": "Who arrives late?",
+    "text": "Start with the person. Keep the action and muộn together. Change just the first word to say who was late.",
+    "examples": [
+      {
+        "vi": "Mình đến muộn.",
+        "en": "I’ll arrive late."
+      },
+      {
+        "vi": "Xe đến muộn.",
+        "en": "The bus arrived late."
+      }
+    ]
+  },
+  "situations": [
+    {
+      "chain": "last-bus",
+      "skill": "action",
+      "picture": {
+        "kind": "icon",
+        "name": "phone"
+      },
+      "who": "A voice message",
+      "vi": "Nghe này!",
+      "en": "Listen to this!",
+      "ask": "You have a snack in one hand and your phone in the other. What does your friend want you to do?",
+      "hint": "Nghe goes with your ears. Thử goes with a sample.",
+      "options": [
+        "Hold the phone to your ear",
+        "Take a bite",
+        "Head home"
+      ],
+      "answer": "Hold the phone to your ear",
+      "replies": {
+        "Hold the phone to your ear": {
+          "who": "Friend",
+          "vi": "Mình đang đợi.",
+          "en": "I’m waiting."
+        },
+        "Take a bite": {
+          "who": "Friend",
+          "vi": "Không, nghe này!",
+          "en": "No, listen to this!"
+        },
+        "Head home": {
+          "who": "Friend",
+          "vi": "Đợi mình!",
+          "en": "Wait for me!"
+        }
+      }
+    },
+    {
+      "chain": "last-bus",
+      "skill": "search",
+      "picture": {
+        "kind": "icon",
+        "name": "phone"
+      },
+      "who": "The rest of the message",
+      "vi": "Tìm mình ở chợ nhé!",
+      "en": "Look for me at the market!",
+      "ask": "Where do you go to find your friend?",
+      "hint": "Tìm mình means look for me. Listen for the place after ở.",
+      "street": true,
+      "options": [
+        "Cafe",
+        "Market",
+        "Hotel"
+      ],
+      "answer": "Market",
+      "replies": {
+        "Cafe": {
+          "who": "Friend",
+          "vi": "Không phải quán cà phê!",
+          "en": "It’s not the café!"
+        },
+        "Market": {
+          "who": "Friend",
+          "vi": "Mình đây!",
+          "en": "Here I am!"
+        },
+        "Hotel": {
+          "who": "Friend",
+          "vi": "Ở chợ, không phải khách sạn!",
+          "en": "At the market, not the hotel!"
+        }
+      }
+    },
+    {
+      "chain": "last-bus",
+      "skill": "action",
+      "picture": {
+        "kind": "icon",
+        "name": "friend"
+      },
+      "who": "Friend at the stall",
+      "vi": "Thử cam đi!",
+      "en": "Try the orange!",
+      "ask": "Your friend has a bag of oranges and a phone. What do you do?",
+      "hint": "Thử invites you to try something. Nghe invites you to listen.",
+      "options": [
+        "Play the message",
+        "Taste a slice",
+        "Buy a kilo"
+      ],
+      "answer": "Taste a slice",
+      "replies": {
+        "Play the message": {
+          "who": "Friend",
+          "vi": "Thử cái này đi!",
+          "en": "Try this one!"
+        },
+        "Taste a slice": {
+          "who": "Friend",
+          "vi": "Ngon không?",
+          "en": "Is it good?"
+        },
+        "Buy a kilo": {
+          "who": "Friend",
+          "vi": "Thử thôi!",
+          "en": "Just try it!"
+        }
+      }
+    },
+    {
+      "chain": "last-bus",
+      "skill": "ticket",
+      "picture": {
+        "kind": "icon",
+        "name": "late"
+      },
+      "who": "Friend as the bus arrives",
+      "vi": "Xe đến muộn quá!",
+      "en": "The bus is so late!",
+      "ask": "You board outside the city centre. Buy one ticket for each of you.",
+      "hint": "Vé is what you buy. Xuống is what you do at your stop.",
+      "options": [
+        "Một vé.",
+        "Hai vé.",
+        "Em xuống!"
+      ],
+      "answer": "Hai vé.",
+      "replies": {
+        "Một vé.": {
+          "who": "Conductor",
+          "vi": "Chỉ một vé thôi à?",
+          "en": "Just one ticket?"
+        },
+        "Hai vé.": {
+          "who": "Conductor",
+          "vi": "Hai vé, hai mươi nghìn.",
+          "en": "Two tickets, 20,000 dong."
+        },
+        "Em xuống!": {
+          "who": "Friend",
+          "vi": "Chưa đến hồ!",
+          "en": "We’re not at the lake yet!"
+        }
+      }
+    },
+    {
+      "chain": "last-bus",
+      "skill": "money",
+      "picture": {
+        "kind": "icon",
+        "name": "lookFor"
+      },
+      "who": "Friend checking the cash",
+      "vi": "Tìm hai tờ mười nghìn nhé!",
+      "en": "Look for two 10,000-dong notes.",
+      "ask": "How many notes should you pull out?",
+      "hint": "Tìm is the action. Count the notes with the number just before tờ.",
+      "options": [
+        "1 note",
+        "2 notes",
+        "10 notes"
+      ],
+      "answer": "2 notes",
+      "replies": {
+        "1 note": {
+          "who": "Friend",
+          "vi": "Một tờ nữa!",
+          "en": "One more note!"
+        },
+        "2 notes": {
+          "who": "Friend",
+          "vi": "Đúng rồi!",
+          "en": "That’s right!"
+        },
+        "10 notes": {
+          "who": "Friend",
+          "vi": "Chỉ hai tờ thôi!",
+          "en": "Just two notes!"
+        }
+      },
+      "note": "Tìm tells you to look for something. Hai tờ counts the notes. Listen again for the value after tờ."
+    },
+    {
+      "chain": "last-bus",
+      "skill": "money",
+      "picture": {
+        "kind": "icon",
+        "name": "pay"
+      },
+      "who": "Friend on the bus",
+      "vi": "Trả hai tờ mười nghìn nhé!",
+      "en": "Pay with two 10,000-dong notes.",
+      "ask": "Hand over the exact notes you hear. Tap + to add one.",
+      "hint": "Listen after tờ for the value of each note. Mười nghìn is 10,000₫.",
+      "tray": {
+        "action": "Pay",
+        "items": [
+          {
+            "vi": "tờ năm nghìn",
+            "label": "5.000₫",
+            "picture": {
+              "kind": "note",
+              "label": "5.000"
+            }
+          },
+          {
+            "vi": "tờ mười nghìn",
+            "label": "10.000₫",
+            "picture": {
+              "kind": "note",
+              "label": "10.000"
+            }
+          },
+          {
+            "vi": "tờ hai mươi nghìn",
+            "label": "20.000₫",
+            "picture": {
+              "kind": "note",
+              "label": "20.000"
+            }
+          }
+        ],
+        "answer": {
+          "tờ mười nghìn": 2
+        }
+      },
+      "reply": {
+        "who": "Conductor",
+        "vi": "Vé đây!",
+        "en": "Here are your tickets!"
+      },
+      "replyMissed": {
+        "who": "Friend",
+        "vi": "Hai tờ, mười nghìn một tờ.",
+        "en": "Two notes, 10,000 each."
+      },
+      "note": "One 20,000₫ note would cover both fares, but your friend asked for two tens."
+    },
+    {
+      "chain": "last-bus",
+      "skill": "late",
+      "picture": {
+        "kind": "icon",
+        "name": "phone"
+      },
+      "who": "Message to your housemate",
+      "vi": "Mình đến muộn.",
+      "en": "I’ll arrive late.",
+      "ask": "Message your housemate from the bus. Use a complete sentence starting with who’s late.",
+      "hint": "Start with mình for I. Put the action đến before muộn.",
+      "say": "I’ll arrive late.",
+      "accept": [
+        "Mình đến muộn.",
+        "Tôi đến muộn.",
+        "Xin lỗi, mình đến muộn."
+      ],
+      "reply": {
+        "who": "Housemate",
+        "vi": "Được, mình đợi.",
+        "en": "OK, I’ll wait."
+      },
+      "replyMissed": {
+        "who": "Housemate",
+        "vi": "Bạn đến muộn à?",
+        "en": "You’ll arrive late?"
+      },
+      "note": "Mình means I here. Keep đến muộn together after it."
+    },
+    {
+      "chain": "last-bus",
+      "skill": "ticket",
+      "picture": {
+        "kind": "icon",
+        "name": "friend"
+      },
+      "who": "Conductor calling a stop",
+      "vi": "Đến hồ rồi. Ai xuống?",
+      "en": "We’re at the lake. Who’s getting off?",
+      "ask": "Home is by the lake. What do you say now?",
+      "hint": "Hồ is the lake. Use xuống to get off, vé to buy a ticket.",
+      "options": [
+        "Hai vé.",
+        "Chưa xuống.",
+        "Em xuống!"
+      ],
+      "answer": "Em xuống!",
+      "replies": {
+        "Hai vé.": {
+          "who": "Friend",
+          "vi": "Có vé rồi!",
+          "en": "We already have tickets!"
+        },
+        "Chưa xuống.": {
+          "who": "Friend",
+          "vi": "Nhà mình gần đây!",
+          "en": "Home is nearby!"
+        },
+        "Em xuống!": {
+          "who": "Conductor",
+          "vi": "Xuống đi!",
+          "en": "Go ahead and get off!"
+        }
+      }
+    },
+    {
+      "chain": "last-bus",
+      "skill": "money",
+      "picture": {
+        "kind": "icon",
+        "name": "stall"
+      },
+      "who": "Friend by the lake",
+      "vi": "Ba tờ năm nghìn nhé!",
+      "en": "Three 5,000-dong notes, please!",
+      "ask": "A familiar call! Buy sticky rice for home with the exact notes your friend suggests.",
+      "hint": "Listen for the count before tờ and the value after it.",
+      "tray": {
+        "action": "Pay",
+        "items": [
+          {
+            "vi": "tờ năm nghìn",
+            "label": "5.000₫",
+            "picture": {
+              "kind": "note",
+              "label": "5.000"
+            }
+          },
+          {
+            "vi": "tờ mười nghìn",
+            "label": "10.000₫",
+            "picture": {
+              "kind": "note",
+              "label": "10.000"
+            }
+          },
+          {
+            "vi": "tờ hai mươi nghìn",
+            "label": "20.000₫",
+            "picture": {
+              "kind": "note",
+              "label": "20.000"
+            }
+          }
+        ],
+        "answer": {
+          "tờ năm nghìn": 3
+        }
+      },
+      "reply": {
+        "who": "Seller",
+        "vi": "Mười lăm nghìn, đúng rồi!",
+        "en": "15,000, that’s right!"
+      },
+      "replyMissed": {
+        "who": "Friend",
+        "vi": "Năm nghìn một tờ. Ba tờ!",
+        "en": "5,000 per note. Three notes!"
+      },
+      "note": "Three fives make 15,000₫. A ten and a five make the same total with fewer notes."
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "Outside your front door",
+      "setting": "street",
+      "picture": {
+        "kind": "icon",
+        "name": "house"
+      },
+      "lines": [
+        {
+          "who": "Housemate",
+          "vi": "Về rồi à?",
+          "en": "You’re back?"
+        },
+        {
+          "who": "You",
+          "vi": "Ừ, xin lỗi!",
+          "en": "Yes, sorry!",
+          "you": true
+        },
+        {
+          "who": "Housemate",
+          "vi": "Sao về muộn thế?",
+          "en": "Why are you home so late?"
+        }
+      ],
+      "check": {
+        "ask": "Your turn.",
+        "hint": "Put xe first, then say what happened.",
+        "skill": "late",
+        "options": [
+          "Xe đến muộn.",
+          "Mình xuống ở chợ.",
+          "Mình đang đợi xe."
+        ],
+        "answer": "Xe đến muộn.",
+        "replies": {
+          "Xe đến muộn.": {
+            "who": "Housemate",
+            "vi": "Không sao. Vào đi!",
+            "en": "No problem. Come in!"
+          },
+          "Mình đang đợi xe.": {
+            "who": "Housemate",
+            "vi": "Đợi xe à?",
+            "en": "You’re waiting for a bus?"
+          },
+          "Mình xuống ở chợ.": {
+            "who": "Housemate",
+            "vi": "Ở chợ à?",
+            "en": "At the market?"
+          }
+        }
+      }
+    }
+  ],
+  "challenge": {
+    "title": "A voice note from the bus",
+    "text": "Close your eyes and record two short lines for yourself. Say “I’ll arrive late” and explain “The bus arrived late.” Play it back and check who comes first in each line. Mình đến muộn. Xe đến muộn."
+  },
+  "stamp": {
+    "label": "Về nhà",
+    "picture": {
+      "kind": "icon",
+      "name": "ticket"
+    }
+  }
+}

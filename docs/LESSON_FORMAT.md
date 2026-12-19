@@ -118,3 +118,9 @@ A lesson may list `"match": ["dừng", "nào", ...]`: a Pairs part (4 to 16 word
 Every word the learner has met is tappable in dialogue lines, transcripts and replies: it shows its meaning and plays. Each tap is recorded as an event `{ "t": "gloss", "w": "..." }` (not scored).
 
 A lesson may set `"rush": "pictures"`: rush hour then shows four pictures instead of English meanings, and the learner taps the picture for the word heard (words without a picture are left out of the options). `"rush": "tones"` asks instead for the tone of each one-syllable word heard, among four tones, never hỏi together with huyền; its answers are recorded as `speed` events with `tone: true` and `a` the tone picked.
+
+## Ordered journeys
+
+Set `journey` to true to play the situations in file order and end with the dialogue after Rush hour. A feature beat can use `beforeTurn` (starting at 1) to appear just before a situation. Use a unique spoken line per turn so resume can identify it. For the illustrated street, `street: true` expects Cafe, Market and Hotel in that order. Supply a reply for every choice and both outcomes for exact trays and spoken answers. Vietnamese choices with diacritics get their own clips.
+
+A turn can have a `hint` and a shared `skill`. A missed turn offers a replay with the hint open. The next related turn opens its hint if the last miss was left unresolved. Only the first attempt counts in the results. The final exchange keeps English behind Show English.

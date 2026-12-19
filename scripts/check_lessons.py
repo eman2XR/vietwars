@@ -489,6 +489,9 @@ def check_lesson(r, entry, lesson, earlier_words, audio, known_words, warmed=fro
         texts += [c["vi"] for c in lesson.get("combos", [])]
         texts += [x["vi"] for x in (g or {}).get("examples", [])]
         texts += [w["vi"] for w in lesson.get("warmup", [])]
+        if lesson.get("journey"):
+            for turn in lesson["situations"] + [d["check"] for d in lesson["dialogues"]]:
+                texts.extend(o for o in turn.get("options", []) if not o.isascii())
         texts += [x["vi"] for x in lesson.get("situations", [])]
         texts += [it["vi"] for x in lesson.get("situations", []) for it in (x.get("tray") or {}).get("items", []) if it.get("vi")]
         texts += CLOCK_TEXTS if any(x.get("clock") for x in lesson.get("situations", [])) else []

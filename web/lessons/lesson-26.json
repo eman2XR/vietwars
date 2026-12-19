@@ -80,6 +80,7 @@
         "name": "ticket"
       },
       "hook": "The conductor holds up your ticket, voice rising: \"veh?\": vé, a ticket.",
+      "remember": "Hold up two fingers at the bus door. Hai vé means two tickets. Vé is what you buy.",
       "tip": "v is a real v; e is the open \"e\" of \"bed\"; sắc: rising. về (to go home) has ê and falls.",
       "note": "vé: the paper ticket. Hai vé: two tickets. Vé bao nhiêu? How much is a ticket?",
       "contrast": [
@@ -115,6 +116,7 @@
         "name": "getOff"
       },
       "hook": "Off the bus with one step down and a rising \"swoong!\": xuống, get off.",
+      "remember": "Your feet step down at your stop. Xuống xe means get off the bus. The ticket stays in your pocket.",
       "tip": "x is a plain s; uô glides oo to oh in one beat, then ng; sắc: rising.",
       "note": "xuống: stepping down from the bus. Xuống xe: get off. Cho xuống đây! Let me off here! Not xong (done).",
       "contrast": [

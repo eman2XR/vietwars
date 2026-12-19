@@ -869,3 +869,16 @@ textarea { width: 100%; padding: 12px; border-radius: var(--radius); border: 1px
 .gl:active { background: var(--rule); }
 .fact-card .gloss-vi { font-weight: 700; font-size: 1.15rem; margin-right: 6px; }
 .fact-card .gloss-en { color: var(--ink); }
+
+/* A continuous row of shops, each with a full-width touch target. */
+.options.evening-street { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; max-width: 420px; width: 100%; margin: 12px auto; }
+.evening-street .opt { flex-direction: column; align-items: stretch; padding: 0 0 10px; text-align: center; gap: 8px; }
+.evening-street svg { display: block; width: 100%; }
+.evening-street .correct { box-shadow: inset 0 -4px var(--ok); }
+.evening-street .wrong { box-shadow: inset 0 -4px var(--bad); }
+.turn-help { font-size: .95rem; margin: 0 auto 8px; text-align: center; }
+.turn-help summary { padding: 10px 16px; cursor: pointer; color: var(--muted); }
+.actions .retry-turn { flex: 1 0 auto; }
+.stage .actions:has(.retry-turn) .btn { width: auto; flex: 1 1 50%; padding-inline: 6px; }
+.stage.journey-turn .actions { position: static; background: none; }
+.stage.step-dialogue.journey-turn.answered .helper-row { display: flex; }

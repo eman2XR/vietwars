@@ -13,7 +13,8 @@ test('every lesson builds a full issue', () => {
     const steps = lessonSteps(lesson, { review, warmup: lesson.warmup || [] });
     const types = steps.map((s) => s.type);
     assert.equal(types[0], 'feature');
-    assert.deepEqual(types.slice(-4), ['speedIntro', 'speed', 'results', 'feedback']);
+    const finale = ['speedIntro', 'speed', ...(lesson.journey ? lesson.dialogues.map(() => 'dialogue') : []), 'results', 'feedback'];
+    assert.deepEqual(types.slice(-finale.length), finale);
     for (const w of lesson.words) {
       for (const t of ['meet', 'listen', 'type']) {
         assert.ok(steps.some((s) => s.type === t && s.word.vi === w.vi), `${lesson.id} ${w.vi} has no ${t} step`);
@@ -120,7 +121,7 @@ test('a conversation plays after the combos and before real life, with its answe
     lines: [{ who: 'Bà', vi: 'Ăn đi cháu!', en: 'Eat up!' }, { who: 'Anh', vi: 'Vâng ạ.', en: 'Yes.', you: true }],
     check: { ask: 'You are full.', options: ['Cháu no rồi ạ.', 'Cháu đói.'], answer: 'Cháu no rồi ạ.' },
   };
-  const lesson = { ...base, dialogues: [dialogue] };
+  const lesson = { ...base, journey: false, dialogues: [dialogue] };
   const steps = lessonSteps(lesson, { warmup: lesson.warmup || [] });
   const at = steps.findIndex((s) => s.type === 'dialogue');
   assert.ok(at > 0, 'the dialogue is placed');
@@ -183,4 +184,24 @@ test('match words become Pairs rounds of three to four, after the drills and bef
   assert.ok(rounds.every((s) => s.pool.length >= 3 && s.pool.length <= 5));
   assert.ok(steps.findIndex((s) => s.type === 'match') < steps.findIndex((s) => s.type === 'grammar'));
   assert.equal(rounds[rounds.length - 1].round, rounds[rounds.length - 1].of);
+});
+
+test('the last bus keeps its scenes, story and final conversation even with an empty due list', () => {
+  const lesson = lessons.find((x) => x.id === 'lesson-37');
+  const vocab = lessons.flatMap((l) => l.words);
+  const [a, b] = lesson.mixups[0].map((vi) => vocab.find((w) => w.vi === vi));
+  const steps = lessonSteps(lesson, { mixups: [{ a, b }] });
+  assert.deepEqual(steps.filter((s) => s.turn).map((s) => s.word), lesson.situations);
+  for (const beat of lesson.feature.beats) {
+    const at = steps.findIndex((s) => s.beat === beat);
+    assert.equal(steps[at + 1].turn, beat.beforeTurn);
+  }
+  assert.deepEqual(steps.find((s) => s.type === 'speed').pool, [a, b]);
+  assert.equal(steps.at(-3).dialogue, lesson.dialogues[0]);
+  for (const s of [...lesson.situations, lesson.dialogues[0].check]) {
+    if (s.options) {
+      assert.ok(s.options.includes(s.answer));
+      for (const choice of s.options) assert.ok(s.replies[choice].vi);
+    } else assert.ok(s.reply.vi && s.replyMissed.vi);
+  }
 });

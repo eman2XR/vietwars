@@ -223,13 +223,13 @@ class Run:
                     plus = page.locator(".tray-plus")
                     plus.first.click()
                     plus.first.click()
-                    if "2" not in page.inner_text(".tray-item >> nth=0"):
+                    if "2" not in page.inner_text(".tray-count >> nth=0"):
                         self.errors.append("a tray item does not count its taps")
                     page.locator(".tray-minus").first.click()
-                    if "2" in page.inner_text(".tray-item >> nth=0"):
+                    if "2" in page.inner_text(".tray-count >> nth=0"):
                         self.errors.append("the tray's minus button does not take one off")
                     page.locator(".tray-hear").nth(1).click()
-                    if "1" in page.inner_text(".tray-item >> nth=1"):
+                    if page.inner_text(".tray-count >> nth=1").strip():
                         self.errors.append("hearing a tray item added it to the tray")
                     page.click(".tray-clear")
                     plus.first.click()
@@ -340,7 +340,7 @@ class Run:
                 self.first(page, f"{label}-type-answered")
                 page.click("[data-act=check]")
             elif step == "speed":
-                opt = page.locator(".opt").first
+                opt = page.locator(".step-speed .opt").first
                 if opt.count():
                     try:
                         opt.click(timeout=500)

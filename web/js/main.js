@@ -355,6 +355,7 @@ function startSession(kind, lesson, opts = {}) {
     extraAudio = [...mixups.flatMap((m) => [m.a.vi, m.b.vi]), ...realLife.flatMap((x) => [x.vi, x.reply?.vi].filter(Boolean))];
   }
   preload([
+    ...(lesson?.journey ? [...lesson.situations, ...lesson.dialogues.map((d) => d.check)].flatMap((x) => [...(x.options || []).filter((o) => /[^\x00-\x7f]/.test(o)), ...(x.tray?.items || []).map((it) => it.vi)]) : []),
     ...(lesson?.situations || []).flatMap((x) => [x.vi, x.reply?.vi, x.replyMissed?.vi].filter(Boolean)),
     ...((lesson?.situations || []).some((x) => x.clock) ? Array.from({ length: 24 }, (_, i) => clockWords((i >> 1) + 1, i % 2 ? 30 : 0)) : []),
     ...(lesson?.situations || []).flatMap((x) => Object.values(x.replies || {}).map((r) => r.vi)),

@@ -28,7 +28,7 @@ def styles():
     return re.findall(r"id: '([a-z]+)', name: '([^']+)', vi: '([^']+)', note: '([^']+)'", block)
 
 
-def shoot(page, style, lesson_id):
+def shoot(page, style, lesson_id, word_issue):
     shots = []
 
     def grab(label):
@@ -46,7 +46,8 @@ def shoot(page, style, lesson_id):
     page.wait_for_selector(".step-feature")
     grab("Opening")
     for jump, label in (("meet", "Word card"), ("story", "Story"), ("situation", "Real life"), ("results", "Results")):
-        page.goto(f"{base}&jump={jump}#/lesson/{lesson_id}")
+        target = word_issue if jump == "meet" else lesson_id
+        page.goto(f"{base}&jump={jump}#/lesson/{target}")
         page.wait_for_selector(f".step-{jump}")
         if jump == "situation" and page.locator(".opt").count():
             page.locator(".opt").first.click()
@@ -80,6 +81,8 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     index = json.loads((WEB / "lessons" / "index.json").read_text(encoding="utf-8"))["lessons"]
     lesson_id = index[-1]["id"]
+    # Review issues have no word cards. Still exercise that layout on the latest issue that has one.
+    word_issue = next(e["id"] for e in reversed(index) if json.loads((WEB / "lessons" / e["file"]).read_text())["words"])
     found = styles()
     md = ["# Visual styles", "", "Every style, rendered on an iPhone 15 screen by `scripts/style_shots.py`. Pick one in the app under Settings, Look; or preview one by adding `?style=<id>` to the address.", ""]
     with sync_playwright() as p:
@@ -89,7 +92,7 @@ def main():
             ctx.route(f"{BASE}**", serve)
             ctx.route("https://api.github.com/**", lambda r: r.fulfill(status=200, body="{}"))
             page = ctx.new_page()
-            shots = shoot(page, sid, lesson_id)
+            shots = shoot(page, sid, lesson_id, word_issue)
             maker = browser.new_page()
             (OUT / f"{sid}.jpg").write_bytes(sheet(maker, f"{name} ({vi}): {note}", shots))
             maker.close()

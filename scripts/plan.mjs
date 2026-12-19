@@ -33,7 +33,7 @@ function plan(lesson) {
   const placed = beats.map((b, i) => {
     const at = steps.findIndex((s) => s.beat === b || (s.beats || []).includes(b));
     const s = steps[at];
-    const where = !s ? 'dropped' : s.type === 'story' ? `after meeting ${s.word.vi}` : s.type === 'stage' ? `on "${s.title}"` : 'on the results page';
+    const where = !s ? 'dropped' : s.type === "story" && b.beforeTurn ? `before turn ${b.beforeTurn}` : s.type === "story" ? `after meeting ${s.word.vi}` : s.type === 'stage' ? `on "${s.title}"` : 'on the results page';
     const answered = steps.slice(0, Math.max(at, 0)).reduce((n, x) => n + (ANSWERS.has(x.type) ? 1 : x.type === 'match' ? x.pool.length : 0), 0);
     return { beat: i, word: b.word || null, where, step: at + 1, answersBefore: answered };
   });

@@ -193,7 +193,7 @@ export function fitToTime(steps, { target = TARGET_SECONDS, minDue = 3, dueTyped
   // Real life: at most seven moments, dropping lone questions first, then lone lines to say; chains stay whole.
   const realLife = () => out.filter((st) => (st.type === 'situation' || st.type === 'say') && st.sit !== false).length;
   for (const test of [(st) => st.type === 'situation' && !st.word?.chain, (st) => st.type === 'say' && !st.word?.chain]) {
-    for (let i = out.length - 1; i >= 0 && over() && realLife() > 7; i--) if (test(out[i])) out.splice(i, 1);
+    for (let i = out.length - 1; i >= 0 && over() && realLife() > 7; i--) if (!out[i].turn && test(out[i])) out.splice(i, 1);
   }
   // The due stage says what is left of it.
   if (dueStage) {
@@ -344,7 +344,8 @@ export function lessonSteps(lesson, { review = [], warmup = [], mixups = [], due
   const words = lesson.words;
   const steps = [{ type: 'feature' }];
   // Beats play in file order. A beat tied to a new word waits until that word has been met; an untied beat waits for the next part, practise or real-life screen.
-  const queue = [...storyParts(lesson).beats];
+  const beats = storyParts(lesson).beats;
+  const queue = beats.filter((b) => !lesson.journey || !b.beforeTurn);
   const met = new Set();
   const wordFor = (b) => (b.word ? words.find((w) => nfc(w.vi) === nfc(b.word)) : undefined);
   const looseBeat = () => (queue.length && !wordFor(queue[0]) ? queue.shift() : undefined);
@@ -438,13 +439,13 @@ export function lessonSteps(lesson, { review = [], warmup = [], mixups = [], due
   if (lesson.combos?.length) {
     shuffle(lesson.combos).forEach((c) => steps.push({ type: 'listen', word: c, pool: lesson.combos, combo: true }));
   }
-  if (lesson.dialogues?.length) {
+  if (!lesson.journey && lesson.dialogues?.length) {
     steps.push({ type: 'stage', beat: looseBeat(), title: 'Conversation', text: 'A short exchange from a Hà Nội table or street. Listen first, say each line after the voice, then pick what you would say.' });
     steps.push(...storySteps());
     lesson.dialogues.forEach((d) => steps.push({ type: 'dialogue', dialogue: d, word: { vi: d.lines[0].vi, en: d.title, sit: true } }));
   }
   if (lesson.situations?.length) {
-    steps.push({ type: 'stage', beat: looseBeat(), title: 'Real life', text: 'A waiter, a seller or a driver says something. Listen, then answer. Replay as often as you like.' });
+    steps.push({ type: 'stage', beat: looseBeat(), title: lesson.journey ? lesson.title : 'Real life', text: lesson.journey ? 'Play the message. Find your friend and get home together. You can replay each line or try a turn again.' : 'A waiter, a seller or a driver says something. Listen, then answer. Replay as often as you like.' });
     steps.push(...storySteps());
     // Lines that share a `chain` (an order in three turns, say) stay together and in file order; the units are shuffled.
     const units = [];
@@ -458,11 +459,21 @@ export function lessonSteps(lesson, { review = [], warmup = [], mixups = [], due
         units.push(unit);
       }
     }
-    shuffle(units)
-      .flat()
-      .forEach((sit) => steps.push({ type: sit.say ? 'say' : 'situation', word: sit, sit: true }));
+    const turns = lesson.journey ? lesson.situations : shuffle(units).flat();
+    turns.forEach((sit, i) => {
+      if (lesson.journey) {
+        for (const beat of beats.filter((b) => b.beforeTurn === i + 1)) steps.push({ type: 'story', beat });
+      }
+      steps.push({ type: sit.say ? 'say' : 'situation', word: sit, sit: true, ...(lesson.journey ? { turn: i + 1 } : {}) });
+    });
   }
-  steps.push({ type: 'speedIntro' }, { type: 'speed', pool: [...words, ...review, ...(lesson.combos || []), ...warmup, ...(words.length ? [] : [...due, ...match])] });
+  const rushPool = [...words, ...review, ...(lesson.combos || []), ...warmup, ...(words.length ? [] : [...due, ...match])];
+  // A device that has yet to sync may have no due words. Keep the authored listening pair playable.
+  if (lesson.journey && rushPool.length < 2) rushPool.push(...mixups.flatMap(({ a, b }) => [a, b]));
+  steps.push({ type: 'speedIntro' }, { type: 'speed', pool: rushPool });
+  if (lesson.journey) {
+    for (const dialogue of lesson.dialogues || []) steps.push({ type: 'dialogue', dialogue, word: { vi: dialogue.lines[0].vi, en: dialogue.title, sit: true } });
+  }
   steps.push({ type: 'results', beats: queue.splice(0) }, { type: 'feedback' });
   return steps;
 }
@@ -586,6 +597,29 @@ export function summarise(events, words) {
 
 export function gradeFor(accuracy) {
   return accuracy >= 0.9 ? 'distinction' : accuracy >= 0.7 ? 'merit' : 'complete';
+}
+
+// Three connected shopfronts share a pavement. The whole shop is the tap target.
+function shopFront(i) {
+  const wall = ['#cf7351', '#efb84f', '#79afac'][i];
+  const awning = ['#168079', '#bc4640', '#355477'][i];
+  const goods = [
+    '<path fill="#fff1cb" d="M30 82h30q-2 16-15 16T30 82M60 85q14-3 2 8" stroke="#fff1cb"/><path d="M40 78q-5-4 0-9m10 9q-5-4 0-9" stroke="#fff1cb" fill="none"/>',
+    '<circle cx="34" cy="89" r="7" fill="#ffb347"/><circle cx="46" cy="83" r="8" fill="#83bf85"/><circle cx="58" cy="88" r="9" fill="#eb7656"/><path d="M20 91h50l-6 9H26z" fill="#d49b54"/>',
+    '<rect x="34" y="25" width="23" height="77" fill="#28374b"/><path stroke="#ffe4ac" stroke-width="4" d="M40 37v19m11-19v19M40 46h11"/><path fill="#fff1bb" d="M39 72h12v30H39z"/>',
+  ][i];
+  return `<svg aria-hidden="true" viewBox="0 0 90 130" xmlns="http://www.w3.org/2000/svg">
+    <rect width="90" height="130" fill="#203451"/>
+    ${i === 2 ? '<circle cx="68" cy="13" r="8" fill="#ffeec3"/>' : ''}
+    <path d="M0 10Q45 28 90 10" fill="none" stroke="#0b2030"/>
+    <circle cx="20" cy="17" r="2" fill="#ffdc94"/><circle cx="70" cy="17" r="2" fill="#ffdc94"/>
+    <path fill="${wall}" d="M3 ${[26,41,22][i]}H87V110H3Z"/>
+    <path fill="#ffe6a4" d="M12 45h18v12H12zm48 0h18v12H60z"/>
+    <rect x="10" y="62" width="70" height="40" fill="#253545"/>
+    <path d="M0 65h90" stroke="${awning}" stroke-width="11"/>
+    <path d="M0 65h90" stroke="#ffe6b5" stroke-width="11" stroke-dasharray="9 9"/>
+    ${goods}<path d="M0 112h90" stroke="#bcbaa2" stroke-width="6"/>
+    <path d="M20 123h50" stroke="#f6d285" stroke-width="2"/></svg>`;
 }
 
 export function runSession(root, session, onDone, onQuit) {
@@ -884,6 +918,16 @@ export function runSession(root, session, onDone, onQuit) {
     if (!SCORED.has(step.type) && step.type !== 'speed') factEl.classList.remove('show');
     if (step.word && step.type !== 'meet' && !step.warmup) S.met.add(nfc(step.word.vi));
     RENDER[step.type](step);
+    if (step.turn || (lesson?.journey && step.dialogue)) {
+      stage.classList.add('journey-turn');
+      const { skill, hint } = step.dialogue?.check || step.word;
+      const last = S.steps.slice(0, S.i).reverse().find((s) => s.turn && s.word.skill === skill);
+      const help = step.missed || (skill && last?.missed && !last.recovered);
+      const head = stage.querySelector('.kicker');
+      if (head && step.turn) head.textContent = [step.turn + ' / ' + lesson.situations.length, step.word.who || lesson.title].join(' · ');
+      if (hint && (step.turn || step.missed)) stage.querySelector(step.turn ? '.quiz-q' : '.check-q')?.insertAdjacentHTML('afterend',
+        `<details class="turn-help" ${help ? 'open' : ''}><summary>Hint</summary>${esc(hint)}</details>`);
+    }
     if (S.returnTo != null) stage.querySelectorAll('[data-act=next]').forEach((b) => (b.textContent = 'Back to where I was'));
     backBtn.hidden = prevPeek(S.i) < 0 || ['speed', 'speedIntro', 'results', 'feedback'].includes(step.type);
     window.scrollTo(0, 0);
@@ -892,6 +936,28 @@ export function runSession(root, session, onDone, onQuit) {
 
   function footer(html) {
     return `<div class="actions">${html}</div>`;
+  }
+
+  // A correction replays the same turn. Keep the original miss for scoring, including after resume.
+  function firstAttempt(ok) {
+    const step = S.steps[S.i];
+    if (!lesson?.journey || !(step.turn || step.dialogue)) return true;
+    const first = !step.missed;
+    if (!ok) step.missed = true;
+    else if (!first) step.recovered = true;
+    if (!first) snapshot();
+    return first;
+  }
+
+  function offerRetry(ok) {
+    if (!lesson?.journey || ok) return;
+    const actions = stage.querySelector('.actions');
+    const retry = document.createElement('button');
+    retry.type = 'button';
+    retry.className = 'btn ghost retry-turn';
+    retry.textContent = 'Try again';
+    retry.addEventListener('click', () => { stop(); render(); });
+    actions.prepend(retry);
   }
 
   function showNext(label = 'Continue') {
@@ -975,10 +1041,12 @@ export function runSession(root, session, onDone, onQuit) {
       S.answered = true;
       const ok = tray.answer ? items.every((it, i) => counts[i] === (tray.answer[it.vi] || 0)) : total() === tray.sum;
       const chosen = picked().join(' · ') + (tray.sum ? ` = ${money(total())}` : '');
-      S.situations.total += 1;
-      if (ok) S.situations.correct += 1;
-      if (ok && sit.takes) S.taken = (S.taken || 0) + sit.takes;
-      record({ t: 'situation', w: sit.vi, ok, a: chosen, tray: true });
+      if (firstAttempt(ok)) {
+        S.situations.total += 1;
+        if (ok) S.situations.correct += 1;
+        if (ok && sit.takes) S.taken = (S.taken || 0) + sit.takes;
+        record({ t: 'situation', w: sit.vi, ok, a: chosen, tray: true });
+      }
       flash(ok);
       if (ok) right();
       else wrong();
@@ -989,6 +1057,7 @@ export function runSession(root, session, onDone, onQuit) {
         <div class="answer-box transcript"><div class="label">What was said</div><div class="vi transcript-vi">${gl(sit.vi)}</div><div class="transcript-en">${esc(sit.en)}</div><div class="row">${sayButton(sit.vi, 'Hear it again')} ${sayButton(sit.vi, 'Slow', 'slow')}</div>${sit.note ? `<p class="note">${esc(sit.note)}</p>` : ''}</div>`;
       if (reply) play(reply.vi);
       showNext();
+      offerRetry(ok);
     });
   }
 
@@ -1547,15 +1616,17 @@ export function runSession(root, session, onDone, onQuit) {
       const digits = !sit.options && sit.digits;
       // Options are shuffled each time, so the answer's position gives nothing away.
       const map = Boolean(sit.map && sit.options);
-      const opts = sit.options ? (map ? [...sit.options] : shuffle(sit.options)) : [];
+      const opts = sit.options ? (map || sit.street ? [...sit.options] : shuffle(sit.options)) : [];
       stage.innerHTML = `
         <div class="kicker">${map ? 'Map walk' : sit.optionPictures ? 'Who said it?' : 'Real life'}${sit.who ? ` · ${esc(sit.who)}` : ''}</div>
-        ${map ? mapHTML(sit.map, opts) : sit.board ? boardHTML(sit.board) : pic(sit, 'medium')}
+        ${map ? mapHTML(sit.map, opts) : sit.street ? '' : sit.board ? boardHTML(sit.board) : pic(sit, 'medium')}
         ${listenTop(sit.vi)}
         <h2 class="quiz-q">${esc(sit.ask)}</h2>
         ${
           digits
             ? `<form class="digits-form" autocomplete="off" novalidate><input class="type-input digits-input" type="text" inputmode="numeric" placeholder="Type the number" aria-label="Your answer"><div class="row center helper-row"><button type="button" class="btn ghost small sit-hint">Hint</button></div><div class="hint-slot"></div><div class="feedback-slot"></div>${footer('<button type="submit" class="btn primary" data-act="check">Check</button>')}</form>`
+            : sit.street
+              ? `<div class="options evening-street">${opts.map((o, i) => `<button type="button" class="opt" data-i="${i}" data-key="${esc(o)}">${shopFront(i)}<span class="opt-label">${esc(o)}</span></button>`).join('')}</div><div class="feedback-slot"></div>${footer('')}`
             : map
               ? `<p class="hint map-hint">Tap the place where you end up.</p><div class="feedback-slot"></div>${footer('')}`
               : `<div class="options${sit.optionPictures ? ' pic-options' : ''}">${opts.map((o, i) => `<button type="button" class="opt" data-i="${i}" data-key="${esc(o)}"><span class="opt-n">${i + 1}</span>${sit.optionPictures?.[o] ? pic({ picture: sit.optionPictures[o] }, 'tiny') : ''}<span class="opt-label">${esc(o)}</span></button>`).join('')}</div><div class="feedback-slot"></div>${footer('')}`
@@ -1567,9 +1638,11 @@ export function runSession(root, session, onDone, onQuit) {
       const spoken = VIET.test(price);
       let hints = 0;
       const reveal = (ok, chosen) => {
-        S.situations.total += 1;
-        if (ok) S.situations.correct += 1;
-        record({ t: 'situation', w: sit.vi, ok, a: chosen, ...(hints ? { hints } : {}) });
+        if (firstAttempt(ok)) {
+          S.situations.total += 1;
+          if (ok) S.situations.correct += 1;
+          record({ t: 'situation', w: sit.vi, ok, a: chosen, ...(hints ? { hints } : {}) });
+        }
         flash(ok);
         if (ok) right();
         else wrong();
@@ -1623,6 +1696,7 @@ export function runSession(root, session, onDone, onQuit) {
             // With a reply, the learner's answer and the reply are already playing; the right answer would cut them off.
             if (spoken && !(sit.replies && sit.replies[chosen])) play(price);
             showNext();
+            offerRetry(chosen === sit.answer);
           }),
         );
       }
@@ -1694,13 +1768,16 @@ export function runSession(root, session, onDone, onQuit) {
         }
         S.answered = true;
         input.disabled = true;
+        form.querySelectorAll('.say-tiles .tile').forEach((b) => (b.disabled = true));
         const close = best === 'tone' || best === 'marks' || best === 'sound';
         const ok = best === 'perfect' || (session.relaxed && close);
-        S.situations.total += 1;
-        if (ok) S.situations.correct += 1;
-        record({ t: 'say', w: sit.say, g: best, ok, a: answer, tiles: tapped || undefined });
-        form.querySelectorAll('.say-tiles .tile').forEach((b) => (b.disabled = true));
-        if (ok && sit.saves) S.saved = (S.saved || 0) + sit.saves;
+        if (firstAttempt(ok)) {
+          S.situations.total += 1;
+          if (ok) S.situations.correct += 1;
+          record({ t: 'say', w: sit.say, g: best, ok, a: answer, tiles: tapped || undefined });
+
+          if (ok && sit.saves) S.saved = (S.saved || 0) + sit.saves;
+        }
         flash(ok);
         if (ok) right();
         else wrong();
@@ -1713,6 +1790,7 @@ export function runSession(root, session, onDone, onQuit) {
           playAll([sit.vi, reply.vi]);
         } else play(sit.vi);
         stage.querySelector('[data-act=check]').textContent = 'Continue';
+        offerRetry(ok);
         stage.querySelector('.feedback-slot').scrollIntoView({ block: 'start', behavior: 'smooth' });
       });
     },
@@ -1749,16 +1827,26 @@ export function runSession(root, session, onDone, onQuit) {
           const chosen = options[Number(b.dataset.i)];
           const ok = chosen === d.check.answer;
           markOptions(chosen, d.check.answer);
-          S.dialogues.total += 1;
-          if (ok) S.dialogues.correct += 1;
-          record({ t: 'dialogue', w: d.title, ok, a: chosen });
+          if (firstAttempt(ok)) {
+            S.dialogues.total += 1;
+            if (ok) S.dialogues.correct += 1;
+            record({ t: 'dialogue', w: d.title, ok, a: chosen });
+          }
           flash(ok);
           if (ok) right();
           else wrong();
-          stage.querySelectorAll('.line-en').forEach((x) => (x.hidden = false));
+          if (!lesson?.journey) stage.querySelectorAll('.line-en').forEach((x) => (x.hidden = false));
           stage.querySelector('.feedback-slot').innerHTML = `<div class="verdict ${ok ? 'ok' : 'no'}">${ok ? 'Right: ' : 'Better: '}<span class="vi">${colorize(d.check.answer)}</span> ${sayButton(d.check.answer, 'Hear it')}</div>${d.check.note ? `<p class="note">${esc(d.check.note)}</p>` : ''}`;
           if (!replyTo(d.check.replies, chosen)) play(d.check.answer);
+          if (lesson?.journey) {
+            const translation = stage.querySelector('.say-reply .en');
+            if (translation) {
+              translation.classList.add('line-en');
+              translation.hidden = !stage.querySelector('[data-act=show-en]').disabled;
+            }
+          }
           showNext();
+          offerRetry(ok);
         }),
       );
     },
@@ -1844,6 +1932,7 @@ export function runSession(root, session, onDone, onQuit) {
     },
 
     speed(step) {
+      if (!step.pool.length) return next();
       const seconds = session.testMode ? 4 : SPEED_SECONDS;
       const end = Date.now() + seconds * 1000;
       let over = false;

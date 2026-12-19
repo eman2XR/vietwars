@@ -50,6 +50,9 @@ def lesson_texts(lesson):
         texts.append(d.get("check", {}).get("answer", ""))
     texts.extend(x["answer"] for x in lesson.get("situations", []) if re.search(r"[đĐăâêôơưĂÂÊÔƠƯàáạảãầấậẩẫằắặẳẵèéẹẻẽềếệểễìíịỉĩòóọỏõồốộổỗờớợởỡùúụủũừứựửữỳýỵỷỹ]", x.get("answer", "")))
     texts.extend(x["vi"] for x in (lesson.get("grammar") or {}).get("examples", []))
+    if lesson.get("journey"):
+        for turn in lesson["situations"] + [d["check"] for d in lesson["dialogues"]]:
+            texts.extend(o for o in turn.get("options", []) if not o.isascii())
     return texts
 
 

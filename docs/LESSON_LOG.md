@@ -2,6 +2,19 @@
 
 Why each lesson was planned the way it was, newest first. Written by the `/next-lesson` skill.
 
+## 2026-12-19 · Issue 37, The Last Bus Home
+
+All 36 indexed lessons finished. The 53 saved sessions through #101 reproduce the profile. No new questions or notes were waiting. Only issue 36 was added in the preceding day. The learner chose this one-off evening adventure and asked for “only previously taught Vietnamese”. With 77 of 141 words due, keep the review deck and introduce no new words.
+
+### What changes and why
+
+- First-try scores across the second play of 34, then 35 and 36 fell from 92% to 83% to 58%. Listening held at 7/8 in 36, while matching fell to 6/12 and typing to 1/4. Meaning and spelling scores were 0.50 and 0.67 for thử, 0.50 and 0.00 for tìm, 0.50 and 0.38 for tờ. Keep the listening round. Give thử and nghe distinct actions, find a friend before finding notes, then contrast vé and xuống on the same ride. Aim for both listening contrasts and four of five action, place and ticket decisions. Update the eleven memory cues reviewed alongside the scenes.
+- Four consecutive late-message errors included “đến mình muộn”. Change the subject while keeping đến muộn together. Check the full sentence and the final explanation separately. A single 50,000₫ note replaced two twenties last time. Split hearing the count from picking denominations, hence nine turns. Look for two correct first payments even when a different combination would cover the total. Retrying does not erase the original miss.
+- Fun went from Good to OK to OK. The last article was “Skipped it” after six seconds. Put the mystery of the bicycle call into the ride, with a final purchase that uses the story price. Look for Interesting and Good and 6–8 active minutes. The street, adaptive hints and closing conversation are specific to this journey.
+- Independent Hà Nội Vietnamese, history and pedagogy reviews checked the story against Người Hà Nội, VOV and the published fare schedule. Clarified boarding outside the centre, used “Em xuống!” and removed the incomplete subjectless answer. Kept the final reason hidden until the learner chooses. GPT-6.3 Astra wrote the lesson. TinyVoca-Vi 0.2.4, Northern female 1 at 90% with the prescribed gain, supplied 40 clips. All 1,042 earlier clips are unchanged.
+
+Validation passed for 54 JavaScript tests, 9 Python tests, 37 lesson files and all five WebKit layouts. The checker reported 16 existing warnings and the deliberate ninth turn. Inspected the six style sheets. Tested wrong answers and recovery on all nine turns and the final exchange on both iPhones, including hidden translations and unchanged first-attempt scoring. Verified every new recording decodes as mono AAC at 24 kHz.
+
 ## 2026-12-18: Issue 36, Tomorrow, not today
 
 - Evidence: owner requested a second issue today. The authenticated GitHub runner ingested result #99, bringing the total to 52 saved sessions; all 35 earlier indexed issues finished, no unanswered questions or unsynced results, no progress review due, one issue previously added today. 84 of 141 reviewable words due. Latest distinct issue 35: 83% word-drill first try (vs 72% issue 33 and 96%/92% on the two issue-34 plays), listen 8/8, typing 2/4, Pairs 10/12 with về and thử swapped, rush 14/14. Real-life comprehension 3/4, say/tiles 1/3, dialogue 0/1 (Tìm quán instead of Tìm người), 6.0 active minutes, Just right, fun OK, story Interesting. rét typed roi; ngày mai typed nay may; đến–muộn reversed for the third session in a row, chỉ một nâu đá became một chi đá; two ten-thousand notes mistaken for one twenty-thousand note. Recognised isolated words do not imply sentence comprehension or unaided speech.
