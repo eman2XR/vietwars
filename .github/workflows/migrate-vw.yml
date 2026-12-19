@@ -1,0 +1,88 @@
+name: Migrate VieNeu clips to TinyVoca
+on:
+  push:
+    paths: ['.github/workflows/migrate-vw.yml']
+    branches: [replace-vieneu-20261219]
+permissions:
+  contents: read
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: datmt/tiny-voca-vi
+          ref: 5a9bbbcf3f1a3d95ec1f4c81804df6ff3b61fa88
+          path: .checks/tiny-voca-vi
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r scripts/requirements-audio-linux.txt
+      - run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import json, subprocess, imageio_ffmpeg, numpy as np, make_audio as m
+          from collections import Counter
+          from pathlib import Path
+          ids=set(["03ee2c29e0d1","07190e8596f6","08a26618ed9a","20a15dab336a","2aee4cfa65a5","31dc77c08e7e","343732582809","35457d322b44","4c2e5ec76d1c","55a2a06c3807","5dd365773680","5eb0456c70b0","6854a26d51ac","6c2c2f8ef1f4","6fe34e188b5c","71d8eb06f369","77a03a59f080","78e4336fa183","78f47e9cda52","7c59526dbdf0","821ad0fb7ccf","8eb40be9b815","96962aec37e8","9a67d37ff46a","9e4b96832697","a3c8e382e5fc","b498670aa440","c0f568b33ef2","c15b2f21407a","c39d57374c64","c3c89c336c0a","d33f65ef2850","d6883e7752c0","e31e8dd49187","eeeea10fc125","f0eee166c7ac","f4f86ab59312","f96fd829a5e3"])
+          index=json.loads((m.AUDIO/'index.json').read_text())
+          rates=Counter()
+          for path in m.AUDIO.glob('*.m4a'):
+              raw=path.read_bytes()
+              pos=raw.index(b'mp4a')
+              rate=int.from_bytes(raw[pos+28:pos+30],'big')
+              rates[rate]+=1
+              if rate!=22050 and path.stem not in ids: print('REVIEW',path.name,rate)
+          print('RATES',rates,flush=True)
+          generate=m.tinyvoca_generator()
+          out=Path('out')
+          out.mkdir()
+          for phrase,cid in index.items():
+              if cid not in ids: continue
+              p=out/(cid+'.m4a')
+              generate(phrase,p)
+              raw=subprocess.check_output([imageio_ffmpeg.get_ffmpeg_exe(),'-loglevel','error','-i',str(p),'-f','f32le','-'])
+              y=np.frombuffer(raw,dtype='<f4')
+              peak=float(np.max(np.abs(y)))
+              assert 0.08 < len(y)/24000 < 30 and 0.05 < peak < 1 and np.isfinite(y).all(),(cid,peak)
+              print('VALID',cid,len(y)/24000,peak)
+          assert len(list(out.glob('*.m4a')))==len(ids)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: migrated
+          path: out/*.m4a
+  verify:
+    needs: audio
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: migrated
+          path: downloads
+      - run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import shutil
+          expected={cid+'.m4a' for cid in ["03ee2c29e0d1","07190e8596f6","08a26618ed9a","20a15dab336a","2aee4cfa65a5","31dc77c08e7e","343732582809","35457d322b44","4c2e5ec76d1c","55a2a06c3807","5dd365773680","5eb0456c70b0","6854a26d51ac","6c2c2f8ef1f4","6fe34e188b5c","71d8eb06f369","77a03a59f080","78e4336fa183","78f47e9cda52","7c59526dbdf0","821ad0fb7ccf","8eb40be9b815","96962aec37e8","9a67d37ff46a","9e4b96832697","a3c8e382e5fc","b498670aa440","c0f568b33ef2","c15b2f21407a","c39d57374c64","c3c89c336c0a","d33f65ef2850","d6883e7752c0","e31e8dd49187","eeeea10fc125","f0eee166c7ac","f4f86ab59312","f96fd829a5e3"]}
+          assert {p.name for p in Path('downloads').iterdir()}==expected
+          for name in expected:
+              p=Path('downloads')/name
+              assert not p.is_symlink() and p.is_file() and 1000<p.stat().st_size<1000000
+              assert p.read_bytes()[4:8]==b'ftyp'
+              shutil.copyfile(p,Path('web/audio')/name)
+          PY
+          python3 scripts/check_lessons.py
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add web/audio/*.m4a
+          git commit -m 'Replace 38 old lesson clips with verified TinyVoca recordings'
+          git rev-parse HEAD
+          git ls-tree HEAD web/audio/*.m4a | grep -F -f <(ls downloads)
+          git push origin HEAD:refs/heads/replace-vieneu-20261219
