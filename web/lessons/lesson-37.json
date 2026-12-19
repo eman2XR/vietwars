@@ -10,14 +10,14 @@
   "cover": {
     "picture": {
       "kind": "scene",
-      "name": "swordLake"
+      "name": "riceSeller"
     }
   },
   "feature": {
     "kicker": "Hà Nội after dark",
-    "title": "The voice on the bicycle",
-    "dek": "A familiar call, a basket of hot food and a voice that never gets tired.",
-    "intro": "The last bus is due. As you open a message from a friend, another voice floats down the street. A woman cycles past selling sticky rice, but her lips never move.",
+    "title": "Who’s calling at one in the morning?",
+    "dek": "At a Hà Nội crossroads, a voice offers two kinds of sticky rice. Listen for the bicycle.",
+    "intro": "It was nearly one in the morning when a reporter from Người Hà Nội heard a voice at the lights where Lê Văn Lương meets Hoàng Đạo Thúy. “Ai xôi dừa, xôi lạc đây!” Who wants sticky rice with coconut or peanuts? The light turned green. The reporter crossed for the coconut.",
     "beats": [
       {
         "beforeTurn": 2,
@@ -25,7 +25,7 @@
           "kind": "icon",
           "name": "listen"
         },
-        "text": "A street seller in Hà Nội has to be heard above the traffic. One person interviewed by Voice of Vietnam could tell roasted corn from steamed buns just by hearing the call."
+        "text": "There’s a name for the sound that drew the reporter across the road. A tiếng rao is a vendor’s call. One Hà Nội listener told Voice of Vietnam they could tell roasted corn from steamed buns by ear. You can hear the menu coming down the street before you see the kitchen."
       },
       {
         "beforeTurn": 5,
@@ -33,7 +33,7 @@
           "kind": "icon",
           "name": "clock"
         },
-        "text": "As the bus pulls away, think of a sticky rice seller who told a local reporter that her shift starts at eight in the evening. She cycles until her basket is empty, even in light rain."
+        "text": "For the woman selling xôi, the evening began at eight. She had spent three years cycling through Hà Nội at night. Her shift had no fixed end. A basket of rice was strapped to the back of her bicycle, and she could go home when it was empty."
       },
       {
         "beforeTurn": 9,
@@ -41,7 +41,7 @@
           "kind": "icon",
           "name": "stall"
         },
-        "text": "Her basket rides on the back of the bike. A little speaker at the front plays a recording of the call. At nearly one in the morning, the reporter heard it across a junction and crossed for a 15,000₫ helping of coconut sticky rice."
+        "text": "The reporter paid mười lăm nghìn đồng, fifteen thousand đồng. There was one more thing on the bicycle, up front by the handlebars. A tiny loudspeaker played a recording. While the woman was busy serving one customer, her voice could already be calling the next."
       }
     ],
     "sources": [

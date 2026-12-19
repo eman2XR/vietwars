@@ -2893,7 +2893,38 @@ function nightMarketScene() {
   };
 }
 
-const SCENES = { nightMarket: nightMarketScene, ngau: ngauScene, chaCa: chaCaScene, metropole: metropoleScene, phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene, trungSisters: trungSistersScene, cave: caveScene, dictionary: dictionaryScene, zodiac: zodiacScene, dienHong: dienHongScene, tram: tramScene, dong: dongScene, loa: loaScene };
+function issueDrawing(tone, ink) {
+  return { tone, paper: blob(200, 125, 172, 102, 93, 11, 0.06),
+    under: '<ellipse class="k-mid" cx="200" cy="211" rx="148" ry="6"/>', ink };
+}
+
+function riceSellerScene() {
+  const wheel = x => `<g transform="translate(${x} 168)">
+    <circle class="k-paper" r="43" stroke-width="4"/><circle r="38" stroke-width="1"/>
+    ${Array.from({length:8},(_,i)=>`<path stroke-width=".85" transform="rotate(${i*22.5})" d="M0 -38V38"/>`).join('')}
+    <circle class="k-shade" r="5"/></g>`;
+  return issueDrawing('cool', `
+    <circle class="k-pale" cx="297" cy="61" r="29"/>
+    <path stroke-width="1.4" d="M56 54v14m-7 -7h14M126 30v12m-6 -6h12M235 53v10m-5 -5h10M344 72v10m-5 -5h10M29 183h27m-12 12h20M331 190h32M47 212H350"/>
+    ${wheel(112)}${wheel(281)}
+    <path stroke-width="4" d="M112 168L169 118L192 172ZM169 118L164 103M172 126Q225 188 257 117M192 172Q235 175 263 130M281 168L249 85H232M57 120H161M80 120L112 168"/>
+    <path class="k-shade" d="M143 105Q149 96 185 103L179 111H148Z"/>
+    <circle class="k-paper" cx="192" cy="172" r="12"/><path d="M192 172l17 -14h13"/>
+    <path class="k-shade" d="M150 91Q141 111 166 115L206 128L198 155L214 157L228 122Q230 114 183 92ZM162 112L188 137L169 179L182 184L207 134L194 121Z"/>
+    <path class="k-paper" d="M198 151L226 156V162H197ZM170 175L193 188L190 193L163 183Z"/>
+    <path class="k-tint" d="M148 95Q149 54 177 53L198 64L184 104Z"/>
+    <path class="k-paper" d="M172 38L204 37L208 51L203 52Q202 65 190 60L186 66L174 57Z"/>
+    <path class="k-shade" d="M165 42Q166 58 182 57L190 42Z"/><circle class="k-dot" cx="198" cy="47" r="2"/>
+    <path class="k-paper" d="M142 45L179 17L220 42Z"/>
+    <path class="k-pale" d="M178 70Q178 59 190 65L207 80L238 79Q248 85 238 90L204 93Q196 92 178 70Z"/>
+    <path class="k-paper" d="M65 89Q99 54 134 89Z"/><path class="k-tint" d="M58 88H141L133 119H66Z"/>
+    <path stroke-width="1.4" d="M62 96H138M66 106H134M75 89l4 29M90 89l2 29M106 89l-2 29M123 89l-4 29M87 68q-10 -8 0 -17M102 64q11 -8 0 -19"/>
+    <path class="k-shade" d="M250 96H265L288 84V118L265 106H250Z"/>
+    <path d="M265 97v9M298 93q7 8 0 16M307 87q12 14 0 28M317 81q17 20 0 40"/>
+  `);
+}
+
+const SCENES = { riceSeller: riceSellerScene, nightMarket: nightMarketScene, ngau: ngauScene, chaCa: chaCaScene, metropole: metropoleScene, phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene, trungSisters: trungSistersScene, cave: caveScene, dictionary: dictionaryScene, zodiac: zodiacScene, dienHong: dienHongScene, tram: tramScene, dong: dongScene, loa: loaScene };
 
 function scene(name) {
   const make = SCENES[name];
