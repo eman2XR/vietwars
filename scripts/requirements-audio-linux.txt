@@ -1,4 +1,5 @@
-vieneu==3.8.7
-tokenizers==0.22.2
-huggingface-hub==1.33.0
+numpy==1.26.4
+onnxruntime==1.32.0
+soundfile==0.14.0
+huggingface-hub==0.36.2
 imageio-ffmpeg==0.6.0

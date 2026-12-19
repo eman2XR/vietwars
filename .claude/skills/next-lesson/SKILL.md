@@ -76,7 +76,7 @@ node scripts/plan.mjs lesson-NN
 
 Fix every error. Judge every warning: fix it, or note in the log why it stays. `plan.mjs` prints the number of answers (aim for about 45) and where each story beat lands; move or untie beats until they are spread through the whole issue.
 
-Audio preference updated after issue 35: use the Linux VieNeu generator's 75% speed and loudness normalization (-16 LUFS, -1.5 dB true peak), superseding 50%. Check reused phrase clips for consistent speed and loudness too; existing files are otherwise retained by the generator. See the latest entry in `learner/NOTES.md`.
+Use GPT-6.3 Astra (gpt-6.3-astra) to write new lessons. Generate new clips with TinyVoca-Vi 0.2.4 Northern female (voice 1) at 90% model speed with the gentle volume boost in scripts/tinyvoca_audio.py. Preserve existing recordings. See docs/SCHEDULED_LESSONS.md for setup.
 
 ## 5. Review
 

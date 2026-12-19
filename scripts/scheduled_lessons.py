@@ -80,7 +80,7 @@ def run_agent():
     environment['PATH'] = str(ROOT / '.checks/bin') + os.pathsep + environment.get('PATH', '')
     with (STATE / f'{stamp}.log').open('w') as log:
         process = subprocess.Popen(
-            [executable, 'exec', '--approve-for-me', '--subagents', '-C', str(ROOT),
+            [executable, 'exec', '--model', 'gpt-6.3-astra', '--approve-for-me', '--subagents', '-C', str(ROOT),
              '--color', 'never', '-o', str(STATE / 'last-result.md'), prompt],
             cwd=ROOT, stdin=subprocess.DEVNULL, stdout=log, stderr=subprocess.STDOUT,
             start_new_session=True, env=environment,
