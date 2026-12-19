@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Vietnamese voice quality test · Học tiếng Việt</title>
+<link rel="stylesheet" href="audio-test.css">
+<link rel="stylesheet" href="voice-quality-preview.css">
+<script src="voice-quality-preview.js" defer></script>
+</head>
+<body>
+<main>
+<a href="./">← Back to your lessons</a>
+<h1>Which sounds clearest?</h1>
+<p>Compare the exact same Linux voice recording processed three different ways, against the older Apple Linh voice. The Linux samples have been matched to roughly the same volume. This is a test, not a lesson.</p>
+<section aria-labelledby="coffee">
+<h2 id="coffee">Ordering coffee</h2>
+<p lang="vi">Một cà phê sữa đá. Ít đường. Bao nhiêu?</p>
+<div class="reference"><p><strong>Apple Linh reference</strong> · Older Mac recording of the first sentence</p><audio controls preload="none" aria-label="Apple Linh coffee reference" src="audio/024ebe0df0fc.m4a"></audio></div>
+<p><strong>A · Current Linux processing</strong><br><span class="translation">75% speed, compressed file</span></p>
+<audio controls preload="none" aria-label="Coffee A current Linux audio" src="voice-quality/coffee-current.m4a"></audio>
+<p><strong>B · Clean Linux audio</strong><br><span class="translation">90% speed, 48 kHz uncompressed, gentle volume adjustment</span></p>
+<audio controls preload="none" aria-label="Coffee B clean Linux audio" src="voice-quality/coffee-clean.wav"></audio>
+<p><strong>C · Original-speed Linux audio</strong><br><span class="translation">100% speed, 48 kHz uncompressed, volume adjustment only</span></p>
+<audio controls preload="none" aria-label="Coffee C original speed Linux audio" src="voice-quality/coffee-native.wav"></audio>
+<button type="button" class="speak" data-phrase="Một cà phê sữa đá. Ít đường. Bao nhiêu?">Try my device's Vietnamese voice</button>
+</section>
+<section aria-labelledby="price">
+<h2 id="price">Listening for a price</h2>
+<p lang="vi">Trà đá ba nghìn. Ba mươi nghìn. Dừng đây!</p>
+<div class="reference"><p><strong>Apple Linh reference</strong> · Older Mac recording of the first sentence</p><audio controls preload="none" aria-label="Apple Linh iced tea reference" src="audio/90b4e558cb5c.m4a"></audio></div>
+<p><strong>A · Current Linux processing</strong></p><audio controls preload="none" aria-label="Price A current Linux audio" src="voice-quality/price-current.m4a"></audio>
+<p><strong>B · Clean Linux audio</strong></p><audio controls preload="none" aria-label="Price B clean Linux audio" src="voice-quality/price-clean.wav"></audio>
+<p><strong>C · Original-speed Linux audio</strong></p><audio controls preload="none" aria-label="Price C original speed Linux audio" src="voice-quality/price-native.wav"></audio>
+<button type="button" class="speak" data-phrase="Trà đá ba nghìn. Ba mươi nghìn. Dừng đây!">Try my device's Vietnamese voice</button>
+</section>
+<section aria-labelledby="device">
+<h2 id="device">Your device voice</h2>
+<label for="voice-choice">Available Vietnamese voices</label>
+<select id="voice-choice"><option value="">Checking this device…</option></select>
+<button type="button" id="refresh">Refresh voice list</button>
+<p id="voice-status" role="status" aria-live="polite"></p>
+<p class="translation">If Linh is missing, on iPhone or iPad look in Settings → Accessibility → Read &amp; Speak (or Spoken Content) → Voices → Vietnamese. Download Linh or Linh (Enhanced), if offered, then reopen this page. Safari may not expose enhanced voices.</p>
+</section>
+<p><strong>Tell me which sounds best:</strong> A, B, C, older Mac Linh or the device voice. If B and C both sound muffled, the Linux synthesis model itself is likely contributing to the problem.</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,4 @@
+.reference { border-left: 3px solid #729283; padding: 3px 0 3px 12px; margin: 18px 0; }
+.speak { display: block; width: 100%; margin: 16px 0 4px; }
+select { display: block; width: 100%; font: inherit; min-height: 44px; margin: 8px 0; background: white; border: 1px solid #718a72; border-radius: 8px; padding: 8px; }
+button:disabled { opacity: .6; cursor: not-allowed; }
