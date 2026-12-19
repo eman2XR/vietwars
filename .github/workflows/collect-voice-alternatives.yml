@@ -1,0 +1,44 @@
+name: Validate and collect generated samples
+on:
+  push:
+    branches: [voice-alternatives-20261219]
+    paths: ['.github/workflows/collect-voice-alternatives.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 50445746364
+          name: samples-tiny
+          path: downloaded
+      - name: Validate WAV and commit files
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import shutil
+          import wave
+          source = Path("downloaded")
+          target = Path("web/voice-alternatives")
+          target.mkdir(exist_ok=True)
+          expected = {f"tiny-nf-{p}.wav" for p in ("tra", "price", "coffee")}
+          assert {p.name for p in source.iterdir()} == expected
+          for n in expected:
+              p = source / n
+              assert p.is_file() and not p.is_symlink() and p.stat().st_size < 1500000
+              with wave.open(str(p), "rb") as w:
+                  assert w.getnchannels() == 1 and w.getsampwidth() == 2 and w.getframerate() == 24000
+                  assert 0.12 < w.getnframes()/24000 < 30
+                  assert len(w.readframes(w.getnframes())) == w.getnframes()*2
+              shutil.copyfile(p, target / n)
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add web/voice-alternatives/*.wav
+          git commit -m 'Add verified TinyVoca Vietnamese audio samples'
+          git push origin HEAD:refs/heads/voice-alternatives-20261219
