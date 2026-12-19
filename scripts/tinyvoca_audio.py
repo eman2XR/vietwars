@@ -7,7 +7,7 @@ from pathlib import Path
 
 MODEL_REPO = "datmt24/tiny-voca-vi"
 MODEL_FILE = "onnx/tiny-voca-vi-v0.2.4-hnvocos-fp16.onnx"
-MODEL_REVISION = None  # Filled with the verified snapshot after integration test.
+MODEL_REVISION = "40703fc2ed3a846139b9d33adad60646433585e0"
 SOURCE_REVISION = "5a9bbbcf3f1a3d95ec1f4c81804df6ff3b61fa88"
 VOICE_ID = 1
 SAMPLE_RATE = 24000

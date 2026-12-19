@@ -1,5 +1,7 @@
 Things the learner said in conversation, newest first. Add to this file whenever the learner gives feedback outside the app.
 
+- 2026-12-19 (after issue 36): Use GPT-6.3 Astra (gpt-6.3-astra) to write new lessons. Generate new clips with TinyVoca-Vi 0.2.4 Northern female (voice 1) at 90% model speed with the gentle volume boost in scripts/tinyvoca_audio.py. Preserve existing recordings. This supersedes the earlier VieNeu settings. The learner chose TinyVoca and requested slightly slower and louder speech. The exact tuning is a trial.
+
 - 2026-12-18 (after issue 35): "the new voice is too slow and too quiet. adjust for next lesson". Supersedes the earlier 50% request: next generated audio defaults to 75% of native speed, with loudness normalization to -16 LUFS and -1.5 dB true-peak ceiling. This is the next trial setting, not a user-selected exact percentage. Apply to the next lesson; leave published audio unchanged for now. Check reused phrases for consistency before publishing the next issue.
 
 - 2026-12-18 (in conversation): Wants the lesson workflow on this Linux CloudCLI environment, with free local Vietnamese speech generation. VieNeu-TTS Ngọc Linh sample sounded OK but too fast; initially requested 50% speed (superseded above). Check at most twice a day and create a new lesson only after ALL existing lessons are finished. Partial attempts do not count as completion. Keep the existing lesson design, feedback-driven planning and three independent reviews. The standalone audio-test page is not a lesson to complete.
