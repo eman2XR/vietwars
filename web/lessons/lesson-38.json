@@ -1,0 +1,336 @@
+{
+  "id": "lesson-38",
+  "number": 38,
+  "title": "The two Mr Thìns",
+  "vi": "Hai ông Thìn",
+  "theme": "A breakfast shift at a Hà Nội noodle shop",
+  "intro": "Two cooks share a name. At a neighbourhood phở shop, you have two tables to look after and a till full of small notes.",
+  "reviewOnly": true,
+  "cover": {
+    "picture": {
+      "kind": "scene",
+      "name": "twoKitchens"
+    }
+  },
+  "feature": {
+    "kicker": "Hà Nội at breakfast",
+    "title": "Which Phở Thìn?",
+    "dek": "Two men called Thìn made their names selling beef noodles in Hà Nội. What did each kitchen make of the other’s cooking?",
+    "intro": "Imagine arranging to meet a friend at Phở Thìn in Hà Nội in 2024. You’re both there on time, both looking up at the right name, and neither of you can see the other. One of you can smell ginger. The other can see flames leaping out of a pan.",
+    "beats": [
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "alleyBowls"
+        },
+        "text": "In 1955 Bùi Chí Thìn put down his travelling phở stall in an alley across from Hoàn Kiếm Lake. His family remembers his rule. Learn what a customer likes after a visit or two, then start the bowl the moment you spot them at the entrance."
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "soup"
+        },
+        "text": "For the clear broth, the family crushed fresh ginger and simmered it with beef bones. By 1979 the shop was famous, which posed a problem for a young man opening a phở shop at 13 Lò Đúc. He too was called Thìn."
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "wokFlare"
+        },
+        "text": "Nguyễn Trọng Thìn, a trained sculptor, told Nhân Dân he was so nervous about trying something new that he slipped fried garlic and chilli onto the beef in secret. The smell brought him regulars, and he bought a great big pan. In went thin slices of beef, tossed until the flames caught, then into the bowl went the sizzling meat and finally the broth."
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "noodlelift"
+        },
+        "text": "When Nhân Dân asked about the other kitchen, Bùi Chí Thành, the first Mr Thìn’s grandson, went straight to the smell of that sizzling beef. And the man with the pan? He could taste the ginger in the very first spoonful from the lakeside shop, he said, and it made him want to drink the bowl dry."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Nhân Dân · The two Mr Thìns and a taste of each other’s phở",
+        "url": "https://nhandan.vn/special/chuyen-pho-thin-ha-noi/index.html"
+      },
+      {
+        "title": "VietNamNet · Two phở shops with the same name",
+        "url": "https://vietnamnet.vn/en/the-two-most-famous-pho-thin-restaurants-in-hanoi-2158554.html"
+      },
+      {
+        "title": "Znews · The lakeside shop’s move in January 2026",
+        "url": "https://znews.vn/pho-thin-bo-ho-lam-an-ra-sao-tai-dia-diem-moi-post1636809.html"
+      }
+    ]
+  },
+  "words": [],
+  "mixups": [
+    [
+      "bò",
+      "ông"
+    ],
+    [
+      "mấy",
+      "đây"
+    ]
+  ],
+  "combos": [],
+  "grammar": {
+    "title": "Mấy người? How many people?",
+    "text": "Put mấy before the thing you’re counting. The answer puts a number in the very same spot.",
+    "examples": [
+      {
+        "vi": "Mấy người?",
+        "en": "How many people?"
+      },
+      {
+        "vi": "Hai người.",
+        "en": "Two people."
+      }
+    ]
+  },
+  "dialogues": [
+    {
+      "title": "Saving a seat for a friend",
+      "setting": "table",
+      "picture": {
+        "kind": "icon",
+        "name": "alleyBowls"
+      },
+      "lines": [
+        {
+          "who": "Server",
+          "vi": "Mấy người?",
+          "en": "How many of you?"
+        },
+        {
+          "who": "You",
+          "vi": "Hai người.",
+          "en": "Two.",
+          "you": true
+        },
+        {
+          "who": "Server",
+          "vi": "Ngồi đây!",
+          "en": "Sit here!"
+        },
+        {
+          "who": "Friend",
+          "vi": "Đến rồi!",
+          "en": "I’m here!"
+        },
+        {
+          "who": "You",
+          "vi": "Đói không?",
+          "en": "Hungry?",
+          "you": true
+        },
+        {
+          "who": "Friend",
+          "vi": "Đói quá!",
+          "en": "Starving!"
+        }
+      ],
+      "check": {
+        "ask": "Your friend is ready to eat. Ask what they want to eat.",
+        "options": [
+          "Uống gì?",
+          "Ăn gì?",
+          "Ngồi đâu?"
+        ],
+        "answer": "Ăn gì?",
+        "note": "Ăn is to eat. Uống is to drink. Ngồi đâu? asks where to sit."
+      }
+    }
+  ],
+  "situations": [
+    {
+      "chain": "Breakfast shift",
+      "who": "At the door",
+      "picture": {
+        "kind": "icon",
+        "name": "people"
+      },
+      "vi": "Mấy người?",
+      "en": "How many people?",
+      "ask": "Your shift starts. Ask the first group how many people there are.",
+      "say": "How many people?",
+      "accept": [
+        "Mấy người?",
+        "Mấy người ạ?",
+        "Có mấy người?",
+        "Bao nhiêu người?"
+      ],
+      "reply": {
+        "who": "Customer",
+        "vi": "Hai người.",
+        "en": "Two."
+      }
+    },
+    {
+      "chain": "Breakfast shift",
+      "who": "Table one",
+      "picture": {
+        "kind": "icon",
+        "name": "serve"
+      },
+      "vi": "Hai phở bò, một trà đá.",
+      "en": "Two beef phở and one iced tea.",
+      "ask": "Two regulars are coming down the alley. The cook calls out their usual order. Load their tray.",
+      "tray": {
+        "action": "Serve",
+        "items": [
+          {
+            "vi": "phở gà",
+            "en": "chicken phở",
+            "picture": {
+              "kind": "icon",
+              "name": "chicken"
+            }
+          },
+          {
+            "vi": "trà đá",
+            "en": "iced tea",
+            "picture": {
+              "kind": "icon",
+              "name": "coldDrink"
+            }
+          },
+          {
+            "vi": "phở bò",
+            "en": "beef phở",
+            "picture": {
+              "kind": "icon",
+              "name": "cow"
+            }
+          }
+        ],
+        "answer": {
+          "phở bò": 2,
+          "trà đá": 1
+        }
+      }
+    },
+    {
+      "chain": "Breakfast shift",
+      "who": "At the stove",
+      "picture": {
+        "kind": "icon",
+        "name": "wokFlare"
+      },
+      "vi": "Phở bò năm mươi nghìn",
+      "en": "Beef phở is 50,000 đồng.",
+      "ask": "What goes on the bill for each bowl?",
+      "options": [
+        "15.000₫",
+        "50.000₫",
+        "5.000₫"
+      ],
+      "answer": "50.000₫",
+      "note": "Năm mươi is fifty. Mười lăm is fifteen."
+    },
+    {
+      "chain": "Breakfast shift",
+      "who": "At the drinks counter",
+      "picture": {
+        "kind": "icon",
+        "name": "coldDrink"
+      },
+      "vi": "Trà đá ba nghìn.",
+      "en": "Iced tea is 3,000 đồng.",
+      "ask": "How much for the glass on that tray?",
+      "options": [
+        "30.000₫",
+        "13.000₫",
+        "3.000₫"
+      ],
+      "answer": "3.000₫",
+      "note": "One number before nghìn gives that many thousands. Ba nghìn is three thousand."
+    },
+    {
+      "chain": "Breakfast shift",
+      "who": "Table two",
+      "picture": {
+        "kind": "icon",
+        "name": "tea"
+      },
+      "vi": "Hai trà đá, sáu nghìn.",
+      "en": "Two iced teas, 6,000 đồng.",
+      "ask": "Table two has paid for breakfast. Enter the total for their extra drinks in digits.",
+      "digits": "6000"
+    },
+    {
+      "chain": "Breakfast shift",
+      "who": "At the till",
+      "picture": {
+        "kind": "icon",
+        "name": "bill"
+      },
+      "vi": "hai mươi nghìn",
+      "en": "Twenty thousand đồng.",
+      "ask": "A customer wants to break a note. Say its value back.",
+      "say": "20.000₫",
+      "accept": [
+        "hai mươi nghìn",
+        "Hai chục nghìn.",
+        "Hai chục.",
+        "Hai mươi.",
+        "Hai mươi nghìn đồng."
+      ]
+    },
+    {
+      "chain": "Breakfast shift",
+      "who": "Small change",
+      "picture": {
+        "kind": "icon",
+        "name": "handover"
+      },
+      "vi": "Hai tờ, mười nghìn một tờ.",
+      "en": "Two notes, ten thousand each.",
+      "ask": "There’s more than one way to make 20,000₫. Hand over exactly the notes the customer asks for.",
+      "tray": {
+        "action": "Hand over",
+        "items": [
+          {
+            "vi": "năm nghìn",
+            "label": "5.000₫",
+            "picture": {
+              "kind": "note",
+              "label": "5.000"
+            }
+          },
+          {
+            "vi": "mười nghìn",
+            "label": "10.000₫",
+            "picture": {
+              "kind": "note",
+              "label": "10.000"
+            }
+          },
+          {
+            "vi": "hai mươi nghìn",
+            "label": "20.000₫",
+            "picture": {
+              "kind": "note",
+              "label": "20.000"
+            }
+          }
+        ],
+        "answer": {
+          "mười nghìn": 2
+        }
+      },
+      "note": "Hai tờ counts two notes. Mười nghìn một tờ tells you what each one is worth."
+    }
+  ],
+  "challenge": {
+    "title": "A table for two",
+    "text": "Next time you and a friend arrive for a meal, listen for mấy người (how many people) in the server’s question and answer Hai người. (Two.)"
+  },
+  "stamp": {
+    "label": "Phở bò",
+    "picture": {
+      "kind": "icon",
+      "name": "wokFlare"
+    }
+  }
+}

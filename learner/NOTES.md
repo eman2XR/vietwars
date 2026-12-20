@@ -1,5 +1,7 @@
 Things the learner said in conversation, newest first. Add to this file whenever the learner gives feedback outside the app.
 
+- 2026-12-20 (all issues, including reviews and journeys) Open with a researched magazine article about Vietnam. Use issues 7, 12 and 29 for pacing. Answer a fresh question through concrete discoveries and tie the practice to the story. Keep directions out of the article. Draw and register an original ink-and-paper SVG cover scene for each issue. Check the archive for duplicates, inspect the mobile cover and read the article through before publishing.
+
 - 2026-12-19 (issue 37 only) The learner chose “The Last Bus Home”, a 6–8 minute Hà Nội journey with familiar language, spoken consequences, retries, hints that fade, exact notes and a final exchange with English on request. Resume progress-based planning after this issue.
 
 - 2026-12-19 (after issue 36): Use GPT-6.3 Astra (gpt-6.3-astra) to write new lessons. Generate new clips with TinyVoca-Vi 0.2.4 Northern female (voice 1) at 90% model speed with the gentle volume boost in scripts/tinyvoca_audio.py. Preserve existing recordings. This supersedes the earlier VieNeu settings. The learner chose TinyVoca and requested slightly slower and louder speech. The exact tuning is a trial.

@@ -263,6 +263,24 @@ function roadSign(mirror) {
 }
 
 const ICONS = {
+  alleyBowls: {
+    tone: 'earth', seed: 381,
+    ink: `<path class="k-paper" d="M19 72V15L49 29V59ZM101 72V15L71 29V59Z"/>
+      <path class="k-tint" d="M14 31L48 38L54 31L20 19ZM106 31L72 38L66 31L100 19Z"/>
+      <path d="M27 22L22 32M36 25L31 34M44 28L39 36M93 22L98 32M84 25L89 34M76 28L81 36M53 45V67M67 45V67M49 59L29 80M71 59L91 80" stroke-width="1.5"/>
+      <path class="k-shade" d="M10 64L42 53H51L29 68H10ZM110 64L78 53H69L91 68H110Z"/>
+      <path d="M17 68V77M27 68V77M103 68V77M93 68V77"/>
+      <path class="k-paper" d="M14 53H36Q31 70 19 62ZM84 53H106Q100 70 89 62Z"/>
+      <path d="M22 49q-5 -4 0 -9M29 49q4 -5 0 -8M91 49q-4 -5 0 -8M98 49q5 -4 0 -9"/>`,
+  },
+  wokFlare: {
+    tone: 'warm', seed: 382,
+    ink: `<path class="k-tint" d="M36 53C16 42 35 29 27 21Q42 24 43 37C54 30 39 17 57 9C52 26 76 23 66 41Q77 37 77 29Q88 49 69 54Z"/>
+      <path class="k-paper" d="M42 55Q37 47 40 41L47 46Q53 40 52 32Q68 43 60 54Z"/>
+      <path stroke-width="5" d="M76 55L105 39"/>
+      <path class="k-paper" d="M19 47Q41 91 85 55Z"/><path class="k-shade" d="M19 47Q52 39 85 55Q52 62 19 47Z"/>
+      <path d="M33 39l-6 -4M61 29l4 -5M72 19l5 -5M34 74H77M43 68L40 74M63 69L66 74"/>`,
+  },
   // Story, issue 33: Ô Quan Chưởng, the old city gate: a main arch and two side arches, and the watchtower on top.
   gate: {
     tone: 'earth',
@@ -2924,7 +2942,51 @@ function riceSellerScene() {
   `);
 }
 
-const SCENES = { riceSeller: riceSellerScene, nightMarket: nightMarketScene, ngau: ngauScene, chaCa: chaCaScene, metropole: metropoleScene, phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene, trungSisters: trungSistersScene, cave: caveScene, dictionary: dictionaryScene, zodiac: zodiacScene, dienHong: dienHongScene, tram: tramScene, dong: dongScene, loa: loaScene };
+// Two kitchens, 2024. The same name above a simmering stockpot and a wok at full heat.
+function twoKitchensScene() {
+  const sign = (x) => `<g transform="translate(${x} 0)">
+    <path d="M-38 18V43M38 18V43" stroke-width="1.5"/>
+    <path class="k-paper" d="M-63 35L62 34L64 67L-63 68Z"/>
+    <path stroke-width="1" d="M-60 38L59 37L60 64L-59 65Z"/></g>`;
+  const bowl = (x, y) => `<g transform="translate(${x} ${y})">
+    <path class="k-paper" d="M-13 18V24Q0 28 13 24V18Z"/>
+    <path class="k-paper" d="M-34 0Q-27 24 0 22Q27 24 34 0Z"/>
+    <ellipse class="k-pale" rx="34" ry="7"/>
+    <path stroke-width="1.4" d="M-31 7Q0 16 31 7M-27 11Q0 20 27 11M-24 2Q-12 -5 -2 1T22 2M-16 3Q-11 0 -5 3T14 4"/>
+    <path class="k-mid" d="M-8 -3l-7 -7q10 -1 12 7q1 -10 10 -10q-1 8 -10 11l14 -5l-5 6Z" stroke-width="1.4"/></g>`;
+  return {
+    tone: 'warm', paper: blob(199, 125, 174, 108, 381, 12, 0.06),
+    under: '<ellipse class="k-pale" cx="197" cy="203" rx="158" ry="14"/>',
+    ink: `${sign(121)}${sign(276)}
+      <path d="M41 195H355M48 205H87M310 205H366M31 195H35M58 187H337" stroke-width="1.6"/>
+      <path d="M199 28V174" stroke-width="1.2" stroke-dasharray="5 5"/>
+      <path class="k-paper" d="M65 124L65 176Q66 190 117 190Q166 190 168 176L168 124Z"/>
+      <path class="k-pale" d="M65 124Q64 136 117 136Q165 135 168 124Q164 113 117 113Q67 113 65 124Z"/>
+      <path d="M71 129Q121 115 162 129M66 168Q113 182 167 168M66 172Q108 186 167 172" stroke-width="1.4"/>
+      ${hatch(70,134,70,161,8,10,5)}${hatch(158,142,158,160,6,6,-7)}
+      <path class="k-shade" d="M70 139H48Q45 148 55 148H70ZM163 139H183Q187 148 176 148H163Z"/>
+      <path class="k-paper" d="M93 126Q106 123 121 126L153 82Q160 76 162 84L128 127Q123 136 99 131Z"/>
+      <path d="M82 114C68 100 102 98 86 81M101 110C94 100 122 95 109 76M121 105Q136 94 129 86" stroke-width="1.9"/>
+      <path class="k-shade" d="M229 185L237 164L305 163L313 185Z"/>
+      <path class="k-paper" d="M241 179l4 -9h52l4 9Z"/>
+      <path class="k-tint" d="M236 146C211 128 229 110 216 95Q237 104 240 122C255 107 229 92 258 74C247 98 283 94 275 119Q289 109 281 89C307 100 289 119 302 122Q311 116 309 106Q325 132 300 148Z"/>
+      <path class="k-paper" d="M243 146Q234 137 237 129L248 136Q259 126 256 110Q275 118 266 136Q283 134 286 119Q296 138 284 148Z" stroke-width="1.6"/>
+      <path d="M229 89l-5 -8M305 94l6 -11M317 102l8 -5M270 88l3 -9M218 129l-6 -6"/>
+      <path class="k-shade" d="M303 143L356 112Q366 112 362 122L311 150Z"/>
+      <path class="k-mid" d="M208 132Q243 201 323 147Z"/>
+      <path class="k-paper" d="M208 132Q268 126 323 147Q264 158 208 132Z"/>
+      <g class="k-tint" stroke-width="1.6">
+        <path d="M226 136l16 -5l8 6l-13 3ZM250 142l10 -9l12 8l-7 4ZM274 142l12 -8l15 9l-12 4Z"/>
+        <path d="M245 118l10 -5l7 5l-13 6ZM270 105l10 -3l5 5l-11 4ZM280 123l10 -6l10 6l-12 4Z"/>
+      </g>
+      ${hatch(228,149,249,159,7,10,1)}
+      ${bowl(153,190)}${bowl(239,190)}
+      <path d="M65 215L112 198M69 219L114 201M289 199L336 215M287 202L333 219" stroke-width="2.6"/>`,
+    crisp: [121, 276].map(x => `<text class="k-text" x="${x}" y="58" text-anchor="middle" font-size="17">PHỞ THÌN</text>`).join(''),
+  };
+}
+
+const SCENES = { twoKitchens: twoKitchensScene, riceSeller: riceSellerScene, nightMarket: nightMarketScene, ngau: ngauScene, chaCa: chaCaScene, metropole: metropoleScene, phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene, trungSisters: trungSistersScene, cave: caveScene, dictionary: dictionaryScene, zodiac: zodiacScene, dienHong: dienHongScene, tram: tramScene, dong: dongScene, loa: loaScene };
 
 function scene(name) {
   const make = SCENES[name];

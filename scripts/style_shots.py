@@ -47,8 +47,14 @@ def shoot(page, style, lesson_id, word_issue):
     grab("Opening")
     for jump, label in (("meet", "Word card"), ("story", "Story"), ("situation", "Real life"), ("results", "Results")):
         target = word_issue if jump == "meet" else lesson_id
-        page.goto(f"{base}&jump={jump}#/lesson/{target}")
-        page.wait_for_selector(f".step-{jump}")
+        # Untied review beats appear on stage cards, without a standalone story step.
+        step = jump
+        if jump == "story":
+            lesson = json.loads((WEB / "lessons" / f"{target}.json").read_text())
+            if lesson.get("reviewOnly") and not any(b.get("word") for b in lesson["feature"]["beats"]):
+                step = "stage"
+        page.goto(f"{base}&jump={step}#/lesson/{target}")
+        page.wait_for_selector(f".step-{step} .story-text" if jump == "story" else f".step-{step}")
         if jump == "situation" and page.locator(".opt").count():
             page.locator(".opt").first.click()
         if jump == "type":

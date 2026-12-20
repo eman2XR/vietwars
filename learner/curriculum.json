@@ -1,25 +1,22 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "reviewedAt": "2026-12-18",
   "nextLessonPlan": {
-    "number": 37,
-    "title": "The Last Bus Home",
+    "number": 38,
+    "title": "The two Mr Thìns",
     "reviewOnly": true,
     "focus": [
-      "thử",
-      "nghe",
-      "tìm",
-      "tờ",
-      "vé",
-      "xuống",
-      "đến",
-      "muộn"
+      "mấy",
+      "người",
+      "bò",
+      "ông",
+      "đây",
+      "tờ"
     ],
-    "goal": "Follow a voice message, find a friend, pay in exact notes, hear the stop and explain a late arrival.",
-    "duration": "6–8 active minutes",
-    "status": "published",
-    "lesson": "lesson-37",
-    "reassessAfter": "Resume normal progress-based planning after issue 37. Use the due count, recent mistakes and conversation performance to choose the next issue."
+    "goal": "Ask about group size, fill a breakfast order and give the requested combination of notes.",
+    "status": "active",
+    "lesson": "lesson-38",
+    "reassessAfter": "Review the two trays separately and use the fresh due count to decide whether to resume the ladder."
   },
   "goal": "Basic conversation at a dinner table (a meal with a Hà Nội family or friends) and understanding basic street talk (sellers, waiters, drivers, neighbours) in Northern Vietnamese. Vocabulary keeps growing, and from issue 6 every issue also teaches one sentence frame and one short dialogue built from known words, alternating between the table and the street (the learner set this goal on 2026-11-22; see docs/PEDAGOGY.md, Conversation).",
   "phases": [
@@ -468,9 +465,16 @@
     {
       "id": "review-37",
       "title": "The Last Bus Home",
-      "status": "active",
+      "status": "done",
       "lesson": "lesson-37",
-      "notes": "Review through one evening journey. Check the first attempt at ordering Mình đến muộn, the two exact payments and the final explanation. Do not repeat the special journey plan automatically."
+      "notes": "79% first try, Good, Just right and story OK. The learner rebuilt the late arrival sentence but missed the final explanation and counted three notes as one. Return to a regular table issue."
+    },
+    {
+      "id": "review-38",
+      "title": "The two Mr Thìns",
+      "status": "active",
+      "lesson": "lesson-38",
+      "notes": "Serve the regulars their breakfast, then break a note. Check the order, the exact split and the dialogue separately. Recount due words before resuming new vocabulary."
     },
     {
       "id": "weather",

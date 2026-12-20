@@ -2,6 +2,20 @@
 
 Why each lesson was planned the way it was, newest first. Written by the `/next-lesson` skill.
 
+## 2026-12-20 · Issue 38, The two Mr Thìns
+
+All 37 indexed lessons finished. Of 54 sessions, 38 were completed lesson plays, 14 reviews and two unfinished attempts. With 74 of 141 deck words due, the ladder stays paused. Return to the table after the one-off bus journey. No outstanding question or requested topic. The learner’s note was “The new voice needs to be slightly louder and slightly slower”. This issue draws entirely on existing recordings, so it cannot test a new generation setting.
+
+### What changes and why
+
+- First tries across the second play of 34 through 37 went 92%, 83%, 58%, 79%. Matching recovered from 6/12 to 10/12 and typing from 1/4 to 3/4, while listening went from 7/8 to 6/8. Keep the automatic 20-word review and two short production turns. Only 23 of 488 answers used the tone keys. Count the request and the amount separately, with relaxed spelling. Aim for 7/8 listening and 2/2 production.
+- Last time mấy was heard as đây and bò swapped places with ông. Meaning and spelling were 0.50/0.50 for mấy, 0.67/0.58 for bò and 0.67/0.33 for ông. Contrast those pairs by ear. Put ông in the headline in Vietnamese and bò on the tray. After a missed closing explanation in 37, give the table a visible reason for the next question. The friend is hungry. Bring back đến from 37, the question about a number from 34, and the answer with a count. Look for a correct conversation check and the right beef order on first hearing.
+- Three issues running, the learner chose one note when asked for several. For tờ (0.50 meaning, 0.38 spelling), move from paying a fare to breaking a known amount. Have the learner say the value first, then give the specific split even though other combinations work. Track that tray separately from the food tray and aim to beat 6/8 on situations by proportion.
+- Fun recovered from OK to Good in 37, but the story went from Skipped it to OK despite 18 seconds on the opening. Follow the two cooks through ginger, garlic and a burst of flame to their verdicts on each other’s food. Nhân Dân interviewed both kitchens in 2024, before the lake shop moved in January 2026. The prices are for an imagined neighbourhood shift. Mind the stall returns from 32, this time serving regulars by their usual order. Look for Interesting or better, Good or better and about six to seven active minutes.
+- The Vietnamese review clarified the saved seat and allowed short prices. The history review restored the travelling stall and separated extra drinks from breakfast. The learning review removed a plausible second answer, tightened the wok passage and made the exact change request explicit. The new twoKitchens cover and two small scenes were checked across all six styles. The four beats land at Mix-ups, Conversation, Real life and results. The lesson checker found no new warnings. Its 16 older warnings concern untied beats, a spelling contrast and trái used for left.
+
+GPT-6.3 Astra planned and wrote this review. All 1,082 recordings were reused unchanged. The 54 JavaScript tests, nine Python tests, 38 lesson checks and five WebKit play-throughs passed. The style checker now captures a review’s inline story on a stage card and requires visible story text. Checked the art, all six style sheets and mobile screens through the final stamp. Read the article in full and compared the cover and subject with all 37 earlier issues.
+
 ## 2026-12-19 · Issue 37, The Last Bus Home
 
 All 36 indexed lessons finished. The 53 saved sessions through #101 reproduce the profile. No new questions or notes were waiting. Only issue 36 was added in the preceding day. The learner chose this one-off evening adventure and asked for “only previously taught Vietnamese”. With 77 of 141 words due, keep the review deck and introduce no new words.

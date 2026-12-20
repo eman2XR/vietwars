@@ -69,6 +69,7 @@
   "words": [
     {
       "vi": "khách sạn",
+      "remember": "Picture the hotel sign in two halves. KHÁCH starts with kh and ends in ch. SẠN starts with s and ends in n. Khách sạn.",
       "en": "a hotel",
       "picture": {
         "kind": "icon",
@@ -82,7 +83,7 @@
     {
       "vi": "đến",
       "en": "to arrive, to come; to (a place)",
-      "remember": "Think of arriving at the door: đến is the action. In đến muộn, say the arrival first, then muộn (late). Swap the action to về muộn (go home late).",
+      "remember": "The door opens. Your friend calls Đến rồi! (‘I’m here!’). The rising đến means to arrive. For ‘I’m late’, keep the action before muộn in Mình đến muộn.",
       "picture": {
         "kind": "icon",
         "name": "arrive"
