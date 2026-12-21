@@ -263,6 +263,29 @@ function roadSign(mirror) {
 }
 
 const ICONS = {
+  marketPole: {
+    tone: 'leaf', seed: 391,
+    ink: `<path d="M60 72L55 8M31 17l54 -6M39 17v14m12 -16v23m23 -25v13"/>
+      <path class="k-tint" d="M39 31c-12 -3 -18 21 -10 22s22 -20 10 -22ZM51 38c-10 -3 -13 19 -6 19s16 -16 6 -19ZM74 26c-12 0 -6 23 2 23s8 -22 -2 -23Z"/>
+      <path class="k-shade" d="M15 59Q60 74 105 56L91 74H31Z"/>
+      <path d="M18 75h86m-62 5h28"/>`,
+  },
+  boatLaundry: {
+    tone: 'warm', seed: 392,
+    ink: `<path d="M22 66V15M96 62V13M22 19Q63 30 96 18"/>
+      <path class="k-paper" d="M34 25l9 -2q6 8 11 1l10 4l1 12l-8 -1v15H35V38l-8 -1Z"/>
+      <path class="k-tint" d="M69 24l18 -3l5 24l-9 2l-3 -11l-1 12l-10 1Z"/>
+      <path d="M36 42h20M36 48h20m-15 -29v8m15 -7v8m16 -9v8m12 -10v8"/>
+      <path class="k-shade" d="M12 56Q57 69 107 55L91 74H32Z"/><path d="M17 75h83m-61 5h24"/>`,
+  },
+  riverLeaf: {
+    tone: 'cool', seed: 393,
+    ink: `<path d="M37 66L33 12m-3 7l8 -1m-8 4l8 -1"/>
+      <path class="k-mid" d="M36 19Q76 -3 100 28L82 21L94 41L73 23L77 48L64 25L58 46L54 24L40 39L44 23Z"/>
+      <path d="M34 20Q69 7 93 24" stroke-width="1.5"/>
+      <path class="k-paper" d="M53 66V55q3 -7 10 -6h19q10 1 10 14Zm16 -2q0 -12 -7 -15"/>
+      <path class="k-tint" d="M12 55Q55 70 107 57Q88 83 33 73Z"/><path d="M16 76h80m-65 5h23"/>`,
+  },
   alleyBowls: {
     tone: 'earth', seed: 381,
     ink: `<path class="k-paper" d="M19 72V15L49 29V59ZM101 72V15L71 29V59Z"/>
@@ -2986,7 +3009,52 @@ function twoKitchensScene() {
   };
 }
 
-const SCENES = { twoKitchens: twoKitchensScene, riceSeller: riceSellerScene, nightMarket: nightMarketScene, ngau: ngauScene, chaCa: chaCaScene, metropole: metropoleScene, phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene, trungSisters: trungSistersScene, cave: caveScene, dictionary: dictionaryScene, zodiac: zodiacScene, dienHong: dienHongScene, tram: tramScene, dong: dongScene, loa: loaScene };
+// Cái Răng. A single coconut frond tied to the display pole offers the entire boat for sale.
+function riverSignsScene() {
+  const boards = Array.from({ length: 9 }, (_, i) =>
+    `<path d="M${216 + 11 * i} 109 q16 11 17 25" stroke-width="1.3"/>`).join('');
+  return {
+    tone: 'cool', paper: blob(200, 127, 177, 109, 391, 13, 0.055),
+    back: '<circle class="k-pale" cx="82" cy="93" r="48"/>',
+    under: '<ellipse class="k-pale" cx="211" cy="195" rx="161" ry="21"/>',
+    ink: `<circle class="k-tint" cx="59" cy="86" r="15" stroke-width="1.4"/>
+      <path stroke-width="1.5" d="M46 102h39m10 0h23m-61 6h51M40 116h64m170 -39q7 -3 13 4q3 -8 13 -9m0 -12q6 -1 10 4q4 -7 10 -6"/>
+      <g stroke-width="1.5">
+        <path class="k-paper" d="M42 130l4 -12h29l9 13m-33 -13l4 13m11 -13l4 13"/>
+        <path class="k-shade" d="M29 126Q81 137 119 121L105 139H42Z"/>
+        <path d="M98 129L94 60m0 5l-16 1m4 0v7m7 -7v10"/>
+        <path class="k-tint" d="M82 73c-9 -3 -10 13 -6 13s11 -9 6 -13ZM89 76c-6 -2 -6 12 -3 12s10 -11 3 -12Z"/>
+        <path d="M21 140h105m-84 5h22m246 0h68m-46 -6h27"/>
+      </g>
+      <path class="k-paper" d="M143 168L135 30l4 -1l9 139Z"/>
+      <path d="M134 39l7 -2m-7 5l7 -2m-6 5l7 -2m-5 24l6 -1m-4 29l6 -2m-4 30l6 -1m-4 28l6 -2" stroke-width="1.5"/>
+      <path class="k-mid" d="M140 41Q192 14 248 38L267 55L241 44Q258 55 263 75L231 47Q248 67 248 86L219 50Q229 67 227 89L206 51Q212 73 202 91Q204 72 193 52Q193 75 181 87L181 54Q176 73 161 79Q170 64 169 52L150 66L158 47L141 45Z"/>
+      <path class="k-tint" d="M143 42L168 28L165 35L194 18L184 30L216 19L207 29Q241 22 267 43Q210 27 143 46Z" stroke-width="1.5"/>
+      <path d="M140 43Q229 17 271 61M177 44l-5 16m15 -17l-1 24m12 -23l5 16m9 -16l9 21m4 -21l14 21" stroke-width="1.4"/>
+      <path class="k-paper" d="M172 172V134Q174 110 205 107H299Q330 107 329 135V161Z"/>
+      <path class="k-shade" d="M174 135Q177 107 205 107Q228 107 232 135Z"/>
+      <path class="k-tint" d="M181 135Q184 112 205 112Q221 111 225 135Z"/>
+      <path class="k-mid" d="M205 107H304Q327 108 336 134H232Q227 110 205 107Z"/>
+      ${boards}
+      <path d="M179 139v25m48 -27v32m6 -30v27m86 -28v24m5 -24v22m-112 -18q56 12 99 -1" stroke-width="1.5"/>
+      <path class="k-paper" d="M192 168v-28h21v28Z"/>
+      ${hatch(196,144,196,159,5,13,0)}
+      <path class="k-shade" d="M250 145l8 -2q5 7 10 0l9 3l3 9l-7 1l-1 10h-18l-1 -10l-7 -2Z"/>
+      <path class="k-tint" d="M285 144l20 -2l2 16l-9 2l-2 -7l-2 8h-9Z"/>
+      <path class="k-paper" d="M56 146Q175 178 355 151Q341 180 302 194Q220 207 108 194Q76 180 56 146Z"/>
+      <path class="k-tint" d="M56 146Q175 178 355 151L348 162Q195 187 63 156Z"/>
+      <path d="M90 181Q186 201 330 179M100 188Q195 206 319 187" stroke-width="1.4"/>
+      <path class="k-paper" d="M77 163Q86 173 110 171Q91 184 77 163Z"/>
+      <circle class="k-dot" cx="92" cy="173" r="3"/>
+      ${hatch(133,174,181,178,13,-8,6)}
+      ${hatch(272,178,334,169,14,-6,6)}
+      <path d="M72 194h43m186 0h54M91 201h41m125 0h61M39 173h26m-16 5h25m253 27h17m-170 11h57m-34 6h18"/>
+      <path stroke-width="1.1" d="${scales(88,212,148,220,8)} ${scales(255,212,313,220,8)}"/>
+      <path d="M64 159Q45 195 19 193" stroke-width="1.8"/>`,
+  };
+}
+
+const SCENES = { riverSigns: riverSignsScene, twoKitchens: twoKitchensScene, riceSeller: riceSellerScene, nightMarket: nightMarketScene, ngau: ngauScene, chaCa: chaCaScene, metropole: metropoleScene, phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene, trungSisters: trungSistersScene, cave: caveScene, dictionary: dictionaryScene, zodiac: zodiacScene, dienHong: dienHongScene, tram: tramScene, dong: dongScene, loa: loaScene };
 
 function scene(name) {
   const make = SCENES[name];

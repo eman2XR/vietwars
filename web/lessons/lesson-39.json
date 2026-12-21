@@ -1,0 +1,285 @@
+{
+  "id": "lesson-39",
+  "number": 39,
+  "title": "The leaf over the river",
+  "vi": "Ở chợ",
+  "theme": "Reading market signs and hearing prices",
+  "intro": "On the Cần Thơ River, traders hoist their wares above the water. At a market in Hà Nội, friends shopping for a picnic have a price board to decipher.",
+  "reviewOnly": true,
+  "cover": {
+    "picture": {
+      "kind": "scene",
+      "name": "riverSigns"
+    }
+  },
+  "feature": {
+    "kicker": "Cái Răng · The Mekong Delta",
+    "title": "What’s a coconut leaf worth?",
+    "dek": "At Cái Răng floating market, buyers can read a boat’s cargo against the sky. There are three ways to get it wrong.",
+    "intro": "At first light on the Cần Thơ River, a few sweet potatoes swing high above the deck of a boat. Farther along, it’s mangoes. Then comes a pole with a single coconut frond, and suddenly it pays to know the local code.",
+    "beats": [
+      {
+        "text": "A bamboo pole three to five metres long answers a familiar market question, “Tìm gì?” (What are you looking for?) Down among the hulls, a buyer need only look up to find the right boat. The rule in Cần Thơ goes “treo gì bán nấy” — you sell what you hang up.",
+        "picture": {
+          "kind": "icon",
+          "name": "marketPole"
+        }
+      },
+      {
+        "text": "A line of little shirts swings over a deck. Are they for sale too? Families live aboard their trading boats, sometimes several generations together, and the children’s washing has to dry somewhere.",
+        "picture": {
+          "kind": "icon",
+          "name": "boatLaundry"
+        }
+      },
+      {
+        "text": "The market has a riddle that turns the question round. What can you buy that nobody hangs up? Breakfast arrives in small boats that slip between the traders with hot noodles and coffee.",
+        "picture": {
+          "kind": "icon",
+          "name": "bowl"
+        }
+      },
+      {
+        "text": "Then there’s the coconut frond, which advertises something else entirely. A piece of thatch works just as well, because both stand for a roof. On this river a family’s home can float, and the price is for the whole boat.",
+        "picture": {
+          "kind": "icon",
+          "name": "riverLeaf"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vietnam National Museum of History · The four customs of Cái Răng",
+        "url": "https://baotanglichsuquocgia.vn/vi/Articles/3096/19548/cho-noi-cai-rang-di-san-van-hoa-phi-vat-the-quoc-gia.html"
+      },
+      {
+        "title": "Cần Thơ Tourism · The market riddle",
+        "url": "https://canthotourism.vn/vi/detailnews/?id=nspirituality_42&t=cho-noi-cai-rang-can-tho-cho-noi-dep-sam-uat-nhat-mien-tay"
+      },
+      {
+        "title": "My Cần Thơ · Why a coconut frond means home",
+        "url": "https://mycantho.vn/vi/detailnews/?id=advice_24&t=cho-noi-cai-rang-dau-an-mien-tay-song-nuoc"
+      }
+    ]
+  },
+  "words": [],
+  "mixups": [
+    [
+      "tìm",
+      "người"
+    ]
+  ],
+  "combos": [],
+  "grammar": {
+    "title": "A question in place of a number",
+    "text": "Start with hai người, two people. Replace hai with mấy to ask how many. The word for people stays at the end.",
+    "examples": [
+      {
+        "vi": "Hai người.",
+        "en": "Two people."
+      },
+      {
+        "vi": "Mấy người?",
+        "en": "How many people?"
+      }
+    ]
+  },
+  "dialogues": [
+    {
+      "title": "Looking for two friends at the Hà Nội market gate",
+      "setting": "street",
+      "picture": {
+        "kind": "icon",
+        "name": "lookFor"
+      },
+      "lines": [
+        {
+          "who": "Seller",
+          "vi": "Tìm gì?",
+          "en": "What are you looking for?"
+        },
+        {
+          "who": "You",
+          "vi": "Tìm người.",
+          "en": "I’m looking for some people.",
+          "you": true
+        },
+        {
+          "who": "Seller",
+          "vi": "Mấy người?",
+          "en": "How many people?"
+        },
+        {
+          "who": "You",
+          "vi": "Hai người.",
+          "en": "Two.",
+          "you": true
+        },
+        {
+          "who": "One of your friends",
+          "vi": "Mình đây!",
+          "en": "Here I am!"
+        }
+      ],
+      "check": {
+        "ask": "Your friend points to the oranges. You only want to look for now. What do you tell the seller?",
+        "options": [
+          "Một cân cam.",
+          "Chỉ xem thôi.",
+          "Hai cân cam."
+        ],
+        "answer": "Chỉ xem thôi.",
+        "note": "Chỉ xem thôi means “just looking”. The other two order a kilo or two."
+      }
+    }
+  ],
+  "situations": [
+    {
+      "chain": "Market morning",
+      "who": "Planning a picnic",
+      "picture": {
+        "kind": "icon",
+        "name": "people"
+      },
+      "vi": "Mấy người?",
+      "en": "How many people?",
+      "ask": "One friend is buying fruit for a picnic tomorrow. Ask how many people are going on the picnic.",
+      "say": "How many people?",
+      "accept": [
+        "Mấy người?",
+        "Mấy người ạ?",
+        "Có mấy người?",
+        "Bao nhiêu người?"
+      ],
+      "reply": {
+        "who": "Friend",
+        "vi": "Hai người.",
+        "en": "Two."
+      },
+      "note": "Mấy takes the place of hai. Both come first."
+    },
+    {
+      "chain": "Market morning",
+      "who": "The price board",
+      "vi": "Chuối mười lăm nghìn.",
+      "en": "The bananas are 15,000 đồng.",
+      "ask": "The board lists large bunches. How much does the seller ask for the small bunch you’ve picked?",
+      "board": {
+        "title": "Large bunches",
+        "items": [
+          {
+            "vi": "Chuối",
+            "price": "50.000₫"
+          }
+        ]
+      },
+      "options": [
+        "5.000₫",
+        "50.000₫",
+        "15.000₫"
+      ],
+      "answer": "15.000₫",
+      "note": "Mười lăm is fifteen. Năm mươi is fifty. Listen for which word comes first."
+    },
+    {
+      "chain": "Market morning",
+      "who": "Paying for bananas",
+      "picture": {
+        "kind": "icon",
+        "name": "handover"
+      },
+      "vi": "Ba tờ năm nghìn nhé!",
+      "en": "Three 5,000 đồng notes, please.",
+      "ask": "Your friend has the right money. How many notes does the seller want?",
+      "options": [
+        "Five",
+        "Three",
+        "One"
+      ],
+      "answer": "Three",
+      "note": "Stop at tờ for the count. Ba tờ means three notes."
+    },
+    {
+      "chain": "Market morning",
+      "who": "A note at a time",
+      "picture": {
+        "kind": "icon",
+        "name": "sheet"
+      },
+      "vi": "Năm nghìn một tờ. Ba tờ!",
+      "en": "Five thousand per note. Three notes!",
+      "ask": "Your friend repeats the request. How much is each note worth?",
+      "options": [
+        "10.000₫",
+        "2.000₫",
+        "5.000₫"
+      ],
+      "answer": "5.000₫",
+      "note": "Một tờ means one note. Three of these cover the 15,000₫."
+    },
+    {
+      "chain": "Market morning",
+      "who": "At another stall",
+      "picture": {
+        "kind": "icon",
+        "name": "orange"
+      },
+      "vi": "Thử được không?",
+      "en": "Can I try it?",
+      "ask": "The seller cuts an orange. Ask if you can taste it.",
+      "say": "Can I try it?",
+      "accept": [
+        "Thử được không?",
+        "Thử được không ạ?",
+        "Cho mình thử được không?"
+      ],
+      "reply": {
+        "who": "Seller",
+        "vi": "Thử đi!",
+        "en": "Go ahead!"
+      }
+    },
+    {
+      "chain": "Market morning",
+      "who": "On the scale",
+      "picture": {
+        "kind": "icon",
+        "name": "scale"
+      },
+      "vi": "Một cân, năm mươi nghìn.",
+      "en": "One kilo, 50,000 đồng.",
+      "ask": "You like the oranges. Enter the price of one kilo in digits.",
+      "digits": "50000",
+      "note": "Năm mươi starts with five and counts tens. Mười lăm starts with ten and adds five."
+    },
+    {
+      "chain": "Market morning",
+      "who": "Two glasses of tea",
+      "picture": {
+        "kind": "icon",
+        "name": "coldDrink"
+      },
+      "vi": "Hết sáu nghìn.",
+      "en": "That’s 6,000 đồng in all.",
+      "ask": "The tea seller quotes the total for both glasses. How much do you pay?",
+      "options": [
+        "60.000₫",
+        "6.000₫",
+        "30.000₫"
+      ],
+      "answer": "6.000₫",
+      "note": "A single digit before nghìn gives that many thousands. Sáu nghìn is six thousand for the pair."
+    }
+  ],
+  "challenge": {
+    "title": "Tomorrow’s head count",
+    "text": "Planning a meal with a friend? Confirm the day with Ngày mai? (Tomorrow?) and ask Mấy người? (How many people?). Listen for the number before người."
+  },
+  "stamp": {
+    "label": "Ở chợ",
+    "picture": {
+      "kind": "icon",
+      "name": "riverLeaf"
+    }
+  }
+}
