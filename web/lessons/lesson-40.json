@@ -1,0 +1,307 @@
+{
+  "id": "lesson-40",
+  "number": 40,
+  "title": "The cat at the wedding",
+  "vi": "Thử được không?",
+  "theme": "Trying a craft and making an offer",
+  "intro": "A mouse holds out a wedding gift to a cat. In Hà Nội, the same two animals turn up on a pair of cards at a craft fair.",
+  "reviewOnly": true,
+  "cover": {
+    "picture": {
+      "kind": "scene",
+      "name": "mouseWedding"
+    }
+  },
+  "feature": {
+    "kicker": "Đông Hồ · Bắc Ninh",
+    "title": "A wedding present for the cat?",
+    "dek": "In a Vietnamese woodblock print, twelve mice have a wedding to attend. Four of them have business with a cat.",
+    "intro": "The groom has a horse, the bride has a sedan chair and the cat has one paw in the air. A mouse holds out a pigeon to it with both hands. Why would a family of mice go to the trouble of feeding a cat on a wedding day?",
+    "beats": [
+      {
+        "text": "In Đông Hồ, a village in northern Vietnam, printmakers tell the story of Đám cưới chuột, The Mice’s Wedding, in two rows. Along the bottom, the groom rides in a winged hat and boots, a parasol held over his head. He’s looking back over his shoulder.",
+        "picture": {
+          "kind": "icon",
+          "name": "mouseHorse"
+        }
+      },
+      {
+        "text": "Where’s the band? Both musicians are up in the top row, blowing horns behind the mouse with the pigeon and a second mouse carrying a carp. Even as he plays, one musician keeps an eye on the cat.",
+        "picture": {
+          "kind": "icon",
+          "name": "fish"
+        }
+      },
+      {
+        "text": "In a familiar reading of the print, the cat plays a crooked official. The wedding party is offering a bribe for safe passage, and the official already has a paw out to collect it. A little patch of bare paper complicates the case.",
+        "picture": {
+          "kind": "icon",
+          "name": "catGift"
+        }
+      },
+      {
+        "text": "Just before Tết in 2023, an essay in Dân sinh welcomed the Year of the Cat with a defence of the accused. There’s a gap between paw and pigeon, just enough room to read that gesture as “Stop right there.” The mice have made their offer, and the bird is still in the mouse’s hands.",
+        "picture": {
+          "kind": "icon",
+          "name": "catGift"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "title": "Đông Hồ painting · The village and its prints",
+        "url": "https://en.wikipedia.org/wiki/%C4%90%C3%B4ng_H%E1%BB%93_painting"
+      },
+      {
+        "title": "Tranh dân gian Đông Hồ · The two rows of mice",
+        "url": "https://tranhdangiandongho.vn/san-pham/tranh-dam-cuoi-chuot-3"
+      },
+      {
+        "title": "Voice of Vietnam · The wedding procession",
+        "url": "https://vov.vn/van-hoa-giai-tri/tan-man-ve-dam-cuoi-chuot-1002958.vov"
+      },
+      {
+        "title": "Dân sinh · A defence of the cat in the Year of the Cat",
+        "url": "https://dansinh.dantri.com.vn/dien-dan-dan-sinh/tet-quy-mao-xem-tranh-dam-cuoi-chuot-theo-lang-kinh-moi-chu-meo-khong-han-la-mot-hinh-tuong-xau-20230119161921000.htm"
+      }
+    ]
+  },
+  "words": [],
+  "mixups": [
+    [
+      "dậy",
+      "nhỏ"
+    ],
+    [
+      "tuổi",
+      "ngồi"
+    ]
+  ],
+  "combos": [],
+  "grammar": {
+    "title": "Asking for the go-ahead",
+    "text": "Put được không? after an action to ask permission. After a price, the same two words ask if the seller will take it.",
+    "examples": [
+      {
+        "vi": "Thử được không?",
+        "en": "Can I try it?"
+      },
+      {
+        "vi": "Hai lăm được không?",
+        "en": "Would you take 25,000?"
+      }
+    ]
+  },
+  "dialogues": [
+    {
+      "title": "Fish for lunch under a print of the wedding",
+      "setting": "table",
+      "picture": {
+        "kind": "icon",
+        "name": "fish"
+      },
+      "lines": [
+        {
+          "who": "Friend",
+          "vi": "Ngồi đây!",
+          "en": "Sit here!"
+        },
+        {
+          "who": "You",
+          "vi": "Thử được không?",
+          "en": "Can I try it?",
+          "you": true
+        },
+        {
+          "who": "Friend",
+          "vi": "Thử đi!",
+          "en": "Go ahead!"
+        },
+        {
+          "who": "Friend",
+          "vi": "Bát nào?",
+          "en": "Which bowl?"
+        },
+        {
+          "who": "You",
+          "vi": "Bát nhỏ.",
+          "en": "The small one.",
+          "you": true
+        },
+        {
+          "who": "Friend",
+          "vi": "Sao không ăn?",
+          "en": "Why aren’t you eating?"
+        }
+      ],
+      "check": {
+        "ask": "The fish is still too hot to eat. How do you explain the wait?",
+        "options": [
+          "No rồi.",
+          "Nóng quá!",
+          "Đói quá!"
+        ],
+        "answer": "Nóng quá!",
+        "note": "Sao asks why. Nóng quá! means “It’s too hot!”"
+      }
+    }
+  ],
+  "situations": [
+    {
+      "chain": "The print fair",
+      "who": "At a Hà Nội craft fair",
+      "picture": {
+        "kind": "icon",
+        "name": "mouseHorse"
+      },
+      "vi": "Thử được không?",
+      "en": "Can I try it?",
+      "ask": "A printer lifts a fresh picture off the block. Ask if you can have a go.",
+      "say": "Can I try it?",
+      "accept": [
+        "Thử được không?",
+        "Thử được không ạ?",
+        "Mình thử được không?",
+        "Cho mình thử được không?",
+        "Cho em thử được không?",
+        "Cho em thử được không ạ?"
+      ],
+      "reply": {
+        "who": "Printer",
+        "vi": "Thử đi!",
+        "en": "Go ahead!"
+      },
+      "note": "Keep được không together at the end of the question."
+    },
+    {
+      "chain": "The print fair",
+      "who": "A card with the wedding on it",
+      "picture": {
+        "kind": "icon",
+        "name": "catGift"
+      },
+      "vi": "mười lăm nghìn",
+      "en": "15,000 đồng",
+      "ask": "How much is one card?",
+      "options": [
+        "5.000₫",
+        "15.000₫",
+        "50.000₫"
+      ],
+      "answer": "15.000₫",
+      "note": "Mười gives you ten. Lăm adds five. Five thousand on its own is năm nghìn."
+    },
+    {
+      "chain": "The print fair",
+      "who": "A bigger reproduction",
+      "picture": {
+        "kind": "icon",
+        "name": "mouseHorse"
+      },
+      "vi": "Năm mươi nghìn.",
+      "en": "50,000 đồng.",
+      "ask": "The seller has a poster of the whole procession too. Enter its price in digits.",
+      "digits": "50000",
+      "note": "Năm mươi has the five at the front. It counts five tens."
+    },
+    {
+      "chain": "The print fair",
+      "who": "Back at the card rack",
+      "picture": {
+        "kind": "icon",
+        "name": "discount"
+      },
+      "vi": "Hai lăm được không?",
+      "en": "Would you take 25,000?",
+      "ask": "Two cards come to 30,000₫. Ask if the seller will take 25,000₫ for both.",
+      "say": "Would you take 25,000₫?",
+      "accept": [
+        "Hai lăm được không?",
+        "Hai nhăm được không?",
+        "Hai mươi lăm được không?",
+        "Hai mươi nhăm được không?",
+        "Hai lăm nghìn được không?",
+        "Hai mươi lăm nghìn được không?",
+        "Hai lăm được không ạ?",
+        "Hai mươi lăm nghìn được không ạ?"
+      ],
+      "saves": 5000,
+      "reply": {
+        "who": "Seller",
+        "vi": "Thôi được!",
+        "en": "Oh, all right!"
+      },
+      "replyMissed": {
+        "who": "Seller",
+        "vi": "Bao nhiêu cơ?",
+        "en": "How much was that?"
+      },
+      "note": "Hai lăm is short for hai mươi lăm. At this stall the prices are in thousands."
+    },
+    {
+      "chain": "The print fair",
+      "who": "Your friend checks a pocket",
+      "picture": {
+        "kind": "icon",
+        "name": "lookFor"
+      },
+      "vi": "Chỉ hai tờ thôi!",
+      "en": "Only two notes!",
+      "ask": "How many notes has your friend found?",
+      "options": [
+        "One",
+        "Two",
+        "Ten"
+      ],
+      "answer": "Two",
+      "note": "Hai tờ counts two notes. Their value is still a mystery."
+    },
+    {
+      "chain": "The print fair",
+      "who": "Making change",
+      "picture": {
+        "kind": "icon",
+        "name": "people"
+      },
+      "vi": "Tìm hai tờ mười nghìn nhé!",
+      "en": "Find two 10,000 đồng notes, please.",
+      "ask": "A friend needs change at the next stall. Which notes should you find?",
+      "options": [
+        "1 × 20.000₫",
+        "2 × 10.000₫",
+        "4 × 5.000₫"
+      ],
+      "answer": "2 × 10.000₫",
+      "note": "All three add up to 20,000₫. Hai tờ gives the count. Mười nghìn gives the value of each note."
+    },
+    {
+      "chain": "The print fair",
+      "who": "Tea beside the print stall",
+      "picture": {
+        "kind": "icon",
+        "name": "coldDrink"
+      },
+      "vi": "Trà đá bốn nghìn.",
+      "en": "Iced tea is 4,000 đồng.",
+      "ask": "How much is a glass of iced tea?",
+      "options": [
+        "40.000₫",
+        "14.000₫",
+        "4.000₫"
+      ],
+      "answer": "4.000₫",
+      "note": "A single digit before nghìn gives that many thousands. Bốn nghìn is four thousand."
+    }
+  ],
+  "challenge": {
+    "title": "Your turn",
+    "text": "At a craft demonstration, ask Thử được không? (Can I try it?) and wait for the answer. Add ạ for politeness. If the printer asks Mấy người? (How many people?), give the number in your group. Thử đi! means “Go ahead!”"
+  },
+  "stamp": {
+    "label": "Đông Hồ",
+    "picture": {
+      "kind": "icon",
+      "name": "mouseHorse"
+    }
+  }
+}

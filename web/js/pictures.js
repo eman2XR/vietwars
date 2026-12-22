@@ -263,6 +263,8 @@ function roadSign(mirror) {
 }
 
 const ICONS = {
+  catGift: { tone: 'warm', seed: 480, ink: `<g transform="translate(2 14) scale(.55)" stroke-width="3.6">${weddingGifts()}</g>` },
+  mouseHorse: { tone: 'earth', seed: 481, ink: `<g transform="translate(10 5) scale(.83)">${weddingHorse()}</g>` },
   marketPole: {
     tone: 'leaf', seed: 391,
     ink: `<path d="M60 72L55 8M31 17l54 -6M39 17v14m12 -16v23m23 -25v13"/>
@@ -3054,7 +3056,90 @@ function riverSignsScene() {
   };
 }
 
-const SCENES = { riverSigns: riverSignsScene, twoKitchens: twoKitchensScene, riceSeller: riceSellerScene, nightMarket: nightMarketScene, ngau: ngauScene, chaCa: chaCaScene, metropole: metropoleScene, phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene, trungSisters: trungSistersScene, cave: caveScene, dictionary: dictionaryScene, zodiac: zodiacScene, dienHong: dienHongScene, tram: tramScene, dong: dongScene, loa: loaScene };
+// Đông Hồ wedding procession. The cat's paw stops just short of the bird.
+function weddingMouse(x, y, s, robe = 'k-shade', facing = 1) {
+  return `<g transform="translate(${x} ${y}) scale(${s * facing} ${s})">
+    <path d="M28 38C48 45 48 21 57 32M9 42l-8 5h9m13-6 10 5h-8"/>
+    <path class="${robe}" d="M9 15Q26 11 34 37L27 42 20 39 13 44 4 39Z"/>
+    <path d="M18 21L11 40m13-13 5 10M8 16l6 9 8-8"/>
+    <path class="k-paper" d="M-6 13Q5 2 15 5C15-9 36-4 27 8Q24 12 20 11Q18 23-6 13Z"/>
+    <path d="M19 5q3-8 6-2M-3 13l-7-3m7 4-7 2" stroke-width="1.4"/>
+    <circle class="k-dot" cx="6" cy="10" r="2"/><circle class="k-dot" cx="-6" cy="13" r="2"/>
+    <path class="${robe}" d="M16 24L1 19 -2 26 14 32"/><path d="M1 21q-10-4-5 3l3 1"/>
+  </g>`;
+}
+
+function weddingGifts() {
+  return `<path class="k-mid" d="M54 96C24 118 6 85 20 55Q29 42 29 62C21 91 34 95 48 79Z"/>
+    <path class="k-tint" d="M35 98Q28 67 55 47L84 55 80 77 91 98 75 100 68 90Q61 104 35 98Z"/>
+    <path class="k-dot" d="M39 72l14 5-16 2m8-21 9 12-14-6M69 63l8 9-12-2M20 61l9 6-10 1m1 8 6 4-6 2"/>
+    <path d="M46 94C49 72 76 78 62 95h7m-18 1h8m22-4 3 6"/>
+    <path class="k-paper" d="M46 36L44 10 65 23Q76 20 85 24L101 12 99 39C108 64 45 74 46 36Z"/>
+    <path class="k-tint" d="M49 20l11 7-9 4ZM96 21l-8 6 8 4Z"/>
+    <path class="k-dot" d="M64 24l5 10 1-11 5 10 3-10 3 10 5-9M48 35l11 4-12 2m52-5-9 4 10 2M70 46l9-1-4 5Z"/>
+    <path d="M57 38q8-6 13 1-7 6-13-1Zm24 0q7-7 13 0-6 5-13 0ZM75 50q-3 6-8 2m8-2q3 6 8 1m-19-4-22-3m20 6-21 2m46-6 22-4m-21 7 19 3" stroke-width="1.5"/>
+    <path class="k-dot" d="M63 35h3v6h-3zm23 0h3v6h-3z"/>
+    <path class="k-tint" d="M80 64q10 9 22-3c10-8 19 5 9 11Q88 94 78 77"/>
+    <path d="M105 60l4 4m-9-1 4 5" stroke-width="1.6"/>
+    ${weddingMouse(168, 48, .99)}
+    <path d="M159 70l-17-10m16 14-20-8"/>
+    <path class="k-paper" d="M123 56l9-4c0-13 10-13 14-5l13-18-2 16 14-5q-9 21-26 19-9 9-14-1Z"/>
+    <path class="k-mid" d="M144 52l-14-22 12 5 3-10 7 16Z"/>
+    <circle class="k-dot" cx="137" cy="49" r="1.8"/>`;
+}
+
+function weddingHorse() {
+  return `<path class="k-dot" d="M79 64Q105 39 112 70L120 79Q105 79 99 66L106 82Q99 83 89 65M26 43Q41 31 46 61L32 63Z"/>
+    <path class="k-paper" d="M29 67L14 75 22 87 17 90 6 74 28 54M73 73L92 93 83 93 62 75"/>
+    <path class="k-paper" d="M12 53L21 40 18 30 28 37 35 28 34 44 47 58Q63 61 82 54Q105 51 91 74L102 94 93 94 80 76Q61 85 43 76L34 96 24 96 34 73 26 54 10 63 5 58Z"/>
+    <path class="k-tint" d="M44 55H79L75 72 60 77 46 70Z"/>
+    <path d="M13 52l6 7 34-19M27 58l12 15 8-3M51 60l2 8 17 2 2-9m-41 31h-5m67-2h6"/>
+    <circle class="k-dot" cx="23" cy="46" r="2.2"/>
+    ${weddingMouse(72, 11, 1.02, 'k-tint', -1)}
+    <path class="k-dot" d="M43 12l2-10 19 2 5 10-21-2-12 4-3-5Z"/>
+    <path class="k-shade" d="M51 36l-15 3 1 7 14-3M57 52l-2 14 10-1 2-14Z"/>`;
+}
+
+function mouseWeddingScene() {
+  return {
+    tone: 'warm', paper: 'M8 10L200 7 392 11 389 240 12 243Z',
+    ink: `<path stroke-width="1.3" d="M17 17L383 18 382 233 18 235ZM25 119L375 117M28 123H126m119 0h127"/>
+      <g transform="translate(16 10) scale(.98)">${weddingGifts()}</g>
+      <g transform="translate(27 12) scale(.85)">
+        ${weddingMouse(258, 62, 1, 'k-tint')}
+        <path d="M255 84l-20-24"/>
+        <path class="k-paper" d="M235 53L224 35 236 39 248 31 242 55Q257 76 234 94Q218 73 235 53Z"/>
+        <path d="M228 76q7-5 15 0M232 63l6 3 5-4m-12 7 6 3 6-4m-6-16-1-11" stroke-width="1.6"/>
+        <circle class="k-dot" cx="234" cy="82" r="2"/>
+      </g>
+      ${[295, 345].map((x, i) => `<g transform="translate(${x} ${i ? 61 : 52})">
+        ${weddingMouse(0, 0, .84, i ? 'k-tint' : 'k-shade')}
+        <path class="k-tint" d="M-6 12L-22-9-33-13-24-22-18-11-3 9Z"/>
+        <path d="M-34-22l-5-6m12 2-1-7m-11 18-7-1m36 33-4-13" stroke-width="1.5"/>
+      </g>`).join('')}
+      <g transform="translate(23 136) scale(.91)">${weddingHorse()}</g>
+      ${weddingMouse(139, 182, .78, 'k-tint')}
+      <path d="M136 200L102 137"/><path class="k-shade" d="M41 152Q78 116 131 139L130 145Q90 142 41 152Z"/>
+      <path d="M72 136l-10 12m19-14-5 12m12-13 6 11m-42 8v7m58-15v9" stroke-width="1.5"/>
+      ${weddingMouse(176, 171, .82)}
+      <path d="M173 190l-4-58"/><path class="k-tint" d="M169 134l-29 5 9 9-8 11 29-7Z"/>
+      <path d="M160 141l-7 7m6-1 4-5" stroke-width="1.4"/>
+      ${weddingMouse(229, 157, .72, 'k-tint')}
+      ${weddingMouse(342, 158, .72)}
+      <path d="M213 173H351" stroke-width="3"/>
+      <path class="k-tint" d="M250 156L244 205 305 208 302 156Z"/>
+      <path class="k-paper" d="M257 157H296V196H257Z"/>
+      ${weddingMouse(270, 167, .58)}
+      <path class="k-shade" d="M241 161L256 142 276 137 292 143 312 161ZM252 193H299L303 207 248 205Z"/>
+      <path d="M276 137v-7m-13 13-10 15m34-15 11 15m-46 41h44"/>
+      <path d="M199 197H348" stroke-width="3"/>
+      ${weddingMouse(213, 181, .86)}
+      ${weddingMouse(320, 182, .86, 'k-tint')}
+      <path stroke-width="1.4" d="M34 226h102m11-6h31m18 6h52m47-3h65M44 112h65m42-5h57m57 6h38m14-2h44"/>`,
+  };
+}
+
+const SCENES = { mouseWedding: mouseWeddingScene, riverSigns: riverSignsScene, twoKitchens: twoKitchensScene, riceSeller: riceSellerScene, nightMarket: nightMarketScene, ngau: ngauScene, chaCa: chaCaScene, metropole: metropoleScene, phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene, trungSisters: trungSistersScene, cave: caveScene, dictionary: dictionaryScene, zodiac: zodiacScene, dienHong: dienHongScene, tram: tramScene, dong: dongScene, loa: loaScene };
 
 function scene(name) {
   const make = SCENES[name];

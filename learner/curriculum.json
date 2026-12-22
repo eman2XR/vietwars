@@ -1,25 +1,27 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "reviewedAt": "2026-12-18",
   "nextLessonPlan": {
-    "number": 39,
-    "title": "The leaf over the river",
+    "number": 40,
+    "title": "The cat at the wedding",
     "reviewOnly": true,
     "focus": [
-      "tìm",
-      "người",
-      "mấy",
+      "dậy",
+      "nhỏ",
+      "tuổi",
+      "ngồi",
+      "sao",
+      "nào",
+      "cần",
       "thử",
-      "thôi",
-      "ngày mai",
+      "được",
       "tờ",
-      "lăm",
-      "mươi"
+      "lăm"
     ],
-    "goal": "Find two friends at the market, ask how many are coming to a picnic and check a price against a sign.",
+    "goal": "Ask for a turn at the printing block, negotiate for two cards and find the requested notes.",
     "status": "active",
-    "lesson": "lesson-39",
-    "reassessAfter": "Check the two production answers, 15,000 versus 50,000, and the note count separately from each note’s value. Recount due words before resuming the ladder."
+    "lesson": "lesson-40",
+    "reassessAfter": "Check both questions for the final không, the count alone and the exact payment. Separate recognition of 15,000 from entry of 50,000. Recount the due words before resuming the ladder."
   },
   "goal": "Basic conversation at a dinner table (a meal with a Hà Nội family or friends) and understanding basic street talk (sellers, waiters, drivers, neighbours) in Northern Vietnamese. Vocabulary keeps growing, and from issue 6 every issue also teaches one sentence frame and one short dialogue built from known words, alternating between the table and the street (the learner set this goal on 2026-11-22; see docs/PEDAGOGY.md, Conversation).",
   "phases": [
@@ -482,9 +484,16 @@
     {
       "id": "review-39",
       "title": "The leaf over the river",
-      "status": "active",
+      "status": "done",
       "lesson": "lesson-39",
-      "notes": "Read signs on the Cần Thơ River and compare a price board with spoken prices in Hà Nội. Ask about group size, count notes and request a taste."
+      "notes": "Read signs on the Cần Thơ River and compare a price board with spoken prices in Hà Nội. Ask about group size, count notes and request a taste. Played 2026-12-21. Correct head count, denomination and price of 50,000. Lost the ten in fifteen, gave the value for the note count and dropped không in Thử được không?"
+    },
+    {
+      "id": "review-40",
+      "title": "The cat at the wedding",
+      "status": "active",
+      "lesson": "lesson-40",
+      "notes": "Follow the wedding gifts in a Đông Hồ print. Review listening pairs and try … được không? at lunch, at the print table and while haggling."
     },
     {
       "id": "weather",
@@ -559,7 +568,7 @@
     }
   ],
   "notes": "",
-  "clinics": "Every fifth issue is a clinic built from leeches and mix-ups (docs/PEDAGOGY.md, Variety): issues 15, 20, 25 and 30 were clinics; issue 35 is next.",
+  "clinics": "Every fifth issue focuses on difficult words and recent mix-ups. During review-only issues, keep the automatic review deck. Issue 40 combines a listening clinic with bargaining.",
   "functionalFirst": "2026-11-28: the learner asked for the shortest functional sentences for now (Một cà phê sữa đá, not Cho anh một ...). Polite frames (cho + pronoun, cháu ... ạ) become their own unit in phase 2.",
   "frequency": "2026-11-29: python3 scripts/frequency.py: 47 of the top 300 spoken syllables taught or known (26% of their uses). Next units favour the top of the list.",
   "core100": "2026-11-29: the learner shared a list of 100 core words (data/core_100.json); 49 learned. The next units come from it, in this order."

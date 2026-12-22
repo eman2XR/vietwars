@@ -1,0 +1,966 @@
+{
+ "schema": 3,
+ "resultId": "2a919569-e5af-4e81-a156-4c3d31c89a01",
+ "kind": "lesson",
+ "lessonId": "lesson-39",
+ "lessonTitle": "The leaf over the river",
+ "appVersion": "5",
+ "style": "paper",
+ "device": "iPhone",
+ "startedAt": "2026-12-21T20:31:32.474Z",
+ "finishedAt": "2026-12-21T20:39:23.236Z",
+ "durationSec": 471,
+ "activeSec": 450,
+ "summary": {
+  "firstTryAccuracy": 0.83,
+  "exercises": 24,
+  "bestStreak": 21,
+  "grade": "merit",
+  "speedScore": 230,
+  "speedAnswered": 12,
+  "speedCorrect": 10,
+  "bestCombo": 4
+ },
+ "article": {
+  "readSec": 17,
+  "factsShown": 0
+ },
+ "quiz": null,
+ "situations": {
+  "correct": 4,
+  "total": 7
+ },
+ "dialogues": {
+  "correct": 1,
+  "total": 1
+ },
+ "timing": {
+  "drills": 245,
+  "conversation": 30,
+  "reallife": 90,
+  "rush": 36,
+  "article": 17,
+  "pauses": 0,
+  "longestPauseSec": 43
+ },
+ "toneMarks": "relaxed",
+ "words": [
+  {
+   "vi": "cần",
+   "en": "to need",
+   "failures": 1,
+   "timeSec": 19,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0.5,
+   "meaning": 1,
+   "form": 0,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "type": "wrong"
+   },
+   "attempts": 3,
+   "msMedian": 7278,
+   "known": false
+  },
+  {
+   "vi": "sao",
+   "en": "why; how come",
+   "failures": 1,
+   "timeSec": 7,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "listen": false
+   },
+   "attempts": 2,
+   "msMedian": 4166,
+   "known": false
+  },
+  {
+   "vi": "nào",
+   "en": "which",
+   "failures": 0,
+   "timeSec": 9,
+   "replays": 3,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 8589,
+   "known": false
+  },
+  {
+   "vi": "ngồi",
+   "en": "to sit",
+   "failures": 0,
+   "timeSec": 8,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "marks"
+   },
+   "attempts": 2,
+   "msMedian": 4233,
+   "known": false
+  },
+  {
+   "vi": "tuổi",
+   "en": "age, years old; the animal of your birth year",
+   "failures": 2,
+   "timeSec": 20,
+   "replays": 3,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0.5,
+   "meaning": 0,
+   "form": 1,
+   "stars": 1,
+   "firstTry": {
+    "listen": false,
+    "type": "marks"
+   },
+   "attempts": 3,
+   "msMedian": 7120,
+   "known": false
+  },
+  {
+   "vi": "trả",
+   "en": "to pay; to give back",
+   "failures": 0,
+   "timeSec": 7,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 7016,
+   "known": false
+  },
+  {
+   "vi": "dậy",
+   "en": "to get up, to wake up",
+   "failures": 1,
+   "timeSec": 7,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "listen": false
+   },
+   "attempts": 2,
+   "msMedian": 5265,
+   "known": false
+  },
+  {
+   "vi": "muộn",
+   "en": "late",
+   "failures": 0,
+   "timeSec": 23,
+   "replays": 5,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "marks"
+   },
+   "attempts": 2,
+   "msMedian": 14294,
+   "known": false
+  },
+  {
+   "vi": "chỉ",
+   "en": "only, just",
+   "failures": 0,
+   "timeSec": 12,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 12269,
+   "known": false
+  },
+  {
+   "vi": "chuối",
+   "en": "banana",
+   "failures": 0,
+   "timeSec": 11,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 10502,
+   "known": false
+  },
+  {
+   "vi": "bát",
+   "en": "bowl (a rice bowl)",
+   "failures": 0,
+   "timeSec": 9,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 9133,
+   "known": false
+  },
+  {
+   "vi": "là",
+   "en": "to be (is, am, are, with a name or a thing)",
+   "failures": 0,
+   "timeSec": 6,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 5901,
+   "known": false
+  },
+  {
+   "vi": "nói",
+   "en": "to speak, to say",
+   "failures": 0,
+   "timeSec": 12,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 12284,
+   "known": false
+  },
+  {
+   "vi": "nhỏ",
+   "en": "small",
+   "failures": 0,
+   "timeSec": 10,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 10233,
+   "known": false
+  },
+  {
+   "vi": "vào",
+   "en": "to come in, to go in",
+   "failures": 0,
+   "timeSec": 9,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 8900,
+   "known": false
+  },
+  {
+   "vi": "học",
+   "en": "to study, to learn",
+   "failures": 0,
+   "timeSec": 13,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 13050,
+   "known": false
+  },
+  {
+   "vi": "quả",
+   "en": "fruit; also the counting word for fruit",
+   "failures": 0,
+   "timeSec": 4,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 3734,
+   "known": false
+  },
+  {
+   "vi": "cam",
+   "en": "orange (the fruit)",
+   "failures": 0,
+   "timeSec": 5,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 4963,
+   "known": false
+  },
+  {
+   "vi": "lấy",
+   "en": "to take; I'll have (at a stall or at the table)",
+   "failures": 0,
+   "timeSec": 8,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 7818,
+   "known": false
+  },
+  {
+   "vi": "to",
+   "en": "big",
+   "failures": 0,
+   "timeSec": 9,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 8633,
+   "known": false
+  }
+ ],
+ "warmup": [],
+ "toneConfusions": [],
+ "meaningConfusions": [
+  {
+   "target": "dậy",
+   "chose": "small",
+   "t": "listen"
+  },
+  {
+   "target": "tuổi",
+   "chose": "to sit",
+   "t": "listen"
+  },
+  {
+   "target": "tuổi",
+   "chose": "to get up, to wake up",
+   "t": "listen"
+  },
+  {
+   "target": "sao",
+   "chose": "age, years old; the animal of your birth year",
+   "t": "listen"
+  },
+  {
+   "target": "quả",
+   "chose": "orange (the fruit)",
+   "t": "speed"
+  },
+  {
+   "target": "cần",
+   "chose": "fruit; also the counting word for fruit",
+   "t": "speed"
+  }
+ ],
+ "typed": [
+  {
+   "target": "cần",
+   "answer": "canh",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 5226,
+   "dictation": true
+  },
+  {
+   "target": "ngồi",
+   "answer": "ngoi",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1752
+  },
+  {
+   "target": "tuổi",
+   "answer": "tuoi",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 6091,
+   "dictation": true
+  },
+  {
+   "target": "cần",
+   "answer": "cần",
+   "grade": "perfect",
+   "tiles": true,
+   "retry": true
+  },
+  {
+   "target": "muộn",
+   "answer": "muon",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 12433,
+   "dictation": true
+  }
+ ],
+ "feedback": {
+  "difficulty": "Just right",
+  "fun": "OK",
+  "article": "Interesting",
+  "hardest": [
+   "cần",
+   "sao",
+   "nào",
+   "ngồi",
+   "tuổi",
+   "dậy",
+   "nhỏ"
+  ],
+  "wantNext": null,
+  "note": null
+ },
+ "events": [
+  {
+   "t": "listen",
+   "w": "nào",
+   "ok": true,
+   "a": "which",
+   "ms": 8589,
+   "plays": 3
+  },
+  {
+   "t": "listen",
+   "w": "ngồi",
+   "ok": true,
+   "a": "to sit",
+   "ms": 4233
+  },
+  {
+   "t": "listen",
+   "w": "dậy",
+   "ok": false,
+   "a": "small",
+   "ms": 5265
+  },
+  {
+   "t": "listen",
+   "w": "tuổi",
+   "ok": false,
+   "a": "to sit",
+   "ms": 7120,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "muộn",
+   "ok": true,
+   "a": "late",
+   "ms": 8692,
+   "plays": 2
+  },
+  {
+   "t": "listen",
+   "w": "cần",
+   "ok": true,
+   "a": "to need",
+   "ms": 1867
+  },
+  {
+   "t": "listen",
+   "w": "dậy",
+   "ok": true,
+   "a": "to get up, to wake up",
+   "ms": 2051,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "tuổi",
+   "ok": false,
+   "a": "to get up, to wake up",
+   "ms": 5137,
+   "retry": true,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "sao",
+   "ok": false,
+   "a": "age, years old; the animal of your birth year",
+   "ms": 4166
+  },
+  {
+   "t": "listen",
+   "w": "trả",
+   "ok": true,
+   "a": "to pay; to give back",
+   "ms": 7016
+  },
+  {
+   "t": "type",
+   "w": "cần",
+   "ok": false,
+   "g": "wrong",
+   "a": "canh",
+   "ms": 7278,
+   "dictation": true,
+   "plays": 1,
+   "hints": 0,
+   "firstKeyMs": 5226
+  },
+  {
+   "t": "type",
+   "w": "ngồi",
+   "ok": true,
+   "g": "marks",
+   "a": "ngoi",
+   "ms": 3311,
+   "hints": 0,
+   "firstKeyMs": 1752
+  },
+  {
+   "t": "marks",
+   "w": "ngồi",
+   "ok": false,
+   "a": "ngòi",
+   "ms": 5100
+  },
+  {
+   "t": "listen",
+   "w": "sao",
+   "ok": true,
+   "a": "why; how come",
+   "ms": 2599,
+   "retry": true
+  },
+  {
+   "t": "type",
+   "w": "tuổi",
+   "ok": true,
+   "g": "marks",
+   "a": "tuoi",
+   "ms": 8131,
+   "dictation": true,
+   "plays": 1,
+   "hints": 0,
+   "firstKeyMs": 6091
+  },
+  {
+   "t": "marks",
+   "w": "tuổi",
+   "ok": false,
+   "a": "tuỏi",
+   "ms": 11335,
+   "plays": 1
+  },
+  {
+   "t": "type",
+   "w": "cần",
+   "g": "perfect",
+   "a": "cần",
+   "ms": 9760,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "type",
+   "w": "muộn",
+   "ok": true,
+   "g": "marks",
+   "a": "muon",
+   "ms": 14294,
+   "dictation": true,
+   "plays": 3,
+   "hints": 0,
+   "firstKeyMs": 12433
+  },
+  {
+   "t": "marks",
+   "w": "muộn",
+   "ok": false,
+   "a": "muọn",
+   "ms": 16813,
+   "plays": 3
+  },
+  {
+   "t": "reverse",
+   "w": "là",
+   "ok": true,
+   "a": "là",
+   "ms": 5901
+  },
+  {
+   "t": "reverse",
+   "w": "bát",
+   "ok": true,
+   "a": "bát",
+   "ms": 9133
+  },
+  {
+   "t": "reverse",
+   "w": "chuối",
+   "ok": true,
+   "a": "chuối",
+   "ms": 10502
+  },
+  {
+   "t": "reverse",
+   "w": "chỉ",
+   "ok": true,
+   "a": "chỉ",
+   "ms": 12269
+  },
+  {
+   "t": "reverse",
+   "w": "vào",
+   "ok": true,
+   "a": "vào",
+   "ms": 8900
+  },
+  {
+   "t": "reverse",
+   "w": "nhỏ",
+   "ok": true,
+   "a": "nhỏ",
+   "ms": 10233
+  },
+  {
+   "t": "reverse",
+   "w": "nói",
+   "ok": true,
+   "a": "nói",
+   "ms": 12284
+  },
+  {
+   "t": "reverse",
+   "w": "học",
+   "ok": true,
+   "a": "học",
+   "ms": 13050
+  },
+  {
+   "t": "reverse",
+   "w": "quả",
+   "ok": true,
+   "a": "quả",
+   "ms": 3734
+  },
+  {
+   "t": "reverse",
+   "w": "cam",
+   "ok": true,
+   "a": "cam",
+   "ms": 4963
+  },
+  {
+   "t": "reverse",
+   "w": "lấy",
+   "ok": true,
+   "a": "lấy",
+   "ms": 7818
+  },
+  {
+   "t": "reverse",
+   "w": "to",
+   "ok": true,
+   "a": "to",
+   "ms": 8633
+  },
+  {
+   "t": "listen",
+   "w": "tìm",
+   "ok": true,
+   "a": "to look for, to search",
+   "ms": 3983,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "người",
+   "ok": true,
+   "a": "a person; people",
+   "ms": 1331,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "dialogue",
+   "w": "Looking for two friends at the Hà Nội market gate",
+   "ok": true,
+   "a": "Chỉ xem thôi.",
+   "ms": 30253
+  },
+  {
+   "t": "say",
+   "w": "How many people?",
+   "ok": true,
+   "g": "perfect",
+   "a": "mấy người",
+   "ms": 4360,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Chuối mười lăm nghìn.",
+   "ok": false,
+   "a": "5.000₫",
+   "ms": 16455,
+   "plays": 1
+  },
+  {
+   "t": "situation",
+   "w": "Ba tờ năm nghìn nhé!",
+   "ok": false,
+   "a": "Five",
+   "ms": 25122,
+   "plays": 3
+  },
+  {
+   "t": "situation",
+   "w": "Năm nghìn một tờ. Ba tờ!",
+   "ok": true,
+   "a": "5.000₫",
+   "ms": 13957,
+   "plays": 2
+  },
+  {
+   "t": "say",
+   "w": "Can I try it?",
+   "ok": false,
+   "g": "wrong",
+   "a": "thử được",
+   "ms": 6742,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Một cân, năm mươi nghìn.",
+   "ok": true,
+   "a": "50",
+   "ms": 16107,
+   "plays": 1
+  },
+  {
+   "t": "situation",
+   "w": "Hết sáu nghìn.",
+   "ok": true,
+   "a": "6.000₫",
+   "ms": 7493
+  },
+  {
+   "t": "speed",
+   "w": "muộn",
+   "ok": true,
+   "a": "late",
+   "ms": 7459
+  },
+  {
+   "t": "speed",
+   "w": "sao",
+   "ok": true,
+   "a": "why; how come",
+   "ms": 3532
+  },
+  {
+   "t": "speed",
+   "w": "bát",
+   "ok": true,
+   "a": "bowl (a rice bowl)",
+   "ms": 2118
+  },
+  {
+   "t": "speed",
+   "w": "nói",
+   "ok": true,
+   "a": "to speak, to say",
+   "ms": 1849
+  },
+  {
+   "t": "speed",
+   "w": "quả",
+   "ok": false,
+   "a": "orange (the fruit)",
+   "ms": 2523
+  },
+  {
+   "t": "speed",
+   "w": "bát",
+   "ok": true,
+   "a": "bowl (a rice bowl)",
+   "ms": 2326
+  },
+  {
+   "t": "speed",
+   "w": "trả",
+   "ok": true,
+   "a": "to pay; to give back",
+   "ms": 1911
+  },
+  {
+   "t": "speed",
+   "w": "cần",
+   "ok": false,
+   "a": "fruit; also the counting word for fruit",
+   "ms": 2873
+  },
+  {
+   "t": "speed",
+   "w": "quả",
+   "ok": true,
+   "a": "fruit; also the counting word for fruit",
+   "ms": 2360
+  },
+  {
+   "t": "speed",
+   "w": "là",
+   "ok": true,
+   "a": "to be (is, am, are, with a name or a thing)",
+   "ms": 3886
+  },
+  {
+   "t": "speed",
+   "w": "trả",
+   "ok": true,
+   "a": "to pay; to give back",
+   "ms": 1991
+  },
+  {
+   "t": "speed",
+   "w": "lấy",
+   "ok": true,
+   "a": "to take; I'll have (at a stall or at the table)",
+   "ms": 3178
+  }
+ ],
+ "issue": 104
+}

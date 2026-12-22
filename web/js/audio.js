@@ -3,6 +3,18 @@
 import { nfc } from './vi.js';
 
 let clips = {};
+let slowerIds = new Set();
+let inIssue40 = false;
+
+// Review words vary by device. Use separate recordings only inside this issue.
+export function setAudioLesson(id) {
+  inIssue40 = id === 'lesson-40';
+}
+
+function recording(text) {
+  const id = clips[nfc(text).trim()];
+  return inIssue40 && slowerIds.has(id) ? 'lesson-40/' + id : id;
+}
 const player = typeof Audio === 'undefined' ? null : new Audio();
 if (player) player.preload = 'auto';
 // Automated checks (?test in the address, or window.vwSilent) stay silent: clips play muted and nothing is spoken.
@@ -15,6 +27,12 @@ export async function loadAudio() {
     clips = res.ok ? await res.json() : {};
   } catch {
     clips = {};
+  }
+  try {
+    const res = await fetch('audio/lesson-40/index.json');
+    slowerIds = new Set(res.ok ? await res.json() : []);
+  } catch {
+    slowerIds = new Set();
   }
 }
 
@@ -40,7 +58,7 @@ function clipUrl(id) {
 
 // Fetches clips into memory ahead of time, so playback starts instantly and works offline.
 export async function preload(texts) {
-  const ids = [...new Set(texts.map((t) => clips[nfc(t).trim()]).filter((id) => id && !blobs[id]))];
+  const ids = [...new Set(texts.map((t) => recording(t)).filter((id) => id && !blobs[id]))];
   await Promise.all(
     ids.map(async (id) => {
       try {
@@ -54,7 +72,7 @@ export async function preload(texts) {
 }
 
 export function hasClip(text) {
-  return Boolean(clips[nfc(text).trim()]);
+  return Boolean(recording(text));
 }
 
 function speak(text, slow) {
@@ -74,7 +92,7 @@ export function play(text, { slow = false } = {}) {
   if (!player) return;
   sequence += 1;
   player.onended = null;
-  const id = clips[nfc(text).trim()];
+  const id = recording(text);
   if (!id) {
     speak(text, slow);
     return;
@@ -95,7 +113,7 @@ export function playAll(texts, gap = 450) {
   const run = sequence;
   const next = (i) => {
     if (run !== sequence || i >= texts.length) return;
-    const id = clips[nfc(texts[i]).trim()];
+    const id = recording(texts[i]);
     if (!id) {
       speak(texts[i], false);
       setTimeout(() => next(i + 1), 600 + texts[i].length * 90 + gap);

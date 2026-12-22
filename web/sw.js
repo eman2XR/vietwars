@@ -31,6 +31,7 @@ const SHELL_FILES = [
   'lessons/index.json',
   'lessons/known.json',
   'audio/index.json',
+  'audio/lesson-40/index.json',
   'icons/apple-touch-icon.png?v=egret1',
   'icons/icon-192.png?v=egret1',
 ];

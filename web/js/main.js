@@ -1,7 +1,7 @@
 // App entry: loads the issues, routes between screens, applies the style, saves each session and syncs progress between devices.
 
 import { colorize, escapeHTML as esc, nfc } from './vi.js';
-import { loadAudio, play, preload } from './audio.js';
+import { loadAudio, play, preload, setAudioLesson } from './audio.js';
 import { store, localDay, streak } from './store.js';
 import { dueWords, nextDue, INTERVAL_DAYS, ROUND, reviewRound } from './srs.js';
 
@@ -283,6 +283,7 @@ async function syncAndRefresh() {
 
 
 function resumeChoice(lesson, place) {
+  setAudioLesson(null);
   document.body.classList.remove('in-session');
   app.innerHTML = `
     <div class="page resume-page">
@@ -354,6 +355,7 @@ function startSession(kind, lesson, opts = {}) {
     words = due;
     extraAudio = [...mixups.flatMap((m) => [m.a.vi, m.b.vi]), ...realLife.flatMap((x) => [x.vi, x.reply?.vi].filter(Boolean))];
   }
+  setAudioLesson(lesson?.id);
   preload([
     ...(lesson?.journey ? [...lesson.situations, ...lesson.dialogues.map((d) => d.check)].flatMap((x) => [...(x.options || []).filter((o) => /[^\x00-\x7f]/.test(o)), ...(x.tray?.items || []).map((it) => it.vi)]) : []),
     ...(lesson?.situations || []).flatMap((x) => [x.vi, x.reply?.vi, x.replyMissed?.vi].filter(Boolean)),
@@ -404,6 +406,7 @@ function startSession(kind, lesson, opts = {}) {
 
 function showDone(result) {
   endSession = null;
+  setAudioLesson(null);
   document.body.classList.remove('in-session');
   history.replaceState(null, '', `${location.pathname}${location.search}#/`);
   const nd = nextDue(store.deck());
@@ -930,6 +933,7 @@ function render() {
     endSession();
     endSession = null;
   }
+  setAudioLesson(null);
   document.body.classList.remove('in-session');
   if (route === 'lesson') {
     const lesson = LESSONS.find((l) => l.id === arg);
