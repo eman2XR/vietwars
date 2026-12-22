@@ -31,8 +31,8 @@ const SHELL_FILES = [
   'lessons/index.json',
   'lessons/known.json',
   'audio/index.json',
-  'icons/apple-touch-icon.png',
-  'icons/icon-192.png',
+  'icons/apple-touch-icon.png?v=egret1',
+  'icons/icon-192.png?v=egret1',
 ];
 
 self.addEventListener('install', (event) => {
@@ -94,7 +94,7 @@ self.addEventListener('push', (event) => {
   event.waitUntil(
     self.registration.showNotification(data.title || 'Học tiếng Việt', {
       body: data.body || '',
-      icon: 'icons/icon-192.png',
+      icon: 'icons/icon-192.png?v=egret1',
       tag: data.tag || 'vietwars',
       data: { url: data.url || './' },
     }),
