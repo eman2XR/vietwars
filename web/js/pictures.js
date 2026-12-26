@@ -263,6 +263,28 @@ function roadSign(mirror) {
 }
 
 const ICONS = {
+  hatLight: {
+    tone: 'warm', seed: 491,
+    ink: `<path d="M16 27L8 22M26 18L21 9M100 24L110 16M86 15L90 7"/>
+      <path class="k-mid" d="M15 41L59 8 104 40Z"/>
+      <ellipse class="k-tint" cx="60" cy="49" rx="49" ry="29"/>
+      <circle class="k-paper" cx="60" cy="49" r="26" stroke="none"/>
+      <g opacity=".45" stroke-width="1.1">
+        <ellipse cx="60" cy="47" rx="42" ry="24"/><ellipse cx="60" cy="44" rx="33" ry="19"/>
+        <ellipse cx="60" cy="40" rx="23" ry="13"/><ellipse cx="60" cy="36" rx="13" ry="7"/>
+        <path d="M24 67L60 33 94 68M60 33V77M12 49L60 33 108 49"/>
+      </g>
+      <path d="M20 52H100M21 52q6.5 -17 13 0q6.5 -17 13 0q6.5 -17 13 0q6.5 -17 13 0q6.5 -17 13 0q6.5 -17 13 0M34 52v4m13 -4v4m13 -4v4m13 -4v4m13 -4v4"/>
+      <path d="M41 60h13m8 0h17m-27 5h14" stroke-width="1.5"/>`,
+  },
+  hatFrame: {
+    tone: 'earth', seed: 492,
+    ink: `<ellipse class="k-pale" cx="60" cy="61" rx="50" ry="16"/>
+      <path class="k-paper" d="M10 61Q60 95 110 61L60 10Z"/>
+      <path d="M10 61L60 10 110 61M22 71L60 10 98 71M41 76L60 10 79 76M60 10V78" stroke-width="2.5"/>
+      <path d="M17 54Q60 82 103 54M23 48Q60 72 97 48M29 42Q60 62 91 42M35 36Q60 52 85 36M41 30Q60 42 79 30M47 24Q60 32 73 24M53 18Q60 23 67 18" stroke-width="1.35"/>
+      <path stroke-width="3" d="M10 61C22 83 98 83 110 61"/>`,
+  },
   catGift: { tone: 'warm', seed: 480, ink: `<g transform="translate(2 14) scale(.55)" stroke-width="3.6">${weddingGifts()}</g>` },
   mouseHorse: { tone: 'earth', seed: 481, ink: `<g transform="translate(10 5) scale(.83)">${weddingHorse()}</g>` },
   marketPole: {
@@ -3139,7 +3161,64 @@ function mouseWeddingScene() {
   };
 }
 
-const SCENES = { mouseWedding: mouseWeddingScene, riverSigns: riverSignsScene, twoKitchens: twoKitchensScene, riceSeller: riceSellerScene, nightMarket: nightMarketScene, ngau: ngauScene, chaCa: chaCaScene, metropole: metropoleScene, phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene, trungSisters: trungSistersScene, cave: caveScene, dictionary: dictionaryScene, zodiac: zodiacScene, dienHong: dienHongScene, tram: tramScene, dong: dongScene, loa: loaScene };
+// Looking up into a Huế nón bài thơ. The hoops recede towards the tip,
+// while the six spans are a cut-out between the two layers of leaves.
+function poemHatScene() {
+  const rings = Array.from({ length: 15 }, (_, i) => {
+    const f = (i + 1) / 16;
+    return `<ellipse cx="198" cy="${65 + 66 * f}" rx="${157 * f}" ry="${91 * f}"/>`;
+  }).join('');
+  const veins = Array.from({ length: 54 }, (_, i) => {
+    const a = i * Math.PI / 27;
+    return `L${(198 + 156 * Math.cos(a)).toFixed(1)} ${(131 + 90 * Math.sin(a)).toFixed(1)}M198 65`;
+  }).join('');
+  const spans = Array.from({ length: 6 }, (_, i) =>
+    `<g transform="translate(${81 + 39 * i} 134)">
+       <path stroke-width="3.4" d="M0 0Q19 -38 39 0"/>
+       <path stroke-width="1.4" d="M1 0L8 -12 14 0 20 -19 26 0 31 -12 38 0"/>
+       ${i ? '<path class="k-dot" d="M-5 0H5L3 10H-3Z"/>' : ''}
+     </g>`).join('');
+  return {
+    tone: 'warm', paper: blob(191, 120, 170, 110, 411, 15, 0.08),
+    ink: `<g stroke-width="1.4">
+      <path class="k-mid" d="M-5 151Q9 139 24 142Q52 110 79 137L99 160H-5M328 144Q342 127 360 130Q395 104 409 116V160H324"/>
+      <path d="M0 160H400M7 168H39m-47 8h34m4 0h25M10 193h66m-52 9h18M355 167h54m-32 9h17M335 195h36"/>
+      <path stroke-width="3" d="M-4 14Q33 51 101 32M30 35Q38 46 39 69M55 38L88 12"/>
+      <path class="k-dot" d="M13 27Q20 48 1 64Q0 43 13 27M32 35Q50 16 34 1Q22 17 32 35M36 49Q10 57 21 81Q36 70 36 49M40 58Q60 64 51 91Q35 79 40 58M66 29Q63 3 84 0Q83 21 66 29M72 26Q94 8 109 20Q95 32 72 26M65 38Q46 55 63 69Q76 55 65 38"/>
+      <path d="M315 20l-6 14m40 -9-17 20m48 4-31 17m44 12-22 5M42 101l-22-6m14 19-22-2"/>
+      </g>
+      <path class="k-paper" d="M296 212L318 168Q323 149 335 144Q345 143 342 158Q356 151 357 166Q369 168 363 181Q378 189 361 207L341 222 352 251H308Z"/>
+      <path d="M342 158L335 173M357 166L346 184M363 181L354 193"/>
+      <g transform="rotate(-7 198 131)">
+        <path class="k-mid" d="M52 96L185 9Q196 0 210 9L344 96Z"/>
+        <path stroke-width="1.2" d="M98 68L189 10 140 47M164 43L192 9M199 7L209 41M203 8L246 46M207 9L293 63M130 46Q184 19 263 44M152 31Q190 14 240 29"/>
+        <ellipse class="k-shade" cx="198" cy="131" rx="161" ry="95" stroke-width="3"/>
+        <ellipse class="k-tint" cx="198" cy="131" rx="157" ry="91"/>
+        <ellipse class="k-pale" cx="196" cy="134" rx="136" ry="79" stroke="none"/>
+        <circle class="k-paper" cx="200" cy="137" r="69" stroke="none"/>
+        <path d="M198 65${veins}" stroke-width=".7" opacity=".33"/>
+        <g stroke-width="1" opacity=".53">${rings}</g>
+        <ellipse class="k-dot" cx="198" cy="65" rx="6.5" ry="4.3"/>
+        <g transform="rotate(4 198 134)">
+          ${spans}
+          <path stroke-width="4" d="M72 134H324"/>
+          <path class="k-dot" d="M69 141V120L81 132 97 142ZM302 141L325 124 329 141Z"/>
+          <path stroke-width="1.7" d="M77 145H105m7 0h18m11 5h16m-8 -6h22m18 1h22m14 5h23m-15 -6h12m15 1h23m16 0h20M94 151h14m-6 5h32m131 2h29"/>
+          <path class="k-dot" d="M152 169Q186 177 240 164L225 177Q192 182 165 178ZM174 171Q177 155 189 155H205Q215 156 217 170Z"/>
+          <path class="k-dot" d="M216 154L224 146 234 152ZM222 158L224 152 228 152 229 158 233 166 220 167Z"/>
+          <path d="M225 157L248 176M168 183h40m7 -1h13m-50 6h19" stroke-width="1.8"/>
+          <path class="k-paper" d="M181 170Q183 158 190 158Q197 158 197 170Z" stroke-width="1"/>
+        </g>
+      </g>
+      <path class="k-paper" d="M344 229Q312 229 297 207L281 189Q275 178 284 176Q291 174 301 182L320 195Q330 192 339 199"/>
+      <path d="M293 195Q298 188 303 187M285 178L296 185Q294 190 290 191L281 183M321 196L316 203" stroke-width="1.3"/>
+      <path class="k-shade" d="M304 234Q336 229 353 211L380 258H305Z"/>
+      <path d="M307 242Q338 237 357 219" stroke-width="3"/>
+    `
+  };
+}
+
+const SCENES = { poemHat: poemHatScene, mouseWedding: mouseWeddingScene, riverSigns: riverSignsScene, twoKitchens: twoKitchensScene, riceSeller: riceSellerScene, nightMarket: nightMarketScene, ngau: ngauScene, chaCa: chaCaScene, metropole: metropoleScene, phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene, trungSisters: trungSistersScene, cave: caveScene, dictionary: dictionaryScene, zodiac: zodiacScene, dienHong: dienHongScene, tram: tramScene, dong: dongScene, loa: loaScene };
 
 function scene(name) {
   const make = SCENES[name];

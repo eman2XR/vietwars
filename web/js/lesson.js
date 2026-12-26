@@ -1624,7 +1624,7 @@ export function runSession(root, session, onDone, onQuit) {
         <h2 class="quiz-q">${esc(sit.ask)}</h2>
         ${
           digits
-            ? `<form class="digits-form" autocomplete="off" novalidate><input class="type-input digits-input" type="text" inputmode="numeric" placeholder="Type the number" aria-label="Your answer"><div class="row center helper-row"><button type="button" class="btn ghost small sit-hint">Hint</button></div><div class="hint-slot"></div><div class="feedback-slot"></div>${footer('<button type="submit" class="btn primary" data-act="check">Check</button>')}</form>`
+            ? `<form class="digits-form" autocomplete="off" novalidate><input class="type-input digits-input" type="text" inputmode="numeric" placeholder="Type the number" aria-label="Your answer"><div class="row center helper-row"><button type="button" class="btn ghost small sit-hint">${step.turn ? 'Show the words' : 'Hint'}</button></div><div class="hint-slot"></div><div class="feedback-slot"></div>${footer('<button type="submit" class="btn primary" data-act="check">Check</button>')}</form>`
             : sit.street
               ? `<div class="options evening-street">${opts.map((o, i) => `<button type="button" class="opt" data-i="${i}" data-key="${esc(o)}">${shopFront(i)}<span class="opt-label">${esc(o)}</span></button>`).join('')}</div><div class="feedback-slot"></div>${footer('')}`
             : map
@@ -1680,7 +1680,9 @@ export function runSession(root, session, onDone, onQuit) {
           const want = String(sit.digits).replace(/[^0-9]/g, '');
           // Typing the price the way sellers say it (150 for 150.000) shows it was understood, so it counts.
           const short = want.endsWith('000') && `${got}000` === want;
-          reveal(got === want || short, input.value.trim());
+          const ok = got === want || short;
+          reveal(ok, input.value.trim());
+          offerRetry(ok);
           if (short) stage.querySelector('.feedback-slot .verdict').insertAdjacentHTML('beforeend', ' <span class="short-note">You left out the thousands, just as sellers do.</span>');
           stage.querySelector('[data-act=check]').textContent = 'Continue';
         });

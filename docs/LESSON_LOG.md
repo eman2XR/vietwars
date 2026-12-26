@@ -2,6 +2,30 @@
 
 Why each lesson was planned the way it was, newest first. Written by the `/next-lesson` skill.
 
+- 2026-12-26 · [Progress review](../learner/REVIEW.md) across 57 sessions. Recognition improved, but paying with the requested notes and asking for a turn still need practice.
+
+## 2026-12-26 · Issue 41, The bridge in the hat
+
+All 40 issues finished across 57 sessions, including 14 standalone reviews and two old partials. The learner wrote “I think i should start learning some new words again” and “I want something more fun to do”. The queue grew from 61 to 117 of 141 due. Keep 20 automatic reviews, pause the ladder and resume new vocabulary as soon as the queue permits. No open question. Reuse existing recordings and leave the issue 40 voice trial alone.
+
+### What changes and why
+
+- Word first tries climbed from 58% to 79%, 79%, 83% and 100%. Keep the Pairs rounds (12/12), listening (8/8) and lenient typing (4/4, tone keys used on 23/500 across sessions). Rush hour slipped from 10/12 to 7/10. Practise the latest nghe and người, khách sạn and cần confusions. The other speed miss was mấy for dậy. The automatic desk currently adds sao and tuổi from regular listening. Aim for 80% in rush hour. Add cues for linh, tôi, bia and giá after misses across sessions. Keep đồng protected.
+- The headline score excludes situations. Other situations rose from 2/5 to 3/5 to 4/5. After two issues separating count and value, four fives still stood in for two tens. Give the split a purpose. Two friends each need their share of the change. Say the total, build the exact pair of notes with spoken feedback, then spend one share. Aim for 5/5 including the first tray. Refresh tờ (meaning 0.67, form 0.40) and use tìm (0.33, 0.00) to find the notes.
+- Tiles stayed at 1/2 twice. First không dropped out, then được. Return to … được không? from 39 and 40 with the whole ending on a retry and a hook cue for thử (0.67, 0.50). Aim for 2/2. After Đói quá! at lunch, move back to the street and give … quá! a visible cause at Bà’s gate. Aim for 1/1 on the delayed dialogue. Ask to try something on at a real stall.
+- Just right four times. Fun went Good, OK, OK, OK. Restore the map the learner enjoyed in 29 and the recoverable journey from 37. Find a friend by following two turns, compare hats and stay inside a budget. The Hà Nội trip and prices are imagined. Aim for Good and six to seven active minutes after 9.7 in 40, where one listening event skewed the raw time.
+- Story went OK, Interesting, Interesting, OK on 18, 6, 17 and 17 seconds. Follow one object through a short reveal. After checking all 40 earlier features and reading 7, 12 and 29, follow a bridge into a Huế poem hat through the work of Tây Hồ’s makers. The tourism authority names the craftsman, Huế’s tourism site explains the cut paper and Việt Nam News describes the effect of sunlight. The original poemHat scene shows the hidden bridge. First beat in the review section, then before turns 2 and 5. Aim for Interesting. GPT-6.3 Astra planned and wrote the issue.
+
+### Reviews and checks
+
+The Northern Vietnamese and learning reviews caught a choice between hats after only one had come home. The friend now asks to try it on, bringing back the same request after Rush hour. The second money answer starts with hai mươi, with longer forms accepted. A shared purse gives tìm a purpose. The hotel reply, thử tip and permission challenge are revised. The Vietnamese reviewer cleared the changes. The history review confirmed the six spans and paper cutouts, retained the attributed date and clarified the price shorthand.
+
+The digit entry now offers a retry during journeys, with separate help for the spoken words. An iPhone SE WebKit run deliberately missed and recovered on all seven turns and the conversation. Four fives failed, two tens passed and English appeared on request. With the current deck, 50 builds retained all 20 due words, all three beats in order and the closing conversation. The planner counts 12 authored answers. The current deck brings the total to 38 including 12 matches and an automatic contrast.
+
+All 55 Node and nine Python tests passed. The TinyVoca command reused all 1,082 shared recordings. All audio files, including the separate issue 40 set, matched main. All 41 lessons passed with the same 16 older warnings. Keep mùi as a broader listening distractor, trái for left and the earlier story placements to preserve published issues. No warning concerns issue 41.
+
+All five WebKit playthroughs passed, including a fresh landscape iPad run after a timeout in the earlier issue. Checked the three new drawings across seven colour variants, six style sheets and the mobile opening, story, keys, map, notes, conversation and stamped results. Read the full article in order and checked it against the 40 previous issues. The cover shows the six spans through the backlit leaves.
+
 ## 2026-12-22 · Issue 40, The cat at the wedding
 
 All 39 indexed issues finished. The 56 sessions include 40 completed lesson plays, 14 reviews and two unfinished attempts. With 61 of 141 words due, keep 20 automatic reviews and pause the ladder. The latest ratings were “Just right”, “OK” and “Interesting”. No new note, topic request or outstanding question. The earlier request for “slightly louder and slightly slower” speech still applies when recording new lines. This issue reuses existing clips.

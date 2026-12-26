@@ -1,0 +1,901 @@
+{
+ "schema": 3,
+ "resultId": "d6115a57-1655-4bbb-b925-30f27f06e4d0",
+ "kind": "lesson",
+ "lessonId": "lesson-40",
+ "lessonTitle": "The cat at the wedding",
+ "appVersion": "5",
+ "style": "paper",
+ "device": "iPhone",
+ "startedAt": "2026-12-22T15:52:39.235Z",
+ "finishedAt": "2026-12-23T17:24:48.317Z",
+ "durationSec": 91929,
+ "activeSec": 579,
+ "savedDong": 5000,
+ "summary": {
+  "firstTryAccuracy": 1,
+  "exercises": 24,
+  "bestStreak": 28,
+  "grade": "distinction",
+  "speedScore": 140,
+  "speedAnswered": 10,
+  "speedCorrect": 7,
+  "bestCombo": 4
+ },
+ "article": {
+  "readSec": 17,
+  "factsShown": 0
+ },
+ "quiz": null,
+ "situations": {
+  "correct": 5,
+  "total": 7
+ },
+ "dialogues": {
+  "correct": 0,
+  "total": 1
+ },
+ "timing": {
+  "drills": 1364,
+  "conversation": 27,
+  "reallife": 71,
+  "rush": 34,
+  "article": 17,
+  "pauses": 2,
+  "longestPauseSec": 1172
+ },
+ "toneMarks": "relaxed",
+ "words": [
+  {
+   "vi": "ngày mai",
+   "en": "tomorrow",
+   "failures": 0,
+   "timeSec": 2,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 2405,
+   "known": false
+  },
+  {
+   "vi": "thử",
+   "en": "to try (on, out)",
+   "failures": 0,
+   "timeSec": 1170,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 1170490,
+   "known": false
+  },
+  {
+   "vi": "thôi",
+   "en": "that's enough, OK then; only (at the end)",
+   "failures": 0,
+   "timeSec": 8,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "marks"
+   },
+   "attempts": 2,
+   "msMedian": 4533,
+   "known": false
+  },
+  {
+   "vi": "tìm",
+   "en": "to look for, to search",
+   "failures": 0,
+   "timeSec": 3,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 3286,
+   "known": false
+  },
+  {
+   "vi": "người",
+   "en": "a person; people",
+   "failures": 0,
+   "timeSec": 13,
+   "replays": 5,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 12546,
+   "known": false
+  },
+  {
+   "vi": "cần",
+   "en": "to need",
+   "failures": 0,
+   "timeSec": 7,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "marks"
+   },
+   "attempts": 2,
+   "msMedian": 3830,
+   "known": false
+  },
+  {
+   "vi": "sao",
+   "en": "why; how come",
+   "failures": 0,
+   "timeSec": 8,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "perfect"
+   },
+   "attempts": 2,
+   "msMedian": 5317,
+   "known": false
+  },
+  {
+   "vi": "tuổi",
+   "en": "age, years old; the animal of your birth year",
+   "failures": 0,
+   "timeSec": 19,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "marks"
+   },
+   "attempts": 3,
+   "msMedian": 6605,
+   "known": false
+  },
+  {
+   "vi": "dậy",
+   "en": "to get up, to wake up",
+   "failures": 0,
+   "timeSec": 11,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 2,
+   "msMedian": 8331,
+   "known": false
+  },
+  {
+   "vi": "bò",
+   "en": "beef; cow",
+   "failures": 0,
+   "timeSec": 4,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 3594,
+   "known": false
+  },
+  {
+   "vi": "ông",
+   "en": "grandfather; you (to an old man)",
+   "failures": 0,
+   "timeSec": 5,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 4757,
+   "known": false
+  },
+  {
+   "vi": "rét",
+   "en": "cold (of the weather, and how you feel in it)",
+   "failures": 0,
+   "timeSec": 7,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 6948,
+   "known": false
+  },
+  {
+   "vi": "này",
+   "en": "this (right here)",
+   "failures": 0,
+   "timeSec": 4,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 3558,
+   "known": false
+  },
+  {
+   "vi": "vé",
+   "en": "a ticket",
+   "failures": 0,
+   "timeSec": 7,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 6884,
+   "known": false
+  },
+  {
+   "vi": "xuống",
+   "en": "to get off, to go down",
+   "failures": 0,
+   "timeSec": 10,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 9613,
+   "known": false
+  },
+  {
+   "vi": "tờ",
+   "en": "a sheet; the word for counting banknotes and newspapers",
+   "failures": 0,
+   "timeSec": 12,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 11587,
+   "known": false
+  },
+  {
+   "vi": "nghe",
+   "en": "to hear, to listen",
+   "failures": 0,
+   "timeSec": 7,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 6539,
+   "known": false
+  },
+  {
+   "vi": "khách sạn",
+   "en": "a hotel",
+   "failures": 0,
+   "timeSec": 9,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 8933,
+   "known": false
+  },
+  {
+   "vi": "đến",
+   "en": "to arrive, to come; to (a place)",
+   "failures": 0,
+   "timeSec": 11,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 11250,
+   "known": false
+  },
+  {
+   "vi": "mấy",
+   "en": "how many (a small number); a few",
+   "failures": 0,
+   "timeSec": 12,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 12393,
+   "known": false
+  }
+ ],
+ "warmup": [],
+ "toneConfusions": [],
+ "meaningConfusions": [
+  {
+   "target": "khách sạn",
+   "chose": "to need",
+   "t": "speed"
+  },
+  {
+   "target": "nghe",
+   "chose": "a person; people",
+   "t": "speed"
+  },
+  {
+   "target": "mấy",
+   "chose": "to get up, to wake up",
+   "t": "speed"
+  }
+ ],
+ "typed": [
+  {
+   "target": "tuổi",
+   "answer": "tuoi",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 2487,
+   "deletes": 2,
+   "dictation": true
+  },
+  {
+   "target": "sao",
+   "answer": "sao",
+   "grade": "perfect",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 2161,
+   "deletes": 1
+  },
+  {
+   "target": "thôi",
+   "answer": "thoi",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 2571
+  },
+  {
+   "target": "cần",
+   "answer": "can",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1611
+  }
+ ],
+ "feedback": {
+  "difficulty": "Just right",
+  "fun": "OK",
+  "article": "OK",
+  "hardest": [],
+  "wantNext": "I think i should start learning some new words again",
+  "note": "I want something more fun to do"
+ },
+ "events": [
+  {
+   "t": "listen",
+   "w": "người",
+   "ok": true,
+   "a": "a person; people",
+   "ms": 12546,
+   "plays": 5
+  },
+  {
+   "t": "listen",
+   "w": "ngày mai",
+   "ok": true,
+   "a": "tomorrow",
+   "ms": 2405
+  },
+  {
+   "t": "listen",
+   "w": "sao",
+   "ok": true,
+   "a": "why; how come",
+   "ms": 2948
+  },
+  {
+   "t": "listen",
+   "w": "thôi",
+   "ok": true,
+   "a": "that's enough, OK then; only (at the end)",
+   "ms": 3416
+  },
+  {
+   "t": "listen",
+   "w": "tuổi",
+   "ok": true,
+   "a": "age, years old; the animal of your birth year",
+   "ms": 6605,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "thử",
+   "ok": true,
+   "a": "to try (on, out)",
+   "ms": 1170490,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "cần",
+   "ok": true,
+   "a": "to need",
+   "ms": 3024
+  },
+  {
+   "t": "listen",
+   "w": "tìm",
+   "ok": true,
+   "a": "to look for, to search",
+   "ms": 3286
+  },
+  {
+   "t": "type",
+   "w": "tuổi",
+   "ok": true,
+   "g": "marks",
+   "a": "tuoi",
+   "ms": 8736,
+   "dictation": true,
+   "hints": 0,
+   "firstKeyMs": 2487,
+   "deletes": 2
+  },
+  {
+   "t": "marks",
+   "w": "tuổi",
+   "ok": false,
+   "a": "tuỏi",
+   "ms": 11852
+  },
+  {
+   "t": "type",
+   "w": "sao",
+   "ok": true,
+   "g": "perfect",
+   "a": "sao",
+   "ms": 5317,
+   "hints": 0,
+   "firstKeyMs": 2161,
+   "deletes": 1
+  },
+  {
+   "t": "type",
+   "w": "thôi",
+   "ok": true,
+   "g": "marks",
+   "a": "thoi",
+   "ms": 4533,
+   "hints": 0,
+   "firstKeyMs": 2571
+  },
+  {
+   "t": "marks",
+   "w": "thôi",
+   "ok": true,
+   "a": "thôi",
+   "ms": 7101
+  },
+  {
+   "t": "type",
+   "w": "cần",
+   "ok": true,
+   "g": "marks",
+   "a": "can",
+   "ms": 3830,
+   "hints": 0,
+   "firstKeyMs": 1611
+  },
+  {
+   "t": "marks",
+   "w": "cần",
+   "ok": true,
+   "a": "cần",
+   "ms": 6383
+  },
+  {
+   "t": "reverse",
+   "w": "bò",
+   "ok": true,
+   "a": "bò",
+   "ms": 3594
+  },
+  {
+   "t": "reverse",
+   "w": "ông",
+   "ok": true,
+   "a": "ông",
+   "ms": 4757
+  },
+  {
+   "t": "reverse",
+   "w": "rét",
+   "ok": true,
+   "a": "rét",
+   "ms": 6948
+  },
+  {
+   "t": "reverse",
+   "w": "dậy",
+   "ok": true,
+   "a": "dậy",
+   "ms": 8331
+  },
+  {
+   "t": "reverse",
+   "w": "này",
+   "ok": true,
+   "a": "này",
+   "ms": 3558
+  },
+  {
+   "t": "reverse",
+   "w": "vé",
+   "ok": true,
+   "a": "vé",
+   "ms": 6884
+  },
+  {
+   "t": "reverse",
+   "w": "xuống",
+   "ok": true,
+   "a": "xuống",
+   "ms": 9613
+  },
+  {
+   "t": "reverse",
+   "w": "tờ",
+   "ok": true,
+   "a": "tờ",
+   "ms": 11587
+  },
+  {
+   "t": "reverse",
+   "w": "nghe",
+   "ok": true,
+   "a": "nghe",
+   "ms": 6539
+  },
+  {
+   "t": "reverse",
+   "w": "khách sạn",
+   "ok": true,
+   "a": "khách sạn",
+   "ms": 8933
+  },
+  {
+   "t": "reverse",
+   "w": "đến",
+   "ok": true,
+   "a": "đến",
+   "ms": 11250
+  },
+  {
+   "t": "reverse",
+   "w": "mấy",
+   "ok": true,
+   "a": "mấy",
+   "ms": 12393
+  },
+  {
+   "t": "listen",
+   "w": "dậy",
+   "ok": true,
+   "a": "to get up, to wake up",
+   "ms": 2714,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "nhỏ",
+   "ok": true,
+   "a": "small",
+   "ms": 2596,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "ngồi",
+   "ok": true,
+   "a": "to sit",
+   "ms": 7634,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "tuổi",
+   "ok": true,
+   "a": "age, years old; the animal of your birth year",
+   "ms": 3947,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "dialogue",
+   "w": "Fish for lunch under a print of the wedding",
+   "ok": false,
+   "a": "Đói quá!",
+   "ms": 26565
+  },
+  {
+   "t": "say",
+   "w": "Can I try it?",
+   "ok": false,
+   "g": "wrong",
+   "a": "thừ không",
+   "ms": 11592,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "mười lăm nghìn",
+   "ok": true,
+   "a": "15.000₫",
+   "ms": 7669,
+   "plays": 1
+  },
+  {
+   "t": "situation",
+   "w": "Năm mươi nghìn.",
+   "ok": true,
+   "a": "50",
+   "ms": 11891
+  },
+  {
+   "t": "say",
+   "w": "Would you take 25,000₫?",
+   "ok": true,
+   "g": "perfect",
+   "a": "hai lăm được không",
+   "ms": 17405,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Chỉ hai tờ thôi!",
+   "ok": true,
+   "a": "Two",
+   "ms": 7631,
+   "plays": 1
+  },
+  {
+   "t": "situation",
+   "w": "Tìm hai tờ mười nghìn nhé!",
+   "ok": false,
+   "a": "4 × 5.000₫",
+   "ms": 9856,
+   "plays": 1
+  },
+  {
+   "t": "situation",
+   "w": "Trà đá bốn nghìn.",
+   "ok": true,
+   "a": "4.000₫",
+   "ms": 5254
+  },
+  {
+   "t": "speed",
+   "w": "rét",
+   "ok": true,
+   "a": "cold (of the weather, and how you feel in it)",
+   "ms": 2240
+  },
+  {
+   "t": "speed",
+   "w": "bò",
+   "ok": true,
+   "a": "beef; cow",
+   "ms": 2231
+  },
+  {
+   "t": "speed",
+   "w": "tuổi",
+   "ok": true,
+   "a": "age, years old; the animal of your birth year",
+   "ms": 2923
+  },
+  {
+   "t": "speed",
+   "w": "này",
+   "ok": true,
+   "a": "this (right here)",
+   "ms": 2365
+  },
+  {
+   "t": "speed",
+   "w": "khách sạn",
+   "ok": false,
+   "a": "to need",
+   "ms": 4431
+  },
+  {
+   "t": "speed",
+   "w": "nghe",
+   "ok": false,
+   "a": "a person; people",
+   "ms": 4127
+  },
+  {
+   "t": "speed",
+   "w": "vé",
+   "ok": true,
+   "a": "a ticket",
+   "ms": 2711
+  },
+  {
+   "t": "speed",
+   "w": "ngày mai",
+   "ok": true,
+   "a": "tomorrow",
+   "ms": 2348
+  },
+  {
+   "t": "speed",
+   "w": "mấy",
+   "ok": false,
+   "a": "to get up, to wake up",
+   "ms": 7744
+  },
+  {
+   "t": "speed",
+   "w": "cần",
+   "ok": true,
+   "a": "to need",
+   "ms": 2832
+  }
+ ],
+ "issue": 106
+}

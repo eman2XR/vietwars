@@ -2,20 +2,19 @@
 
 Built by `scripts/ingest.py` from `learner/results/`. Do not edit by hand.
 
-- Sessions: 56 (40 lessons, 14 reviews, 2 unfinished), last 2026-12-21T20:39 UTC on iPhone
+- Sessions: 57 (41 lessons, 14 reviews, 2 unfinished), last 2026-12-23T17:24 UTC on iPhone
 - Words met: 151; on the known list (never taught or reviewed again): 10
-- Weak in meaning (under 0.7): tìm, người, nóng, tờ, thử, bò, cháu, cân, dừng, muốn, muộn, mấy, nấu, sao, thôi
+- Weak in meaning (under 0.7): tìm, nóng, cháu, cân, dừng, muốn, muộn, người, nấu, sao, thử, trả, tờ, đói
 - Weak in spelling or tone (under 0.6): chào, dậy, giá, người, rưỡi, thích, trăm, tìm, đây, được, ở, cân, ngày mai, chuối, dừng
-- Typing, first tries: 71 perfect, 105 wrong or missing tone, 174 missing vowel marks, 4 spelled as it sounds in Hà Nội, 154 wrong (of 508)
+- Typing, first tries: 72 perfect, 105 wrong or missing tone, 177 missing vowel marks, 4 spelled as it sounds in Hà Nội, 154 wrong (of 512)
 - Unfinished attempts (closed midway): lesson-04 (1), lesson-15 (1). Repeated unfinished attempts mean the issue is too long or too hard.
-- Answers typed with the on-screen tone keys: 23/496
+- Answers typed with the on-screen tone keys: 23/500
 - Warm-up words missed: ba (1), bốn (1), chín (1), tám (1), uống (1)
 
 ## Sessions
 
 | When (UTC) | Kind | Lesson | First try | Grade | Minutes | Rush hour | Quiz | Article read (s) | Article rating |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07T23:46 | lesson | lesson-29 | 83% | merit | 7.8 | 10/11 |  | 6 | Loved it |
 | 2026-12-09T23:46 | lesson | lesson-30 | 83% | merit | 8.2 | 7/10 |  | 7 | Interesting |
 | 2026-12-12T01:48 | lesson | lesson-31 | 72% | merit | 6.2 | 8/12 |  | 19 | Skipped it |
 | 2026-12-12T06:44 | lesson | lesson-32 | 84% | merit | 7.9 | 10/11 |  | 12 | Interesting |
@@ -27,30 +26,26 @@ Built by `scripts/ingest.py` from `learner/results/`. Do not edit by hand.
 | 2026-12-19T08:36 | lesson | lesson-37 | 79% | merit | 7.7 | 12/13 |  | 18 | OK |
 | 2026-12-21T16:20 | lesson | lesson-38 | 79% | merit | 7.1 | 0/0 |  | 6 | Interesting |
 | 2026-12-21T20:39 | lesson | lesson-39 | 83% | merit | 7.5 | 10/12 |  | 17 | Interesting |
+| 2026-12-23T17:24 | lesson | lesson-40 | 100% | distinction | 9.7 | 7/10 |  | 17 | OK |
 
 ## Words, weakest meaning first (known-list words last)
 
 | Word | Gloss | Meaning | Spelling | Listen | Spell | Reverse | Type | Hear+type | Typing errors | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| tìm | to look for, to search | 0.33 | 0.00 | 0.80 |  | 0.00 | 0.00 |  | wrong 1 |  |
+| tìm | to look for, to search | 0.33 | 0.00 | 0.83 |  | 0.00 | 0.00 |  | wrong 1 |  |
 | nóng | hot | 0.50 | 0.33 | 0.50 | 1.00 |  | 0.00 | 0.00 | wrong 2 |  |
-| tờ | a sheet; the word for counting banknotes and newspapers | 0.50 | 0.40 | 0.67 |  | 0.00 | 0.38 | 0.50 | wrong 1, marks 4 |  |
-| người | a person; people | 0.50 | 0.00 | 0.67 |  | 0.50 | 0.00 |  | wrong 2 |  |
-| thử | to try (on, out) | 0.60 | 0.50 | 0.75 | 1.00 | 0.00 | 0.50 | 0.00 | marks 2, wrong 1 |  |
-| bò | beef; cow | 0.67 | 0.58 | 0.83 | 1.00 | 0.67 | 0.50 | 0.50 | wrong 1, tone 3 |  |
-| ông | grandfather; you (to an old man) | 0.67 | 0.33 | 0.75 |  | 0.75 | 0.42 | 0.00 | marks 5, wrong 2 |  |
 | cân | a kilo; also: scale, to weigh | 0.67 | 0.08 | 0.77 | 0.00 | 1.00 | 0.14 | 0.25 | marks 4, wrong 7 |  |
 | cháu | grandchild, niece or nephew; I (to your parents' or grandparents' generation) | 0.67 | 0.50 | 0.57 |  | 1.00 | 0.50 | 0.50 | tone 6 |  |
 | đói | hungry | 0.67 | 0.25 | 0.57 |  | 0.00 | 0.25 |  | marks 1, wrong 1 |  |
 | nấu | to cook | 0.67 | 0.42 | 0.62 | 0.00 | 0.75 | 0.38 | 0.50 | marks 5, wrong 1 |  |
 | muốn | to want (to) | 0.67 | 0.17 | 0.67 | 0.00 |  | 0.25 |  | wrong 1, marks 1 |  |
-| sao | why; how come | 0.67 | 1.00 | 0.80 |  | 0.50 | 1.00 | 1.00 |  |  |
+| sao | why; how come | 0.67 | 1.00 | 0.83 |  | 0.50 | 1.00 | 1.00 |  |  |
+| thử | to try (on, out) | 0.67 | 0.50 | 0.80 | 1.00 | 0.00 | 0.50 | 0.00 | marks 2, wrong 1 |  |
 | dừng | to stop | 0.67 | 0.17 | 0.50 | 0.00 | 1.00 | 0.25 |  | wrong 1, marks 1 |  |
 | trả | to pay; to give back | 0.67 | 0.33 | 0.67 |  |  | 0.00 | 0.50 | wrong 1, tone 2 |  |
-| thôi | that's enough, OK then; only (at the end) | 0.67 | 0.25 | 1.00 |  | 0.00 | 0.25 |  | marks 1, wrong 1 |  |
+| tờ | a sheet; the word for counting banknotes and newspapers | 0.67 | 0.40 | 0.67 |  | 0.50 | 0.38 | 0.50 | wrong 1, marks 4 |  |
 | muộn | late | 0.67 | 0.50 | 0.83 |  | 0.00 | 0.50 | 0.50 | marks 4 |  |
-| đến | to arrive, to come; to (a place) | 0.67 | 0.50 | 0.50 |  | 1.00 | 0.50 |  | marks 1 |  |
-| mấy | how many (a small number); a few | 0.67 | 0.50 | 0.50 |  | 1.00 | 0.50 | 0.50 | marks 2 |  |
+| người | a person; people | 0.67 | 0.00 | 0.75 |  | 0.50 | 0.00 |  | wrong 2 |  |
 | lăm | five, after mười or mươi (mười lăm = 15) | 0.75 | 0.33 | 0.75 | 0.00 |  | 0.50 |  | marks 2 |  |
 | một | one | 0.75 | 0.62 | 0.75 | 1.00 |  | 0.50 |  | marks 3 |  |
 | được | OK, all right; can be done | 0.75 | 0.00 | 0.75 | 0.00 |  | 0.00 |  | wrong 1 |  |
@@ -60,7 +55,9 @@ Built by `scripts/ingest.py` from `learner/results/`. Do not edit by hand.
 | có | to have; yes (I have, there is) | 0.75 | 0.75 | 0.75 | 1.00 |  | 0.50 |  | tone 1 |  |
 | rồi | already; done | 0.75 | 0.25 | 0.75 | 0.00 |  | 0.50 |  | marks 1 |  |
 | đợi | to wait | 0.75 | 0.75 | 0.75 | 1.00 |  | 0.50 |  | marks 1 |  |
-| vé | a ticket | 0.75 | 0.75 | 1.00 | 1.00 | 0.00 | 0.50 |  | tone 1 |  |
+| thôi | that's enough, OK then; only (at the end) | 0.75 | 0.33 | 1.00 |  | 0.00 | 0.33 |  | marks 2, wrong 1 |  |
+| đến | to arrive, to come; to (a place) | 0.75 | 0.50 | 0.50 |  | 1.00 | 0.50 |  | marks 1 |  |
+| mấy | how many (a small number); a few | 0.75 | 0.50 | 0.50 |  | 1.00 | 0.50 | 0.50 | marks 2 |  |
 | hai | two | 0.80 | 1.00 | 0.75 |  | 1.00 | 1.00 | 1.00 |  |  |
 | chú | uncle; you (to a man a bit younger than your parents) | 0.80 | 0.30 | 0.80 | 0.00 |  | 0.25 | 0.50 | wrong 1, tone 3 |  |
 | hết | in total (of a bill); also: used up, sold out | 0.80 | 0.33 | 0.80 | 0.00 |  | 0.50 | 0.50 | marks 2 |  |
@@ -71,7 +68,8 @@ Built by `scripts/ingest.py` from `learner/results/`. Do not edit by hand.
 | hồ | a lake | 0.80 | 0.50 | 0.75 |  | 1.00 | 0.50 | 0.50 | marks 3 |  |
 | hiểu | to understand | 0.80 | 0.25 | 0.67 | 0.00 | 1.00 | 0.50 |  | marks 1 |  |
 | về | to go home, to go back | 0.80 | 0.75 | 1.00 | 1.00 | 0.50 | 0.50 |  | marks 1 |  |
-| xuống | to get off, to go down | 0.80 | 0.50 | 1.00 |  | 0.50 | 0.50 |  | marks 1 |  |
+| vé | a ticket | 0.80 | 0.75 | 1.00 | 1.00 | 0.50 | 0.50 |  | tone 1 |  |
+| bò | beef; cow | 0.83 | 0.58 | 0.83 | 1.00 | 0.75 | 0.50 | 0.50 | wrong 1, tone 3 |  |
 | triệu | million | 0.83 | 0.50 | 0.75 | 1.00 | 1.00 | 0.38 | 0.50 | wrong 1, marks 6 |  |
 | linh | zero (for an empty tens place, as in 105) | 0.83 | 1.00 | 0.83 | 0.00 |  | 1.00 | 1.00 |  |  |
 | rưỡi | and a half (after a unit) | 0.83 | 0.00 | 0.83 |  | 1.00 | 0.00 | 0.00 | wrong 2 |  |
@@ -81,6 +79,7 @@ Built by `scripts/ingest.py` from `learner/results/`. Do not edit by hand.
 | năm | five (also: year) | 0.83 | 0.42 | 0.86 | 0.00 |  | 0.50 | 0.50 | marks 5 |  |
 | sáu | six | 0.83 | 0.50 | 0.86 | 1.00 | 1.00 | 0.50 | 0.25 | tone 4, wrong 1 |  |
 | tên | name | 0.83 | 0.42 | 0.78 |  | 0.00 | 0.38 | 0.50 | wrong 2, marks 5 |  |
+| ông | grandfather; you (to an old man) | 0.83 | 0.33 | 0.75 |  | 0.80 | 0.42 | 0.00 | marks 5, wrong 2 |  |
 | mua | to buy | 0.83 | 1.00 | 0.80 |  | 1.00 | 1.00 | 1.00 |  |  |
 | bớt | to take some off (a price); to reduce | 0.83 | 0.40 | 0.64 | 1.00 |  | 0.17 | 0.50 | wrong 2, marks 2 |  |
 | đũa | chopsticks | 0.83 | 0.50 | 0.83 | 0.00 |  | 0.50 | 0.50 | marks 6 |  |
@@ -89,21 +88,21 @@ Built by `scripts/ingest.py` from `learner/results/`. Do not edit by hand.
 | lấy | to take; I'll have (at a stall or at the table) | 0.83 | 0.42 | 0.88 | 1.00 | 1.00 | 0.25 | 0.38 | wrong 3, marks 5 |  |
 | biết | to know (a fact, or how to do something) | 0.83 | 0.33 | 0.67 | 1.00 |  | 0.00 |  | wrong 2 |  |
 | xin lỗi | sorry; excuse me | 0.83 | 0.25 | 0.80 |  | 1.00 | 0.25 |  | sound 2, marks 2 |  |
-| rét | cold (of the weather, and how you feel in it) | 0.83 | 0.40 | 0.83 | 1.00 | 1.00 | 0.25 |  | tone 2, wrong 2 |  |
 | xem | to watch; to look at | 0.83 | 1.00 | 1.00 |  | 0.00 | 1.00 | 1.00 |  |  |
 | chợ | a market | 0.83 | 0.40 | 0.83 | 0.00 |  | 0.50 | 0.50 | marks 4 |  |
 | đường | sugar (also: road) | 0.83 | 0.50 | 0.80 |  | 1.00 | 0.50 | 0.50 | marks 4 |  |
 | lạnh | cold (of drinks and food; also of the weather) | 0.83 | 0.38 | 0.80 | 0.00 | 1.00 | 0.50 | 0.50 | tone 3 |  |
 | điện thoại | phone | 0.83 | 0.25 | 0.67 |  | 1.00 | 0.17 | 0.50 | wrong 2, marks 2 |  |
 | giờ | o'clock; hour | 0.83 | 0.25 | 0.50 |  | 1.00 | 0.33 | 0.00 | marks 2, sound 1, wrong 1 |  |
-| này | this (right here) | 0.83 | 0.50 | 1.00 | 1.00 | 0.00 | 0.50 | 0.00 | tone 2, wrong 1 |  |
+| này | this (right here) | 0.83 | 0.50 | 1.00 | 1.00 | 0.50 | 0.50 | 0.00 | tone 2, wrong 1 |  |
 | nói | to speak, to say | 0.83 | 0.67 | 0.57 | 1.00 | 1.00 | 0.50 |  | tone 2 |  |
 | ngồi | to sit | 0.83 | 0.67 | 0.71 | 1.00 | 1.00 | 0.50 |  | marks 2 |  |
 | vào | to come in, to go in | 0.83 | 0.50 | 0.67 |  | 1.00 | 0.50 |  | tone 1 |  |
 | món | a dish (of food) | 0.83 | 0.33 | 0.75 | 0.00 | 1.00 | 0.50 |  | tone 2 |  |
-| tuổi | age, years old; the animal of your birth year | 0.83 | 0.25 | 0.88 | 1.00 |  | 0.33 | 0.17 | marks 3, wrong 3 |  |
+| tuổi | age, years old; the animal of your birth year | 0.83 | 0.25 | 0.89 | 1.00 |  | 0.33 | 0.25 | marks 4, wrong 3 |  |
+| xuống | to get off, to go down | 0.83 | 0.50 | 1.00 |  | 0.67 | 0.50 |  | marks 1 |  |
 | dậy | to get up, to wake up | 0.83 | 0.00 | 0.75 |  | 1.00 | 0.00 | 0.00 | wrong 2 |  |
-| nghe | to hear, to listen | 0.83 | 0.50 | 1.00 |  | 0.75 | 1.00 | 0.00 | wrong 1 |  |
+| nghe | to hear, to listen | 0.83 | 0.50 | 1.00 |  | 0.80 | 1.00 | 0.00 | wrong 1 |  |
 | chỉ | only, just | 0.83 | 0.50 | 1.00 |  | 0.67 | 0.50 | 0.50 | tone 4 |  |
 | gà | chicken | 1.00 | 0.33 | 0.86 | 1.00 |  | 0.36 | 0.10 | wrong 8, tone 2 |  |
 | cá | fish | 1.00 | 0.60 | 1.00 | 1.00 |  | 0.50 | 0.50 | tone 4 |  |
@@ -144,6 +143,7 @@ Built by `scripts/ingest.py` from `learner/results/`. Do not edit by hand.
 | tư | four, after the tens from 20 up | 1.00 | 0.33 | 1.00 | 0.00 | 1.00 | 0.25 | 0.50 | marks 4, wrong 1 |  |
 | hàng | wares, goods; a shop or stall that sells them | 1.00 | 0.38 | 1.00 | 0.00 | 1.00 | 0.50 | 0.50 | tone 3 |  |
 | trứng | egg | 1.00 | 0.50 | 1.00 |  | 1.00 | 0.50 |  | marks 2 |  |
+| rét | cold (of the weather, and how you feel in it) | 1.00 | 0.40 | 0.83 | 1.00 | 1.00 | 0.25 |  | tone 2, wrong 2 |  |
 | ngủ | to sleep | 1.00 | 0.50 | 1.00 |  | 1.00 | 0.50 |  | tone 2 |  |
 | quán | a small eatery, café or bar | 1.00 | 0.67 | 1.00 | 1.00 | 1.00 | 0.50 | 0.50 | tone 2 |  |
 | nhà | house; home | 1.00 | 0.50 | 1.00 |  | 1.00 | 0.50 | 0.50 | tone 2 |  |
@@ -152,14 +152,14 @@ Built by `scripts/ingest.py` from `learner/results/`. Do not edit by hand.
 | ít | a little; few | 1.00 | 0.50 | 1.00 |  | 1.00 | 0.50 |  | tone 2 |  |
 | bia | beer | 1.00 | 0.75 | 1.00 | 0.00 |  | 1.00 |  |  |  |
 | hôm nay | today | 1.00 | 0.33 | 1.00 |  | 1.00 | 0.00 | 0.50 | wrong 1, marks 2 |  |
-| ngày mai | tomorrow | 1.00 | 0.10 | 0.86 |  | 1.00 | 0.17 | 0.00 | wrong 4, tone 1 |  |
+| ngày mai | tomorrow | 1.00 | 0.10 | 0.88 |  | 1.00 | 0.17 | 0.00 | wrong 4, tone 1 |  |
 | gì | what | 1.00 | 0.50 | 1.00 |  | 1.00 | 0.50 |  | tone 1 |  |
 | mình | I, me (with friends); oneself | 1.00 | 0.75 | 1.00 | 1.00 |  | 0.50 |  | tone 1 |  |
 | làm | to do; to work | 1.00 | 0.75 | 1.00 | 1.00 |  | 0.50 |  | tone 1 |  |
 | là | to be (is, am, are, with a name or a thing) | 1.00 | 0.25 | 1.00 |  | 1.00 | 0.25 | 0.25 | wrong 2, tone 2 |  |
 | thích | to like | 1.00 | 0.00 | 1.00 |  | 1.00 | 0.00 | 0.00 | wrong 4 |  |
 | đây | here; this (pointing) | 1.00 | 0.00 | 1.00 | 0.00 | 1.00 | 0.00 |  | wrong 1 |  |
-| cần | to need | 1.00 | 0.25 | 0.78 | 1.00 | 1.00 | 0.12 | 0.00 | wrong 6, marks 1 |  |
+| cần | to need | 1.00 | 0.33 | 0.80 | 1.00 | 1.00 | 0.20 | 0.00 | wrong 6, marks 2 |  |
 | đang | (doing it) right now, -ing | 1.00 | 0.25 | 1.00 | 0.00 |  | 0.50 |  | marks 1 |  |
 | ai | who | 1.00 | 0.50 | 1.00 | 0.00 |  | 1.00 |  |  |  |
 | nào | which | 1.00 | 0.33 | 0.56 | 1.00 | 1.00 | 0.00 |  | wrong 2 |  |
@@ -212,27 +212,27 @@ Struggle score combines failed first tries, slow answers, hints, replays and rev
 |---|---|---|---|
 | say | 17 | 35% | 22.1 |
 | spell | 129 | 60% | 2.4 |
-| type | 361 | 62% | 4.0 |
-| type (tiles) | 206 | 64% | 5.2 |
-| situation | 218 | 67% | 11.5 |
-| type (from hearing) | 170 | 69% | 3.5 |
-| dialogue | 35 | 77% | 23.5 |
-| listen | 1221 | 84% | 3.2 |
-| reverse | 183 | 87% | 7.8 |
-| speed | 465 | 87% | 2.7 |
+| type | 364 | 62% | 4.0 |
+| type (tiles) | 208 | 63% | 5.2 |
+| situation | 223 | 68% | 11.4 |
+| type (from hearing) | 171 | 69% | 3.5 |
+| dialogue | 36 | 75% | 24.9 |
+| listen | 1233 | 84% | 3.2 |
+| speed | 475 | 87% | 2.7 |
+| reverse | 195 | 88% | 7.8 |
 
-Time spent (all finished sessions): words 19.0 min, drills 194.4 min, reallife 82.5 min, rush 23.7 min, article 31.6 min, warmup 0.4 min, conversation 20.4 min; long pauses (over a minute): 46
+Time spent (all finished sessions): words 19.0 min, drills 217.1 min, reallife 83.7 min, rush 24.3 min, article 31.9 min, warmup 0.4 min, conversation 20.8 min; long pauses (over a minute): 48
 
 ## Typing patterns (scripts/typing_patterns.py)
 
-- First-try typed answers: 508; typed with no tone marks at all: 327 (64%)
-- Tones left out, by tone: sắc (85), huyền (64), nặng (38), hỏi (27), ngã (12)
+- First-try typed answers: 512; typed with no tone marks at all: 329 (64%)
+- Tones left out, by tone: sắc (85), huyền (65), nặng (38), hỏi (28), ngã (12)
 - Tones typed wrong: ngang typed as huyền (3), hỏi typed as huyền (1), ngã typed as huyền (1)
-- Vowel marks left out: ô typed as o (52), ơ typed as o (33), đ typed as d (32), ê typed as e (26), â typed as a (26), ư typed as u (21), ă typed as a (16), ô typed as ơ (1)
+- Vowel marks left out: ô typed as o (54), ơ typed as o (33), đ typed as d (32), â typed as a (27), ê typed as e (26), ư typed as u (21), ă typed as a (16), ô typed as ơ (1)
 - Sounds spelled as other sounds (first consonant): g typed as c (8), nh typed as ngh (5), qu typed as c (4), th typed as t (4), ngh typed as n (3), ngh typed as tr (2), b typed as d (2), nh typed as n (2)
 - Sounds spelled as other sounds (vowel and ending): ân typed as anh (12), uôi typed as oi (6), iêu typed as iu (4), ai typed as ay (4), an typed as at (3), ao typed as au (3), ăm typed as ien (2), ên typed as ien (2)
 - Spell it, wrong form picked: ngon -> ngọn (1), phở -> phờ (1), cơm -> cốm (1), đồng -> đông (1), lăm -> lắm (1), mươi -> mười (1), trăm -> trắm (1), linh -> lính (1)
-- Tone pick after typing the right letters (a tap, no keyboard): 26 right of 66
+- Tone pick after typing the right letters (a tap, no keyboard): 28 right of 69
 - Typed two or more times, letters never right: biết, dậy, giá, người, nào, nóng, rưỡi, thích, trăm
 
 ## Tone and spelling confusions (heard -> picked)
@@ -302,6 +302,7 @@ Time spent (all finished sessions): words 19.0 min, drills 194.4 min, reallife 8
 
 ## Feedback, newest first
 
+- 2026-12-23 lesson lesson-40: difficulty Just right, fun OK, article OK; wants next "I think i should start learning some new words again"; note "I want something more fun to do"
 - 2026-12-21 lesson lesson-39: difficulty Just right, fun OK, article Interesting; hardest cần, sao, nào, ngồi, tuổi, dậy, nhỏ
 - 2026-12-21 lesson lesson-38: difficulty Just right, fun OK, article Interesting; hardest ngày mai, thử, thôi, tìm, người
 - 2026-12-19 lesson lesson-37: difficulty Just right, fun Good, article OK; hardest khách sạn, đến, mấy, bò, ông; note "The new voice needs to be slightly louder and slightly slower"
@@ -311,7 +312,6 @@ Time spent (all finished sessions): words 19.0 min, drills 194.4 min, reallife 8
 - 2026-12-17 lesson lesson-34: difficulty Just right, fun OK, article OK; hardest tìm
 - 2026-12-13 lesson lesson-33: difficulty Just right, fun Good, article Interesting; hardest tuổi, trả, tờ, muộn, tìm, chỉ, sao; note "I think the mixups always bring the same ones i already know like need and soup. Can you check to bring things up that i dont know"
 - 2026-12-12 lesson lesson-32: difficulty n/a, fun Fun, article Interesting; hardest người, cần, nào; note "I like the differnet interactions, keep adding more"
-- 2026-12-12 lesson lesson-31: difficulty n/a, fun OK, article Skipped it; hardest cân, tuổi, giá, trả, tờ, dậy, ngồi, nghe, uống, hàng
 
 ## Questions the learner asked, newest first
 
@@ -343,6 +343,8 @@ What the learner said to the editors out loud. Treat requests and complaints as 
 ## Notes from the learner outside the app
 
 Things the learner said in conversation, newest first. Add to this file whenever the learner gives feedback outside the app.
+
+- 2026-12-23 (issue 40) “I think i should start learning some new words again” and “I want something more fun to do”. Difficulty Just right, fun OK, story OK. Resume new words when the review queue permits.
 
 - 2026-12-20 (all issues, including reviews and journeys) Open with a researched magazine article about Vietnam. Use issues 7, 12 and 29 for pacing. Answer a fresh question through concrete discoveries and tie the practice to the story. Keep directions out of the article. Draw and register an original ink-and-paper SVG cover scene for each issue. Check the archive for duplicates, inspect the mobile cover and read the article through before publishing.
 

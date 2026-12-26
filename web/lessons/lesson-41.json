@@ -1,0 +1,517 @@
+{
+  "id": "lesson-41",
+  "number": 41,
+  "title": "The bridge in the hat",
+  "vi": "Cái nào rẻ hơn?",
+  "theme": "A surprise for Bà at a Hà Nội market",
+  "intro": "Two friends, one 100,000 đồng note and a gift for Bà. The hat has to fit, and somewhere in the leaves there has to be a bridge.",
+  "reviewOnly": true,
+  "journey": true,
+  "cover": {
+    "picture": {
+      "kind": "scene",
+      "name": "poemHat"
+    }
+  },
+  "feature": {
+    "kicker": "Huế · The hat makers of Tây Hồ",
+    "title": "How did a bridge get inside a hat?",
+    "dek": "A view of Huế that fits under one arm, with room for a favourite line of verse.",
+    "intro": "In the shade, a conical hat from Huế looks like a plain sweep of pale leaves. Then the hat tips towards the sun and the arches of Trường Tiền Bridge come into view. Where could a hat maker hide a whole river crossing?",
+    "beats": [
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "hatFrame"
+        },
+        "text": "In Tây Hồ village, by the Như Ý River, the hat maker takes a sharp blade to a length of bamboo. The strips curl into sixteen hoops. Even the leaves get ironed, over and over, until they lie flat enough to cover the hoops in a skin as thin as possible."
+      },
+      {
+        "beforeTurn": 2,
+        "picture": {
+          "kind": "icon",
+          "name": "hatLight"
+        },
+        "text": "For a hat this thin, there’s a surprising amount of space inside. In the 1960s, according to Vietnam’s tourism authority, a Tây Hồ craftsman named Bùi Quang Bặc slipped a few lines of verse between two layers of leaves. Customers came to the village with favourite lines of their own."
+      },
+      {
+        "beforeTurn": 5,
+        "picture": {
+          "kind": "icon",
+          "name": "hatLight"
+        },
+        "text": "Poetry gave the hat its name, nón bài thơ. The same space between the leaves can hold a little boat on the Hương River, a pagoda or the bridge, all cut out of paper. Sunlight passes through the fine leaves and picks out the shapes, so the very thing the hat keeps off your face brings the bridge into view."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vietnam National Authority of Tourism · The poem hats of Tây Hồ",
+        "url": "https://vietnamtourism.vn/index.php/tourism/items/486/"
+      },
+      {
+        "title": "Huế Department of Tourism · Cutting the paper designs",
+        "url": "https://huetourism.gov.vn/ky-cong-lam-non-bai-tho/?pid=MjMyMzR8Y3NkbGRs0"
+      },
+      {
+        "title": "Việt Nam News via VietNamNet · Huế’s hat makers",
+        "url": "https://vietnamnet.vn/en/hues-headwear-showcases-local-charm-E185471.html"
+      },
+      {
+        "title": "Asian conical hat · Vietnam",
+        "url": "https://en.wikipedia.org/wiki/Asian_conical_hat#Vietnam"
+      }
+    ]
+  },
+  "words": [],
+  "mixups": [
+    [
+      "nghe",
+      "người"
+    ],
+    [
+      "khách sạn",
+      "cần"
+    ]
+  ],
+  "combos": [],
+  "grammar": {
+    "title": "Asking for a yes",
+    "text": "Say what you want to try, then add được không? Keep the two words together. They work after an offer too.",
+    "examples": [
+      {
+        "vi": "Thử được không?",
+        "en": "Can I try it on?"
+      },
+      {
+        "vi": "Trăm hai được không?",
+        "en": "Would you take 120,000?"
+      }
+    ]
+  },
+  "situations": [
+    {
+      "chain": "The bridge in the hat",
+      "skill": "search",
+      "who": "A voice message in Hà Nội",
+      "vi": "Rẽ trái, rồi rẽ phải.",
+      "en": "Turn left, then right.",
+      "ask": "Your friend has spotted a gift for Bà. Start at the dot facing up. Where do you meet?",
+      "hint": "After rẽ trái you’re facing left. Your right hand now points up the map.",
+      "map": {
+        "streets": [
+          [
+            [
+              50,
+              76
+            ],
+            [
+              50,
+              50
+            ]
+          ],
+          [
+            [
+              26,
+              50
+            ],
+            [
+              74,
+              50
+            ]
+          ],
+          [
+            [
+              26,
+              70
+            ],
+            [
+              26,
+              12
+            ]
+          ],
+          [
+            [
+              74,
+              50
+            ],
+            [
+              74,
+              12
+            ]
+          ]
+        ],
+        "places": [
+          {
+            "vi": "chợ",
+            "at": [
+              26,
+              12
+            ],
+            "picture": {
+              "kind": "icon",
+              "name": "stall"
+            }
+          },
+          {
+            "vi": "quán",
+            "at": [
+              26,
+              70
+            ],
+            "picture": {
+              "kind": "icon",
+              "name": "eatery"
+            }
+          },
+          {
+            "vi": "khách sạn",
+            "at": [
+              74,
+              12
+            ],
+            "picture": {
+              "kind": "icon",
+              "name": "hotel"
+            }
+          }
+        ],
+        "route": [
+          [
+            50,
+            76
+          ],
+          [
+            50,
+            50
+          ],
+          [
+            26,
+            50
+          ],
+          [
+            26,
+            12
+          ]
+        ]
+      },
+      "options": [
+        "quán",
+        "khách sạn",
+        "chợ"
+      ],
+      "answer": "chợ",
+      "replies": {
+        "quán": {
+          "who": "Friend",
+          "vi": "Đợi mình ở chợ nhé!",
+          "en": "Wait for me at the market!"
+        },
+        "khách sạn": {
+          "who": "Friend",
+          "vi": "Ở chợ, không phải khách sạn!",
+          "en": "At the market, not the hotel!"
+        },
+        "chợ": {
+          "who": "Friend",
+          "vi": "Mình đây!",
+          "en": "Over here!"
+        }
+      }
+    },
+    {
+      "chain": "The bridge in the hat",
+      "skill": "price",
+      "picture": {
+        "kind": "icon",
+        "name": "hatLight"
+      },
+      "who": "Two hats with a bridge",
+      "vi": "Trăm rưỡi.",
+      "en": "150,000 đồng.",
+      "ask": "You have 100,000₫ between you. Can you afford the first hat? Take it if you can. Otherwise ask which is cheaper.",
+      "hint": "Rưỡi adds half of the unit before it. Rẻ hơn means cheaper.",
+      "note": "Trăm rưỡi means 150. Here the seller is counting thousands, so that’s 150,000₫.",
+      "options": [
+        "Cái này!",
+        "Cái nào rẻ hơn?",
+        "Về nhà."
+      ],
+      "answer": "Cái nào rẻ hơn?",
+      "replies": {
+        "Cái này!": {
+          "who": "Friend, quietly reminding you of the limit",
+          "vi": "Một trăm thôi.",
+          "en": "We’ve only got a hundred thousand."
+        },
+        "Cái nào rẻ hơn?": {
+          "who": "Seller",
+          "vi": "Đây này!",
+          "en": "This one here!"
+        },
+        "Về nhà.": {
+          "who": "Friend",
+          "vi": "Đợi mình!",
+          "en": "Wait for me!"
+        }
+      }
+    },
+    {
+      "chain": "The bridge in the hat",
+      "skill": "price",
+      "picture": {
+        "kind": "icon",
+        "name": "hatFrame"
+      },
+      "who": "Under the next brim",
+      "vi": "Tám mươi nghìn.",
+      "en": "80,000 đồng.",
+      "ask": "A second bridge! Enter the price of this hat in digits.",
+      "hint": "Mươi counts tens. Nghìn turns the number into thousands.",
+      "digits": "80000",
+      "note": "Tám mươi is eight tens. Nghìn means thousand."
+    },
+    {
+      "chain": "The bridge in the hat",
+      "skill": "request",
+      "picture": {
+        "kind": "icon",
+        "name": "try"
+      },
+      "who": "The fitting",
+      "vi": "Thử được không?",
+      "en": "Can I try it on?",
+      "ask": "You and Bà wear the same size. Ask permission before you put on the second hat.",
+      "hint": "Find the hook above ử in thử. Keep được and không together after it.",
+      "say": "Can I try it on?",
+      "accept": [
+        "Thử được không?",
+        "Cho thử được không?",
+        "Thử được không ạ?",
+        "Mình thử được không?",
+        "Cho mình thử được không?",
+        "Cho em thử được không?",
+        "Cho em thử được không ạ?",
+        "Cho tôi thử được không?",
+        "Cho cháu thử được không ạ?"
+      ],
+      "reply": {
+        "who": "Seller",
+        "vi": "Thử đi!",
+        "en": "Go ahead!"
+      },
+      "replyMissed": {
+        "who": "Seller",
+        "vi": "Thử gì?",
+        "en": "Try what?"
+      },
+      "note": "Thử is the action. Được không? asks if it’s OK."
+    },
+    {
+      "chain": "The bridge in the hat",
+      "skill": "money",
+      "picture": {
+        "kind": "icon",
+        "name": "friend"
+      },
+      "who": "A perfect fit",
+      "vi": "hai mươi",
+      "en": "20,000 đồng",
+      "ask": "You paid 100,000₫ for the 80,000₫ hat. Tell your friend how much change you’re due.",
+      "hint": "Two tens. Your friend already knows you’re counting thousands.",
+      "say": "20.000₫",
+      "accept": [
+        "hai mươi",
+        "hai mươi nghìn",
+        "Hai chục.",
+        "Hai chục nghìn.",
+        "Hai mươi nghìn ạ."
+      ],
+      "reply": {
+        "who": "Friend",
+        "vi": "Đúng rồi!",
+        "en": "That’s right!"
+      },
+      "replyMissed": {
+        "who": "Friend",
+        "vi": "Bao nhiêu cơ?",
+        "en": "How much was that?"
+      }
+    },
+    {
+      "chain": "The bridge in the hat",
+      "skill": "money",
+      "picture": {
+        "kind": "icon",
+        "name": "lookFor"
+      },
+      "who": "One share each",
+      "vi": "Tìm hai tờ mười nghìn nhé!",
+      "en": "Find two 10,000 đồng notes, please.",
+      "ask": "You’ve tucked the change in with the other notes in your shared purse. Find the exact notes your friend asks for and split the change.",
+      "hint": "Tìm means look for. Count the notes on your fingers up to tờ. Listen for the value after it.",
+      "tray": {
+        "action": "Split the change",
+        "items": [
+          {
+            "vi": "tờ năm nghìn",
+            "label": "5.000₫",
+            "picture": {
+              "kind": "note",
+              "label": "5.000"
+            }
+          },
+          {
+            "vi": "tờ mười nghìn",
+            "label": "10.000₫",
+            "picture": {
+              "kind": "note",
+              "label": "10.000"
+            }
+          },
+          {
+            "vi": "tờ hai mươi nghìn",
+            "label": "20.000₫",
+            "picture": {
+              "kind": "note",
+              "label": "20.000"
+            }
+          }
+        ],
+        "answer": {
+          "tờ mười nghìn": 2
+        }
+      },
+      "reply": {
+        "who": "Friend",
+        "vi": "Đúng rồi!",
+        "en": "That’s right!"
+      },
+      "replyMissed": {
+        "who": "Friend",
+        "vi": "Hai tờ, mười nghìn một tờ.",
+        "en": "Two notes, 10,000 each."
+      },
+      "note": "Hai tờ gives each of you one note. Mười nghìn is the value printed on each."
+    },
+    {
+      "chain": "The bridge in the hat",
+      "skill": "price",
+      "picture": {
+        "kind": "icon",
+        "name": "coldDrink"
+      },
+      "who": "A stop on the way home",
+      "vi": "Trà đá bốn nghìn.",
+      "en": "Iced tea is 4,000 đồng a glass.",
+      "ask": "You have your own 10,000₫ share. How many glasses can you buy with it at most?",
+      "hint": "Listen for a single number before nghìn. Can you cover a drink for your friend too?",
+      "note": "A single digit before nghìn counts thousands. At 4,000₫ each, two glasses leave 2,000₫. At 40,000₫ you’d hear bốn mươi nghìn.",
+      "options": [
+        "None",
+        "One",
+        "Two",
+        "Three"
+      ],
+      "answer": "Two",
+      "replies": {
+        "None": {
+          "who": "Friend",
+          "vi": "Mình có tiền!",
+          "en": "I’ve got money!"
+        },
+        "One": {
+          "who": "Friend",
+          "vi": "Mình trả!",
+          "en": "I’ll pay!"
+        },
+        "Two": {
+          "who": "Friend",
+          "vi": "Được! Hai trà đá.",
+          "en": "Great! Two iced teas."
+        },
+        "Three": {
+          "who": "Friend",
+          "vi": "Mấy người?",
+          "en": "How many people?"
+        }
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "Outside Bà’s gate, the bridge has vanished",
+      "setting": "street",
+      "picture": {
+        "kind": "icon",
+        "name": "hatLight"
+      },
+      "lines": [
+        {
+          "who": "Friend",
+          "vi": "Thử được không?",
+          "en": "Can I try it on?"
+        },
+        {
+          "who": "You",
+          "vi": "Thử đi!",
+          "en": "Go ahead!",
+          "you": true
+        },
+        {
+          "who": "Friend",
+          "vi": "Đâu? Không thấy!",
+          "en": "Where? I can’t see it!"
+        },
+        {
+          "who": "You",
+          "vi": "Đây này!",
+          "en": "Right here!",
+          "you": true
+        },
+        {
+          "who": "Friend",
+          "vi": "Đẹp không?",
+          "en": "Is it pretty?"
+        }
+      ],
+      "check": {
+        "ask": "You tip the brim into the sun. The whole bridge appears. Tell your friend how beautiful it is.",
+        "hint": "Đẹp means beautiful. Add quá for emphasis.",
+        "options": [
+          "To quá!",
+          "Đẹp quá!",
+          "Đói quá!"
+        ],
+        "answer": "Đẹp quá!",
+        "replies": {
+          "To quá!": {
+            "who": "Friend",
+            "vi": "Thử đi!",
+            "en": "Try it on!"
+          },
+          "Đẹp quá!": {
+            "who": "Friend",
+            "vi": "Đẹp nhỉ!",
+            "en": "Lovely, isn’t it!"
+          },
+          "Đói quá!": {
+            "who": "Friend",
+            "vi": "Đi ăn phở không?",
+            "en": "Shall we go for phở?"
+          }
+        }
+      }
+    }
+  ],
+  "challenge": {
+    "title": "At a stall",
+    "text": "Point to something you’d like to try on and ask “Thử được không?” (Can I try it on?). Wait for the reply. If you hear “Thử đi!” (Go ahead!), try it on and tell the seller what you think."
+  },
+  "stamp": {
+    "label": "Huế",
+    "picture": {
+      "kind": "icon",
+      "name": "hatLight"
+    }
+  }
+}

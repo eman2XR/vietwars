@@ -1,27 +1,25 @@
 {
-  "updated": "2026-12-22",
-  "reviewedAt": "2026-12-18",
+  "updated": "2026-12-26",
+  "reviewedAt": "2026-12-26",
   "nextLessonPlan": {
-    "number": 40,
-    "title": "The cat at the wedding",
+    "number": 41,
+    "title": "The bridge in the hat",
     "reviewOnly": true,
     "focus": [
-      "dậy",
-      "nhỏ",
-      "tuổi",
-      "ngồi",
-      "sao",
-      "nào",
+      "nghe",
+      "người",
+      "khách sạn",
       "cần",
+      "tìm",
       "thử",
       "được",
       "tờ",
-      "lăm"
+      "giá"
     ],
-    "goal": "Ask for a turn at the printing block, negotiate for two cards and find the requested notes.",
+    "goal": "Follow a friend’s directions, find a poem hat for Bà within budget and split the change.",
     "status": "active",
-    "lesson": "lesson-40",
-    "reassessAfter": "Check both questions for the final không, the count alone and the exact payment. Separate recognition of 15,000 from entry of 50,000. Recount the due words before resuming the ladder."
+    "lesson": "lesson-41",
+    "reassessAfter": "Check the whole request, exact notes, dialogue reaction and fun rating. Resume new words as soon as the review queue permits."
   },
   "goal": "Basic conversation at a dinner table (a meal with a Hà Nội family or friends) and understanding basic street talk (sellers, waiters, drivers, neighbours) in Northern Vietnamese. Vocabulary keeps growing, and from issue 6 every issue also teaches one sentence frame and one short dialogue built from known words, alternating between the table and the street (the learner set this goal on 2026-11-22; see docs/PEDAGOGY.md, Conversation).",
   "phases": [
@@ -491,9 +489,16 @@
     {
       "id": "review-40",
       "title": "The cat at the wedding",
-      "status": "active",
+      "status": "done",
       "lesson": "lesson-40",
       "notes": "Follow the wedding gifts in a Đông Hồ print. Review listening pairs and try … được không? at lunch, at the print table and while haggling."
+    },
+    {
+      "id": "review-41",
+      "title": "The bridge in the hat",
+      "status": "active",
+      "lesson": "lesson-41",
+      "notes": "Follow Trường Tiền Bridge into the leaves of a Huế poem hat. Return to the map, ask permission to try on a hat and share the change on the way home."
     },
     {
       "id": "weather",
