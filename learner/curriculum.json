@@ -1,25 +1,27 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "reviewedAt": "2026-12-26",
   "nextLessonPlan": {
-    "number": 41,
-    "title": "The bridge in the hat",
+    "number": 42,
+    "title": "A thousand flowers for tea",
     "reviewOnly": true,
     "focus": [
-      "nghe",
-      "người",
-      "khách sạn",
-      "cần",
-      "tìm",
+      "ngày mai",
+      "mấy",
+      "giờ",
+      "nóng",
       "thử",
-      "được",
+      "trả",
       "tờ",
-      "giá"
+      "đến",
+      "lạnh",
+      "vé",
+      "xuống"
     ],
-    "goal": "Follow a friend’s directions, find a poem hat for Bà within budget and split the change.",
+    "goal": "Arrange a morning by West Lake, reset the meeting time and pay two breakfast sellers with the requested notes.",
     "status": "active",
-    "lesson": "lesson-41",
-    "reassessAfter": "Check the whole request, exact notes, dialogue reaction and fun rating. Resume new words as soon as the review queue permits."
+    "lesson": "lesson-42",
+    "reassessAfter": "Prioritise the renewed request for new words as soon as the queue permits. Check the count and the exact payment separately, the iced tea price, the table question and the next unaided spelling of ngày mai."
   },
   "goal": "Basic conversation at a dinner table (a meal with a Hà Nội family or friends) and understanding basic street talk (sellers, waiters, drivers, neighbours) in Northern Vietnamese. Vocabulary keeps growing, and from issue 6 every issue also teaches one sentence frame and one short dialogue built from known words, alternating between the table and the street (the learner set this goal on 2026-11-22; see docs/PEDAGOGY.md, Conversation).",
   "phases": [
@@ -496,9 +498,16 @@
     {
       "id": "review-41",
       "title": "The bridge in the hat",
-      "status": "active",
+      "status": "done",
       "lesson": "lesson-41",
       "notes": "Follow Trường Tiền Bridge into the leaves of a Huế poem hat. Return to the map, ask permission to try on a hat and share the change on the way home."
+    },
+    {
+      "id": "review-42",
+      "title": "A thousand flowers for tea",
+      "status": "active",
+      "lesson": "lesson-42",
+      "notes": "Follow the scent of West Lake lotuses into a pot of tea. Ask what time, reset the clock, count notes before paying and arrange another visit over tea."
     },
     {
       "id": "weather",

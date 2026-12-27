@@ -1,5 +1,7 @@
 Things the learner said in conversation, newest first. Add to this file whenever the learner gives feedback outside the app.
 
+- 2026-12-27 (issue 41) “Can you start introducing new words again”. Second request in a row. Keep this first in the queue when the review rule permits. Fun Good, difficulty Just right, story OK. Hardest was ngày mai, typed “ngay may”.
+
 - 2026-12-23 (issue 40) “I think i should start learning some new words again” and “I want something more fun to do”. Difficulty Just right, fun OK, story OK. Resume new words when the review queue permits.
 
 - 2026-12-20 (all issues, including reviews and journeys) Open with a researched magazine article about Vietnam. Use issues 7, 12 and 29 for pacing. Answer a fresh question through concrete discoveries and tie the practice to the story. Keep directions out of the article. Draw and register an original ink-and-paper SVG cover scene for each issue. Check the archive for duplicates, inspect the mobile cover and read the article through before publishing.

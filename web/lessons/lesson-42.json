@@ -1,0 +1,393 @@
+{
+  "id": "lesson-42",
+  "number": 42,
+  "title": "A thousand flowers for tea",
+  "vi": "Mấy giờ?",
+  "theme": "Breakfast by West Lake",
+  "intro": "A walk through the lotus ponds, two breakfast orders and a friend who changes the time.",
+  "reviewOnly": true,
+  "journey": true,
+  "journeyIntro": "Make a date for a walk, pick up breakfast and get back in time for tea. Replay any line or try a missed turn again.",
+  "cover": {
+    "picture": {
+      "kind": "scene",
+      "name": "lotusPond"
+    }
+  },
+  "feature": {
+    "kicker": "Hà Nội · West Lake",
+    "title": "Where did all the flowers go?",
+    "dek": "A kilo of green tea, a thousand lotuses and a family on Tô Ngọc Vân Street.",
+    "intro": "Lift the lid on a pot of West Lake lotus tea and the flowers are the first thing you smell. Down in the pot, the leaves are unfurling in the hot water. Where are the petals?",
+    "beats": [
+      {
+        "picture": {
+          "kind": "scene",
+          "name": "lotusPond"
+        },
+        "text": "At dawn in summer, pickers in Quảng Bá look for lotuses just beginning to open. The broad outer petals keep rain off the delicate centre, tea maker Nguyễn Thị Dần explained. At 100, she was still working alongside her daughter Ngô Thị Thân at number 33 Tô Ngọc Vân."
+      },
+      {
+        "beforeTurn": 3,
+        "picture": {
+          "kind": "icon",
+          "name": "lotusRice"
+        },
+        "text": "Once the petals come off, the race is on. For the best scent, the family aims to tease tiny grains from the stamens without crushing them and layer them with green tea from Thái Nguyên before ten in the morning. Tea makers call the grains “lotus rice”."
+      },
+      {
+        "beforeTurn": 5,
+        "picture": {
+          "kind": "icon",
+          "name": "lotusCup"
+        },
+        "text": "After drying the tea, the makers remove the spent grains and give the same leaves a fresh helping of lotus rice. Round after round, a kilo of tea can take more than a thousand flowers. The petals stayed behind at number 33, but the steam rising from the pot smells of freshly opened lotuses."
+      }
+    ],
+    "sources": [
+      {
+        "title": "VietNamNet · Picking the flowers and renewing the scent",
+        "url": "https://vietnamnet.vn/en/how-hanois-lotus-scented-tea-is-made-654323.html"
+      },
+      {
+        "title": "VOV2 · Nguyễn Thị Dần and Ngô Thị Thân at number 33",
+        "url": "https://vov2.vov.vn/nguoi-cao-tuoi/cu-ba-100-tuoi-niu-giu-thuc-uong-thanh-tao-truyen-thong-cua-nguoi-ha-noi-42993.vov2"
+      },
+      {
+        "title": "VTV · Layering tea and lotus rice",
+        "url": "https://vtv.vn/doi-song/dua-huong-sen-an-trong-vi-tra-ky-cong-va-tinh-te-20200614233827313.htm"
+      },
+      {
+        "title": "VietNamNet · Summer on the lotus ponds",
+        "url": "https://vietnamnet.vn/en/the-smell-of-summer-ho-tay-s-lotus-flower-ponds-2038766.html"
+      },
+      {
+        "title": "Vietnam Pictorial · Harvesting lotus rice in Quảng An",
+        "url": "https://vietnam.vnanet.vn/english/printlr/essence-of-hanoi-westlake-lotus-tea-412972.html"
+      },
+      {
+        "title": "Vietnamese lotus tea · West Lake tradition",
+        "url": "https://en.wikipedia.org/wiki/Vietnamese_lotus_tea"
+      }
+    ]
+  },
+  "words": [],
+  "mixups": [
+    [
+      "đến",
+      "lạnh"
+    ],
+    [
+      "vé",
+      "xuống"
+    ]
+  ],
+  "combos": [],
+  "grammar": {
+    "title": "From people to hours",
+    "text": "Use mấy to ask how many when you expect a small number. Mấy giờ? asks what time. Here you’re agreeing when to meet.",
+    "examples": [
+      {
+        "vi": "Mấy người?",
+        "en": "How many people?"
+      },
+      {
+        "vi": "Mấy giờ?",
+        "en": "What time?"
+      }
+    ]
+  },
+  "situations": [
+    {
+      "chain": "Breakfast by West Lake",
+      "skill": "plans",
+      "picture": {
+        "kind": "icon",
+        "name": "phone"
+      },
+      "who": "A friend calls about the lotus ponds",
+      "vi": "Ngày mai.",
+      "en": "Tomorrow.",
+      "ask": "You’re busy today. Suggest tomorrow for a walk by the ponds.",
+      "hint": "The first word ends in y. Picture the dot on the i in mai as the sun coming up.",
+      "say": "Tomorrow.",
+      "accept": [
+        "Ngày mai.",
+        "Mai.",
+        "Mai nhé!",
+        "Ngày mai nhé!",
+        "Ngày mai ạ."
+      ],
+      "reply": {
+        "who": "Friend",
+        "vi": "Được, ngày mai nhé!",
+        "en": "OK, tomorrow then!"
+      },
+      "replyMissed": {
+        "who": "Friend",
+        "vi": "Hôm nay à?",
+        "en": "Today?"
+      },
+      "note": "Write ngày mai with one y and one i. The y dips below the line in ngày. The sun comes up over the i in mai."
+    },
+    {
+      "chain": "Breakfast by West Lake",
+      "skill": "plans",
+      "picture": {
+        "kind": "icon",
+        "name": "clock"
+      },
+      "who": "Two early risers",
+      "vi": "Mấy giờ?",
+      "en": "What time?",
+      "ask": "You’ll meet by the water. Ask your friend to pick a time.",
+      "hint": "Start with mấy. Add the word for hours.",
+      "say": "What time?",
+      "accept": [
+        "Mấy giờ?",
+        "Mấy giờ ạ?",
+        "Mấy giờ gặp?",
+        "Mình gặp mấy giờ?",
+        "Mấy giờ mình gặp?"
+      ],
+      "reply": {
+        "who": "Friend",
+        "vi": "Sáu giờ rưỡi.",
+        "en": "Half past six."
+      },
+      "replyMissed": {
+        "who": "Friend",
+        "vi": "Ngày mai.",
+        "en": "Tomorrow."
+      }
+    },
+    {
+      "chain": "Breakfast by West Lake",
+      "skill": "plans",
+      "picture": {
+        "kind": "icon",
+        "name": "phone"
+      },
+      "who": "A second call before bed",
+      "vi": "Bảy giờ.",
+      "en": "Seven o’clock.",
+      "ask": "Your friend wants a lie-in. Set the new meeting time you hear.",
+      "hint": "Bảy is seven. Listen for rưỡi if there’s another half hour.",
+      "clock": {
+        "h": 7,
+        "m": 0,
+        "action": "Save time"
+      },
+      "reply": {
+        "who": "Friend",
+        "vi": "Được, ngày mai gặp nhé!",
+        "en": "OK, see you tomorrow!"
+      },
+      "replyMissed": {
+        "who": "Friend",
+        "vi": "Bảy giờ.",
+        "en": "Seven o’clock."
+      }
+    },
+    {
+      "chain": "Breakfast by West Lake",
+      "skill": "price",
+      "picture": {
+        "kind": "icon",
+        "name": "coldDrink"
+      },
+      "who": "The next morning by the pond",
+      "vi": "Trà đá bốn nghìn.",
+      "en": "Iced tea is 4,000 đồng.",
+      "ask": "Your friend stops for a cold drink on the walk. Enter the price of one glass in digits.",
+      "hint": "Listen for the number just before nghìn. If you hear mươi too, count tens.",
+      "digits": "4000",
+      "reply": {
+        "who": "Friend",
+        "vi": "Mình trả!",
+        "en": "I’ll pay!"
+      },
+      "replyMissed": {
+        "who": "Seller",
+        "vi": "Trà đá bốn nghìn.",
+        "en": "Iced tea is 4,000 đồng."
+      },
+      "note": "Bốn nghìn is 4,000. Bốn mươi nghìn would be 40,000."
+    },
+    {
+      "chain": "Breakfast by West Lake",
+      "skill": "payment",
+      "picture": {
+        "kind": "icon",
+        "name": "friend"
+      },
+      "who": "Breakfast to take home",
+      "vi": "Chỉ hai tờ thôi!",
+      "en": "Just two notes!",
+      "ask": "You open your wallet at the bánh mì stalls. How many notes does your friend say you need altogether?",
+      "hint": "The number comes just before tờ. Chỉ … thôi means just that many.",
+      "options": [
+        "One",
+        "Two",
+        "Three"
+      ],
+      "answer": "Two",
+      "replies": {
+        "One": {
+          "who": "Friend",
+          "vi": "Một tờ nữa!",
+          "en": "One more note!"
+        },
+        "Two": {
+          "who": "Friend",
+          "vi": "Đúng rồi!",
+          "en": "That’s right!"
+        },
+        "Three": {
+          "who": "Friend",
+          "vi": "Chỉ hai tờ thôi!",
+          "en": "Only two notes!"
+        }
+      }
+    },
+    {
+      "chain": "Breakfast by West Lake",
+      "skill": "payment",
+      "picture": {
+        "kind": "icon",
+        "name": "lookFor"
+      },
+      "who": "One payment at each stall",
+      "vi": "Trả hai tờ hai mươi nghìn nhé!",
+      "en": "Please pay with two notes worth 20,000 đồng each.",
+      "ask": "Find the exact notes for the two sellers. Each needs one note from your wallet.",
+      "hint": "Pause at tờ. The first hai counts notes. Listen again for what’s printed on each one.",
+      "tray": {
+        "action": "Pay both sellers",
+        "items": [
+          {
+            "vi": "tờ mười nghìn",
+            "label": "10.000₫",
+            "picture": {
+              "kind": "note",
+              "label": "10.000"
+            }
+          },
+          {
+            "vi": "tờ hai mươi nghìn",
+            "label": "20.000₫",
+            "picture": {
+              "kind": "note",
+              "label": "20.000"
+            }
+          },
+          {
+            "vi": "tờ năm mươi nghìn",
+            "label": "50.000₫",
+            "picture": {
+              "kind": "note",
+              "label": "50.000"
+            }
+          }
+        ],
+        "answer": {
+          "tờ hai mươi nghìn": 2
+        }
+      },
+      "reply": {
+        "who": "Friend",
+        "vi": "Xong rồi!",
+        "en": "All done!"
+      },
+      "replyMissed": {
+        "who": "Friend",
+        "vi": "Trả hai tờ hai mươi nghìn nhé!",
+        "en": "Please pay with two notes worth 20,000 đồng each."
+      },
+      "note": "Listen for hai tờ first. That’s two notes. After tờ, hai mươi nghìn tells you the value of each one, 20,000 đồng."
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "At your friend’s table, a pot of West Lake tea",
+      "setting": "table",
+      "picture": {
+        "kind": "icon",
+        "name": "lotusCup"
+      },
+      "lines": [
+        {
+          "who": "You",
+          "vi": "Thử được không?",
+          "en": "Can I try it?",
+          "you": true
+        },
+        {
+          "who": "Friend",
+          "vi": "Được!",
+          "en": "Of course!"
+        },
+        {
+          "who": "You",
+          "vi": "Nóng quá!",
+          "en": "So hot!",
+          "you": true
+        },
+        {
+          "who": "Friend",
+          "vi": "Ngon không?",
+          "en": "Is it good?"
+        },
+        {
+          "who": "You",
+          "vi": "Ngon quá!",
+          "en": "Delicious!",
+          "you": true
+        },
+        {
+          "who": "Friend",
+          "vi": "Ngày mai ăn bún chả nhé!",
+          "en": "Let’s have bún chả tomorrow!"
+        }
+      ],
+      "check": {
+        "ask": "You’d love to join your friend for lunch tomorrow. Ask what time to meet.",
+        "hint": "Giờ means hour. Người counts people and tuổi tells you someone’s age.",
+        "options": [
+          "Mấy người?",
+          "Mấy giờ?",
+          "Mấy tuổi?"
+        ],
+        "answer": "Mấy giờ?",
+        "replies": {
+          "Mấy người?": {
+            "who": "Friend",
+            "vi": "Hai người.",
+            "en": "Two people."
+          },
+          "Mấy giờ?": {
+            "who": "Friend",
+            "vi": "mười một giờ rưỡi",
+            "en": "Half past eleven."
+          },
+          "Mấy tuổi?": {
+            "who": "Friend",
+            "vi": "Hai mươi bảy tuổi.",
+            "en": "Twenty-seven."
+          }
+        }
+      }
+    }
+  ],
+  "challenge": {
+    "title": "Tea tomorrow?",
+    "text": "Invite a friend for tea with “Mai uống trà nhé!” (Tea tomorrow?). If they say yes, ask “Mấy giờ?” (What time?) and say the time back to check it."
+  },
+  "stamp": {
+    "label": "Hồ Tây",
+    "picture": {
+      "kind": "icon",
+      "name": "lotusCup"
+    }
+  }
+}

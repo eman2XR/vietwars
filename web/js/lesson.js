@@ -445,7 +445,7 @@ export function lessonSteps(lesson, { review = [], warmup = [], mixups = [], due
     lesson.dialogues.forEach((d) => steps.push({ type: 'dialogue', dialogue: d, word: { vi: d.lines[0].vi, en: d.title, sit: true } }));
   }
   if (lesson.situations?.length) {
-    steps.push({ type: 'stage', beat: looseBeat(), title: lesson.journey ? lesson.title : 'Real life', text: lesson.journey ? 'Play the message. Find your friend and get home together. You can replay each line or try a turn again.' : 'A waiter, a seller or a driver says something. Listen, then answer. Replay as often as you like.' });
+    steps.push({ type: 'stage', beat: looseBeat(), title: lesson.journey ? lesson.title : 'Real life', text: lesson.journey ? (lesson.journeyIntro || 'Play the message. Find your friend and get home together. You can replay each line or try a turn again.') : 'A waiter, a seller or a driver says something. Listen, then answer. Replay as often as you like.' });
     steps.push(...storySteps());
     // Lines that share a `chain` (an order in three turns, say) stay together and in file order; the units are shuffled.
     const units = [];
@@ -1119,9 +1119,11 @@ export function runSession(root, session, onDone, onQuit) {
       if (S.answered) return;
       S.answered = true;
       const ok = cur.h === want.h && cur.m === want.m;
-      S.situations.total += 1;
-      if (ok) S.situations.correct += 1;
-      record({ t: 'situation', w: sit.vi, ok, a: digital(cur), clock: true });
+      if (firstAttempt(ok)) {
+        S.situations.total += 1;
+        if (ok) S.situations.correct += 1;
+        record({ t: 'situation', w: sit.vi, ok, a: digital(cur), clock: true });
+      }
       flash(ok);
       if (ok) right();
       else wrong();
@@ -1132,17 +1134,17 @@ export function runSession(root, session, onDone, onQuit) {
         <div class="answer-box transcript"><div class="label">What was said</div><div class="vi transcript-vi">${gl(sit.vi)}</div><div class="transcript-en">${esc(sit.en)}</div><div class="row">${sayButton(sit.vi, 'Hear it again')} ${sayButton(sit.vi, 'Slow', 'slow')}</div>${sit.note ? `<p class="note">${esc(sit.note)}</p>` : ''}</div>`;
       if (reply) play(reply.vi);
       showNext();
+      offerRetry(ok);
     });
   }
 
   // Two endings: an option can carry its own reply (`replies`, keyed by the option's text), shown and played after the
   // learner picks it, right or wrong, so every choice gets an answer.
-  function replyTo(replies, chosen) {
-    const r = replies && replies[chosen];
+  function replyTo(r, chosen) {
     if (!r) return false;
     stage.querySelector('.feedback-slot').insertAdjacentHTML('afterbegin', `<div class="say-reply"><span class="who">${esc(r.who || '')}</span> <span class="vi">${gl(r.vi)}</span> ${sayButton(r.vi, 'Play')}<span class="en">${esc(r.en || '')}</span></div>`);
     // The learner's own answer is spoken first, then the reply (asked for on 2026-12-06).
-    if (VIET.test(chosen) || hasClip(chosen)) playAll([chosen, r.vi]);
+    if (chosen && (VIET.test(chosen) || hasClip(chosen))) playAll([chosen, r.vi]);
     else play(r.vi);
     return true;
   }
@@ -1649,7 +1651,8 @@ export function runSession(root, session, onDone, onQuit) {
         const shown = spoken ? `<span class="vi">${colorize(price)}</span> ${sayButton(price, 'Hear it')}` : `${esc(price)}.`;
         stage.querySelector('.feedback-slot').innerHTML = `<div class="verdict ${ok ? 'ok' : 'no'}">${ok ? `Right: ${shown}` : `${spoken ? 'Better' : 'It was'}: ${shown}`}</div>
           <div class="answer-box transcript"><div class="label">What was said</div><div class="vi transcript-vi">${gl(sit.vi)}</div><div class="transcript-en">${esc(sit.en)}</div><div class="row">${sayButton(sit.vi, 'Hear it again')} ${sayButton(sit.vi, 'Slow', 'slow')}</div>${sit.note ? `<p class="note">${esc(sit.note)}</p>` : ''}</div>`;
-        replyTo(sit.replies, chosen);
+        if (digits && step.turn) replyTo(ok ? sit.reply : sit.replyMissed);
+        else replyTo(sit.replies?.[chosen], chosen);
       };
       if (digits) {
         const form = stage.querySelector('.digits-form');
@@ -1839,7 +1842,7 @@ export function runSession(root, session, onDone, onQuit) {
           else wrong();
           if (!lesson?.journey) stage.querySelectorAll('.line-en').forEach((x) => (x.hidden = false));
           stage.querySelector('.feedback-slot').innerHTML = `<div class="verdict ${ok ? 'ok' : 'no'}">${ok ? 'Right: ' : 'Better: '}<span class="vi">${colorize(d.check.answer)}</span> ${sayButton(d.check.answer, 'Hear it')}</div>${d.check.note ? `<p class="note">${esc(d.check.note)}</p>` : ''}`;
-          if (!replyTo(d.check.replies, chosen)) play(d.check.answer);
+          if (!replyTo(d.check.replies?.[chosen], chosen)) play(d.check.answer);
           if (lesson?.journey) {
             const translation = stage.querySelector('.say-reply .en');
             if (translation) {

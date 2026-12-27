@@ -2,6 +2,26 @@
 
 Why each lesson was planned the way it was, newest first. Written by the `/next-lesson` skill.
 
+## 2026-12-27 · Issue 42, A thousand flowers for tea
+
+All 41 issues finished in 58 sessions including 14 standalone reviews, one repeat and two old partials. “Can you start introducing new words again” repeats the request after 40. The queue fell from 117 to 103 of 141 due. Keep new words first in line once fewer than 20 are due. For now keep the automatic 20, no ladder step or warm-up. No open question. All spoken lines already recorded. GPT-6.3 Astra planned and wrote this issue.
+
+### What changes and why
+
+- Word first tries went 79%, 79%, 83%, 100%, 96%. Keep listening (8/8 twice), Pairs (12/12 three times) and rush hour (7/10 to 15/15, aim 80% or higher). The newest unsettled pairs from mixupsFor are đến and lạnh from 37, vé and xuống from 36. Keep settled pairs out.
+- Typing slipped from 4/4 to 3/4. Hardest was ngày mai (meaning 1.00, spelling 0.08), typed “ngay may” again after 38. Turn the dot on i into a sunrise, then build the phrase for a friend. Check the spelling on its next unaided appearance. Refresh cues for xuống, tuổi and thử after xuồng, tuỏi and thừ. Keep lenient typing with tone keys used on 23/504.
+- Other situations went 2/5, 3/5, 4/5, 3/5. Four fives in 40, then one twenty in 41, made the correct sum when two tens were needed. Splitting change still left the sum in the foreground. Now hear and confirm the count alone before paying two sellers in a different denomination. After three glasses chosen on a 10,000 đồng budget, check the 4,000 price directly in digits. Aim for both money tasks and the price correct on the first try.
+- Preserve 2/2 tiles and 1/1 dialogue. Reuse mấy plus a counter from 39 to ask for a time and return to … được không? from 41 with a hot drink (nóng at 0.50 meaning). After rush hour, ask a friend about the next visit at the breakfast table. Try it over tea in real life.
+- Five Just right ratings. Fun OK three times then Good. Bring back Set the clock from 34 with a second call changing the meeting time. Keep the linked turns and retries. Six situations, 11 authored answers including mix-ups and dialogue. Aim Good and six to seven active minutes after nine in 41. The 1,337 article seconds exceed the entire 540 active seconds.
+- Story Interesting, Interesting, OK, OK on 6, 17, 17 and 1,337 recorded seconds. Aim Interesting. Checked the 41 archived subjects and covers, reread 7, 12 and 29 for pacing. Follow the missing petals from Quảng Bá to a pot of tea. VOV2 describes the family at number 33. VietNamNet, VTV and Vietnam Pictorial document picking, scenting and drying. Original lotusPond cover. With the live deck, the first beat appears in Words coming back, then the other two before turns 3 and 5. The breakfast outing and prices are imagined.
+
+### Reviews and checks
+
+- Northern Vietnamese review clarified the vowel cue, the spoken payment request and the invitation to lunch. The teaching review kept the two payment turns together, removed a clue that gave away the count and made it clear whose wallet to use. The history review checked the family names, the outer petals and the morning target. The number of scenting rounds varies across accounts, so the story follows the leaves without fixing a number.
+- The journey now has its own introduction. The clock allows a retry and the price entry gives a spoken response. On iPhone SE, deliberately missed and recovered all six turns and the conversation, including four tens in place of two twenties. Confirmed English help is optional and each first attempt counts once.
+- Built 50 rounds with the learner’s deck. Each included 20 reviews, 12 listens including the mix-ups, 12 matches and four typed answers. Reused the recordings unchanged. All 56 Node and nine Python tests passed. Lesson validation found no errors. Retained 16 earlier warnings for the broader mùi contrast, trái meaning left and story placement in the archive.
+- WebKit passed on both iPhones, both iPad orientations including dark mode, and desktop Safari. Inspected the six style sheets, the mobile cover, story, word card, tone keys, clock, payment, conversation and results stamp. Read the article straight through from the missing petals to the scented pot.
+
 - 2026-12-26 · [Progress review](../learner/REVIEW.md) across 57 sessions. Recognition improved, but paying with the requested notes and asking for a turn still need practice.
 
 ## 2026-12-26 · Issue 41, The bridge in the hat

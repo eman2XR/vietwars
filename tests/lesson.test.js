@@ -205,3 +205,22 @@ test('the last bus keeps its scenes, story and final conversation even with an e
     } else assert.ok(s.reply.vi && s.replyMissed.vi);
   }
 });
+
+test('the West Lake breakfast keeps the new time and both payment turns in sequence', () => {
+  const lesson = lessons.find((l) => l.id === 'lesson-42');
+  const steps = lessonSteps(lesson);
+  const turns = steps.filter((s) => s.turn);
+  assert.deepEqual(turns.map((s) => s.word), lesson.situations);
+  assert.ok(lesson.journeyIntro && steps.some((s) => s.type === 'stage' && s.text === lesson.journeyIntro));
+  assert.equal(new Set(turns.map((s) => s.word.vi)).size, turns.length);
+  assert.deepEqual(steps.filter((s) => s.beat).map((s) => s.beat), lesson.feature.beats);
+  const payment = steps.findIndex((s) => s.word?.tray);
+  assert.equal(steps[payment - 1].word.answer, 'Two');
+  assert.deepEqual(steps[payment].word.tray.answer, { 'tờ hai mươi nghìn': 2 });
+  for (const { word } of turns) {
+    if (word.options) {
+      for (const choice of word.options) assert.ok(word.replies[choice]?.vi);
+    } else assert.ok(word.reply?.vi && word.replyMissed?.vi);
+  }
+  assert.equal(steps.at(-3).dialogue, lesson.dialogues[0]);
+});
