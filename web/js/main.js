@@ -18,7 +18,7 @@ import { openTalk, setTalkContext, talkKey, findModel } from './talk.js';
 import { milestoneState, sayingWords, milestoneDates } from './milestones.js';
 import { mixupsFor, realLifeFor } from './adapt.js';
 
-import { runCards, round, limit } from './cards.js';
+import { runCards, round, limit, resumeCards } from './cards.js';
 
 const APP_VERSION = '6';
 const app = document.getElementById('app');
@@ -486,7 +486,11 @@ function home() {
 
   let reviewHTML;
   const count = Math.min(limit, due.filter(vi => WORDS.get(vi).en).length);
-  if (count) reviewHTML = `<div class="review-text"><div class="label">Daily review</div>
+  const paused = resumeCards(store.cardPlace(), deck, WORDS, KNOWN);
+  if (paused) reviewHTML = `<div class="review-text"><div class="label">Daily review</div>
+    <p>Card ${paused.answers.length + 1} of ${paused.answers.length + paused.remaining.length} · Saved</p></div>
+    <a class="btn primary small" href="#/cards">Resume cards</a>`;
+  else if (count) reviewHTML = `<div class="review-text"><div class="label">Daily review</div>
     <p>${count} card${count === 1 ? '' : 's'} · about ${Math.ceil(count / 4)} min</p></div>
     <a class="btn primary small" href="#/cards">Start cards</a>`;
   else if (due.length) reviewHTML = '<a class="btn primary small" href="#/review">Review</a>';
@@ -952,10 +956,12 @@ function openCards() {
   const p = store.progress();
   const read = LESSONS.filter(l => p.lessons[l.id]?.attempts);
   const next = LESSONS.find((l, i) => lessonState(i, p) === 'open');
-  endSession = runCards(app, round(store.deck(), WORDS, KNOWN, read), (answers, start) => {
-    finishCards(answers, start);
+  const deck = store.deck();
+  const place = resumeCards(store.cardPlace(), deck, WORDS, KNOWN);
+  endSession = runCards(app, place?.remaining ?? round(deck, WORDS, KNOWN, read), (answers, start, end) => {
+    finishCards(answers, start, end);
     flush();
-  }, next);
+  }, next, place);
 }
 
 function render() {
@@ -1020,7 +1026,8 @@ async function boot() {
       return;
     }
     const last = Date.parse(store.settings().syncedAt || 0) || 0;
-    if (Date.now() - last > 30000) syncAndRefresh();
+    if (store.outbox().length) flush().then(() => syncAndRefresh());
+    else if (Date.now() - last > 30000) syncAndRefresh();
   });
   if ('serviceWorker' in navigator && location.protocol === 'https:' && !testMode) {
     // When a new version of the site takes over an open page, reload once so every file comes from that version.

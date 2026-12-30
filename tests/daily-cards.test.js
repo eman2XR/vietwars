@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { rate, grades } from '../web/js/fsrs.js';
-import { round, contextFor } from '../web/js/cards.js';
+import { round, contextFor, resumeCards } from '../web/js/cards.js';
 import { buildDeck, deckFromResult } from '../web/js/deck.js';
 import { dueWords } from '../web/js/srs.js';
 import { issueFor } from '../web/js/sync.js';
@@ -91,4 +91,14 @@ test('overlapping sends preserve new results and do not double post', async () =
     globalThis.fetch = orig;
     delete globalThis.localStorage;
   }
+});
+
+test('resume preserves the open card and skips words reviewed elsewhere without revealing their successor', () => {
+  const words = new Map([[vi,{}],['mua',{}]]);
+  const place = {created:now, answers:[{vi:'đắt'}], open:true, remaining:[{vi},{vi:'mua'}]};
+  const deck = {[vi]:{reviewed:now-100},mua:{}};
+  assert.deepEqual(resumeCards(place,deck,words,new Set()),place);
+  deck[vi].reviewed = now + 1;
+  assert.deepEqual(resumeCards(place,deck,words,new Set()),{...place,open:false,remaining:[{vi:'mua'}]});
+  assert.equal(resumeCards(place,deck,words,new Set(['mua'])),null);
 });

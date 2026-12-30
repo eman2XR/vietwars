@@ -77,7 +77,11 @@ export const store = {
     save('vw-cards-draft', { answers, start, end: Date.now() });
   },
   clearDraft() { localStorage.removeItem('vw-cards-draft'); },
+  cardPlace() { return load('vw-card-place', null); },
+  saveCardPlace(place) { save('vw-card-place', place); },
+  clearCardPlace() { localStorage.removeItem('vw-card-place'); },
   reset() {
+    this.clearCardPlace();
     this.clearDraft();
     for (const k of [KEYS.progress, KEYS.deck, KEYS.history, KEYS.outbox]) localStorage.removeItem(k);
   },

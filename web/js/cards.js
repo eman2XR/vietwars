@@ -63,23 +63,54 @@ function interval(card, grade, now) {
   return days < 1 ? '5 min' : days === 1 ? '1 day' : days + ' days';
 }
 
-export function runCards(app, cards, finish, next) {
+// Keep the unfinished queue local. A later review on another device supersedes a pending card.
+export function resumeCards(place, deck, words, known) {
+  if (!place?.remaining?.length || !Array.isArray(place.answers)) return null;
+  const remaining = place.remaining.filter(({vi}) => words.has(vi) && !known.has(vi) &&
+    deck[vi] && (deck[vi].reviewed ?? 0) <= place.created);
+  if (!remaining.length) return null;
+  return { ...place, remaining, open: place.open && remaining[0] === place.remaining[0] };
+}
+
+export function runCards(app, cards, finish, next, place = null) {
   document.body.classList.add('in-session');
-  const start = Date.now();
-  const answers = [];
+  const answers = place?.answers || [];
+  const created = place?.created ?? Date.now();
+  const offset = answers.length;
+  const total = offset + cards.length;
+  let committed = offset;
+  let start = Date.now();
+  let end = start;
+  let revealed = Boolean(place?.open);
   const page = html => {
     app.innerHTML = '<div class="page flash">' + html + '</div>';
     window.scrollTo(0, 0);
   };
-  let closed = false;
-  function save() {
-    if (closed || !answers.length) return;
-    closed = true;
-    finish(answers, start);
+  // Persist the screen immediately. Mobile browsers may terminate without firing unload.
+  function checkpoint() {
+    if (answers.length === total) return;
+    store.saveCardPlace({ created, answers, remaining: cards.slice(answers.length - offset), open: revealed });
   }
+  function save() {
+    if (committed === answers.length) return;
+    finish(answers.slice(committed), start, end);
+    committed = answers.length;
+    start = Math.max(Date.now(), end + 1);
+  }
+  function leave() {
+    stop();
+    save();
+  }
+  function visibility() {
+    if (document.visibilityState === 'hidden') leave();
+    else if (committed === answers.length) start = Date.now();
+  }
+  document.addEventListener('visibilitychange', visibility);
+  window.addEventListener('pagehide', leave);
   function done() {
     stop();
     save();
+    store.clearCardPlace();
     const missed = answers.filter(w => w.rating === 'again');
     const count = answers.length;
     page(`<div class="kicker">Daily review</div>
@@ -91,8 +122,8 @@ export function runCards(app, cards, finish, next) {
   }
   function show() {
     const i = answers.length;
-    if (i === cards.length) return done();
-    const { vi, en, mode, example } = cards[i];
+    if (i === total) return done();
+    const { vi, en, mode, example } = cards[i - offset];
     const then = Date.now();
     const audio = text => `<button class="say" data-clip="${esc(text)}">▶︎ Listen</button>
       <button class="say" data-clip="${esc(text)}" data-slow>Slow</button>`;
@@ -100,11 +131,13 @@ export function runCards(app, cards, finish, next) {
     const exampleHTML = example ? `<div class="flash-line"><div class="vi">${colorize(example.vi)}</div>
        <p>${esc(example.en)}</p>${audio(example.vi)}</div>` : '';
     function draw(open) {
+      revealed = open;
+      checkpoint();
       const card = store.deck()[vi] || {};
       const now = Date.now();
-      page(`<div class="flash-top"><a class="back" href="#/">${i ? 'Save & exit' : 'Magazine'}</a>
-        <span class="label">Daily review · ${i + 1} / ${cards.length}</span></div>
-        <progress value="${i + 1}" max="${cards.length}"></progress>
+      page(`<div class="flash-top"><a class="back" href="#/">Magazine</a>
+        <span class="label">Daily review · ${i + 1} / ${total}</span></div>
+        <progress value="${i + 1}" max="${total}"></progress>
         <section class="flash-paper" aria-live="polite">
           <div class="kicker">${open ? 'Answer' : prompts[mode]}</div>
           ${open ? `<h1 class="title vi">${colorize(vi)}</h1><p class="lead">${esc(en)}</p><div>${audio(vi)}</div>${exampleHTML}`
@@ -123,13 +156,19 @@ export function runCards(app, cards, finish, next) {
         stop();
         const rating = btn.dataset.grade;
         answers.push({ vi, en, mode, rating, share: rating === 'again' ? 0 : 1, attempts: 1, msMedian: Date.now() - then });
-        store.saveDraft(answers, start);
+        end = Date.now();
+        revealed = false;
+        store.saveDraft(answers.slice(committed), start);
         show();
       };
     }
-    draw(false);
+    draw(revealed);
   }
   preload(cards.flatMap(c => [c.vi, c.example?.vi].filter(Boolean)));
   show();
-  return () => { stop(); save(); };
+  return () => {
+    document.removeEventListener('visibilitychange', visibility);
+    window.removeEventListener('pagehide', leave);
+    leave();
+  };
 }
