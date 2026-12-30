@@ -2,6 +2,29 @@
 
 Why each lesson was planned the way it was, newest first. Written by the `/next-lesson` skill.
 
+## 2026-12-30 · Issue 43, The missing line
+
+All 42 issues finished. Across 63 sessions there are 43 lesson finishes, 17 reviews and three partials. The latest partial is a 45-second return to an already finished issue. 107 of 141 words due, so keep the automatic 20 and defer new words, despite requests after 40 and 41. No ladder step, warm-up or open question. GPT-6.3 Astra wrote this issue.
+
+### What changes and why
+
+- Word first tries went 79%, 83%, 100%, 96%, 71%. Pairs fell from 12/12 to 7/12 with two reciprocal swaps. Use fresh nói/nhỏ and đến/vào in mix-ups, with a gate separating arrival from entry. Aim for 10/12 in Pairs, at least 7/8 listening and 80% in rush hour after 9/11.
+- Daily cards went 2/3, 7/12 and 3/3. Đến (meaning 0.67, spelling 0.50) drew Again in reading and was heard as vào. A later success took three plays. Hear the driver announce the arrival, then build a call from the courtyard. Try it for real at a meeting place. Lăm (0.75, 0.33) drew Again in reading after earlier trouble with the tens and lắm. Hear 25,000 at breakfast, then say 15,000 for a postcard. Vé (0.80, 0.75) was Hard in a gap after an earlier mix-up with xuống. Reuse mấy from 42 at the ticket window and answer with a number.
+- Leave tìm and other Easy cards out of the focus list. Muộn, nhỏ and học came back Good. Khách sạn was Easy by ear but typed “hach sach”. Frame its two vowels with the correct consonants. Aim to keep 3/4 typing with relaxed marks (tone keys on 23/508). Update the other hardest cues for đến, nói, nhỏ, học, muộn, chỉ, tiền, nghe, lăm, vé, no and chú, plus a missing cue for triệu after misses in separate sessions.
+- Situations went 2/5, 3/5, 4/5, 3/5, 3/4. A correct count still led to a twenty and a fifty for two twenties. After three missed trays, ask for the value on one note, then the total after a different task. Aim for 4/4 situations, 3/3 tile answers and 1/1 dialogue. At a street stall, a price and an offer of more food bring back tiền and no from Daily. “The new voice is still quiter than the old one and still too fast” prompted short lines and a reminder about Slow. Reuse existing recordings.
+- Difficulty Just right four times then unrated. Fun OK three times, Good, OK. Bring back Who said it? from 33 with picture choices, short replies and retries. Seven turns, 12 authored answers including four mix-up checks and the conversation. Aim for Good and six to seven active minutes after 6.7.
+- Story Interesting twice, OK twice, Skipped it in nine seconds. Aim Interesting with an immediate mystery. Checked all 42 subjects and covers and reread 7, 12 and 29. Follow damage on the right of the 1628 exam tablet through a visitor’s account to the surviving woodblocks. Wikipedia and Vietnam’s UNESCO submission describe the setting and records. Di sản văn hóa documents the visit and decree. Tuổi Trẻ identifies the tablet and explains the comparison. New stoneTurtle cover. Three untied beats, the last two before turns 3 and 6. The outing, postcard and prices are imagined.
+
+### Reviews and checks
+
+- The history reviewer checked the 1628 inscription against the report on the damaged line. It still names Giang Văn Minh. Changed the question to ask whose praise went missing and checked the court order and surviving woodblocks. Drew the vertical scar on the right of the stone and made separate chisel and woodblock illustrations.
+- The teaching review replaced implausible banknote amounts with actual denominations and clarified who pays for the postcard. Accept the everyday shortened price as well as the full one. The Northern Vietnamese review connected Đến rồi and No rồi with the same frame, checked the updated memory cues and clarified nh and ngh.
+- Ran 50 builds with the synced deck. All 20 returning words, 12 matches, seven turns, three beats and the final conversation fit. The first beat lands in Words coming back. Checked reusable blanks for đến, vé and lăm. On iPhone SE, missed and corrected every turn and the final reply with the retry hint visible.
+- All 64 Node and nine Python tests passed. The TinyVoca run reused all 1,082 shared recordings with no changes. Checked the separate issue 40 files byte for byte. No lesson errors. Kept the 16 archive warnings for the broader mùi contrast, trái meaning left and earlier beat placements to preserve the original sequences.
+- All five WebKit layouts passed. Inspected the mobile cover, story, word card, tone keys, street choices, dialogue and results stamp, the seven art previews including dark mode and the six style sheets. Read the article straight through from the gap in stone to the text preserved in wood.
+
+- 2026-12-30 · [Progress review](../learner/REVIEW.md) across 63 sessions. Use Daily card ratings alongside lesson misses. Hearing a count improved, selecting the exact notes still needs practice.
+
 ## 2026-12-27 · Issue 42, A thousand flowers for tea
 
 All 41 issues finished in 58 sessions including 14 standalone reviews, one repeat and two old partials. “Can you start introducing new words again” repeats the request after 40. The queue fell from 117 to 103 of 141 due. Keep new words first in line once fewer than 20 are due. For now keep the automatic 20, no ladder step or warm-up. No open question. All spoken lines already recorded. GPT-6.3 Astra planned and wrote this issue.

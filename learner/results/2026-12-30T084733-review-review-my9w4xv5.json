@@ -1,0 +1,80 @@
+{
+ "schema": 3,
+ "scheduler": "fsrs5",
+ "resultId": "my9w4xv5-cards",
+ "kind": "review",
+ "lessonId": "review",
+ "lessonTitle": "Daily cards",
+ "appVersion": "6",
+ "style": "paper",
+ "device": "iPhone",
+ "startedAt": "2026-12-30T08:46:23.345Z",
+ "finishedAt": "2026-12-30T08:47:33.829Z",
+ "durationSec": 70,
+ "summary": {
+  "exercises": 3,
+  "xp": 0,
+  "firstTryAccuracy": 0.6666666666666666
+ },
+ "words": [
+  {
+   "vi": "tìm",
+   "en": "to look for, to search",
+   "mode": "recall",
+   "rating": "easy",
+   "share": 1,
+   "attempts": 1,
+   "msMedian": 16579
+  },
+  {
+   "vi": "khách sạn",
+   "en": "a hotel",
+   "mode": "listen",
+   "rating": "easy",
+   "share": 1,
+   "attempts": 1,
+   "msMedian": 7092
+  },
+  {
+   "vi": "đến",
+   "en": "to arrive, to come; to (a place)",
+   "mode": "read",
+   "rating": "again",
+   "share": 0,
+   "attempts": 1,
+   "msMedian": 9525
+  }
+ ],
+ "feedback": {
+  "hardest": [
+   "đến"
+  ]
+ },
+ "events": [
+  {
+   "t": "card",
+   "w": "tìm",
+   "ok": true,
+   "ms": 16579,
+   "rating": "easy",
+   "mode": "recall"
+  },
+  {
+   "t": "card",
+   "w": "khách sạn",
+   "ok": true,
+   "ms": 7092,
+   "rating": "easy",
+   "mode": "listen"
+  },
+  {
+   "t": "card",
+   "w": "đến",
+   "ok": false,
+   "ms": 9525,
+   "rating": "again",
+   "mode": "read"
+  }
+ ],
+ "issue": 108
+}

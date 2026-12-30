@@ -1,0 +1,78 @@
+{
+ "schema": 3,
+ "scheduler": "fsrs5",
+ "resultId": "mya1n3de-cards",
+ "kind": "review",
+ "lessonId": "review",
+ "lessonTitle": "Daily cards",
+ "appVersion": "6",
+ "style": "paper",
+ "device": "iPhone",
+ "startedAt": "2026-12-30T11:20:28.370Z",
+ "finishedAt": "2026-12-30T11:21:24.879Z",
+ "durationSec": 57,
+ "summary": {
+  "exercises": 3,
+  "xp": 0,
+  "firstTryAccuracy": 1
+ },
+ "words": [
+  {
+   "vi": "muộn",
+   "en": "late",
+   "mode": "recall",
+   "rating": "good",
+   "share": 1,
+   "attempts": 1,
+   "msMedian": 22486
+  },
+  {
+   "vi": "nhỏ",
+   "en": "small",
+   "mode": "listen",
+   "rating": "good",
+   "share": 1,
+   "attempts": 1,
+   "msMedian": 29631
+  },
+  {
+   "vi": "học",
+   "en": "to study, to learn",
+   "mode": "read",
+   "rating": "good",
+   "share": 1,
+   "attempts": 1,
+   "msMedian": 4391
+  }
+ ],
+ "feedback": {
+  "hardest": []
+ },
+ "events": [
+  {
+   "t": "card",
+   "w": "muộn",
+   "ok": true,
+   "ms": 22486,
+   "rating": "good",
+   "mode": "recall"
+  },
+  {
+   "t": "card",
+   "w": "nhỏ",
+   "ok": true,
+   "ms": 29631,
+   "rating": "good",
+   "mode": "listen"
+  },
+  {
+   "t": "card",
+   "w": "học",
+   "ok": true,
+   "ms": 4391,
+   "rating": "good",
+   "mode": "read"
+  }
+ ],
+ "issue": 112
+}

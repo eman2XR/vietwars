@@ -1,0 +1,428 @@
+{
+  "id": "lesson-43",
+  "number": 43,
+  "title": "The missing line",
+  "vi": "Đến rồi!",
+  "theme": "A morning at the Temple of Literature",
+  "intro": "A ride to the gate, two tickets and a postcard showing a missing line on a centuries-old tablet.",
+  "reviewOnly": true,
+  "journey": true,
+  "journeyIntro": "Pick out the voices at the gate, buy tickets for two and find the stone on a postcard. Tap Slow for another listen.",
+  "cover": {
+    "picture": {
+      "kind": "scene",
+      "name": "stoneTurtle"
+    }
+  },
+  "feature": {
+    "kicker": "Hà Nội · The Temple of Literature",
+    "title": "Whose praise was cut out of the stone?",
+    "dek": "A reader at the Temple of Literature spots a pattern in the gaps.",
+    "intro": "In the third courtyard of Hà Nội’s Temple of Literature, 82 stone tortoises carry the results of royal examinations on their backs. On the tablet for the exam of 1628, somebody has chiselled away a line on the right. Who was it praising?",
+    "beats": [
+      {
+        "picture": {
+          "kind": "scene",
+          "name": "stoneTurtle"
+        },
+        "text": "Before the list of successful candidates comes the story of the exam. It names Giang Văn Minh, one of the men who passed, and even mentions the robes and hats the scholars received and the banquet they attended. The gap is in a passage praising the men in power."
+      },
+      {
+        "beforeTurn": 3,
+        "picture": {
+          "kind": "icon",
+          "name": "chisel"
+        },
+        "text": "On a visit in 1924, the scholar Ngô Đức Kế puzzled over patches of missing characters on one stone after another. Then he noticed what would fit in the gaps. They fell just where he expected to read the titles of the Trịnh lords."
+      },
+      {
+        "beforeTurn": 6,
+        "picture": {
+          "kind": "icon",
+          "name": "paperCopy"
+        },
+        "text": "The Trịnh had ruled the north alongside the Lê kings. In 1840 the court of their old rivals, the Nguyễn, ordered tributes to the Trịnh removed from stone tablets and wooden signs in the north. But when researchers compared the stones with old printing blocks, there were the missing compliments, preserved in wood."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Tuổi Trẻ · The 1628 tablet and the surviving woodblocks",
+        "url": "https://tuoitre.vn/bi-mat-nhung-dong-chu-tren-bia-tien-si-bi-duc-bo-20260211012805844.htm"
+      },
+      {
+        "title": "The 1628 inscription · Vietnamese translation, including the account of Giang Văn Minh",
+        "url": "https://honinh.com/82-van-bia-tai-van-mieu-ha-noi-tu-khoa-thi-1442-den-khoa-thi-1779/31/"
+      },
+      {
+        "title": "Di sản văn hóa · Ngô Đức Kế’s visit and the order of 1840",
+        "url": "https://dsvh.gov.vn/Upload/files/Tap%20chi%20DSVH/So%2034/3423_Net%20tuong%20dong%20va%20khac%20biet%20giua%20Bia%20Tien%20si%20tai%20Van%20Mieu%20Ha%20Noi%20va%20Van%20Thanh%20Hue.pdf#page=2"
+      },
+      {
+        "title": "UNESCO · Vietnam’s nomination of the exam records, their layout and earlier copies",
+        "url": "https://media.unesco.org/sites/default/files/webform/mow001/vietnam_stone_stele_records_royal_examinations_le_mac_dynasties.pdf"
+      },
+      {
+        "title": "Wikipedia · The third courtyard of the Temple of Literature",
+        "url": "https://en.wikipedia.org/wiki/Temple_of_Literature,_Hanoi"
+      }
+    ]
+  },
+  "words": [],
+  "mixups": [
+    [
+      "đến",
+      "vào"
+    ],
+    [
+      "nói",
+      "nhỏ"
+    ]
+  ],
+  "combos": [],
+  "grammar": {
+    "title": "… rồi!",
+    "text": "Put rồi after a verb or a describing word to say what’s true now. Outside the gate, Đến rồi! means you’ve arrived. Vào means to go in.",
+    "examples": [
+      {
+        "vi": "Đến rồi!",
+        "en": "We’re here!"
+      },
+      {
+        "vi": "No rồi.",
+        "en": "I’m full."
+      }
+    ]
+  },
+  "situations": [
+    {
+      "chain": "The stone tortoises",
+      "skill": "arrival",
+      "picture": {
+        "kind": "icon",
+        "name": "listen"
+      },
+      "who": "Outside the Temple of Literature",
+      "vi": "Đến rồi! Ba mươi nghìn.",
+      "en": "We’re here! That’s 30,000 đồng.",
+      "ask": "Three voices by the gate. Who’s speaking now?",
+      "hint": "The first two words tell you the journey is over. Then comes the price.",
+      "options": [
+        "The motorbike taxi driver",
+        "The ticket seller",
+        "The sandwich seller"
+      ],
+      "optionPictures": {
+        "The motorbike taxi driver": {
+          "kind": "icon",
+          "name": "xeOm"
+        },
+        "The ticket seller": {
+          "kind": "icon",
+          "name": "ticket"
+        },
+        "The sandwich seller": {
+          "kind": "icon",
+          "name": "baguette"
+        }
+      },
+      "answer": "The motorbike taxi driver",
+      "replies": {
+        "The motorbike taxi driver": {
+          "who": "Friend",
+          "vi": "Mình trả!",
+          "en": "I’ll pay!"
+        },
+        "The ticket seller": {
+          "who": "Driver",
+          "vi": "Xuống đi!",
+          "en": "Hop off!"
+        },
+        "The sandwich seller": {
+          "who": "Driver",
+          "vi": "Đến rồi!",
+          "en": "We’re here!"
+        }
+      },
+      "note": "Đến means to arrive. You can be right outside the gate and say Đến rồi!"
+    },
+    {
+      "chain": "The stone tortoises",
+      "skill": "price",
+      "picture": {
+        "kind": "icon",
+        "name": "baguette"
+      },
+      "who": "Breakfast on the pavement",
+      "vi": "Bánh mì hai mươi lăm nghìn.",
+      "en": "A bánh mì is 25,000 đồng.",
+      "ask": "Your friend is buying breakfast. Enter the price of one sandwich in digits.",
+      "hint": "Hai mươi gives you the tens. Listen for the last digit before nghìn.",
+      "digits": "25000",
+      "reply": {
+        "who": "Friend",
+        "vi": "Được!",
+        "en": "OK!"
+      },
+      "replyMissed": {
+        "who": "Seller",
+        "vi": "hai mươi lăm nghìn",
+        "en": "25,000 đồng."
+      },
+      "note": "Lăm puts a five at the end. Hai mươi lăm is 25."
+    },
+    {
+      "chain": "The stone tortoises",
+      "skill": "tickets",
+      "picture": {
+        "kind": "icon",
+        "name": "listen"
+      },
+      "who": "Back in the crowd",
+      "vi": "Mấy vé?",
+      "en": "How many tickets?",
+      "ask": "One of the voices cuts through the noise. Who’s asking the question?",
+      "hint": "Listen for the thing being counted after mấy.",
+      "options": [
+        "The motorbike taxi driver",
+        "The ticket seller",
+        "The sandwich seller"
+      ],
+      "optionPictures": {
+        "The motorbike taxi driver": {
+          "kind": "icon",
+          "name": "xeOm"
+        },
+        "The ticket seller": {
+          "kind": "icon",
+          "name": "ticket"
+        },
+        "The sandwich seller": {
+          "kind": "icon",
+          "name": "baguette"
+        }
+      },
+      "answer": "The ticket seller",
+      "replies": {
+        "The motorbike taxi driver": {
+          "who": "Ticket seller",
+          "vi": "Cần vé không?",
+          "en": "Need tickets?"
+        },
+        "The ticket seller": {
+          "who": "Friend",
+          "vi": "Đúng rồi!",
+          "en": "That’s right!"
+        },
+        "The sandwich seller": {
+          "who": "Ticket seller",
+          "vi": "Mấy vé?",
+          "en": "How many tickets?"
+        }
+      }
+    },
+    {
+      "chain": "The stone tortoises",
+      "skill": "tickets",
+      "picture": {
+        "kind": "icon",
+        "name": "ticket"
+      },
+      "who": "At the window",
+      "vi": "Hai vé.",
+      "en": "Two tickets.",
+      "ask": "Buy admission for yourself and your friend.",
+      "hint": "Give the number first, then the word for tickets.",
+      "say": "Two tickets.",
+      "accept": [
+        "Hai vé.",
+        "Hai vé ạ.",
+        "Cho mình hai vé.",
+        "Cho tôi hai vé.",
+        "Cho em hai vé ạ."
+      ],
+      "reply": {
+        "who": "Ticket seller",
+        "vi": "Vé đây!",
+        "en": "Here are your tickets!"
+      },
+      "replyMissed": {
+        "who": "Ticket seller",
+        "vi": "Chỉ một vé thôi à?",
+        "en": "Just one ticket?"
+      }
+    },
+    {
+      "chain": "The stone tortoises",
+      "skill": "notes",
+      "picture": {
+        "kind": "icon",
+        "name": "sheet"
+      },
+      "who": "A postcard of the stone tortoises",
+      "vi": "Ba tờ năm nghìn nhé!",
+      "en": "Three 5,000 đồng notes, please.",
+      "ask": "Your friend buys you a postcard. The seller wants small notes. What number is printed on each one?",
+      "hint": "Listen past tờ. The value of each note comes next.",
+      "options": [
+        "5,000",
+        "10,000",
+        "50,000"
+      ],
+      "answer": "5,000",
+      "replies": {
+        "5,000": {
+          "who": "Friend",
+          "vi": "Đúng rồi!",
+          "en": "That’s right!"
+        },
+        "10,000": {
+          "who": "Seller",
+          "vi": "Năm nghìn một tờ. Ba tờ!",
+          "en": "5,000 per note. Three notes!"
+        },
+        "50,000": {
+          "who": "Seller",
+          "vi": "Năm nghìn.",
+          "en": "5,000 đồng."
+        }
+      },
+      "note": "Ba tờ means three notes. A single digit before nghìn gives that many thousand. Năm nghìn is 5,000 and năm mươi nghìn is 50,000. Three notes of 5,000 make 15,000 đồng in all."
+    },
+    {
+      "chain": "The stone tortoises",
+      "skill": "arrival",
+      "picture": {
+        "kind": "icon",
+        "name": "phone"
+      },
+      "who": "A call from across the courtyard",
+      "vi": "Đến rồi!",
+      "en": "I’m here!",
+      "ask": "You’ve found the stone with the missing line. Tell your friend you’ve arrived.",
+      "hint": "Start with the word for arriving. Put rồi at the end.",
+      "say": "I’ve arrived!",
+      "accept": [
+        "Đến rồi!",
+        "Mình đến rồi!",
+        "Tôi đến rồi!",
+        "Em đến rồi ạ!"
+      ],
+      "reply": {
+        "who": "Friend",
+        "vi": "Đợi mình!",
+        "en": "Wait for me!"
+      },
+      "replyMissed": {
+        "who": "Friend",
+        "vi": "Đang ở đâu?",
+        "en": "Where are you?"
+      }
+    },
+    {
+      "chain": "The stone tortoises",
+      "skill": "price",
+      "picture": {
+        "kind": "icon",
+        "name": "handover"
+      },
+      "who": "Paying your friend back",
+      "vi": "mười lăm nghìn",
+      "en": "15,000 đồng.",
+      "ask": "Pay your friend back for the postcard. Say the price.",
+      "hint": "Start with mười. Five becomes lăm after ten. Add nghìn for thousand.",
+      "say": "15.000₫",
+      "accept": [
+        "mười lăm nghìn",
+        "Mười lăm nghìn đồng.",
+        "Mười lăm nghìn ạ.",
+        "Mười lăm."
+      ],
+      "reply": {
+        "who": "Friend",
+        "vi": "Mười lăm nghìn, đúng rồi!",
+        "en": "15,000, that’s right!"
+      },
+      "replyMissed": {
+        "who": "Friend",
+        "vi": "Ba tờ năm nghìn nhé!",
+        "en": "Three 5,000 đồng notes, please."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "A pavement tea stall outside the temple",
+      "setting": "street",
+      "picture": {
+        "kind": "icon",
+        "name": "coldDrink"
+      },
+      "lines": [
+        {
+          "who": "Friend",
+          "vi": "Trà đá không?",
+          "en": "Iced tea?"
+        },
+        {
+          "who": "You",
+          "vi": "Được!",
+          "en": "Sure!",
+          "you": true
+        },
+        {
+          "who": "Friend",
+          "vi": "Bao nhiêu tiền?",
+          "en": "How much?"
+        },
+        {
+          "who": "Seller",
+          "vi": "Trà đá ba nghìn.",
+          "en": "Iced tea is 3,000 đồng."
+        },
+        {
+          "who": "Friend",
+          "vi": "Muốn ăn nữa không?",
+          "en": "Want any more to eat?"
+        }
+      ],
+      "check": {
+        "ask": "You’ve already eaten breakfast. Tell your friend you’re full.",
+        "hint": "No describes a full stomach. Đói means hungry.",
+        "options": [
+          "No rồi.",
+          "Đói quá!",
+          "Đến rồi!"
+        ],
+        "answer": "No rồi.",
+        "replies": {
+          "No rồi.": {
+            "who": "Friend",
+            "vi": "No à? Trà đá thôi!",
+            "en": "Full? Just iced tea then!"
+          },
+          "Đói quá!": {
+            "who": "Friend",
+            "vi": "Ăn đi!",
+            "en": "Go ahead and eat!"
+          },
+          "Đến rồi!": {
+            "who": "Friend",
+            "vi": "Ở đâu?",
+            "en": "Where?"
+          }
+        }
+      }
+    }
+  ],
+  "challenge": {
+    "title": "The first one there",
+    "text": "Next time you meet a Vietnamese-speaking friend, call from your meeting spot and say “Đến rồi!” (I’m here!). If they get there first, try “Đợi mình!” (Wait for me!)."
+  },
+  "stamp": {
+    "label": "Văn Miếu",
+    "picture": {
+      "kind": "icon",
+      "name": "paperCopy"
+    }
+  }
+}

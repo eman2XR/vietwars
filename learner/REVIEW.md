@@ -1,23 +1,23 @@
-# Progress review, 2026-12-26
+# Progress review, 2026-12-30
 
 ## Where things stand
 
-All 40 issues have a finish. The 57 saved sessions include 41 lesson finishes, 14 standalone reviews and two old partial attempts. The two submissions for issue 40 carry one result ID. Four finishes on three dates since the last review, with no new abandoned attempts. No standalone review since 3 December. The queue now has 117 of 141 words due.
+All 42 issues finished. Across 27 dates there are 43 completed lessons, 17 practice sessions and three partials. The five finishes since the previous review include two issues and three Daily card sets. The 45-second return to 42 stopped at step 6 of 43 after a full finish earlier that morning. All six recent sessions used Paper.
 
-The learner has met 151 words, including ten on the known list. That is about 60% of the 250-word phase exit point. Of the 141 in rotation, 115 reach 0.8 in meaning, up from 112 on 18 December. Mean strength is 0.885. Only 38 reach 0.6 in form, down from 40. Current words cover 94 of 300 example sentences and 78 of the 300 most frequent spoken syllables. Those are opportunities for practice, not evidence of spontaneous speech.
+151 words met including ten marked known puts the learner 60% of the way to the 250-word phase exit. Among the 141 in rotation, 117 reach 0.8 meaning strength, up from 115. The mean is 0.886. Only 38 reach 0.6 in form, unchanged. The words cover 94 of 300 sample sentences and 78 of the top 300 spoken syllables. 107 words are due, down from 117 at the last review.
 
 ## What is working and what needs attention
 
-- Issues 37–40 earned three merits and a distinction. First tries climbed from 79% to 79%, 83% and 100%. Pairs rose from 10/12 to 12/12. Listening went 6, 8, 5 and 8 out of eight. Rush hour ended at 7/10 after 12/13, 9/10 and 10/12 in the event records.
-- In the same four issues, situations went 6/8, 2/5, 3/5 and 4/5. Dialogue checks were 2/4. On the latest payment, four 5,000 notes made the right total but missed the request for two tens. In the request to try something, the learner recovered không but lost được and picked the falling tone in thừ. The word score alone misses both problems.
-- Just right four times. Fun fell from Good on the bus journey to OK three times. Story ratings were OK, Interesting, Interesting and OK, with 18, 6, 17 and 17 seconds recorded. Active time was 7.7, 7.1, 7.5 and 9.7 minutes. One listening event alone recorded 1,170 seconds, so use the active timer for issue 40.
-- Across 512 first typed attempts, 72 were exact, 105 had tone errors and 177 lacked vowel marks. The learner used tone keys on 23/500 recorded tries. Dictated tuổi came back as tuoi twice. From meaning, thôi became toi and later thoi. Repeated tone slips include lăm/lắm and dừng/dựng. Keep accepting understandable typing and offer a cue after a miss.
-- After 37 the learner asked for slightly louder, slower speech. The trial at 85% was for 40 alone. No comments on 38 or 39. After 40 came “I think i should start learning some new words again” and “I want something more fun to do”.
+- First tries fell from 96% (distinction) to 71% (merit). Listening held at 8/8 then 7/8. Pairs went from 12/12 to 7/12 with nói and nhỏ swapped both ways. Rush hour went from 15/15 to 9/11. Both dialogue checks landed. Situations improved from 3/5 to 3/4. The learner heard the price and the count separately but paid with a twenty and a fifty after two plays of the order for two twenties. In 40 and 41 the sum was right but the notes differed.
+- Daily cards went 2/3, 7/12 and 3/3. Six Again ratings and one Hard across 18 cards. The learner missed đến in reading and listening before recognising it on a replay after three plays. Lăm has slipped in multiple reviews. Hearing it once successfully later does not establish recall. Small, late and study came back Good after Pairs errors. Keep recognition and production separate. Khách sạn earned Easy by ear before “hach sach” in dictation.
+- Of 520 first typed answers, 72 were exact, 106 missed tones and 182 lacked vowel marks. Tone keys appeared on 23/508 tries. Recent examples include tim for tìm and dung for dừng. Repeated tone confusions include lăm/lắm and dừng/dựng.
+- Active time went from 9.0 to 6.7 minutes. Difficulty was Just right then unrated. Fun went from Good to OK. Story went from OK to Skipped it. The older 1,337 reading seconds exceed active time. The latest nine seconds suggest the opening needs to earn attention quickly.
+- In 41 the learner asked again for new words. No further topic requests. In 42 the learner reported the voice still sounded quieter and too fast. Keep existing recordings and approved settings. Slow replay remains available.
 
 ## Changes made
 
-Keep the ten known words protected. No new confirmed known words. Keep the current phase and the 20-due review rule. Put the learner's request for new words first when the queue allows. In the meantime use a fresh situation that rewards understanding a request, with a consequence the learner can correct. Track exact notes, the whole request, dialogue choice and whether fun returns to Good. Revisit weak tìm, thử and tờ in context. Added cues for linh, tôi, bia and giá after repeated misses and refreshed the cues for thử and tờ.
+Retained the phase, the ten known words and the review threshold. No new known confirmations. Prioritise the new Daily card evidence alongside the lesson misses, especially across different modes. Review the distinction between a count and a denomination in separate decisions. Keep the next vocabulary unit queued until the review load allows it.
 
 ## Suggestions for the learner
 
-Count the notes on your fingers before listening for their value. Try saying “Thử được không?” in one breath and listen for the two words after thử. A short review between issues will help bring new words back sooner.
+Try a few Daily cards between issues. Say the answer before revealing it. When a price goes by quickly, use Slow and repeat just the number first.

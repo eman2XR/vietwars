@@ -1,0 +1,238 @@
+{
+ "schema": 3,
+ "scheduler": "fsrs5",
+ "resultId": "my9wfp75-cards",
+ "kind": "review",
+ "lessonId": "review",
+ "lessonTitle": "Daily cards",
+ "appVersion": "6",
+ "style": "paper",
+ "device": "iPhone",
+ "startedAt": "2026-12-30T08:54:45.329Z",
+ "finishedAt": "2026-12-30T08:56:32.798Z",
+ "durationSec": 107,
+ "summary": {
+  "exercises": 12,
+  "xp": 0,
+  "firstTryAccuracy": 0.5833333333333334
+ },
+ "words": [
+  {
+   "vi": "tiền",
+   "en": "money",
+   "mode": "recall",
+   "rating": "again",
+   "share": 0,
+   "attempts": 1,
+   "msMedian": 20268
+  },
+  {
+   "vi": "nghe",
+   "en": "to hear, to listen",
+   "mode": "listen",
+   "rating": "again",
+   "share": 0,
+   "attempts": 1,
+   "msMedian": 10929
+  },
+  {
+   "vi": "lăm",
+   "en": "five, after the tens (as in 15 and 25)",
+   "mode": "read",
+   "rating": "again",
+   "share": 0,
+   "attempts": 1,
+   "msMedian": 5872
+  },
+  {
+   "vi": "vé",
+   "en": "a ticket",
+   "mode": "gap",
+   "rating": "hard",
+   "share": 1,
+   "attempts": 1,
+   "msMedian": 6408
+  },
+  {
+   "vi": "bốn",
+   "en": "four",
+   "mode": "recall",
+   "rating": "good",
+   "share": 1,
+   "attempts": 1,
+   "msMedian": 4337
+  },
+  {
+   "vi": "một",
+   "en": "one",
+   "mode": "listen",
+   "rating": "easy",
+   "share": 1,
+   "attempts": 1,
+   "msMedian": 6658
+  },
+  {
+   "vi": "tôi",
+   "en": "I, me (neutral; safe with strangers)",
+   "mode": "read",
+   "rating": "easy",
+   "share": 1,
+   "attempts": 1,
+   "msMedian": 4000
+  },
+  {
+   "vi": "no",
+   "en": "full (after eating)",
+   "mode": "gap",
+   "rating": "again",
+   "share": 0,
+   "attempts": 1,
+   "msMedian": 19123
+  },
+  {
+   "vi": "vâng",
+   "en": "yes (polite, to someone older)",
+   "mode": "recall",
+   "rating": "easy",
+   "share": 1,
+   "attempts": 1,
+   "msMedian": 4376
+  },
+  {
+   "vi": "cô",
+   "en": "aunt; you (to a woman a bit younger than your parents)",
+   "mode": "listen",
+   "rating": "easy",
+   "share": 1,
+   "attempts": 1,
+   "msMedian": 9220
+  },
+  {
+   "vi": "chú",
+   "en": "uncle; you (to a man a bit younger than your parents)",
+   "mode": "read",
+   "rating": "again",
+   "share": 0,
+   "attempts": 1,
+   "msMedian": 7589
+  },
+  {
+   "vi": "mốt",
+   "en": "one at the end of 21, 31 ... 91 (11 stays mười một)",
+   "mode": "gap",
+   "rating": "easy",
+   "share": 1,
+   "attempts": 1,
+   "msMedian": 8684
+  }
+ ],
+ "feedback": {
+  "hardest": [
+   "tiền",
+   "nghe",
+   "lăm",
+   "vé",
+   "no",
+   "chú"
+  ]
+ },
+ "events": [
+  {
+   "t": "card",
+   "w": "tiền",
+   "ok": false,
+   "ms": 20268,
+   "rating": "again",
+   "mode": "recall"
+  },
+  {
+   "t": "card",
+   "w": "nghe",
+   "ok": false,
+   "ms": 10929,
+   "rating": "again",
+   "mode": "listen"
+  },
+  {
+   "t": "card",
+   "w": "lăm",
+   "ok": false,
+   "ms": 5872,
+   "rating": "again",
+   "mode": "read"
+  },
+  {
+   "t": "card",
+   "w": "vé",
+   "ok": true,
+   "ms": 6408,
+   "rating": "hard",
+   "mode": "gap"
+  },
+  {
+   "t": "card",
+   "w": "bốn",
+   "ok": true,
+   "ms": 4337,
+   "rating": "good",
+   "mode": "recall"
+  },
+  {
+   "t": "card",
+   "w": "một",
+   "ok": true,
+   "ms": 6658,
+   "rating": "easy",
+   "mode": "listen"
+  },
+  {
+   "t": "card",
+   "w": "tôi",
+   "ok": true,
+   "ms": 4000,
+   "rating": "easy",
+   "mode": "read"
+  },
+  {
+   "t": "card",
+   "w": "no",
+   "ok": false,
+   "ms": 19123,
+   "rating": "again",
+   "mode": "gap"
+  },
+  {
+   "t": "card",
+   "w": "vâng",
+   "ok": true,
+   "ms": 4376,
+   "rating": "easy",
+   "mode": "recall"
+  },
+  {
+   "t": "card",
+   "w": "cô",
+   "ok": true,
+   "ms": 9220,
+   "rating": "easy",
+   "mode": "listen"
+  },
+  {
+   "t": "card",
+   "w": "chú",
+   "ok": false,
+   "ms": 7589,
+   "rating": "again",
+   "mode": "read"
+  },
+  {
+   "t": "card",
+   "w": "mốt",
+   "ok": true,
+   "ms": 8684,
+   "rating": "easy",
+   "mode": "gap"
+  }
+ ],
+ "issue": 110
+}

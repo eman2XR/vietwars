@@ -1,0 +1,947 @@
+{
+ "schema": 3,
+ "scheduler": "fsrs5",
+ "resultId": "1d6782d3-ddf6-4bbb-b508-cb0aeec79a06",
+ "kind": "lesson",
+ "lessonId": "lesson-42",
+ "lessonTitle": "A thousand flowers for tea",
+ "appVersion": "6",
+ "style": "paper",
+ "device": "iPhone",
+ "startedAt": "2026-12-29T04:07:04.212Z",
+ "finishedAt": "2026-12-30T08:54:27.153Z",
+ "durationSec": 103643,
+ "activeSec": 400,
+ "summary": {
+  "firstTryAccuracy": 0.71,
+  "exercises": 24,
+  "bestStreak": 17,
+  "grade": "merit",
+  "speedScore": 190,
+  "speedAnswered": 11,
+  "speedCorrect": 9,
+  "bestCombo": 4
+ },
+ "article": {
+  "readSec": 9,
+  "factsShown": 0
+ },
+ "quiz": null,
+ "situations": {
+  "correct": 6,
+  "total": 7
+ },
+ "dialogues": {
+  "correct": 1,
+  "total": 1
+ },
+ "timing": {
+  "drills": 233,
+  "reallife": 93,
+  "rush": 33,
+  "conversation": 31,
+  "article": 9,
+  "pauses": 2,
+  "longestPauseSec": 90366
+ },
+ "toneMarks": "relaxed",
+ "words": [
+  {
+   "vi": "ngày mai",
+   "en": "tomorrow",
+   "failures": 0,
+   "timeSec": 5,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 5451,
+   "known": false
+  },
+  {
+   "vi": "khách sạn",
+   "en": "a hotel",
+   "failures": 1,
+   "timeSec": 15,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0.5,
+   "meaning": 1,
+   "form": 0,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "type": "wrong"
+   },
+   "attempts": 3,
+   "msMedian": 2888,
+   "known": false
+  },
+  {
+   "vi": "đến",
+   "en": "to arrive, to come; to (a place)",
+   "failures": 1,
+   "timeSec": 12,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "listen": false
+   },
+   "attempts": 3,
+   "msMedian": 3284,
+   "known": false
+  },
+  {
+   "vi": "tìm",
+   "en": "to look for, to search",
+   "failures": 0,
+   "timeSec": 7,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "tone"
+   },
+   "attempts": 2,
+   "msMedian": 4182,
+   "known": false
+  },
+  {
+   "vi": "món",
+   "en": "a dish (of food)",
+   "failures": 0,
+   "timeSec": 6,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 5868,
+   "known": false
+  },
+  {
+   "vi": "dừng",
+   "en": "to stop",
+   "failures": 0,
+   "timeSec": 7,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "marks"
+   },
+   "attempts": 2,
+   "msMedian": 4683,
+   "known": false
+  },
+  {
+   "vi": "chuối",
+   "en": "banana",
+   "failures": 0,
+   "timeSec": 5,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "marks"
+   },
+   "attempts": 2,
+   "msMedian": 3720,
+   "known": false
+  },
+  {
+   "vi": "bát",
+   "en": "bowl (a rice bowl)",
+   "failures": 0,
+   "timeSec": 3,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 2716,
+   "known": false
+  },
+  {
+   "vi": "nói",
+   "en": "to speak, to say",
+   "failures": 1,
+   "timeSec": 9,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "reverse": false
+   },
+   "attempts": 1,
+   "msMedian": 8533,
+   "known": false
+  },
+  {
+   "vi": "nào",
+   "en": "which",
+   "failures": 0,
+   "timeSec": 5,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 5417,
+   "known": false
+  },
+  {
+   "vi": "to",
+   "en": "big",
+   "failures": 0,
+   "timeSec": 15,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 14736,
+   "known": false
+  },
+  {
+   "vi": "nhỏ",
+   "en": "small",
+   "failures": 1,
+   "timeSec": 9,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "reverse": false
+   },
+   "attempts": 1,
+   "msMedian": 8534,
+   "known": false
+  },
+  {
+   "vi": "vào",
+   "en": "to come in, to go in",
+   "failures": 0,
+   "timeSec": 32,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 32272,
+   "known": false
+  },
+  {
+   "vi": "học",
+   "en": "to study, to learn",
+   "failures": 1,
+   "timeSec": 20,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "reverse": false
+   },
+   "attempts": 1,
+   "msMedian": 19582,
+   "known": false
+  },
+  {
+   "vi": "muộn",
+   "en": "late",
+   "failures": 1,
+   "timeSec": 6,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "reverse": false
+   },
+   "attempts": 1,
+   "msMedian": 5747,
+   "known": false
+  },
+  {
+   "vi": "chỉ",
+   "en": "only, just",
+   "failures": 1,
+   "timeSec": 6,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "reverse": false
+   },
+   "attempts": 1,
+   "msMedian": 5748,
+   "known": false
+  },
+  {
+   "vi": "bò",
+   "en": "beef; cow",
+   "failures": 0,
+   "timeSec": 7,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 6683,
+   "known": false
+  },
+  {
+   "vi": "ông",
+   "en": "grandfather; you (to an old man)",
+   "failures": 0,
+   "timeSec": 9,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 9415,
+   "known": false
+  },
+  {
+   "vi": "rét",
+   "en": "cold (of the weather, and how you feel in it)",
+   "failures": 0,
+   "timeSec": 11,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 10963,
+   "known": false
+  },
+  {
+   "vi": "này",
+   "en": "this (right here)",
+   "failures": 0,
+   "timeSec": 12,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 12198,
+   "known": false
+  }
+ ],
+ "warmup": [],
+ "toneConfusions": [],
+ "meaningConfusions": [
+  {
+   "target": "đến",
+   "chose": "to come in, to go in",
+   "t": "listen"
+  },
+  {
+   "target": "rét",
+   "chose": "this (right here)",
+   "t": "speed"
+  },
+  {
+   "target": "chỉ",
+   "chose": "to look for, to search",
+   "t": "speed"
+  }
+ ],
+ "typed": [
+  {
+   "target": "tìm",
+   "answer": "tim",
+   "grade": "tone",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1852,
+   "dictation": true
+  },
+  {
+   "target": "khách sạn",
+   "answer": "hach sach",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 5274,
+   "dictation": true
+  },
+  {
+   "target": "dừng",
+   "answer": "dung",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1491
+  },
+  {
+   "target": "chuối",
+   "answer": "chuoi",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1460
+  },
+  {
+   "target": "khách sạn",
+   "answer": "khách sạn",
+   "grade": "perfect",
+   "tiles": true,
+   "retry": true
+  }
+ ],
+ "feedback": {
+  "difficulty": null,
+  "fun": "OK",
+  "article": "Skipped it",
+  "hardest": [
+   "khách sạn",
+   "đến",
+   "nói",
+   "nhỏ",
+   "học",
+   "muộn",
+   "chỉ"
+  ],
+  "wantNext": null,
+  "note": "The new voice is still quiter than the old one and still too fast"
+ },
+ "events": [
+  {
+   "t": "listen",
+   "w": "ngày mai",
+   "ok": true,
+   "a": "tomorrow",
+   "ms": 5451,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "món",
+   "ok": true,
+   "a": "a dish (of food)",
+   "ms": 5868
+  },
+  {
+   "t": "listen",
+   "w": "dừng",
+   "ok": true,
+   "a": "to stop",
+   "ms": 4683
+  },
+  {
+   "t": "listen",
+   "w": "tìm",
+   "ok": true,
+   "a": "to look for, to search",
+   "ms": 4182
+  },
+  {
+   "t": "listen",
+   "w": "đến",
+   "ok": false,
+   "a": "to come in, to go in",
+   "ms": 6621,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "chuối",
+   "ok": true,
+   "a": "banana",
+   "ms": 1683
+  },
+  {
+   "t": "listen",
+   "w": "khách sạn",
+   "ok": true,
+   "a": "a hotel",
+   "ms": 1717
+  },
+  {
+   "t": "listen",
+   "w": "bát",
+   "ok": true,
+   "a": "bowl (a rice bowl)",
+   "ms": 2716
+  },
+  {
+   "t": "listen",
+   "w": "đến",
+   "ok": true,
+   "a": "to arrive, to come; to (a place)",
+   "ms": 1783,
+   "retry": true
+  },
+  {
+   "t": "type",
+   "w": "tìm",
+   "ok": true,
+   "g": "tone",
+   "a": "tim",
+   "ms": 3277,
+   "dictation": true,
+   "hints": 0,
+   "firstKeyMs": 1852
+  },
+  {
+   "t": "marks",
+   "w": "tìm",
+   "ok": true,
+   "a": "tìm",
+   "ms": 6609
+  },
+  {
+   "t": "type",
+   "w": "khách sạn",
+   "ok": false,
+   "g": "wrong",
+   "a": "hach sach",
+   "ms": 9949,
+   "dictation": true,
+   "hints": 0,
+   "firstKeyMs": 5274
+  },
+  {
+   "t": "type",
+   "w": "dừng",
+   "ok": true,
+   "g": "marks",
+   "a": "dung",
+   "ms": 2431,
+   "hints": 0,
+   "firstKeyMs": 1491
+  },
+  {
+   "t": "marks",
+   "w": "dừng",
+   "ok": false,
+   "a": "dùng",
+   "ms": 4592
+  },
+  {
+   "t": "type",
+   "w": "chuối",
+   "ok": true,
+   "g": "marks",
+   "a": "chuoi",
+   "ms": 3720,
+   "hints": 0,
+   "firstKeyMs": 1460
+  },
+  {
+   "t": "marks",
+   "w": "chuối",
+   "ok": true,
+   "a": "chuối",
+   "ms": 6175
+  },
+  {
+   "t": "reverse",
+   "w": "nào",
+   "ok": true,
+   "a": "nào",
+   "ms": 5417
+  },
+  {
+   "t": "reverse",
+   "w": "nói",
+   "ok": false,
+   "a": "nhỏ",
+   "ms": 8533
+  },
+  {
+   "t": "reverse",
+   "w": "nhỏ",
+   "ok": false,
+   "a": "nói",
+   "ms": 8534
+  },
+  {
+   "t": "reverse",
+   "w": "to",
+   "ok": true,
+   "a": "to",
+   "ms": 14736
+  },
+  {
+   "t": "type",
+   "w": "khách sạn",
+   "g": "perfect",
+   "a": "khách sạn",
+   "ms": 2888,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "reverse",
+   "w": "muộn",
+   "ok": false,
+   "a": "chỉ",
+   "ms": 5747
+  },
+  {
+   "t": "reverse",
+   "w": "chỉ",
+   "ok": false,
+   "a": "muộn",
+   "ms": 5748
+  },
+  {
+   "t": "reverse",
+   "w": "học",
+   "ok": false,
+   "a": "chỉ",
+   "ms": 19582
+  },
+  {
+   "t": "reverse",
+   "w": "vào",
+   "ok": true,
+   "a": "vào",
+   "ms": 32272
+  },
+  {
+   "t": "reverse",
+   "w": "bò",
+   "ok": true,
+   "a": "bò",
+   "ms": 6683
+  },
+  {
+   "t": "reverse",
+   "w": "ông",
+   "ok": true,
+   "a": "ông",
+   "ms": 9415
+  },
+  {
+   "t": "reverse",
+   "w": "rét",
+   "ok": true,
+   "a": "rét",
+   "ms": 10963
+  },
+  {
+   "t": "reverse",
+   "w": "này",
+   "ok": true,
+   "a": "này",
+   "ms": 12198
+  },
+  {
+   "t": "listen",
+   "w": "đến",
+   "ok": true,
+   "a": "to arrive, to come; to (a place)",
+   "ms": 3284,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "lạnh",
+   "ok": true,
+   "a": "cold (of drinks and food; also of the weather)",
+   "ms": 2018,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "vé",
+   "ok": true,
+   "a": "a ticket",
+   "ms": 1267,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "xuống",
+   "ok": true,
+   "a": "to get off, to go down",
+   "ms": 1467,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "say",
+   "w": "Tomorrow.",
+   "ok": true,
+   "g": "tone",
+   "a": "ngày mải",
+   "ms": 4486,
+   "tiles": true
+  },
+  {
+   "t": "say",
+   "w": "What time?",
+   "ok": true,
+   "g": "tone",
+   "a": "mấy giơ",
+   "ms": 7166,
+   "tiles": true
+  },
+  {
+   "t": "say",
+   "w": "What time?",
+   "ok": true,
+   "g": "perfect",
+   "a": "mấy giờ",
+   "ms": 8530,
+   "tiles": true
+  },
+  {
+   "t": "story",
+   "ms": 7368
+  },
+  {
+   "t": "situation",
+   "w": "Bảy giờ.",
+   "ok": true,
+   "a": "7:00",
+   "ms": 11367
+  },
+  {
+   "t": "situation",
+   "w": "Trà đá bốn nghìn.",
+   "ok": true,
+   "a": "4000",
+   "ms": 15540,
+   "plays": 1
+  },
+  {
+   "t": "story",
+   "ms": 3249
+  },
+  {
+   "t": "situation",
+   "w": "Chỉ hai tờ thôi!",
+   "ok": true,
+   "a": "Two",
+   "ms": 16695,
+   "plays": 1
+  },
+  {
+   "t": "situation",
+   "w": "Trả hai tờ hai mươi nghìn nhé!",
+   "ok": false,
+   "a": "1 × 20.000₫ · 1 × 50.000₫",
+   "ms": 29220,
+   "plays": 2
+  },
+  {
+   "t": "speed",
+   "w": "bát",
+   "ok": true,
+   "a": "bowl (a rice bowl)",
+   "ms": 1846
+  },
+  {
+   "t": "speed",
+   "w": "nhỏ",
+   "ok": true,
+   "a": "small",
+   "ms": 3419
+  },
+  {
+   "t": "speed",
+   "w": "dừng",
+   "ok": true,
+   "a": "to stop",
+   "ms": 5965
+  },
+  {
+   "t": "speed",
+   "w": "bò",
+   "ok": true,
+   "a": "beef; cow",
+   "ms": 1874
+  },
+  {
+   "t": "speed",
+   "w": "rét",
+   "ok": false,
+   "a": "this (right here)",
+   "ms": 3084
+  },
+  {
+   "t": "speed",
+   "w": "nói",
+   "ok": true,
+   "a": "to speak, to say",
+   "ms": 5044
+  },
+  {
+   "t": "speed",
+   "w": "tìm",
+   "ok": true,
+   "a": "to look for, to search",
+   "ms": 1988
+  },
+  {
+   "t": "speed",
+   "w": "ngày mai",
+   "ok": true,
+   "a": "tomorrow",
+   "ms": 1752
+  },
+  {
+   "t": "speed",
+   "w": "chỉ",
+   "ok": false,
+   "a": "to look for, to search",
+   "ms": 2585
+  },
+  {
+   "t": "speed",
+   "w": "vào",
+   "ok": true,
+   "a": "to come in, to go in",
+   "ms": 3319
+  },
+  {
+   "t": "speed",
+   "w": "nói",
+   "ok": true,
+   "a": "to speak, to say",
+   "ms": 2241
+  },
+  {
+   "t": "dialogue",
+   "w": "At your friend’s table, a pot of West Lake tea",
+   "ok": true,
+   "a": "Mấy giờ?",
+   "ms": 30511
+  }
+ ],
+ "issue": 109
+}

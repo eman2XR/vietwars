@@ -1,5 +1,7 @@
 Things the learner said in conversation, newest first. Add to this file whenever the learner gives feedback outside the app.
 
+- 2026-12-30 (issue 42) “The new voice is still quiter than the old one and still too fast”. Keep the approved audio settings and existing recordings. Fun OK, story skipped. Daily cards are practice only. Use recent Again and Hard ratings in context, then check them in another mode.
+
 - 2026-12-27 (issue 41) “Can you start introducing new words again”. Second request in a row. Keep this first in the queue when the review rule permits. Fun Good, difficulty Just right, story OK. Hardest was ngày mai, typed “ngay may”.
 
 - 2026-12-23 (issue 40) “I think i should start learning some new words again” and “I want something more fun to do”. Difficulty Just right, fun OK, story OK. Resume new words when the review queue permits.

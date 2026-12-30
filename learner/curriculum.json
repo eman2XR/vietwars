@@ -1,27 +1,25 @@
 {
-  "updated": "2026-12-27",
-  "reviewedAt": "2026-12-26",
+  "updated": "2026-12-30",
+  "reviewedAt": "2026-12-30",
   "nextLessonPlan": {
-    "number": 42,
-    "title": "A thousand flowers for tea",
+    "number": 43,
+    "title": "The missing line",
     "reviewOnly": true,
     "focus": [
-      "ngày mai",
-      "mấy",
-      "giờ",
-      "nóng",
-      "thử",
-      "trả",
-      "tờ",
       "đến",
-      "lạnh",
+      "lăm",
       "vé",
-      "xuống"
+      "vào",
+      "nói",
+      "nhỏ",
+      "mấy",
+      "tờ",
+      "no"
     ],
-    "goal": "Arrange a morning by West Lake, reset the meeting time and pay two breakfast sellers with the requested notes.",
+    "goal": "Pick out voices at the Temple of Literature, get two tickets and tell a friend you’ve reached the stone in a postcard.",
     "status": "active",
-    "lesson": "lesson-42",
-    "reassessAfter": "Prioritise the renewed request for new words as soon as the queue permits. Check the count and the exact payment separately, the iced tea price, the table question and the next unaided spelling of ngày mai."
+    "lesson": "lesson-43",
+    "reassessAfter": "Compare the arrival call with the driver’s announcement, 15 with 25, the ticket order with the question and the value of a single note with the total. Check fresh Daily ratings and resume new words as soon as the queue allows."
   },
   "goal": "Basic conversation at a dinner table (a meal with a Hà Nội family or friends) and understanding basic street talk (sellers, waiters, drivers, neighbours) in Northern Vietnamese. Vocabulary keeps growing, and from issue 6 every issue also teaches one sentence frame and one short dialogue built from known words, alternating between the table and the street (the learner set this goal on 2026-11-22; see docs/PEDAGOGY.md, Conversation).",
   "phases": [
@@ -505,9 +503,16 @@
     {
       "id": "review-42",
       "title": "A thousand flowers for tea",
-      "status": "active",
+      "status": "done",
       "lesson": "lesson-42",
       "notes": "Follow the scent of West Lake lotuses into a pot of tea. Ask what time, reset the clock, count notes before paying and arrange another visit over tea."
+    },
+    {
+      "id": "review-43",
+      "title": "The missing line",
+      "status": "active",
+      "lesson": "lesson-43",
+      "notes": "Trace the missing text on a stone at the Temple of Literature. Bring back Who said it? at the gate, switch from hearing arrivals to announcing one and pay a friend back for a postcard."
     },
     {
       "id": "weather",
