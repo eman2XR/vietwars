@@ -882,3 +882,38 @@ textarea { width: 100%; padding: 12px; border-radius: var(--radius); border: 1px
 .stage .actions:has(.retry-turn) .btn { width: auto; flex: 1 1 50%; padding-inline: 6px; }
 .stage.journey-turn .actions { position: static; background: none; }
 .stage.step-dialogue.journey-turn.answered .helper-row { display: flex; }
+
+/* Daily cards */
+.review-card.daily { margin: 0 0 16px; gap: 8px; }
+.daily .review-text p { font-size: .94rem; margin-top: 3px; }
+.flash { max-width: 540px; text-align: center; }
+.flash-top { display: flex; align-items: center; justify-content: space-between; }
+.flash .back { display: inline-flex; align-items: center; min-height: 44px; margin: 0; }
+.flash progress { width: 100%; height: 6px; accent-color: var(--accent); }
+.flash-paper {
+  background: var(--card); border: 1px solid var(--rule); border-radius: var(--radius);
+  padding: 24px 14px; margin: 16px 0; min-height: 38svh; display: flex;
+  flex-direction: column; justify-content: center; align-items: center; overflow-wrap: anywhere;
+}
+.flash-paper .title { margin: 18px 0 10px; font-size: clamp(1.65rem, 7vw, 2.4rem); }
+.flash-paper .lead { margin: 4px 0 12px; }
+.flash-paper .say { margin: 3px; }
+.flash-line { margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--rule); width: 100%; }
+.flash-line .vi { font-size: 1.35rem; }
+.flash-line p { margin: 6px 0; }
+.flash-read { background: none; border: 0; color: var(--accent); text-decoration: underline; min-height: 44px; }
+.flash .btn { display: flex; width: 100%; }
+.flash-grades { display: grid; grid-template-columns: repeat(4,1fr); gap: 5px; }
+.flash-grades button {
+  min-width: 0; min-height: 66px; border: 1px solid var(--rule); border-radius: var(--radius);
+  color: var(--ink); background: var(--card); font: 600 .94rem var(--sans); padding: 6px 0;
+  text-transform: capitalize; cursor: pointer;
+}
+.flash-grades small { display: block; font-weight: 400; margin-top: 5px; text-transform: none; }
+.flash-grades [data-grade=again] { color: var(--bad); background: var(--bad-soft); }
+.flash-grades [data-grade=good] { color: var(--accent-ink); background: var(--accent); }
+.flash-grades [data-grade=easy] { color: var(--ok); background: var(--ok-soft); }
+@media (max-height: 700px) {
+  .flash-paper { padding: 12px; margin: 8px 0; }
+  .flash-line { margin-top: 8px; padding-top: 8px; }
+}

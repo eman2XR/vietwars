@@ -511,15 +511,15 @@ class Run:
         }""")
         page.wait_for_selector(".review-card.is-due, .cover-meta:has-text('due words')")
         self.first(page, "home-due")
-        # While an issue is waiting its due words come back inside it, so the home page has no review box; the cover
-        # says how many come back. The review desk is still reached by its address (and from the home page once every
-        # issue is played).
-        if page.locator(".review-card .btn").count():
-            page.click(".review-card .btn")
-        else:
-            if "due words" not in page.inner_text(".cover-meta"):
-                self.errors.append("the home page neither offers a review nor says the due words come back inside the issue")
-            page.evaluate("location.hash = '#/review'")
+        # Preview the first daily card without recording an answer, then play the full drills.
+        page.click('a[href="#/cards"]')
+        page.click('.flash-flip')
+        page.wait_for_selector('[data-grade=good]')
+        if page.locator('[data-grade]').count() != 4:
+            self.errors.append("daily cards should offer all four ratings")
+        self.first(page, "daily-answer")
+        page.click('.flash .back')
+        page.click('a[href="#/review"]')
         if self.play_session(page, "review"):
             page.wait_for_selector(".send-status:not([data-state=sending])")
         if len([x for x in self.posts if MARKER.search(x["body"]) and '"partial": true' not in x["body"]]) != 2:

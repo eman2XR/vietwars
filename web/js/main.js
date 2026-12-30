@@ -3,7 +3,7 @@
 import { colorize, escapeHTML as esc, nfc } from './vi.js';
 import { loadAudio, play, preload, setAudioLesson } from './audio.js';
 import { store, localDay, streak } from './store.js';
-import { dueWords, nextDue, INTERVAL_DAYS, ROUND, reviewRound } from './srs.js';
+import { dueWords, nextDue, INTERVAL_DAYS, reviewRound } from './srs.js';
 
 // How many words due for review an issue takes in; the rest come in the next issue, or on the review desk when no issue is waiting.
 const DUE_IN_ISSUE = 12;
@@ -18,7 +18,9 @@ import { openTalk, setTalkContext, talkKey, findModel } from './talk.js';
 import { milestoneState, sayingWords, milestoneDates } from './milestones.js';
 import { mixupsFor, realLifeFor } from './adapt.js';
 
-const APP_VERSION = '5';
+import { runCards, round, limit } from './cards.js';
+
+const APP_VERSION = '6';
 const app = document.getElementById('app');
 const params = new URLSearchParams(location.search);
 const testMode = params.has('test');
@@ -144,6 +146,7 @@ function buildResult(kind, lesson, out, partial = false) {
   const ev = out.events;
   return {
     schema: 3,
+    scheduler: 'fsrs5',
     partial: partial || undefined,
     progress: partial ? out.progress : undefined,
     resultId: uuid(),
@@ -482,11 +485,11 @@ function home() {
   if (notice) store.saveSettings({ ...store.settings(), notice: null });
 
   let reviewHTML;
-  const waiting = current && states[currentIdx] === 'open';
-  // While an issue is waiting its due words come back inside it, so there is nothing to tap here: the cover says so.
-  if (due.length && waiting) reviewHTML = '';
-  else if (due.length > ROUND) reviewHTML = `<div class="review-text"><div class="label">Review desk</div><p><b>${due.length} words</b> due today. Reviews go in rounds of ${ROUND}, weakest first: do one now, the next one later.</p></div><a class="btn primary small" href="#/review">Review ${ROUND}</a>`;
-  else if (due.length) reviewHTML = `<div class="review-text"><div class="label">Review desk</div><p><b>${due.length} word${due.length === 1 ? '' : 's'}</b> due today, before they fade.</p></div><a class="btn primary small" href="#/review">Review</a>`;
+  const count = Math.min(limit, due.filter(vi => WORDS.get(vi).en).length);
+  if (count) reviewHTML = `<div class="review-text"><div class="label">Daily review</div>
+    <p>${count} card${count === 1 ? '' : 's'} · about ${Math.ceil(count / 4)} min</p></div>
+    <a class="btn primary small" href="#/cards">Start cards</a>`;
+  else if (due.length) reviewHTML = '<a class="btn primary small" href="#/review">Review</a>';
   else if (nd) reviewHTML = `<p class="review-line">Reviews all caught up · next ${esc(relative(nd))}</p>`;
   else reviewHTML = '';
 
@@ -513,6 +516,7 @@ function home() {
         </div>
         <a class="icon-btn" href="#/settings" aria-label="Settings">${GEAR}</a>
       </header>
+      ${reviewHTML ? `<section class="review-card daily ${due.length ? 'is-due' : ''}">${reviewHTML}</section>` : ''}
       ${notice ? `<div class="notice">${esc(notice)}</div>` : ''}
       ${fresh ? `<section class="milestone-news compact"><a class="milestone-link" href="#/milestones"><span class="label">Milestone · ${esc(fresh.words)} words</span><span class="rank-name">${fresh.rank ? `<span class="vi">${colorize(fresh.rank.vi)}</span> <small>${esc(fresh.rank.en)}</small>` : 'A new saying'}</span></a><button type="button" class="milestone-close" data-act="milestone-seen" data-n="${fresh.words}" aria-label="Dismiss">×</button></section>` : ''}
       ${
@@ -536,7 +540,7 @@ function home() {
         <div><b>${done}</b><span>stamps</span></div>
       </div>
       ${MILESTONES.length ? rankLine(ms) : ''}
-      ${reviewHTML ? `<section class="review-card ${due.length ? 'is-due' : ''}">${reviewHTML}</section>` : ''}
+      ${due.length ? '<a class="btn small ghost" href="#/review">Full review drills</a>' : ''}
       ${outbox ? `<div class="outbox-note">${outbox} result${outbox === 1 ? '' : 's'} not sent yet. <a href="#/settings">Send</a></div>` : ''}
       <h2 class="section-title">Issues <small>${done} stamp${done === 1 ? '' : 's'} in your passport</small></h2>
       <div class="issues compact">${newestFirst.slice(0, 5).map(issueRow).join('')}</div>
@@ -926,6 +930,34 @@ function settingsPage() {
   });
 }
 
+function finishCards(answers, start, end = Date.now()) {
+  const resultId = start.toString(36) + '-cards';
+  if (!store.history().some(r => r.resultId === resultId)) {
+    const hardest = answers.filter(w => ['again', 'hard'].includes(w.rating)).map(w => w.vi);
+    saveResult({
+      schema: 3, scheduler: 'fsrs5', resultId, kind: 'review', lessonId: 'review',
+      lessonTitle: 'Daily cards', appVersion: APP_VERSION, style: currentStyle(), device: device(),
+      startedAt: new Date(start).toISOString(), finishedAt: new Date(end).toISOString(),
+      durationSec: Math.round((end - start) / 1000),
+      summary: { exercises: answers.length, xp: 0,
+        firstTryAccuracy: answers.reduce((n, w) => n + w.share, 0) / answers.length },
+      words: answers, feedback: { hardest },
+      events: answers.map(w => ({ t: 'card', w: w.vi, ok: Boolean(w.share), ms: w.msMedian, rating: w.rating, mode: w.mode })),
+    });
+  }
+  store.clearDraft();
+}
+
+function openCards() {
+  const p = store.progress();
+  const read = LESSONS.filter(l => p.lessons[l.id]?.attempts);
+  const next = LESSONS.find((l, i) => lessonState(i, p) === 'open');
+  endSession = runCards(app, round(store.deck(), WORDS, KNOWN, read), (answers, start) => {
+    finishCards(answers, start);
+    flush();
+  }, next);
+}
+
 function render() {
   const hash = location.hash || '#/';
   const [, route, arg] = hash.split('/');
@@ -939,13 +971,20 @@ function render() {
     const lesson = LESSONS.find((l) => l.id === arg);
     if (lesson) return startSession('lesson', lesson);
   }
+  if (route === 'cards') return openCards();
   if (route === 'review') return startSession('review');
   if (route === 'words') return wordsPage();
   if (route === 'milestones') return milestonesPage();
   if (route === 'milestone') return milestonePage(arg);
   if (route === 'ask') return askPage();
   if (route === 'settings') return settingsPage();
-  return home();
+  home();
+  const dueAt = nextDue(Object.fromEntries(Object.entries(store.deck()).filter(([vi, c]) =>
+    !KNOWN.has(vi) && WORDS.has(vi) && c.due > Date.now())));
+  if (dueAt && dueAt - Date.now() <= 310000) {
+    const timer = setTimeout(render, Math.max(1, dueAt - Date.now() + 100));
+    endSession = () => clearTimeout(timer);
+  }
 }
 
 document.addEventListener('click', (ev) => {
@@ -962,6 +1001,8 @@ async function boot() {
     history.replaceState(null, '', `${location.pathname}${location.search}#/settings`);
   }
   await Promise.all([loadLessons(), loadAudio()]);
+  const draft = store.draft();
+  if (draft?.answers?.length) finishCards(draft.answers, draft.start, draft.end);
   window.addEventListener('hashchange', render);
   render();
   if (store.outbox().length) flush().then(() => syncAndRefresh());

@@ -21,6 +21,8 @@ const SHELL_FILES = [
   'js/sync.js',
   'js/pictures.js',
   'js/deck.js',
+  'js/fsrs.js',
+  'js/cards.js',
   'js/push.js',
   'js/talk.js',
   'js/pcm-capture.js',

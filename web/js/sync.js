@@ -21,6 +21,7 @@ export function issueFor(result) {
   const fb = result.feedback || {};
   const lines = [
     `**${result.lessonTitle}** (${result.kind}) on ${result.device}, ${Math.round(result.durationSec / 60)} min`,
+    result.lessonTitle === 'Daily cards' ? `Self-rated recall ${pct}% over ${s.exercises} cards` :
     `First-try accuracy ${pct}% over ${s.exercises} exercises, ${s.xp} XP` +
       (s.speedAnswered ? `, speed round ${s.speedCorrect}/${s.speedAnswered}` : ''),
   ];
@@ -39,7 +40,14 @@ export function queue(result) {
 }
 
 // Sends everything in the outbox; returns the number sent and any error message.
-export async function flush() {
+let sending = Promise.resolve();
+export function flush() {
+  // A quick round may finish while a previous session is still being sent.
+  sending = sending.then(sendBox, sendBox);
+  return sending;
+}
+
+async function sendBox() {
   const token = store.settings().token;
   const box = store.outbox();
   if (!box.length) return { sent: 0, left: 0 };
@@ -68,8 +76,11 @@ export async function flush() {
       left.push(item);
     }
   }
-  store.saveOutbox(left);
-  return { sent, left: left.length, error };
+  const sentItems = new Map(box.filter(item => !left.includes(item)).map(item => [item.resultId, item.body]));
+  // Preserve new results and edits queued while the request was in flight.
+  const pending = store.outbox().filter(item => sentItems.get(item.resultId) !== item.body);
+  store.saveOutbox(pending);
+  return { sent, left: pending.length, error };
 }
 
 export async function testToken(token) {
