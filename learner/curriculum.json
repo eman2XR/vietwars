@@ -1,25 +1,24 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "reviewedAt": "2026-12-30",
   "nextLessonPlan": {
-    "number": 43,
-    "title": "The missing line",
+    "number": 44,
+    "title": "The hidden rice pots",
     "reviewOnly": true,
     "focus": [
-      "đến",
-      "lăm",
-      "vé",
-      "vào",
+      "nghe",
       "nói",
-      "nhỏ",
+      "chú",
+      "mua",
       "mấy",
-      "tờ",
-      "no"
+      "lăm",
+      "đến",
+      "vào"
     ],
-    "goal": "Pick out voices at the Temple of Literature, get two tickets and tell a friend you’ve reached the stone in a postcard.",
+    "goal": "Catch a dinner invitation over the noise of a rice contest, bring home fruit and pass on the call to eat.",
     "status": "active",
-    "lesson": "lesson-43",
-    "reassessAfter": "Compare the arrival call with the driver’s announcement, 15 with 25, the ticket order with the question and the value of a single note with the total. Check fresh Daily ratings and resume new words as soon as the queue allows."
+    "lesson": "lesson-44",
+    "reassessAfter": "Check the call and the request for a repeat separately. Compare mua with mấy, arrival with entry and the spoken price with the board. Check Daily practice in other modes and return to new words when the queue permits."
   },
   "goal": "Basic conversation at a dinner table (a meal with a Hà Nội family or friends) and understanding basic street talk (sellers, waiters, drivers, neighbours) in Northern Vietnamese. Vocabulary keeps growing, and from issue 6 every issue also teaches one sentence frame and one short dialogue built from known words, alternating between the table and the street (the learner set this goal on 2026-11-22; see docs/PEDAGOGY.md, Conversation).",
   "phases": [
@@ -510,9 +509,16 @@
     {
       "id": "review-43",
       "title": "The missing line",
-      "status": "active",
+      "status": "done",
       "lesson": "lesson-43",
-      "notes": "Trace the missing text on a stone at the Temple of Literature. Bring back Who said it? at the gate, switch from hearing arrivals to announcing one and pay a friend back for a postcard."
+      "notes": "Trace the missing text on a stone at the Temple of Literature. Bring back Who said it? at the gate, switch from hearing arrivals to announcing one and pay a friend back for a postcard. Finished 31 December at 96% on word drills. The ticket order landed. The driver and the order of the words for 15,000 still caused trouble."
+    },
+    {
+      "id": "review-44",
+      "title": "The hidden rice pots",
+      "status": "active",
+      "lesson": "lesson-44",
+      "notes": "A rice contest at Thị Cấm. Set the dinner clock, recognise chú at a stall and hear it again at the table. Read 15,000 off the board, ask for a repeat and invite a friend inside."
     },
     {
       "id": "weather",

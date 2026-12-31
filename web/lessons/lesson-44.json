@@ -1,0 +1,433 @@
+{
+  "id": "lesson-44",
+  "number": 44,
+  "title": "The hidden rice pots",
+  "vi": "Bà nói gì?",
+  "theme": "Home for dinner after the rice contest at Thị Cấm",
+  "intro": "A call in a noisy courtyard, a bag of bananas and a race to get back before the rice is ready.",
+  "reviewOnly": true,
+  "journey": true,
+  "journeyIntro": "Catch the dinner invitation, set the clock and pick up fruit for the table. Tap Slow to hear a line again.",
+  "cover": {
+    "picture": {
+      "kind": "scene",
+      "name": "ashPots"
+    }
+  },
+  "feature": {
+    "kicker": "Hà Nội · The rice cooks of Thị Cấm",
+    "title": "Why hide the rice from the judges?",
+    "dek": "Four teams race to get their rice on the fire. Then they do their best to slow the contest down.",
+    "intro": "On the eighth day of the lunar new year, a judge walks across the courtyard of the communal house in Thị Cấm, probing heaps of burnt straw with a bamboo stick. Somewhere under the ash are four bronze pots of rice. The cooks are hoping the stick hits nothing.",
+    "beats": [
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "riceMortar"
+        },
+        "text": "Each team starts with a basket of rice still in the husk. While a runner races off for water and teammates coax a flame out of bamboo and tinder, the pounding begins. Each blow has to knock the husks loose without breaking the grains inside."
+      },
+      {
+        "beforeTurn": 3,
+        "picture": {
+          "kind": "scene",
+          "name": "ashPots"
+        },
+        "text": "As soon as the water in a pot cooks away, the team buries it in the hot embers of burnt straw. By the time a stick of incense burns down, the courtyard is dotted with heaps of ash. There are far more heaps than pots."
+      },
+      {
+        "beforeTurn": 6,
+        "picture": {
+          "kind": "icon",
+          "name": "hiddenPot"
+        },
+        "text": "The village elders want soft grains and a waft of fragrance as the lid comes off. Lift it too soon and the rice may still be hard in the middle. Every minute the judges spend searching an empty heap is another minute the rice gets to cook."
+      }
+    ],
+    "sources": [
+      {
+        "title": "VietNamNet · The judges’ bamboo sticks and the empty heaps",
+        "url": "https://vietnamnet.vn/doc-dao-hoi-thoi-com-thi-lang-thi-cam-2249950.html"
+      },
+      {
+        "title": "VietNamNet · Bronze pots, incense and the search in the courtyard",
+        "url": "https://vietnamnet.vn/en/thi-cam-villagers-take-part-in-traditional-rice-cooking-contest-E124262.html"
+      },
+      {
+        "title": "Quân đội nhân dân · The basket of paddy and the fire starters",
+        "url": "https://www.qdnd.vn/van-hoa/doi-song/net-dep-van-hoa-trong-le-hoi-thoi-com-thi-lang-thi-cam-498911"
+      },
+      {
+        "title": "Wikipedia · How pounding removes the husk",
+        "url": "https://en.wikipedia.org/wiki/Rice_huller"
+      },
+      {
+        "title": "Công Thương · From the last of the water to the heaps of ash",
+        "url": "https://congthuong.vn/doc-dao-hoi-thoi-com-thi-lang-thi-cam-444100.html?device=pc"
+      },
+      {
+        "title": "Việt Nam News · What the elders look for when a lid comes off",
+        "url": "https://vietnamnews.vn/ovietnam/423296/rice-cooking-contest-held-in-rural-village.html"
+      }
+    ]
+  },
+  "words": [],
+  "mixups": [
+    [
+      "mua",
+      "mấy"
+    ],
+    [
+      "đến",
+      "vào"
+    ]
+  ],
+  "combos": [],
+  "grammar": {
+    "title": "… gì?",
+    "text": "Put gì after the action to ask what someone said or heard. The speaker says it (nói). The listener hears it (nghe).",
+    "examples": [
+      {
+        "vi": "Bà nói gì?",
+        "en": "What did Grandma say?"
+      },
+      {
+        "vi": "Nghe gì?",
+        "en": "What are you listening to?"
+      }
+    ]
+  },
+  "situations": [
+    {
+      "chain": "Home for dinner",
+      "skill": "call",
+      "picture": {
+        "kind": "icon",
+        "name": "phone"
+      },
+      "vi": "Nghe không?",
+      "en": "Can you hear me?",
+      "who": "A call from a friend in the crowd",
+      "ask": "Your friend rings from the courtyard. What are they checking?",
+      "hint": "Listen for the action before không. Imagine holding the phone to your ear.",
+      "options": [
+        "Whether you can hear",
+        "Whether you can cook",
+        "Whether you are hungry"
+      ],
+      "answer": "Whether you can hear",
+      "replies": {
+        "Whether you can hear": {
+          "vi": "Bà nói gì?",
+          "en": "What did Grandma say?",
+          "who": "Friend"
+        },
+        "Whether you can cook": {
+          "vi": "Không, nghe này!",
+          "en": "No, listen!",
+          "who": "Friend"
+        },
+        "Whether you are hungry": {
+          "vi": "Đói chưa?",
+          "en": "Hungry yet?",
+          "who": "Friend"
+        }
+      },
+      "note": "Nghe means to hear or listen. Your friend wants to know what Grandma said about dinner."
+    },
+    {
+      "chain": "Home for dinner",
+      "skill": "time",
+      "picture": {
+        "kind": "icon",
+        "name": "clock"
+      },
+      "vi": "Bảy giờ về ăn cơm nhé!",
+      "en": "Come home for dinner at seven, all right?",
+      "who": "Grandma’s voice message",
+      "ask": "Set a reminder for the time Grandma wants you home.",
+      "hint": "The number comes just before giờ. Listen for rưỡi if it’s half past.",
+      "clock": {
+        "h": 7,
+        "m": 0
+      },
+      "reply": {
+        "vi": "Được, mình đợi.",
+        "en": "OK, I’ll wait.",
+        "who": "Friend"
+      },
+      "replyMissed": {
+        "vi": "Bảy giờ.",
+        "en": "Seven o’clock.",
+        "who": "Grandma"
+      }
+    },
+    {
+      "chain": "Home for dinner",
+      "skill": "price",
+      "picture": {
+        "kind": "icon",
+        "name": "coldDrink"
+      },
+      "vi": "Trà đá ba nghìn thôi.",
+      "en": "Iced tea is just 3,000 đồng.",
+      "who": "A tea stall by the courtyard later that afternoon",
+      "ask": "How many đồng for one glass?",
+      "hint": "Listen for the number right next to nghìn.",
+      "options": [
+        "3,000",
+        "30,000",
+        "13,000"
+      ],
+      "answer": "3,000",
+      "replies": {
+        "3,000": {
+          "vi": "Trà đá đây!",
+          "en": "Here’s your iced tea!",
+          "who": "Seller"
+        },
+        "30,000": {
+          "vi": "Ba nghìn!",
+          "en": "Three thousand!",
+          "who": "Seller"
+        },
+        "13,000": {
+          "vi": "Trà đá ba nghìn.",
+          "en": "Iced tea is 3,000 đồng.",
+          "who": "Seller"
+        }
+      },
+      "note": "A single digit before nghìn gives that many thousand. Ba nghìn is 3,000. Ba mươi nghìn is 30,000."
+    },
+    {
+      "chain": "Home for dinner",
+      "skill": "address",
+      "picture": {
+        "kind": "icon",
+        "name": "fruit"
+      },
+      "vi": "Chú ơi, bao nhiêu tiền?",
+      "en": "Excuse me, how much is it?",
+      "who": "By the fruit stall",
+      "ask": "Your friend calls out to a seller. Who should turn round?",
+      "hint": "The word before ơi tells you who’s being called.",
+      "options": [
+        "A man a little younger than his dad",
+        "A woman a little younger than his mum",
+        "His younger sister"
+      ],
+      "answer": "A man a little younger than his dad",
+      "replies": {
+        "A man a little younger than his dad": {
+          "vi": "Cam ba lăm một cân.",
+          "en": "Oranges are 35,000 đồng a kilo.",
+          "who": "Seller"
+        },
+        "A woman a little younger than his mum": {
+          "vi": "Chú ơi, bao nhiêu tiền?",
+          "en": "Excuse me, how much?",
+          "who": "Friend"
+        },
+        "His younger sister": {
+          "vi": "Chú ơi, bao nhiêu tiền?",
+          "en": "Excuse me, how much?",
+          "who": "Friend"
+        }
+      },
+      "note": "Chú is your father’s younger brother. You can also use it for a man a little younger than your parents."
+    },
+    {
+      "chain": "Home for dinner",
+      "skill": "price",
+      "picture": {
+        "kind": "icon",
+        "name": "bananas"
+      },
+      "vi": "Mười lăm.",
+      "en": "Fifteen thousand đồng.",
+      "who": "Fruit to take home",
+      "ask": "Your friend wants the bananas. Read out their price in thousands.",
+      "hint": "Say ten first. The five that follows is lăm, with a little cup on ă.",
+      "board": {
+        "title": "Fruit prices per kilo",
+        "items": [
+          {
+            "vi": "Cam",
+            "price": "35.000₫"
+          },
+          {
+            "vi": "Chuối",
+            "price": "15.000₫"
+          }
+        ]
+      },
+      "say": "The bananas",
+      "accept": [
+        "Mười lăm.",
+        "Mười lăm nghìn.",
+        "Mười lăm nghìn đồng.",
+        "Mười lăm nghìn ạ."
+      ],
+      "reply": {
+        "vi": "Mười lăm nghìn, đúng rồi!",
+        "en": "15,000, that’s right!",
+        "who": "Seller"
+      },
+      "replyMissed": {
+        "vi": "Chuối mười lăm nghìn.",
+        "en": "The bananas are 15,000 đồng.",
+        "who": "Seller"
+      },
+      "note": "Mười lăm is fifteen. At this stall both people know the prices are in thousands."
+    },
+    {
+      "chain": "Home for dinner",
+      "skill": "call",
+      "picture": {
+        "kind": "icon",
+        "name": "speak"
+      },
+      "vi": "Nói lại!",
+      "en": "Say it again!",
+      "who": "A friend calls from the doorway",
+      "ask": "A motorbike drowns out the invitation. Ask your friend to repeat it.",
+      "hint": "Start with the action the speaker does. Lại means again here.",
+      "say": "Say it again!",
+      "accept": [
+        "Nói lại!",
+        "Nói lại đi!",
+        "Nói lại nhé!",
+        "Bạn nói lại được không?",
+        "Nói lại được không?",
+        "Bạn nói lại giúp mình nhé!"
+      ],
+      "reply": {
+        "vi": "Đây! Vào đi!",
+        "en": "Over here! Come in!",
+        "who": "Friend"
+      },
+      "replyMissed": {
+        "vi": "Nghe không?",
+        "en": "Can you hear me?",
+        "who": "Friend"
+      }
+    },
+    {
+      "chain": "Home for dinner",
+      "skill": "door",
+      "picture": {
+        "kind": "icon",
+        "name": "house"
+      },
+      "vi": "Vào ăn đi!",
+      "en": "Come in and eat!",
+      "who": "Grandma at the front door",
+      "ask": "You’re on the doorstep with the fruit. What does Grandma want you to do?",
+      "hint": "Đến rồi means you’ve arrived. Listen for the next action.",
+      "options": [
+        "Go inside for dinner",
+        "Wait outside for a friend",
+        "Go home and cook"
+      ],
+      "answer": "Go inside for dinner",
+      "replies": {
+        "Go inside for dinner": {
+          "vi": "Ngồi đây!",
+          "en": "Sit here!",
+          "who": "Grandma"
+        },
+        "Wait outside for a friend": {
+          "vi": "Đợi ai?",
+          "en": "Who are you waiting for?",
+          "who": "Grandma"
+        },
+        "Go home and cook": {
+          "vi": "Vào ăn đi!",
+          "en": "Come in and eat!",
+          "who": "Grandma"
+        }
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "The bag on the dinner table",
+      "setting": "table",
+      "picture": {
+        "kind": "icon",
+        "name": "ricepot"
+      },
+      "lines": [
+        {
+          "vi": "Cháu mua gì về đấy?",
+          "en": "What did you buy and bring home?",
+          "who": "Grandma"
+        },
+        {
+          "vi": "Chuối đây!",
+          "en": "Here are the bananas!",
+          "who": "You",
+          "you": true
+        },
+        {
+          "vi": "Cháu mời chú uống trà ạ.",
+          "en": "Have some tea, Uncle.",
+          "who": "Cousin"
+        },
+        {
+          "vi": "Cả nhà ơi, ăn cơm thôi!",
+          "en": "Everyone, time to eat!",
+          "who": "Grandma"
+        },
+        {
+          "who": "Friend",
+          "vi": "Không nghe thấy!",
+          "en": "I can’t hear!"
+        },
+        {
+          "vi": "Bà nói gì?",
+          "en": "What did Grandma say?",
+          "who": "Friend"
+        }
+      ],
+      "check": {
+        "ask": "Your friend missed the call to dinner. Pass it on and invite them in to eat.",
+        "hint": "Start with the word for coming inside. Then comes the action at the table.",
+        "options": [
+          "Vào ăn đi!",
+          "Nghe không?",
+          "Đợi mình!"
+        ],
+        "answer": "Vào ăn đi!",
+        "replies": {
+          "Vào ăn đi!": {
+            "vi": "Đói quá!",
+            "en": "I’m starving!",
+            "who": "Friend"
+          },
+          "Nghe không?": {
+            "vi": "Không nghe thấy!",
+            "en": "I can’t hear!",
+            "who": "Friend"
+          },
+          "Đợi mình!": {
+            "vi": "Được, mình đợi.",
+            "en": "OK, I’ll wait.",
+            "who": "Friend"
+          }
+        }
+      }
+    }
+  ],
+  "challenge": {
+    "title": "Catch the time",
+    "text": "If you miss the time a close friend suggests, ask “Nói lại!” (Say that again!) in a friendly voice. Repeat the time back to check."
+  },
+  "stamp": {
+    "label": "Thị Cấm",
+    "picture": {
+      "kind": "icon",
+      "name": "hiddenPot"
+    }
+  }
+}

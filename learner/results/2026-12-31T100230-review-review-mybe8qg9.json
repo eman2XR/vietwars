@@ -1,0 +1,185 @@
+{
+ "schema": 3,
+ "scheduler": "fsrs5",
+ "resultId": "mybe8qg9-cards",
+ "kind": "review",
+ "lessonId": "review",
+ "lessonTitle": "Daily cards",
+ "appVersion": "6",
+ "style": "paper",
+ "device": "iPhone",
+ "startedAt": "2026-12-31T10:00:59.625Z",
+ "finishedAt": "2026-12-31T10:02:30.733Z",
+ "durationSec": 91,
+ "summary": {
+  "exercises": 9,
+  "xp": 0,
+  "firstTryAccuracy": 0.6666666666666666
+ },
+ "words": [
+  {
+   "vi": "nói",
+   "en": "to speak, to say",
+   "mode": "gap",
+   "rating": "again",
+   "share": 0,
+   "attempts": 1,
+   "msMedian": 19735
+  },
+  {
+   "vi": "khách sạn",
+   "en": "a hotel",
+   "mode": "recall",
+   "rating": "good",
+   "share": 1,
+   "attempts": 1,
+   "msMedian": 16554
+  },
+  {
+   "vi": "đến",
+   "en": "to arrive, to come; to (a place)",
+   "mode": "listen",
+   "rating": "good",
+   "share": 1,
+   "attempts": 1,
+   "msMedian": 8392
+  },
+  {
+   "vi": "chỉ",
+   "en": "only, just",
+   "mode": "read",
+   "rating": "hard",
+   "share": 1,
+   "attempts": 1,
+   "msMedian": 6610
+  },
+  {
+   "vi": "lăm",
+   "en": "five, after the tens (as in 15 and 25)",
+   "mode": "gap",
+   "rating": "good",
+   "share": 1,
+   "attempts": 1,
+   "msMedian": 5074
+  },
+  {
+   "vi": "tiền",
+   "en": "money",
+   "mode": "listen",
+   "rating": "good",
+   "share": 1,
+   "attempts": 1,
+   "msMedian": 6489
+  },
+  {
+   "vi": "chú",
+   "en": "uncle; you (to a man a bit younger than your parents)",
+   "mode": "listen",
+   "rating": "again",
+   "share": 0,
+   "attempts": 1,
+   "msMedian": 15320
+  },
+  {
+   "vi": "no",
+   "en": "full (after eating)",
+   "mode": "read",
+   "rating": "good",
+   "share": 1,
+   "attempts": 1,
+   "msMedian": 3784
+  },
+  {
+   "vi": "nghe",
+   "en": "to hear, to listen",
+   "mode": "gap",
+   "rating": "again",
+   "share": 0,
+   "attempts": 1,
+   "msMedian": 9148
+  }
+ ],
+ "feedback": {
+  "hardest": [
+   "nói",
+   "chỉ",
+   "chú",
+   "nghe"
+  ]
+ },
+ "events": [
+  {
+   "t": "card",
+   "w": "nói",
+   "ok": false,
+   "ms": 19735,
+   "rating": "again",
+   "mode": "gap"
+  },
+  {
+   "t": "card",
+   "w": "khách sạn",
+   "ok": true,
+   "ms": 16554,
+   "rating": "good",
+   "mode": "recall"
+  },
+  {
+   "t": "card",
+   "w": "đến",
+   "ok": true,
+   "ms": 8392,
+   "rating": "good",
+   "mode": "listen"
+  },
+  {
+   "t": "card",
+   "w": "chỉ",
+   "ok": true,
+   "ms": 6610,
+   "rating": "hard",
+   "mode": "read"
+  },
+  {
+   "t": "card",
+   "w": "lăm",
+   "ok": true,
+   "ms": 5074,
+   "rating": "good",
+   "mode": "gap"
+  },
+  {
+   "t": "card",
+   "w": "tiền",
+   "ok": true,
+   "ms": 6489,
+   "rating": "good",
+   "mode": "listen"
+  },
+  {
+   "t": "card",
+   "w": "chú",
+   "ok": false,
+   "ms": 15320,
+   "rating": "again",
+   "mode": "listen"
+  },
+  {
+   "t": "card",
+   "w": "no",
+   "ok": true,
+   "ms": 3784,
+   "rating": "good",
+   "mode": "read"
+  },
+  {
+   "t": "card",
+   "w": "nghe",
+   "ok": false,
+   "ms": 9148,
+   "rating": "again",
+   "mode": "gap"
+  }
+ ],
+ "issue": 113
+}

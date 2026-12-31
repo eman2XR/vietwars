@@ -2,6 +2,24 @@
 
 Why each lesson was planned the way it was, newest first. Written by the `/next-lesson` skill.
 
+## 2026-12-31 · Issue 44, The hidden rice pots
+
+All 43 issues finished in 65 sessions including 44 lesson finishes, 18 reviews and three partials. 84 of 141 words due, down from 107. Keep the automatic 20 with no new words, ladder step or warm-up. Keep the requests for new words from 40 and 41 first in line when fewer than 20 are due. Coverage stands at 94 of 300 sentences and 78 of 300 frequent syllables. No open question. GPT-6.3 Astra planned and wrote the issue.
+
+### What changes and why
+
+- Word first tries went 83%, 100%, 96%, 71%, 96%. Pairs recovered from 7/12 to 12/12. Keep at least 10/12, listening 7/8 and rush hour above 80% after 14/14. Hardest was mua (meaning 0.83, spelling 1.00), heard as mấy, then as muộn in practice. Pair mua with mấy, bring buying back in Grandma’s question and retire nói/nhỏ after 2/2. Both directions of đến/vào failed again despite a successful arrival call. Switch to deciding what to do at a doorway. Aim for at least 3/4 on the two authored mix-ups.
+- Daily practice went 2/3, 7/12, 3/3, 6/9. Nghe (0.83, 0.67) drew Again in listening and a gap. Nói (0.83, 0.62) drew Again in a gap despite recognition in the lesson. Hear the call break up, build a request to repeat at the house, then pass on a dinner invitation using the meaning of Bà nói gì? The … gì? frame puts the question after the action. Chú (0.83, 0.30) drew Again in reading then listening. Hear a shopper get a seller’s attention, then a cousin offer an uncle tea at the table. Keep the three words in short translated examples for future blanks. No Easy cards targeted. Revise remember cues for these three, mua, đến, vào, lăm and chỉ (Hard in reading).
+- Situations went 3/5, 4/5, 3/5, 3/4, 3/4. A driver naming a price sounded like a ticket seller. Use a direct address to distinguish people. Say went from 3/3 to 2/3. After hearing a note value correctly and rating lăm Good in a gap, the learner built “lắm mười”. Trade counting notes for reading a fruit board out loud, ten first, with a cue for ă. Keep the spoken short price and accept the full amount. Aim for 4/5 situations, 2/2 tile answers, 1/1 dialogue and at least 3/4 typing after 4/4. Tone keys on 23/512 tries, relaxed marking stays. Use existing recordings and mention Slow after the voice feedback in 42.
+- Fun OK twice, Good, OK twice. Bring back Set the clock from 34 and Read the board from 26. Seven turns, 12 authored answers with the two mix-ups and a table exchange after the street in 43. Bring back the time from 42 and rồi from 43 in context. Ask a friend to repeat a meeting time in real life. Aim Good, Just right and six to seven active minutes after 6.9.
+- Story Interesting, OK, OK, Skipped it, Interesting. After nine then 21 seconds, open with a bamboo stick striking ash. Aim Interesting again. Checked all 43 subjects and revisited 7, 12 and 29. VietNamNet shows the judges searching and identifies the pots. Quân đội nhân dân and Wikipedia explain pounding the rice. Công Thương documents the cooking sequence and Việt Nam News describes the judging. Three untied beats from the husk to the last minutes of cooking, the last two before turns 3 and 6. New ashPots cover, riceMortar and hiddenPot illustrations. The dinner errand and prices are imagined.
+
+### Review and checks
+
+The Vietnamese review clarified the tens in mười lăm, corrected the invitation and the responses to missed calls, and added Nói lại đi! as an accepted request. The history review confirmed the bamboo probes and timing. Set the tea stop later in the day and make prices per kilo explicit. The learning review removed the answer from the banana prompt and gave nghe a second spoken context at dinner.
+
+Read through the article and checked the cover on mobile. All seven art palettes and six style sheets inspected. The 64 Node and nine Python tests passed, along with all five WebKit devices. Replayed “lắm mười” on iPhone SE, saw the hint and recovered with mười lăm. The audio build reused all 1,082 clips. No new audio. The lesson checker found no errors. Its 16 older warnings concern the existing contrast in 3, the fruit sense of trái in 7 and old story placement in 8–20 and 24–25 except 10. None concerns this issue or a changed cue. Keep the original archive exercises intact.
+
 ## 2026-12-30 · Issue 43, The missing line
 
 All 42 issues finished. Across 63 sessions there are 43 lesson finishes, 17 reviews and three partials. The latest partial is a 45-second return to an already finished issue. 107 of 141 words due, so keep the automatic 20 and defer new words, despite requests after 40 and 41. No ladder step, warm-up or open question. GPT-6.3 Astra wrote this issue.

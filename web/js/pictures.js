@@ -263,6 +263,26 @@ function roadSign(mirror) {
 }
 
 const ICONS = {
+  riceMortar: {
+    tone: 'earth', seed: 441,
+    ink: `<path class="k-mid" d="M19 45L27 75Q55 86 88 75L96 45Z"/>
+      <ellipse class="k-paper" cx="57.5" cy="45" rx="38.5" ry="11"/>
+      <ellipse class="k-shade" cx="57.5" cy="45" rx="30" ry="7"/>
+      <path class="k-paper" d="M46 51L75 7Q84 4 90 14L65 51Z"/>
+      <path d="M73 10q4 7 15 7M27 60q30 12 63 0M22 56q35 12 70 0M38 67l2 8m36 -8 -2 9M19 28l-8 -5m13 -4 -2 -9m14 14 8 -7"/>
+      <path class="k-paper" d="M32 45q4 -9 11 0 4 -7 12 1 4 -8 11 -1 7 -8 15 0Q60 58 32 45Z"/>
+      <path d="M32 32l-5 -4m17 6 3 -5m40 2 6 -5m-1 9 9 -2"/> `,
+  },
+  hiddenPot: {
+    tone: 'warm', seed: 442,
+    ink: `<path d="M37 32Q25 26 35 18T35 5M76 29Q68 23 77 14"/>
+      <path class="k-paper" d="M27 39Q19 78 58 77Q98 78 89 39ZM26 43Q7 40 22 54H28ZM89 43Q110 40 95 54H89Z"/>
+      <path fill="var(--pic-field-earth)" d="M23 40Q57 11 93 40Q60 54 23 40Z"/>
+      <path class="k-shade" d="M53 31Q43 19 58 20Q73 19 63 31Z"/>
+      <path class="k-mid" d="M4 75L24 60L33 61L40 52L60 66L70 61L80 53L96 62L114 74Q53 88 4 75Z"/>
+      <path d="M19 73l13 -7m-6 -7 -4 -5m21 7 8 9m-8 5 6 -3m25 -3 9 -8m3 1 10 9m-30 3 9 -1"/>`,
+  },
+
   chisel: {
     tone: 'warm', seed: 431,
     ink: `<path class="k-mid" d="M10 17L19 10H84V71L76 80H10Z"/>
@@ -3387,7 +3407,54 @@ function stoneTurtleScene() {
   };
 }
 
-const SCENES = { stoneTurtle: stoneTurtleScene, lotusPond: lotusPondScene, poemHat: poemHatScene, mouseWedding: mouseWeddingScene, riverSigns: riverSignsScene, twoKitchens: twoKitchensScene, riceSeller: riceSellerScene, nightMarket: nightMarketScene, ngau: ngauScene, chaCa: chaCaScene, metropole: metropoleScene, phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene, trungSisters: trungSistersScene, cave: caveScene, dictionary: dictionaryScene, zodiac: zodiacScene, dienHong: dienHongScene, tram: tramScene, dong: dongScene, loa: loaScene };
+// Thị Cấm. A search pole parts the straw ash around one pot in the đình courtyard.
+function ashPotsScene() {
+  const heap = (x, y, s, flip) => `<g transform="translate(${x} ${y}) scale(${flip ? -s : s} ${s})" stroke-width="2.7">
+    <path class="k-shade" d="M-64 0l18 -8 2 -5 10 -1 18 -15 9 1 12 -7 9 7 8 -1 9 11 11 3 5 7 17 6Q46 6 21 5L0 8 -24 5 -40 6Z"/>
+    <path class="k-mid" d="M-61 0l21 -7 14 -10 9 -1 10 -10 12 -7 -7 11 10 3 -12 9 4 4 -18 8Z"/>
+    <path d="M-37 -12l12 -14m-4 20 11 -6m13 11 10 -5m4 -20 11 9m-8 3 8 6m8 -6 16 9M-7 -24l-7 -12M27 -18l7 -2"/>
+  </g>`;
+  const tiles = Array.from({length: 19}, (_, i) => `<path d="M${27+i*10} 25l${i-9} 23"/>`).join('');
+  return {
+    tone: 'warm', paper: blob(195, 130, 178, 105, 440, 14, 0.055),
+    ink: `
+      <g stroke-width="1.55">
+        <path class="k-pale" d="M-4 89H403V250H-4Z"/>
+        <path opacity=".62" d="M0 108H400M0 135H400M0 175H400M0 229H400M97 89L-6 146M137 89L-4 221M175 89L111 254M207 89L250 253M253 89L404 220M291 89L404 149"/>
+        <path class="k-shade" d="M24 47H208V90H24Z"/>
+        <path d="M32 55h163M32 60h159M39 62v26m6 -26v26m6 -26v26m6 -26v26m6 -26v26m45 -26v26m7 -26v26m7 -26v26m7 -26v26m42 -26v26m6 -26v26m6 -26v26m6 -26v26"/>
+        <path class="k-paper" d="M24 50h7v40h-7ZM76 49h8v41h-8ZM148 49h8v41h-8ZM200 50h7v40h-7ZM15 90H215V96H15Z"/>
+        <path class="k-mid" d="M0 29Q9 44 28 22H206Q222 42 238 27Q233 52 193 52H38Q6 51 0 29Z"/>
+        ${tiles}
+        <path class="k-paper" d="M19 16Q26 20 39 18H191Q207 19 214 14L208 25H25ZM0 31Q11 45 44 47H188Q229 45 238 27Q231 52 193 53H38Q6 52 0 31Z"/>
+        <path d="M0 99H230M9 103h92m-33 40h21m235 -55h76"/>
+      </g>
+      ${heap(48,127,.73,false)}${heap(163,119,.62,true)}${heap(328,110,.85,false)}
+      <path fill="var(--pic-carrier)" stroke="none" d="M246 137C287 94 176 80 252 45Q273 35 246 4C303 34 267 53 254 63C219 87 302 98 246 137Z"/>
+      <path d="M230 116C213 95 183 73 227 46M272 81Q260 74 279 57M318 78Q296 63 319 52T316 24" stroke-width="1.8"/>
+      <path class="k-shade" d="M43 212L99 186L110 161L144 143L156 129L185 134L210 123L251 137L284 133L310 157L353 191L381 207L310 220L131 229Z"/>
+      <path class="k-dot" d="M111 189Q149 126 258 146L307 197L221 218Z"/>
+      <path fill="var(--pic-field-earth)" d="M146 153Q110 157 122 177Q128 186 151 179L147 170Q120 175 139 163H149ZM277 154Q313 151 304 172Q297 186 278 179L281 170Q305 168 279 163Z"/>
+      <path fill="var(--pic-field-earth)" d="M141 144L146 156Q122 182 168 211Q211 224 264 210Q301 182 276 155L282 144Z"/>
+      <path class="k-shade" stroke="none" d="M259 156Q279 185 236 208L273 203Q297 177 276 155Z"/>
+      <path d="M146 156Q212 177 276 155M152 168Q144 179 157 190M164 170l-3 8" stroke-width="2"/>
+      <ellipse class="k-mid" cx="211" cy="144" rx="72" ry="16"/>
+      <path fill="var(--pic-field-earth)" d="M143 142Q160 115 212 115Q261 115 278 142Q224 166 143 142Z"/>
+      <path class="k-paper" d="M154 137Q185 111 244 125Q184 122 154 137Z" stroke="none"/>
+      <path d="M150 138Q206 158 272 138M195 124Q211 130 227 124"/>
+      <path class="k-shade" d="M202 124L200 115Q184 103 211 103Q238 104 222 115L220 124Q213 127 202 124Z"/>
+      <ellipse class="k-paper" cx="211" cy="108" rx="15" ry="5"/>
+      <path class="k-paper" d="M403 18L294 182L300 186L411 26Z"/>
+      <path d="M370 67l9 6m-12 -2 9 6m-42 44 8 5"/>
+      <path class="k-mid" d="M23 218L63 201L84 180L100 181L117 164L134 171L143 186L171 181L202 197L222 194L238 203L264 184L283 188L307 173L323 177L357 201L386 214L335 222L310 234L255 229L194 238L148 230L104 234Z"/>
+      <path class="k-shade" d="M68 217L106 195L122 196L142 187L126 207L160 202L173 210L191 211L146 221ZM250 216L276 201L290 205L308 186L344 209L312 206L300 219Z" stroke="none"/>
+      <path d="M67 197l29 -29m-9 27 20 -8m-3 -13 9 -14m3 26 22 -13m-10 26 21 -8m-63 22 21 -12m-53 14 19 -4m75 8 13 -8m-6 -12 14 4m-4 -20 -8 -12m18 22 25 7m-9 17 17 -9m14 18 16 -4m-6 -14 17 -12m28 5 24 -15m12 -9 8 -14m-12 33 21 8m-34 8 17 -4m26 -8 21 10m-102 12 15 -6m-146 6 -16 3M37 232l17 -3m8 13 18 -7m281 -7 12 4"/>
+      <path stroke="var(--pic-carrier)" stroke-width="3" d="M115 211l14 -9m41 9 14 3m96 -3 13 -4m21 -11 9 3"/>
+    `,
+  };
+}
+
+const SCENES = { ashPots: ashPotsScene, stoneTurtle: stoneTurtleScene, lotusPond: lotusPondScene, poemHat: poemHatScene, mouseWedding: mouseWeddingScene, riverSigns: riverSignsScene, twoKitchens: twoKitchensScene, riceSeller: riceSellerScene, nightMarket: nightMarketScene, ngau: ngauScene, chaCa: chaCaScene, metropole: metropoleScene, phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene, trungSisters: trungSistersScene, cave: caveScene, dictionary: dictionaryScene, zodiac: zodiacScene, dienHong: dienHongScene, tram: tramScene, dong: dongScene, loa: loaScene };
 
 function scene(name) {
   const make = SCENES[name];

@@ -1,0 +1,968 @@
+{
+ "schema": 3,
+ "scheduler": "fsrs5",
+ "resultId": "4b4c1977-620b-4278-b062-219670c142a9",
+ "kind": "lesson",
+ "lessonId": "lesson-43",
+ "lessonTitle": "The missing line",
+ "appVersion": "6",
+ "style": "paper",
+ "device": "iPhone",
+ "startedAt": "2026-12-31T10:02:33.207Z",
+ "finishedAt": "2026-12-31T10:10:23.164Z",
+ "durationSec": 470,
+ "activeSec": 462,
+ "summary": {
+  "firstTryAccuracy": 0.96,
+  "exercises": 24,
+  "bestStreak": 20,
+  "grade": "distinction",
+  "speedScore": 600,
+  "speedAnswered": 14,
+  "speedCorrect": 14,
+  "bestCombo": 14
+ },
+ "article": {
+  "readSec": 21,
+  "factsShown": 0
+ },
+ "quiz": null,
+ "situations": {
+  "correct": 5,
+  "total": 7
+ },
+ "dialogues": {
+  "correct": 1,
+  "total": 1
+ },
+ "timing": {
+  "drills": 242,
+  "reallife": 84,
+  "rush": 35,
+  "conversation": 31,
+  "article": 21,
+  "pauses": 0,
+  "longestPauseSec": 32
+ },
+ "toneMarks": "relaxed",
+ "words": [
+  {
+   "vi": "chú",
+   "en": "uncle; you (to a man a bit younger than your parents)",
+   "failures": 0,
+   "timeSec": 6,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 6036,
+   "known": false
+  },
+  {
+   "vi": "nói",
+   "en": "to speak, to say",
+   "failures": 0,
+   "timeSec": 8,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "tone"
+   },
+   "attempts": 3,
+   "msMedian": 2181,
+   "known": false
+  },
+  {
+   "vi": "nghe",
+   "en": "to hear, to listen",
+   "failures": 0,
+   "timeSec": 7,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "perfect"
+   },
+   "attempts": 2,
+   "msMedian": 3706,
+   "known": false
+  },
+  {
+   "vi": "mua",
+   "en": "to buy",
+   "failures": 2,
+   "timeSec": 26,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0.5,
+   "meaning": 0,
+   "form": 1,
+   "stars": 1,
+   "firstTry": {
+    "listen": false,
+    "type": "perfect"
+   },
+   "attempts": 4,
+   "msMedian": 4943,
+   "known": false
+  },
+  {
+   "vi": "tư",
+   "en": "four at the end of 24, 34 ... 94 (14 stays mười bốn)",
+   "failures": 0,
+   "timeSec": 21,
+   "replays": 4,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "marks"
+   },
+   "attempts": 2,
+   "msMedian": 14023,
+   "known": false
+  },
+  {
+   "vi": "đây",
+   "en": "here; this (pointing)",
+   "failures": 0,
+   "timeSec": 5,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 4822,
+   "known": false
+  },
+  {
+   "vi": "cần",
+   "en": "to need",
+   "failures": 0,
+   "timeSec": 2,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 1989,
+   "known": false
+  },
+  {
+   "vi": "sao",
+   "en": "why; how come",
+   "failures": 0,
+   "timeSec": 2,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 2017,
+   "known": false
+  },
+  {
+   "vi": "về",
+   "en": "to go home, to go back",
+   "failures": 0,
+   "timeSec": 4,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 4253,
+   "known": false
+  },
+  {
+   "vi": "thử",
+   "en": "to try (on, out)",
+   "failures": 0,
+   "timeSec": 13,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 13188,
+   "known": false
+  },
+  {
+   "vi": "tuổi",
+   "en": "age, years old; the animal of your birth year",
+   "failures": 0,
+   "timeSec": 14,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 14403,
+   "known": false
+  },
+  {
+   "vi": "đúng",
+   "en": "right, correct",
+   "failures": 0,
+   "timeSec": 16,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 16194,
+   "known": false
+  },
+  {
+   "vi": "xe",
+   "en": "a vehicle (motorbike, car, bus)",
+   "failures": 0,
+   "timeSec": 4,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 3663,
+   "known": false
+  },
+  {
+   "vi": "xuống",
+   "en": "to get off, to go down",
+   "failures": 0,
+   "timeSec": 7,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 7357,
+   "known": false
+  },
+  {
+   "vi": "tờ",
+   "en": "a sheet; the word for counting banknotes and newspapers",
+   "failures": 0,
+   "timeSec": 9,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 9105,
+   "known": false
+  },
+  {
+   "vi": "thôi",
+   "en": "that's enough, OK then; only (at the end)",
+   "failures": 0,
+   "timeSec": 11,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 10583,
+   "known": false
+  },
+  {
+   "vi": "dậy",
+   "en": "to get up, to wake up",
+   "failures": 0,
+   "timeSec": 6,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 6199,
+   "known": false
+  },
+  {
+   "vi": "người",
+   "en": "a person; people",
+   "failures": 0,
+   "timeSec": 9,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 8685,
+   "known": false
+  },
+  {
+   "vi": "mấy",
+   "en": "how many (a small number); a few",
+   "failures": 0,
+   "timeSec": 11,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 10572,
+   "known": false
+  },
+  {
+   "vi": "rẽ",
+   "en": "to turn (at a corner)",
+   "failures": 0,
+   "timeSec": 12,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 12025,
+   "known": false
+  }
+ ],
+ "warmup": [],
+ "toneConfusions": [],
+ "meaningConfusions": [
+  {
+   "target": "mua",
+   "chose": "how many (a small number); a few",
+   "t": "listen"
+  },
+  {
+   "target": "vào",
+   "chose": "to arrive, to come; to (a place)",
+   "t": "listen"
+  },
+  {
+   "target": "đến",
+   "chose": "to come in, to go in",
+   "t": "listen"
+  },
+  {
+   "target": "mua",
+   "chose": "late",
+   "t": "listen"
+  }
+ ],
+ "typed": [
+  {
+   "target": "mua",
+   "answer": "mua",
+   "grade": "perfect",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 14964
+  },
+  {
+   "target": "tư",
+   "answer": "tu",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 12732,
+   "dictation": true
+  },
+  {
+   "target": "nói",
+   "answer": "noi",
+   "grade": "tone",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 2526,
+   "dictation": true
+  },
+  {
+   "target": "nghe",
+   "answer": "nghe",
+   "grade": "perfect",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 2190,
+   "dictation": true
+  }
+ ],
+ "feedback": {
+  "difficulty": "Just right",
+  "fun": "OK",
+  "article": "Interesting",
+  "hardest": [
+   "mua"
+  ],
+  "wantNext": null,
+  "note": null
+ },
+ "events": [
+  {
+   "t": "listen",
+   "w": "nói",
+   "ok": true,
+   "a": "to speak, to say",
+   "ms": 2101
+  },
+  {
+   "t": "listen",
+   "w": "cần",
+   "ok": true,
+   "a": "to need",
+   "ms": 1989
+  },
+  {
+   "t": "listen",
+   "w": "chú",
+   "ok": true,
+   "a": "uncle; you (to a man a bit younger than your parents)",
+   "ms": 6036,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "nghe",
+   "ok": true,
+   "a": "to hear, to listen",
+   "ms": 2936
+  },
+  {
+   "t": "listen",
+   "w": "mua",
+   "ok": false,
+   "a": "how many (a small number); a few",
+   "ms": 3358
+  },
+  {
+   "t": "listen",
+   "w": "sao",
+   "ok": true,
+   "a": "why; how come",
+   "ms": 2017
+  },
+  {
+   "t": "listen",
+   "w": "tư",
+   "ok": true,
+   "a": "four at the end of 24, 34 ... 94 (14 stays mười bốn)",
+   "ms": 7142,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "đây",
+   "ok": true,
+   "a": "here; this (pointing)",
+   "ms": 4822,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "mua",
+   "ok": true,
+   "a": "to buy",
+   "ms": 4943,
+   "retry": true,
+   "plays": 1
+  },
+  {
+   "t": "type",
+   "w": "mua",
+   "ok": true,
+   "g": "perfect",
+   "a": "mua",
+   "ms": 16302,
+   "hints": 0,
+   "firstKeyMs": 14964
+  },
+  {
+   "t": "type",
+   "w": "tư",
+   "ok": true,
+   "g": "marks",
+   "a": "tu",
+   "ms": 14023,
+   "dictation": true,
+   "plays": 3,
+   "hints": 0,
+   "firstKeyMs": 12732
+  },
+  {
+   "t": "marks",
+   "w": "tư",
+   "ok": true,
+   "a": "tư",
+   "ms": 17012,
+   "plays": 3
+  },
+  {
+   "t": "type",
+   "w": "nói",
+   "ok": true,
+   "g": "tone",
+   "a": "noi",
+   "ms": 3815,
+   "dictation": true,
+   "hints": 0,
+   "firstKeyMs": 2526
+  },
+  {
+   "t": "marks",
+   "w": "nói",
+   "ok": true,
+   "a": "nói",
+   "ms": 5451
+  },
+  {
+   "t": "type",
+   "w": "nghe",
+   "ok": true,
+   "g": "perfect",
+   "a": "nghe",
+   "ms": 3706,
+   "dictation": true,
+   "hints": 0,
+   "firstKeyMs": 2190
+  },
+  {
+   "t": "reverse",
+   "w": "về",
+   "ok": true,
+   "a": "về",
+   "ms": 4253
+  },
+  {
+   "t": "reverse",
+   "w": "thử",
+   "ok": true,
+   "a": "thử",
+   "ms": 13188
+  },
+  {
+   "t": "reverse",
+   "w": "tuổi",
+   "ok": true,
+   "a": "tuổi",
+   "ms": 14403
+  },
+  {
+   "t": "reverse",
+   "w": "đúng",
+   "ok": true,
+   "a": "đúng",
+   "ms": 16194
+  },
+  {
+   "t": "reverse",
+   "w": "xe",
+   "ok": true,
+   "a": "xe",
+   "ms": 3663
+  },
+  {
+   "t": "reverse",
+   "w": "xuống",
+   "ok": true,
+   "a": "xuống",
+   "ms": 7357
+  },
+  {
+   "t": "reverse",
+   "w": "tờ",
+   "ok": true,
+   "a": "tờ",
+   "ms": 9105
+  },
+  {
+   "t": "reverse",
+   "w": "thôi",
+   "ok": true,
+   "a": "thôi",
+   "ms": 10583
+  },
+  {
+   "t": "reverse",
+   "w": "dậy",
+   "ok": true,
+   "a": "dậy",
+   "ms": 6199
+  },
+  {
+   "t": "reverse",
+   "w": "người",
+   "ok": true,
+   "a": "người",
+   "ms": 8685
+  },
+  {
+   "t": "reverse",
+   "w": "mấy",
+   "ok": true,
+   "a": "mấy",
+   "ms": 10572
+  },
+  {
+   "t": "reverse",
+   "w": "rẽ",
+   "ok": true,
+   "a": "rẽ",
+   "ms": 12025
+  },
+  {
+   "t": "listen",
+   "w": "vào",
+   "ok": false,
+   "a": "to arrive, to come; to (a place)",
+   "ms": 1951,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "đến",
+   "ok": false,
+   "a": "to come in, to go in",
+   "ms": 2366,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "nói",
+   "ok": true,
+   "a": "to speak, to say",
+   "ms": 2181,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "nhỏ",
+   "ok": true,
+   "a": "small",
+   "ms": 1166,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "mua",
+   "ok": false,
+   "a": "late",
+   "ms": 1704,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "muộn",
+   "ok": true,
+   "a": "late",
+   "ms": 1653,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "situation",
+   "w": "Đến rồi! Ba mươi nghìn.",
+   "ok": false,
+   "a": "The ticket seller",
+   "ms": 11444
+  },
+  {
+   "t": "situation",
+   "w": "Bánh mì hai mươi lăm nghìn.",
+   "ok": true,
+   "a": "25",
+   "ms": 12460,
+   "plays": 1
+  },
+  {
+   "t": "story",
+   "ms": 9196
+  },
+  {
+   "t": "situation",
+   "w": "Mấy vé?",
+   "ok": true,
+   "a": "The ticket seller",
+   "ms": 17482,
+   "plays": 1
+  },
+  {
+   "t": "say",
+   "w": "Two tickets.",
+   "ok": true,
+   "g": "perfect",
+   "a": "hai vé",
+   "ms": 5051,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Ba tờ năm nghìn nhé!",
+   "ok": true,
+   "a": "5,000",
+   "ms": 13845,
+   "plays": 1
+  },
+  {
+   "t": "story",
+   "ms": 10329
+  },
+  {
+   "t": "say",
+   "w": "I’ve arrived!",
+   "ok": true,
+   "g": "tone",
+   "a": "đến rối",
+   "ms": 6526,
+   "tiles": true
+  },
+  {
+   "t": "say",
+   "w": "15.000₫",
+   "ok": false,
+   "g": "wrong",
+   "a": "lắm mười",
+   "ms": 17152,
+   "tiles": true
+  },
+  {
+   "t": "speed",
+   "w": "nghe",
+   "ok": true,
+   "a": "to hear, to listen",
+   "ms": 2078
+  },
+  {
+   "t": "speed",
+   "w": "cần",
+   "ok": true,
+   "a": "to need",
+   "ms": 1851
+  },
+  {
+   "t": "speed",
+   "w": "sao",
+   "ok": true,
+   "a": "why; how come",
+   "ms": 3039
+  },
+  {
+   "t": "speed",
+   "w": "đúng",
+   "ok": true,
+   "a": "right, correct",
+   "ms": 2291
+  },
+  {
+   "t": "speed",
+   "w": "mấy",
+   "ok": true,
+   "a": "how many (a small number); a few",
+   "ms": 2681
+  },
+  {
+   "t": "speed",
+   "w": "tuổi",
+   "ok": true,
+   "a": "age, years old; the animal of your birth year",
+   "ms": 3253
+  },
+  {
+   "t": "speed",
+   "w": "dậy",
+   "ok": true,
+   "a": "to get up, to wake up",
+   "ms": 6488
+  },
+  {
+   "t": "speed",
+   "w": "tờ",
+   "ok": true,
+   "a": "a sheet; the word for counting banknotes and newspapers",
+   "ms": 1802
+  },
+  {
+   "t": "speed",
+   "w": "nói",
+   "ok": true,
+   "a": "to speak, to say",
+   "ms": 1621
+  },
+  {
+   "t": "speed",
+   "w": "tuổi",
+   "ok": true,
+   "a": "age, years old; the animal of your birth year",
+   "ms": 2875
+  },
+  {
+   "t": "speed",
+   "w": "đây",
+   "ok": true,
+   "a": "here; this (pointing)",
+   "ms": 1906
+  },
+  {
+   "t": "speed",
+   "w": "nghe",
+   "ok": true,
+   "a": "to hear, to listen",
+   "ms": 2252
+  },
+  {
+   "t": "speed",
+   "w": "xuống",
+   "ok": true,
+   "a": "to get off, to go down",
+   "ms": 1687
+  },
+  {
+   "t": "speed",
+   "w": "tư",
+   "ok": true,
+   "a": "four at the end of 24, 34 ... 94 (14 stays mười bốn)",
+   "ms": 1597
+  },
+  {
+   "t": "dialogue",
+   "w": "A pavement tea stall outside the temple",
+   "ok": true,
+   "a": "No rồi.",
+   "ms": 30665
+  }
+ ],
+ "issue": 114
+}
