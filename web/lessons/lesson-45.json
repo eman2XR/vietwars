@@ -1,0 +1,407 @@
+{
+  "id": "lesson-45",
+  "number": 45,
+  "title": "The dragon’s first breath",
+  "vi": "Đẹp quá!",
+  "theme": "A night at Dragon Bridge with friends from Hà Nội",
+  "intro": "A late bus, a phone in the crowd and two surprises from a dragon over the Hàn River.",
+  "reviewOnly": true,
+  "journey": true,
+  "journeyIntro": "Meet a friend from Hà Nội for Saturday’s nine o’clock show. Catch the order over the phone and react as the dragon comes alive. Tap Slow for another listen.",
+  "cover": {
+    "picture": {
+      "kind": "scene",
+      "name": "dragonBridge"
+    }
+  },
+  "feature": {
+    "kicker": "Đà Nẵng · A race to opening day",
+    "title": "How far can a dragon spit?",
+    "dek": "The inventor behind the spray at Cầu Rồng had one last piece of advice for anyone hoping to get a picture.",
+    "intro": "On the morning of 29 March 2013, engineer Phan Đình Phương hurried up onto Đà Nẵng’s new Dragon Bridge. He warned the officials near the head that their photos might cut off the end of the spray. Someone asked how far the water would go. Even Phương didn’t know.",
+    "beats": [
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "dragonFlame"
+        },
+        "text": "The steel dragon stretches over the Hàn River, its head pointing out to sea. The team had already found someone to make it breathe fire when they came knocking at Phương’s door. His speciality was putting fires out."
+      },
+      {
+        "picture": {
+          "kind": "scene",
+          "name": "dragonBridge"
+        },
+        "text": "Years later, Phương showed a reporter the problem with two glasses of water. He spat the first mouthful in a jet that soaked the floor. For the second, he puffed out his cheeks and blew a cloud of mist.",
+        "beforeTurn": 3
+      },
+      {
+        "picture": {
+          "kind": "icon",
+          "name": "dragonSpray"
+        },
+        "text": "On the bridge, a compressor did the work of Phương’s cheeks. The dragon’s teeth forced him to aim the nozzle lower than he wanted. On opening morning, in the first full test, Phương finally got his answer. The white plume stretched almost a full bridge span, he reckoned. Anyone standing at the dragon’s nose would have had a hard time fitting it all in the frame.",
+        "beforeTurn": 6
+      }
+    ],
+    "sources": [
+      {
+        "title": "Báo Gia Lai · Phương demonstrates the spray and recalls the question on the bridge",
+        "url": "https://baogialai.com.vn/nguoi-ho-mua-cho-rong-song-han-post267670.html"
+      },
+      {
+        "title": "Báo Xây dựng · A firefighting inventor, a compressor and a custom nozzle",
+        "url": "https://baoxaydung.vn/34di-nhan34-cau-19293140.htm"
+      },
+      {
+        "title": "Dân trí · The first full test on opening day",
+        "url": "https://dantri.com.vn/thoi-su/ky-su-nguoi-viet-khien-con-rong-thep-phun-mua-o-phut-chot-20261012140524083.htm"
+      },
+      {
+        "title": "Đà Nẵng tourism office · The dragon’s orientation and the evening show",
+        "url": "https://danangfantasticity.com/en/dem-nguoc/cau-rong-phun-lua-va-nuoc"
+      },
+      {
+        "title": "Wikipedia · Dragon Bridge across the Hàn",
+        "url": "https://en.wikipedia.org/wiki/Dragon_Bridge_(Da_Nang)"
+      }
+    ]
+  },
+  "words": [],
+  "mixups": [
+    [
+      "học",
+      "cái"
+    ],
+    [
+      "muộn",
+      "nhỏ"
+    ]
+  ],
+  "combos": [],
+  "grammar": {
+    "title": "… quá!",
+    "text": "Start with what you notice. Add quá to show how strongly you feel about it.",
+    "examples": [
+      {
+        "vi": "Đói quá!",
+        "en": "I’m so hungry!"
+      },
+      {
+        "vi": "To quá!",
+        "en": "It’s huge!"
+      }
+    ]
+  },
+  "situations": [
+    {
+      "chain": "Nine by the river",
+      "who": "A friend on the phone",
+      "picture": {
+        "kind": "icon",
+        "name": "phone"
+      },
+      "vi": "Xe đến muộn quá!",
+      "en": "The bus is so late!",
+      "ask": "What’s gone wrong on the way to the show?",
+      "hint": "The last two words give the complaint. Think about the time.",
+      "note": "Xe can mean a vehicle. Here your friend is waiting at a bus stop. Đến muộn means to arrive late.",
+      "skill": "time",
+      "options": [
+        "The bus is too small",
+        "The bus is running late",
+        "The ride costs too much"
+      ],
+      "answer": "The bus is running late",
+      "replies": {
+        "The bus is too small": {
+          "vi": "Xe to quá!",
+          "en": "The bus is huge!",
+          "who": "Friend"
+        },
+        "The bus is running late": {
+          "vi": "Mình đang đợi xe.",
+          "en": "I’m waiting for the bus.",
+          "who": "Friend"
+        },
+        "The ride costs too much": {
+          "vi": "Rẻ quá!",
+          "en": "It’s so cheap!",
+          "who": "Friend"
+        }
+      }
+    },
+    {
+      "chain": "Nine by the river",
+      "who": "A voice at a café door",
+      "picture": {
+        "kind": "icon",
+        "name": "eatery"
+      },
+      "vi": "Mời vào!",
+      "en": "Come in, please!",
+      "ask": "You’ve found a café near the bridge. What does the owner want you to do?",
+      "hint": "Listen for the word after the invitation. Picture the doorway.",
+      "note": "Mời offers an invitation. Vào takes you inside. Đến means you’ve arrived.",
+      "skill": "invitation",
+      "options": [
+        "Wait outside",
+        "Step inside",
+        "Head home"
+      ],
+      "answer": "Step inside",
+      "replies": {
+        "Wait outside": {
+          "vi": "Vào đi! Ngồi đi!",
+          "en": "Come in! Sit down!",
+          "who": "Owner"
+        },
+        "Step inside": {
+          "vi": "Uống gì?",
+          "en": "What would you like to drink?",
+          "who": "Owner"
+        },
+        "Head home": {
+          "vi": "Đây! Vào đi!",
+          "en": "Here! Come in!",
+          "who": "Owner"
+        }
+      }
+    },
+    {
+      "chain": "Nine by the river",
+      "who": "Your friend calls back",
+      "picture": {
+        "kind": "icon",
+        "name": "phone"
+      },
+      "vi": "Chỉ một nâu đá.",
+      "en": "Just one iced coffee with condensed milk.",
+      "ask": "What should you order for your friend?",
+      "hint": "Catch the limit first, then the drink and its temperature.",
+      "note": "Chỉ puts a limit on the order. A visitor from Hà Nội might call iced coffee with condensed milk nâu đá.",
+      "skill": "limit",
+      "options": [
+        "One hot milk coffee",
+        "Two iced milk coffees",
+        "One iced milk coffee"
+      ],
+      "answer": "One iced milk coffee",
+      "replies": {
+        "One hot milk coffee": {
+          "vi": "Nâu đá.",
+          "en": "Iced milk coffee.",
+          "who": "Friend"
+        },
+        "Two iced milk coffees": {
+          "vi": "Chỉ một nâu đá.",
+          "en": "Just one iced milk coffee.",
+          "who": "Friend"
+        },
+        "One iced milk coffee": {
+          "vi": "Cảm ơn!",
+          "en": "Thanks!",
+          "who": "Friend"
+        }
+      }
+    },
+    {
+      "chain": "Nine by the river",
+      "who": "The café owner",
+      "picture": {
+        "kind": "icon",
+        "name": "coldDrink"
+      },
+      "vi": "Trà đá bốn nghìn.",
+      "en": "Iced tea is 4,000 đồng.",
+      "ask": "At this café, you’re paying for your iced tea. How much do you owe?",
+      "hint": "Which number comes just before nghìn? That’s how many thousands you pay.",
+      "note": "A single number before nghìn gives that many thousand. Forty thousand would be bốn mươi nghìn.",
+      "skill": "price",
+      "digits": "4000",
+      "reply": {
+        "vi": "Trà đá đây!",
+        "en": "Here’s your iced tea!",
+        "who": "Owner"
+      },
+      "replyMissed": {
+        "vi": "Trà đá bốn nghìn.",
+        "en": "Iced tea is 4,000 đồng.",
+        "who": "Owner"
+      }
+    },
+    {
+      "chain": "Nine by the river",
+      "who": "Back together by the river",
+      "picture": {
+        "kind": "icon",
+        "name": "friend"
+      },
+      "vi": "Nghe này!",
+      "en": "Listen to this!",
+      "ask": "Your friend holds up a phone with a clip of last night’s show. What are they asking you to do?",
+      "hint": "The action comes first. Is it for your ears, your eyes or your voice?",
+      "note": "Nghe is what the listener does. Nói is what the speaker does.",
+      "skill": "listen",
+      "options": [
+        "Speak",
+        "Look",
+        "Listen"
+      ],
+      "answer": "Listen",
+      "replies": {
+        "Speak": {
+          "vi": "Không, nghe này!",
+          "en": "No, listen to this!",
+          "who": "Friend"
+        },
+        "Look": {
+          "vi": "Nghe này!",
+          "en": "Listen to this!",
+          "who": "Friend"
+        },
+        "Listen": {
+          "vi": "Nghe không?",
+          "en": "Can you hear it?",
+          "who": "Friend"
+        }
+      }
+    },
+    {
+      "chain": "Nine by the river",
+      "who": "The first burst of fire",
+      "picture": {
+        "kind": "icon",
+        "name": "dragonFlame"
+      },
+      "vi": "Nóng quá!",
+      "en": "So hot!",
+      "ask": "You feel a wave of heat. React to it.",
+      "hint": "Start with the feeling. Put the emphasis last.",
+      "note": "Nóng describes the heat. Quá turns it into an exclamation.",
+      "skill": "reaction",
+      "say": "So hot!",
+      "accept": [
+        "Nóng quá!",
+        "Nóng quá nhỉ!"
+      ],
+      "reply": {
+        "vi": "Đẹp nhỉ!",
+        "en": "Beautiful, isn’t it?",
+        "who": "Friend"
+      },
+      "replyMissed": {
+        "vi": "Nóng đấy!",
+        "en": "That’s hot!",
+        "who": "Friend"
+      }
+    },
+    {
+      "chain": "Nine by the river",
+      "who": "The cloud of spray",
+      "picture": {
+        "kind": "icon",
+        "name": "dragonSpray"
+      },
+      "vi": "Đẹp quá!",
+      "en": "So beautiful!",
+      "ask": "The spray catches the light. Tell your friend how beautiful it is.",
+      "hint": "Start with what you think of the view. Then add the same word as in your first reaction.",
+      "note": "Đẹp works for the whole view or a single photo.",
+      "skill": "reaction",
+      "say": "So beautiful!",
+      "accept": [
+        "Đẹp quá!",
+        "Đẹp quá nhỉ!"
+      ],
+      "reply": {
+        "vi": "Mình muốn xem nữa.",
+        "en": "I want to see more!",
+        "who": "Friend"
+      },
+      "replyMissed": {
+        "vi": "Đẹp không?",
+        "en": "Is it beautiful?",
+        "who": "Friend"
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "Watching your video at a photo stall",
+      "setting": "street",
+      "picture": {
+        "kind": "scene",
+        "name": "dragonBridge"
+      },
+      "lines": [
+        {
+          "vi": "Nghe không?",
+          "en": "Can you hear it?",
+          "who": "Friend"
+        },
+        {
+          "vi": "Nghe rồi!",
+          "en": "I can hear it now!",
+          "who": "You",
+          "you": true
+        },
+        {
+          "vi": "Đẹp không?",
+          "en": "Does it look good?",
+          "who": "Friend"
+        },
+        {
+          "vi": "Đẹp quá!",
+          "en": "It’s gorgeous!",
+          "who": "You",
+          "you": true
+        },
+        {
+          "vi": "Cần gì không?",
+          "en": "Can I help you?",
+          "who": "Seller"
+        }
+      ],
+      "check": {
+        "ask": "You want to browse the photos without buying one. What do you tell the seller?",
+        "hint": "Put the limit before the action. Which action uses your eyes?",
+        "note": "Chỉ xem thôi means you’re just looking. Thôi at the end reinforces the limit.",
+        "options": [
+          "Cái này!",
+          "Chỉ xem thôi.",
+          "Cái này bao nhiêu?"
+        ],
+        "answer": "Chỉ xem thôi.",
+        "replies": {
+          "Cái này!": {
+            "vi": "Ba mươi nghìn.",
+            "en": "Thirty thousand.",
+            "who": "Seller"
+          },
+          "Chỉ xem thôi.": {
+            "vi": "Xem đi!",
+            "en": "Go ahead and look!",
+            "who": "Seller"
+          },
+          "Cái này bao nhiêu?": {
+            "vi": "Cái này ba mươi nghìn.",
+            "en": "This one is thirty thousand.",
+            "who": "Seller"
+          }
+        }
+      }
+    }
+  ],
+  "challenge": {
+    "title": "A photo worth sharing",
+    "text": "When a friend shows you a photo you love, tell them “Đẹp quá!” (How beautiful!)."
+  },
+  "stamp": {
+    "label": "Cầu Rồng",
+    "picture": {
+      "kind": "icon",
+      "name": "dragonSpray"
+    }
+  }
+}

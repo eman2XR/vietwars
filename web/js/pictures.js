@@ -263,6 +263,24 @@ function roadSign(mirror) {
 }
 
 const ICONS = {
+  dragonFlame: {
+    tone: 'warm', seed: 451,
+    ink: `<path fill="#f4bc48" d="M50 39Q43 21 62 32L76 17L100 13L91 25L111 31L96 36L112 49L91 45L103 62L81 55L82 66L64 57L56 61L47 50L63 46Z"/>
+      <path class="k-paper" d="M67 39Q69 28 82 32Q80 44 67 39Z"/>
+      <circle class="k-dot" cx="73" cy="36" r="3"/>
+      <path class="k-tint" d="M53 45Q32 39 17 21L20 38L6 36L16 51L9 66L31 60L25 73Q43 66 53 45Z"/>
+      <path class="k-paper" d="M53 45L28 42L34 49L23 55Q46 58 53 45Z"/>
+      <path d="M78 49l6 2m-12 -2 2 3m17 -16 7 3"/>`,
+  },
+  dragonSpray: {
+    tone: 'cool', seed: 452,
+    ink: `<path class="k-shade" d="M83 44Q103 54 111 79H97Q90 60 76 57Z"/>
+      <path fill="#f4bc48" d="M58 31Q57 18 71 24Q78 10 103 13L95 20L114 30L96 29L109 44L95 41L102 56L86 49L87 59L67 52L60 55L53 42L70 38Z"/>
+      <circle class="k-paper" cx="80" cy="30" r="6"/><circle class="k-dot" cx="78" cy="30" r="3"/>
+      <path class="k-paper" d="M62 36Q22 7 7 35Q32 28 62 39Z"/>
+      <path d="M9 44Q24 30 45 38M20 45l-5 10m20 -13 -4 9m16 -5 -5 12m-15 -1 -3 10m-11 -5 -3 5m29 -1 -2 7M6 78h81"/>`,
+  },
+
   riceMortar: {
     tone: 'earth', seed: 441,
     ink: `<path class="k-mid" d="M19 45L27 75Q55 86 88 75L96 45Z"/>
@@ -3454,7 +3472,57 @@ function ashPotsScene() {
   };
 }
 
-const SCENES = { ashPots: ashPotsScene, stoneTurtle: stoneTurtleScene, lotusPond: lotusPondScene, poemHat: poemHatScene, mouseWedding: mouseWeddingScene, riverSigns: riverSignsScene, twoKitchens: twoKitchensScene, riceSeller: riceSellerScene, nightMarket: nightMarketScene, ngau: ngauScene, chaCa: chaCaScene, metropole: metropoleScene, phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene, trungSisters: trungSistersScene, cave: caveScene, dictionary: dictionaryScene, zodiac: zodiacScene, dienHong: dienHongScene, tram: tramScene, dong: dongScene, loa: loaScene };
+// Looking along the Hàn river at the water jet and the people under it.
+function dragonBridgeScene() {
+  const gold = '#f4bc48';
+  const crowd = Array.from({length: 34}, (_, i) => {
+    const x = 1 + i * 12, y = 157 - (i * 7 % 9);
+    return `<g transform="translate(${x} ${y})">
+      <circle class="k-dot" r="3.2"/><path class="k-dot" d="M-5 19L-4 6Q0 -1 4 6L6 19Z"/>
+      ${i % 5 === 1 ? '<path d="M-3 7L-8 2V-6M3 8L-3 1L-6 -6"/><rect class="k-paper" x="-10" y="-11" width="6" height="7" stroke-width="1"/>' : ''}
+    </g>`;
+  }).join('');
+  const drops = Array.from({length: 38}, (_, i) => {
+    const x = 4 + (i * 43 % 116), y = 56 + (i * 29 % 76), length = 2 + i % 7;
+    return `<path d="M${x} ${y}l-3 ${length}"/>`;
+  }).join('');
+  const ripples = Array.from({length: 10}, (_, i) => `<path transform="translate(${i*43-6} ${199+i%4*3})" stroke="${[gold, 'var(--pic-carrier)', 'var(--pic-field-warm)'][i%3]}" d="M0 2h19M5 8h10M-3 14h22m-8 7h12M3 26h9M7 34h16m-23 6h6"/>`).join('');
+  return {
+    tone: 'cool',
+    paper: 'M-6 133L44 142L100 129L162 137L233 119L294 137L362 130L408 146V192H-6Z',
+    back: '<path fill="var(--pic-shade)" d="M0 0H400V250H0Z"/>',
+    ink: `
+      <path class="k-dot" d="M0 0H400V78Q329 51 233 91T0 88Z"/>
+      <path d="M6 96H28V123H45V92H60V109H84V100H101V125H116V98H133V113H159V143H6Z" class="k-mid"/>
+      <path stroke="var(--pic-carrier)" stroke-width="1.6" d="M14 106h6m-6 6h6m31 -10h3m-3 7h3m11 9h11m16 -8h4m26 0h6m-6 6h6M52 18h2m55 7h1m26 -13h2m174 11h2m28 19h2m36 -27h1"/>
+      <path fill="${gold}" d="M221 92Q274 77 323 165Q371 99 412 116V134Q374 114 334 188H303Q268 120 213 113Z"/>
+      <path d="M239 97Q285 110 316 168M257 99Q298 122 322 175Q370 104 405 126M349 148V167M365 135V170M383 127V168M397 126V168"/>
+      <path stroke="var(--pic-carrier)" d="M269 102Q291 116 316 154M352 138Q377 113 396 119"/>
+      <path fill="#c06b32" d="M151 59Q131 44 157 36L178 53Q201 16 222 27L253 37L276 36L260 51L313 71L270 77L297 96L247 97L271 121L223 112L225 128L173 103L161 112L152 96L142 100L133 78L155 70Z"/>
+      <path fill="${gold}" d="M140 60Q130 49 144 42Q153 39 163 55L173 59Q188 24 220 21L271 25L281 40L247 35L276 54L303 59Q323 58 317 45Q337 50 327 67Q315 84 274 72L248 64L286 89L270 92L241 82L270 112L244 110L217 96L231 121L190 105L180 111L170 94L157 102L149 85L137 90L131 76L159 68L148 63Z"/>
+      <path d="M177 62Q178 39 204 35M204 72Q192 74 186 65M223 34L240 31M225 42L244 42M231 54L250 57M215 86l17 10m-31 -2 9 9M162 75l5 10"/>
+      <path class="k-paper" d="M191 56Q198 37 215 48Q213 68 191 56Z"/>
+      <circle class="k-dot" cx="200" cy="53" r="5"/>
+      <path class="k-dot" d="M143 55q4 -8 10 2l-9 1Z"/>
+      <path stroke-width="1.6" d="M180 78q9 10 11 -2m5 8q8 10 10 -1m4 -13q8 10 10 -2m1 -7q7 6 9 -2M191 88q4 7 7 3"/>
+      <path class="k-paper" d="M148 63Q63 7 -5 47L-6 79Q49 32 148 69Z"/>
+      <path class="k-tint" d="M145 65Q51 28 -4 64L-4 93Q37 29 145 68Z" stroke="none"/>
+      <path d="M10 51Q50 28 107 49M28 57Q53 45 87 51" stroke-width="1.4"/>
+      <g stroke="var(--pic-carrier)" stroke-width="2.3">${drops}<path d="M14 37Q48 21 89 37M39 73Q53 50 82 58M81 69l-9 16M34 85l-5 13"/></g>
+      <path class="k-paper" d="M24 142Q54 110 88 142Q76 136 66 143Q55 137 45 143Q35 137 24 142Z"/>
+      <path d="M55 124v-5M55 129v33M45 142Q45 133 55 126Q65 132 66 142"/>
+      ${crowd}
+      <path class="k-dot" d="M0 167H400V191H0ZM91 188H136L123 199H104ZM298 187H347L333 200H312Z"/>
+      <path d="M0 158H400M0 163H400M0 195H400"/>
+      <path stroke="${gold}" stroke-width="3.2" d="M0 175H400"/>
+      <path stroke="var(--pic-carrier)" stroke-dasharray="1 9" stroke-width="3.2" d="M0 182H400"/>
+      <g stroke-width="3.2">${ripples}</g>
+      <path d="M32 211h30m93 6h17m47 -11h19m-58 31h26m93 -13h16m4 16h20M79 232h21"/>
+    `,
+  };
+}
+
+const SCENES = { dragonBridge: dragonBridgeScene, ashPots: ashPotsScene, stoneTurtle: stoneTurtleScene, lotusPond: lotusPondScene, poemHat: poemHatScene, mouseWedding: mouseWeddingScene, riverSigns: riverSignsScene, twoKitchens: twoKitchensScene, riceSeller: riceSellerScene, nightMarket: nightMarketScene, ngau: ngauScene, chaCa: chaCaScene, metropole: metropoleScene, phoStall: phoScene, market: marketScene, legend: legendScene, genealogy: genealogyScene, fruitTray: fruitTrayScene, familyTray: familyTrayScene, longBien: longBienScene, oldQuarter: oldQuarterScene, marks: marksScene, seasons: seasonsScene, swordLake: swordLakeScene, puppets: puppetsScene, cafe: cafeScene, biaHoi: biaHoiScene, tet: tetScene, bunCha: bunChaScene, trainStreet: trainStreetScene, snowFinal: snowFinalScene, cyclo: cycloScene, trungSisters: trungSistersScene, cave: caveScene, dictionary: dictionaryScene, zodiac: zodiacScene, dienHong: dienHongScene, tram: tramScene, dong: dongScene, loa: loaScene };
 
 function scene(name) {
   const make = SCENES[name];

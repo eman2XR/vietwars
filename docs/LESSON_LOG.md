@@ -2,6 +2,24 @@
 
 Why each lesson was planned the way it was, newest first. Written by the `/next-lesson` skill.
 
+## 2027-01-02 · Issue 45, The dragon’s first breath
+
+All 44 issues finished. The 66 sessions include 45 lesson finishes, 18 practice sessions and three partial attempts. With 77 of 141 due, down from 84, keep the automatic 20 and pause the ladder. No new words, fixed review list or warm-up. The requests after 40 and 41 remain first in line once the queue permits. Coverage holds at 78 of 300 frequent syllables and 94 of 300 sentences. No open question. GPT-6.3 Astra planned and wrote this issue.
+
+### What changes and why
+
+- Word first tries ran 100%, 96%, 71%, 96%, 79%. Listening slipped from 7/8 to 6/8. Học (meaning 0.67, spelling 0.67) sounded like cái and muộn (0.50, 0.50) like nhỏ. Use those pairs by ear, then hear the delay in a bus message. Pairs fell from 12/12 to 10/12 with đang (0.75, 0.25) and mời (0.75, 0.33) exchanged. Separate waiting at a bus stop from an invitation at a doorway. Retire mua/mấy after both landed. Mua (0.83, 0.83) came out “muon” in typing. Revise all five hardest cues and the arrival cue after another đến/vào miss. Aim for 85% on word drills, 7/8 listening, 11/12 Pairs, 3/4 mix-ups, at least 3/4 lenient typing and 80% in rush after 5/7. Tone keys on 23/516 tries.
+- Daily practice went 2/3, 7/12, 3/3, 6/9. No newer cards since 44. Chỉ (0.67, 0.50) drew Hard in reading. Nghe (0.83, 0.67) drew Again by ear and in a blank. Give both new cues and short translated examples for future blanks. Catch a limit on the coffee order and an instruction in the crowd. After rush, echo a listener’s response and pick how to browse without buying. Check both listening turns and the reply separately. Leave Easy cards alone.
+- Situations went 4/5, 3/5, 3/4, 3/4, 3/5. “Bay (seven) doesn't have the most precise pronunciation”. The clock landed at 7:30 for seven. Preserve the recording, add a written bảy cue and avoid seven in authored turns. Keep Slow available. After the dinner invitation prompted cooking at home, listen for entry at a café. One small price by ear leaves room for that work. Aim for 4/5 situations, another 2/2 on tiles and 1/1 in dialogue.
+- Fun OK, Good, OK, OK, unrated. Bring back Reactions from 11 and 12 with the two halves of the show, a change from counting notes, reading boards and setting clocks. Use … quá! to react in person to a friend’s photo. Bring back gì from 44 in the café, rồi from 43 in the recording and the limit from 40 at a stall. Seven turns and a street exchange after the table in 44. Aim Good, Just right and six to seven active minutes after 7.4.
+- Story OK twice, Skipped it, Interesting, unrated. Reading went from nine seconds to 21 and 62. Keep a concrete opening puzzle and aim Interesting. Checked the archive and reread 7, 12 and 29. Báo Gia Lai gives Phương’s account of the photograph, the two glasses and the teeth. Báo Xây dựng links the spray to firefighting. Dân trí confirms the first full test. The city tourism office and Wikipedia establish the setting. Three untied beats, the last two before turns 3 and 6. New dragonBridge, dragonFlame and dragonSpray art. The outing and prices are imagined.
+
+### Review and checks
+
+The Vietnamese review refined the dip in bảy and replaced the weather answer with a reaction to heat from the flame. The history review confirmed the two glasses and the opening day test. Attribute the span estimate to Phương and specify Saturday for the show. The learning review clarified what to listen for before nghìn and gave the phone a purpose. Finish on the photograph that prompted the question.
+
+Read the article through and inspected the mobile cover, seven palettes, six style sheets and session screenshots. All five WebKit devices passed. On iPhone SE the delay and doorway mistakes opened hints and accepted correct retries. Built Nóng quá! with tiles. Verified Daily cards can form blanks for chỉ and nghe. All 64 Node and nine Python tests passed. The audio build reused all 1,082 recordings. The 16 earlier warnings concern the mười contrast in 3, the fruit sense of trái in 7 and old story placement in 8, 9, 11–20, 24 and 25. Those exercises are unchanged and outside the cue edits. No lesson errors or new warnings.
+
 ## 2026-12-31 · Issue 44, The hidden rice pots
 
 All 43 issues finished in 65 sessions including 44 lesson finishes, 18 reviews and three partials. 84 of 141 words due, down from 107. Keep the automatic 20 with no new words, ladder step or warm-up. Keep the requests for new words from 40 and 41 first in line when fewer than 20 are due. Coverage stands at 94 of 300 sentences and 78 of 300 frequent syllables. No open question. GPT-6.3 Astra planned and wrote the issue.

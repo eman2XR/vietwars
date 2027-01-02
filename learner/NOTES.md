@@ -1,5 +1,7 @@
 Things the learner said in conversation, newest first. Add to this file whenever the learner gives feedback outside the app.
 
+- 2027-01-02 (issue 44) “Bay (seven) doesn't have the most precise pronunciation”. The dinner clock was set to 7:30 for 7:00. Preserve the recording, add a written cue for bảy and keep this sound out of the next authored listening tasks. The clock answer alone cannot explain which sound was unclear.
+
 - 2026-12-30 (issue 42) “The new voice is still quiter than the old one and still too fast”. Keep the approved audio settings and existing recordings. Fun OK, story skipped. Daily cards are practice only. Use recent Again and Hard ratings in context, then check them in another mode.
 
 - 2026-12-27 (issue 41) “Can you start introducing new words again”. Second request in a row. Keep this first in the queue when the review rule permits. Fun Good, difficulty Just right, story OK. Hardest was ngày mai, typed “ngay may”.

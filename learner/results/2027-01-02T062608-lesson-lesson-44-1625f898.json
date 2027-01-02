@@ -1,0 +1,936 @@
+{
+ "schema": 3,
+ "scheduler": "fsrs5",
+ "resultId": "1625f898-dfed-4665-8984-5abe9728bee2",
+ "kind": "lesson",
+ "lessonId": "lesson-44",
+ "lessonTitle": "The hidden rice pots",
+ "appVersion": "6",
+ "style": "paper",
+ "device": "iPhone",
+ "startedAt": "2027-01-02T06:16:16.403Z",
+ "finishedAt": "2027-01-02T06:26:08.931Z",
+ "durationSec": 593,
+ "activeSec": 522,
+ "summary": {
+  "firstTryAccuracy": 0.79,
+  "exercises": 24,
+  "bestStreak": 11,
+  "grade": "merit",
+  "speedScore": 80,
+  "speedAnswered": 7,
+  "speedCorrect": 5,
+  "bestCombo": 3
+ },
+ "article": {
+  "readSec": 62,
+  "factsShown": 0
+ },
+ "quiz": null,
+ "situations": {
+  "correct": 5,
+  "total": 7
+ },
+ "dialogues": {
+  "correct": 1,
+  "total": 1
+ },
+ "timing": {
+  "drills": 214,
+  "reallife": 125,
+  "rush": 24,
+  "conversation": 20,
+  "article": 62,
+  "pauses": 0,
+  "longestPauseSec": 45
+ },
+ "toneMarks": "relaxed",
+ "words": [
+  {
+   "vi": "mua",
+   "en": "to buy",
+   "failures": 1,
+   "timeSec": 15,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0.5,
+   "meaning": 1,
+   "form": 0,
+   "stars": 1,
+   "firstTry": {
+    "listen": true,
+    "type": "wrong"
+   },
+   "attempts": 4,
+   "msMedian": 4539,
+   "known": false
+  },
+  {
+   "vi": "chú",
+   "en": "uncle; you (to a man a bit younger than your parents)",
+   "failures": 0,
+   "timeSec": 2,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 2484,
+   "known": false
+  },
+  {
+   "vi": "nói",
+   "en": "to speak, to say",
+   "failures": 0,
+   "timeSec": 4,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 4167,
+   "known": false
+  },
+  {
+   "vi": "nghe",
+   "en": "to hear, to listen",
+   "failures": 0,
+   "timeSec": 5,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "listen": true
+   },
+   "attempts": 1,
+   "msMedian": 5034,
+   "known": false
+  },
+  {
+   "vi": "nhỏ",
+   "en": "small",
+   "failures": 0,
+   "timeSec": 5,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "tone"
+   },
+   "attempts": 2,
+   "msMedian": 2860,
+   "known": false
+  },
+  {
+   "vi": "học",
+   "en": "to study, to learn",
+   "failures": 1,
+   "timeSec": 19,
+   "replays": 1,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0.5,
+   "meaning": 0,
+   "form": 1,
+   "stars": 1,
+   "firstTry": {
+    "listen": false,
+    "type": "tone"
+   },
+   "attempts": 3,
+   "msMedian": 7423,
+   "known": false
+  },
+  {
+   "vi": "muộn",
+   "en": "late",
+   "failures": 1,
+   "timeSec": 6,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "listen": false
+   },
+   "attempts": 2,
+   "msMedian": 3250,
+   "known": false
+  },
+  {
+   "vi": "đến",
+   "en": "to arrive, to come; to (a place)",
+   "failures": 1,
+   "timeSec": 9,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": 1,
+   "stars": 3,
+   "firstTry": {
+    "listen": true,
+    "type": "marks"
+   },
+   "attempts": 3,
+   "msMedian": 3108,
+   "known": false
+  },
+  {
+   "vi": "chỉ",
+   "en": "only, just",
+   "failures": 0,
+   "timeSec": 7,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 6549,
+   "known": false
+  },
+  {
+   "vi": "trứng",
+   "en": "egg",
+   "failures": 0,
+   "timeSec": 4,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 3547,
+   "known": false
+  },
+  {
+   "vi": "năm",
+   "en": "five (also: year)",
+   "failures": 0,
+   "timeSec": 8,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 8466,
+   "known": false
+  },
+  {
+   "vi": "linh",
+   "en": "zero (for an empty tens place, as in 105)",
+   "failures": 0,
+   "timeSec": 9,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 9316,
+   "known": false
+  },
+  {
+   "vi": "mời",
+   "en": "to invite; please (go ahead, have some)",
+   "failures": 1,
+   "timeSec": 17,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "reverse": false
+   },
+   "attempts": 1,
+   "msMedian": 16936,
+   "known": false
+  },
+  {
+   "vi": "nhà",
+   "en": "house; home",
+   "failures": 0,
+   "timeSec": 7,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 6685,
+   "known": false
+  },
+  {
+   "vi": "cái",
+   "en": "thing; the word before an object",
+   "failures": 0,
+   "timeSec": 11,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 11019,
+   "known": false
+  },
+  {
+   "vi": "đang",
+   "en": "(doing it) right now, -ing",
+   "failures": 1,
+   "timeSec": 17,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 0,
+   "meaning": 0,
+   "form": null,
+   "stars": 0,
+   "firstTry": {
+    "reverse": false
+   },
+   "attempts": 1,
+   "msMedian": 16936,
+   "known": false
+  },
+  {
+   "vi": "tên",
+   "en": "name",
+   "failures": 0,
+   "timeSec": 8,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 8216,
+   "known": false
+  },
+  {
+   "vi": "đũa",
+   "en": "chopsticks",
+   "failures": 0,
+   "timeSec": 10,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 10001,
+   "known": false
+  },
+  {
+   "vi": "xe ôm",
+   "en": "motorbike taxi",
+   "failures": 0,
+   "timeSec": 5,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 5051,
+   "known": false
+  },
+  {
+   "vi": "hồ",
+   "en": "a lake",
+   "failures": 0,
+   "timeSec": 11,
+   "replays": 0,
+   "hints": 0,
+   "revealed": false,
+   "studySec": 0,
+   "share": 1,
+   "meaning": 1,
+   "form": null,
+   "stars": 3,
+   "firstTry": {
+    "reverse": true
+   },
+   "attempts": 1,
+   "msMedian": 10664,
+   "known": false
+  }
+ ],
+ "warmup": [],
+ "toneConfusions": [],
+ "meaningConfusions": [
+  {
+   "target": "học",
+   "chose": "thing; the word before an object",
+   "t": "listen"
+  },
+  {
+   "target": "muộn",
+   "chose": "small",
+   "t": "listen"
+  },
+  {
+   "target": "đến",
+   "chose": "to come in, to go in",
+   "t": "listen"
+  },
+  {
+   "target": "tên",
+   "chose": "to invite; please (go ahead, have some)",
+   "t": "speed"
+  },
+  {
+   "target": "nhà",
+   "chose": "to hear, to listen",
+   "t": "speed"
+  }
+ ],
+ "typed": [
+  {
+   "target": "mua",
+   "answer": "muon",
+   "grade": "wrong",
+   "accepted": false,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 2849
+  },
+  {
+   "target": "đến",
+   "answer": "den",
+   "grade": "marks",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1732,
+   "dictation": true
+  },
+  {
+   "target": "học",
+   "answer": "hoc",
+   "grade": "tone",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 2725,
+   "deletes": 2,
+   "dictation": true
+  },
+  {
+   "target": "mua",
+   "answer": "mua",
+   "grade": "perfect",
+   "tiles": true,
+   "retry": true
+  },
+  {
+   "target": "nhỏ",
+   "answer": "nho",
+   "grade": "tone",
+   "accepted": true,
+   "hints": 0,
+   "keys": 0,
+   "firstKeyMs": 1460
+  }
+ ],
+ "feedback": {
+  "difficulty": null,
+  "fun": null,
+  "article": null,
+  "hardest": [
+   "mua",
+   "học",
+   "muộn",
+   "mời",
+   "đang"
+  ],
+  "wantNext": null,
+  "note": "Bay (seven) doesn't have the most precise pronunciation"
+ },
+ "events": [
+  {
+   "t": "listen",
+   "w": "đến",
+   "ok": true,
+   "a": "to arrive, to come; to (a place)",
+   "ms": 4136
+  },
+  {
+   "t": "listen",
+   "w": "học",
+   "ok": false,
+   "a": "thing; the word before an object",
+   "ms": 9169,
+   "plays": 1
+  },
+  {
+   "t": "listen",
+   "w": "mua",
+   "ok": true,
+   "a": "to buy",
+   "ms": 2316
+  },
+  {
+   "t": "listen",
+   "w": "chú",
+   "ok": true,
+   "a": "uncle; you (to a man a bit younger than your parents)",
+   "ms": 2484
+  },
+  {
+   "t": "listen",
+   "w": "nhỏ",
+   "ok": true,
+   "a": "small",
+   "ms": 1983
+  },
+  {
+   "t": "listen",
+   "w": "học",
+   "ok": true,
+   "a": "to study, to learn",
+   "ms": 2749,
+   "retry": true
+  },
+  {
+   "t": "listen",
+   "w": "nói",
+   "ok": true,
+   "a": "to speak, to say",
+   "ms": 4167
+  },
+  {
+   "t": "listen",
+   "w": "nghe",
+   "ok": true,
+   "a": "to hear, to listen",
+   "ms": 5034
+  },
+  {
+   "t": "listen",
+   "w": "muộn",
+   "ok": false,
+   "a": "small",
+   "ms": 2500
+  },
+  {
+   "t": "type",
+   "w": "mua",
+   "ok": false,
+   "g": "wrong",
+   "a": "muon",
+   "ms": 4539,
+   "hints": 0,
+   "firstKeyMs": 2849
+  },
+  {
+   "t": "type",
+   "w": "đến",
+   "ok": true,
+   "g": "marks",
+   "a": "den",
+   "ms": 3108,
+   "dictation": true,
+   "hints": 0,
+   "firstKeyMs": 1732
+  },
+  {
+   "t": "marks",
+   "w": "đến",
+   "ok": false,
+   "a": "đền",
+   "ms": 5591
+  },
+  {
+   "t": "type",
+   "w": "học",
+   "ok": true,
+   "g": "tone",
+   "a": "hoc",
+   "ms": 7423,
+   "dictation": true,
+   "hints": 0,
+   "firstKeyMs": 2725,
+   "deletes": 2
+  },
+  {
+   "t": "marks",
+   "w": "học",
+   "ok": true,
+   "a": "học",
+   "ms": 9105
+  },
+  {
+   "t": "listen",
+   "w": "muộn",
+   "ok": true,
+   "a": "late",
+   "ms": 3250,
+   "retry": true
+  },
+  {
+   "t": "type",
+   "w": "mua",
+   "g": "perfect",
+   "a": "mua",
+   "ms": 4565,
+   "retry": true,
+   "tiles": true
+  },
+  {
+   "t": "type",
+   "w": "nhỏ",
+   "ok": true,
+   "g": "tone",
+   "a": "nho",
+   "ms": 2860,
+   "hints": 0,
+   "firstKeyMs": 1460
+  },
+  {
+   "t": "marks",
+   "w": "nhỏ",
+   "ok": true,
+   "a": "nhỏ",
+   "ms": 5846
+  },
+  {
+   "t": "reverse",
+   "w": "trứng",
+   "ok": true,
+   "a": "trứng",
+   "ms": 3547
+  },
+  {
+   "t": "reverse",
+   "w": "chỉ",
+   "ok": true,
+   "a": "chỉ",
+   "ms": 6549
+  },
+  {
+   "t": "reverse",
+   "w": "năm",
+   "ok": true,
+   "a": "năm",
+   "ms": 8466
+  },
+  {
+   "t": "reverse",
+   "w": "linh",
+   "ok": true,
+   "a": "linh",
+   "ms": 9316
+  },
+  {
+   "t": "reverse",
+   "w": "nhà",
+   "ok": true,
+   "a": "nhà",
+   "ms": 6685
+  },
+  {
+   "t": "reverse",
+   "w": "cái",
+   "ok": true,
+   "a": "cái",
+   "ms": 11019
+  },
+  {
+   "t": "reverse",
+   "w": "mời",
+   "ok": false,
+   "a": "đang",
+   "ms": 16936
+  },
+  {
+   "t": "reverse",
+   "w": "đang",
+   "ok": false,
+   "a": "mời",
+   "ms": 16936
+  },
+  {
+   "t": "reverse",
+   "w": "xe ôm",
+   "ok": true,
+   "a": "xe ôm",
+   "ms": 5051
+  },
+  {
+   "t": "reverse",
+   "w": "tên",
+   "ok": true,
+   "a": "tên",
+   "ms": 8216
+  },
+  {
+   "t": "reverse",
+   "w": "đũa",
+   "ok": true,
+   "a": "đũa",
+   "ms": 10001
+  },
+  {
+   "t": "reverse",
+   "w": "hồ",
+   "ok": true,
+   "a": "hồ",
+   "ms": 10664
+  },
+  {
+   "t": "listen",
+   "w": "mấy",
+   "ok": true,
+   "a": "how many (a small number); a few",
+   "ms": 1834,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "mua",
+   "ok": true,
+   "a": "to buy",
+   "ms": 3149,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "vào",
+   "ok": true,
+   "a": "to come in, to go in",
+   "ms": 1198,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "listen",
+   "w": "đến",
+   "ok": false,
+   "a": "to come in, to go in",
+   "ms": 1598,
+   "retry": true,
+   "mixup": true
+  },
+  {
+   "t": "situation",
+   "w": "Nghe không?",
+   "ok": true,
+   "a": "Whether you can hear",
+   "ms": 11171,
+   "plays": 1
+  },
+  {
+   "t": "situation",
+   "w": "Bảy giờ về ăn cơm nhé!",
+   "ok": false,
+   "a": "7:30",
+   "ms": 24747,
+   "plays": 2
+  },
+  {
+   "t": "story",
+   "ms": 7101
+  },
+  {
+   "t": "situation",
+   "w": "Trà đá ba nghìn thôi.",
+   "ok": true,
+   "a": "3,000",
+   "ms": 11504,
+   "plays": 1
+  },
+  {
+   "t": "situation",
+   "w": "Chú ơi, bao nhiêu tiền?",
+   "ok": true,
+   "a": "A man a little younger than his dad",
+   "ms": 20827,
+   "plays": 1
+  },
+  {
+   "t": "say",
+   "w": "The bananas",
+   "ok": true,
+   "g": "tone",
+   "a": "mười lặm",
+   "ms": 14194,
+   "tiles": true
+  },
+  {
+   "t": "story",
+   "ms": 5145
+  },
+  {
+   "t": "say",
+   "w": "Say it again!",
+   "ok": true,
+   "g": "perfect",
+   "a": "nói lại",
+   "ms": 29345,
+   "tiles": true
+  },
+  {
+   "t": "situation",
+   "w": "Vào ăn đi!",
+   "ok": false,
+   "a": "Go home and cook",
+   "ms": 12738,
+   "plays": 1
+  },
+  {
+   "t": "speed",
+   "w": "mua",
+   "ok": true,
+   "a": "to buy",
+   "ms": 4483
+  },
+  {
+   "t": "speed",
+   "w": "tên",
+   "ok": false,
+   "a": "to invite; please (go ahead, have some)",
+   "ms": 1873
+  },
+  {
+   "t": "speed",
+   "w": "nghe",
+   "ok": true,
+   "a": "to hear, to listen",
+   "ms": 2183
+  },
+  {
+   "t": "speed",
+   "w": "năm",
+   "ok": true,
+   "a": "five (also: year)",
+   "ms": 2630
+  },
+  {
+   "t": "speed",
+   "w": "cái",
+   "ok": true,
+   "a": "thing; the word before an object",
+   "ms": 4486
+  },
+  {
+   "t": "speed",
+   "w": "nhà",
+   "ok": false,
+   "a": "to hear, to listen",
+   "ms": 4781
+  },
+  {
+   "t": "speed",
+   "w": "hồ",
+   "ok": true,
+   "a": "a lake",
+   "ms": 3265
+  },
+  {
+   "t": "dialogue",
+   "w": "The bag on the dinner table",
+   "ok": true,
+   "a": "Vào ăn đi!",
+   "ms": 19576
+  }
+ ],
+ "issue": 115
+}

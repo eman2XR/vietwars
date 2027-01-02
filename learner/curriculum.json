@@ -1,24 +1,25 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "reviewedAt": "2026-12-30",
   "nextLessonPlan": {
-    "number": 44,
-    "title": "The hidden rice pots",
+    "number": 45,
+    "title": "The dragon’s first breath",
     "reviewOnly": true,
     "focus": [
+      "muộn",
+      "nhỏ",
+      "học",
+      "cái",
+      "mời",
+      "đang",
+      "chỉ",
       "nghe",
-      "nói",
-      "chú",
-      "mua",
-      "mấy",
-      "lăm",
-      "đến",
-      "vào"
+      "nóng"
     ],
-    "goal": "Catch a dinner invitation over the noise of a rice contest, bring home fruit and pass on the call to eat.",
+    "goal": "Meet a friend in time for the fire and spray at Dragon Bridge. Catch a change of plan and react to the show.",
     "status": "active",
-    "lesson": "lesson-44",
-    "reassessAfter": "Check the call and the request for a repeat separately. Compare mua with mấy, arrival with entry and the spoken price with the board. Check Daily practice in other modes and return to new words when the queue permits."
+    "lesson": "lesson-45",
+    "reassessAfter": "Compare late and small by ear, then check the bus delay. Compare chỉ in an order and at the photo stall. Check nghe across modes, and return to new words when the queue permits."
   },
   "goal": "Basic conversation at a dinner table (a meal with a Hà Nội family or friends) and understanding basic street talk (sellers, waiters, drivers, neighbours) in Northern Vietnamese. Vocabulary keeps growing, and from issue 6 every issue also teaches one sentence frame and one short dialogue built from known words, alternating between the table and the street (the learner set this goal on 2026-11-22; see docs/PEDAGOGY.md, Conversation).",
   "phases": [
@@ -516,9 +517,16 @@
     {
       "id": "review-44",
       "title": "The hidden rice pots",
-      "status": "active",
+      "status": "done",
       "lesson": "lesson-44",
-      "notes": "A rice contest at Thị Cấm. Set the dinner clock, recognise chú at a stall and hear it again at the table. Read 15,000 off the board, ask for a repeat and invite a friend inside."
+      "notes": "A rice contest at Thị Cấm. Set the dinner clock, recognise chú at a stall and hear it again at the table. Read 15,000 off the board, ask for a repeat and invite a friend inside. Finished 2 January at 79% on word drills. Both spoken builds landed. The hour and the invitation to come in caused trouble."
+    },
+    {
+      "id": "review-45",
+      "title": "The dragon’s first breath",
+      "status": "active",
+      "lesson": "lesson-45",
+      "notes": "Meet the engineer who made a dragon spray water in Đà Nẵng. Catch a late bus message, hear a café invitation and bring back … quá! for two reactions to the show."
     },
     {
       "id": "weather",
